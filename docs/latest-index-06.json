@@ -1,12 +1,27 @@
 {
-  "generated_at": "2026-11-28T02:05:56.102724+00:00",
-  "generated_at_jst": "2026-11-28T11:05:56.102724+09:00",
-  "period_start": "2026-11-26T20:05:56.102724+00:00",
+  "generated_at": "2026-11-29T00:45:40.270592+00:00",
+  "generated_at_jst": "2026-11-29T09:45:40.270592+09:00",
+  "period_start": "2026-11-27T18:45:40.270592+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 5,
+  "article_count": 4,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "43d064ba238eda9f382abcd4",
+      "title": "Why the UK Jewish Network for Palestine is applying for the de-proscription of Hamas",
+      "url": "https://mondoweiss.net/2026/11/why-the-uk-jewish-network-for-palestine-is-applying-for-the-de-proscription-of-hamas",
+      "author": "Tony Greenstein",
+      "source": "Mondoweiss",
+      "published_at": "2026-11-28T14:05:07+00:00",
+      "content_excerpt": "Allegations of ‘terrorism’ have been one of the main weapons used by British and Western governments to attack Palestine solidarity, resistance, and liberation movements. This is true of the UK case against Hamas, and we must challenge it.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/43d064ba238eda9f382abcd4.json"
+    },
     {
       "id": "6090b462ee9097741ecdddcd",
       "title": "“Toughen Up, Trump!” Democrats Betray Their Anti-War Mandate",
@@ -51,36 +66,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/934b7a9b721c349c3bbe607a.json"
-    },
-    {
-      "id": "9bb18641c8f6d31b52dee854",
-      "title": "In this West Bank village, the road to school runs through Israeli tear gas",
-      "url": "https://mondoweiss.net/2026/11/in-this-west-bank-village-the-road-to-school-runs-through-israeli-tear-gas",
-      "author": "Monjed Jadou",
-      "source": "Mondoweiss",
-      "published_at": "2026-11-27T14:33:24+00:00",
-      "content_excerpt": "Settler attacks, army raids, and a checkpoint at the village entrance are cutting deep into the school day at al-Mughayyir Boys’ School in the Ramallah area of the occupied West Bank.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/9bb18641c8f6d31b52dee854.json"
-    },
-    {
-      "id": "ce08c8876f1e42d65941e060",
-      "title": "A Tribute to Blacklisted Lyricist Yip Harburg: The Man Who Put the Rainbow in The Wizard of Oz",
-      "url": "https://www.democracynow.org/2026/11/27/a_tribute_to_blacklisted_lyricist_yip",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-11-27T13:22:46+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : Today, we pay tribute to Yip Harburg. His name may not be familiar to many, but his songs are sung by millions around the world, like jazz singer Abbey Lincoln. ABBEY LINCOLN : Bing Crosby sang it, Ike Quebec played it, and Yip Harburg wrote it. [singing] Once I built a railroad, made it run Made it race against time Once I built a rairoad, now it’s done Brother, can you spare a dime? AMY GOODMAN : And Tom Waits. TOM WAITS : [singing] Once I built a tower way up to the sun With bricks and mortar and lime. AMY GOODMAN : Judy Collins, and Dr. John from New Orleans, Peter Yarrow. AL JOLSON : [singing] Say, don’t you remember, Don’t you remember they called me Al It was Al, Al all the time. AMY GOODMAN : That’s Al Jols",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/ce08c8876f1e42d65941e060.json"
     }
   ]
 }
