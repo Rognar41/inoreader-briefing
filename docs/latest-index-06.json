@@ -1,71 +1,101 @@
 {
-  "generated_at": "2026-11-29T00:45:40.270592+00:00",
-  "generated_at_jst": "2026-11-29T09:45:40.270592+09:00",
-  "period_start": "2026-11-27T18:45:40.270592+00:00",
+  "generated_at": "2026-11-30T01:30:22.466437+00:00",
+  "generated_at_jst": "2026-11-30T10:30:22.466437+09:00",
+  "period_start": "2026-11-28T19:30:22.466437+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 4,
+  "article_count": 6,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "43d064ba238eda9f382abcd4",
-      "title": "Why the UK Jewish Network for Palestine is applying for the de-proscription of Hamas",
-      "url": "https://mondoweiss.net/2026/11/why-the-uk-jewish-network-for-palestine-is-applying-for-the-de-proscription-of-hamas",
-      "author": "Tony Greenstein",
-      "source": "Mondoweiss",
-      "published_at": "2026-11-28T14:05:07+00:00",
-      "content_excerpt": "Allegations of ‘terrorism’ have been one of the main weapons used by British and Western governments to attack Palestine solidarity, resistance, and liberation movements. This is true of the UK case against Hamas, and we must challenge it.",
+      "id": "0ca908504adc15664d565130",
+      "title": "The Ueno Bank Crisis: The Chaos of Dependent Financialization in Paraguay",
+      "url": "https://mronline.org/2026/11/29/the-ueno-bank-crisis-the-chaos-of-dependent-financialization-in-paraguay",
+      "author": "Lis García",
+      "source": "MR Online",
+      "published_at": "2026-11-29T19:42:55+00:00",
+      "content_excerpt": "The crisis was not merely an expression of corruption within the Peña administration, but a faithful reflection of an entire political and economic system that accumulates wealth through the dispossession of the majority. The post The Ueno Bank Crisis: The Chaos of Dependent Financialization in Paraguay appeared first on MR Online .",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/43d064ba238eda9f382abcd4.json"
+      "article_path": "articles/0ca908504adc15664d565130.json"
     },
     {
-      "id": "6090b462ee9097741ecdddcd",
-      "title": "“Toughen Up, Trump!” Democrats Betray Their Anti-War Mandate",
-      "url": "https://breakthroughnews.org/2026/11/28/toughen-up-trump-democrats-betray-their-anti-war-mandate",
+      "id": "b92130e69f676f5920d4afa0",
+      "title": "South Korea May Join The Iran War",
+      "url": "https://breakthroughnews.org/2026/11/29/south-korea-may-join-the-iran-war",
       "author": "Brian Becker",
       "source": "BT News",
-      "published_at": "2026-11-28T02:00:31+00:00",
+      "published_at": "2026-11-29T18:22:59+00:00",
       "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/6090b462ee9097741ecdddcd.json"
+      "article_path": "articles/b92130e69f676f5920d4afa0.json"
     },
     {
-      "id": "cc0b97d4f3202063ee65bdbb",
-      "title": "U.S. Hegemony: Continuing Decline, Enduring Danger",
-      "url": "https://mronline.org/2026/11/27/u-s-hegemony-continuing-decline-enduring-danger",
-      "author": "Richard B. Du Boff",
-      "source": "MR Online",
-      "published_at": "2026-11-28T01:12:58+00:00",
-      "content_excerpt": "The United States can no longer control a multipolar world through unilateral action, military or otherwise; it can only bring devastation and disruption. The post U.S. Hegemony: Continuing Decline, Enduring Danger appeared first on MR Online .",
+      "id": "9f406c50b0e936a1b49559c5",
+      "title": "What the baseless smears of Philadelphia’s ‘boycott bike ride’ tell us about the state of Zionism",
+      "url": "https://mondoweiss.net/2026/11/what-the-baseless-smears-of-philadelphias-boycott-bike-ride-tell-us-about-the-state-of-zionism",
+      "author": "Tarik Aougab",
+      "source": "Mondoweiss",
+      "published_at": "2026-11-29T14:09:18+00:00",
+      "content_excerpt": "The outlandish smears of a Philadelphia boycott campaign revealed the lengths to which Zionists will go to punish those who stand up for Palestine while demanding the rest of us ignore the reality before our eyes. Let us learn to ignore them.",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/cc0b97d4f3202063ee65bdbb.json"
+      "article_path": "articles/9f406c50b0e936a1b49559c5.json"
     },
     {
-      "id": "934b7a9b721c349c3bbe607a",
-      "title": "US suspends military cooperation with Ecuador amid human rights violations probe",
-      "url": "https://breakthroughnews.org/2026/11/27/us-suspends-military-cooperation-with-ecuador-amid-human-rights-violations-probe",
-      "author": "BreakThrough News",
+      "id": "4f14aa50554943760ddbe724",
+      "title": "German left outlet junge Welt condemns state persecution",
+      "url": "https://breakthroughnews.org/2026/11/29/german-left-outlet-junge-welt-condemns-state-persecution",
+      "author": "Ana Vračar",
       "source": "BT News",
-      "published_at": "2026-11-27T22:05:32+00:00",
-      "content_excerpt": "The US government announced a move that has surprised many in Ecuador. For several weeks, Washington and Quito have been touting, through press releases, various military and intelligence operations against organized crime in Ecuador. According to several media outlets , including The Atlantic and The New York Times , the US has decided to suspend these joint operations until it clarifies incidents in which abuses and killings may have been committed against suspects in custody of Ecuadorian forces on September 23 . According to US media reports , Washington wants to determine whether Carlos Muñoz, alias “Charlie” – one of the leaders of Los Choneros, one of Ecuador’s most prominent criminal gangs – along with other suspects, was killed while in custody. On September 23, Ecuador’s Minister",
+      "published_at": "2026-11-29T12:24:18+00:00",
+      "content_excerpt": "The progressive German newspaper junge Welt , together with its journalists, contributors, and readers, is under increasing pressure from German authorities. The outlet detailed on Friday how that pressure includes threats to deport media workers and de facto work bans for some junge Welt writers. “ junge Welt is to be made an example of,” said editor-in-chief Nick Brauns, “and an opposition voice against massive rearmament, conscription and ‘war-readiness’ is to be silenced.” Journalists under threat of deportation Among those under institutional attack is journalist Ignacio Rosaslanda . His passport was recently confiscated, and he is being pushed to leave Germany in less than 70 days or face arrest and deportation. Rosaslanda and his legal representatives emphasized these attacks repres",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/934b7a9b721c349c3bbe607a.json"
+      "article_path": "articles/4f14aa50554943760ddbe724.json"
+    },
+    {
+      "id": "96c4e403b3b1c61f9590e754",
+      "title": "SACP’s fight to build an independent left pole against neoliberalism",
+      "url": "https://breakthroughnews.org/2026/11/29/sacps-fight-to-build-an-independent-left-pole-against-neoliberalism",
+      "author": "Nicholas Mwangi",
+      "source": "BT News",
+      "published_at": "2026-11-29T12:24:18+00:00",
+      "content_excerpt": "The South African Communist Party (SACP) has secured at least 271 council seats in South Africa’s recently concluded local government elections, marking its first independent electoral contest since the country’s transition to democracy in 1994. The result represents an important milestone, as the Communist Party seeks to establish its own electoral identity after decades of contesting elections alongside the African National Congress (ANC) through the Tripartite Alliance. The elections, held on November 4, saw the ANC register its weakest electoral performance in the post-apartheid period, securing less than 31% of the national vote. Its share declined from 45.6% in the 2021 local government elections. The deterioration of municipal services, including water supply, electricity, sanitatio",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/96c4e403b3b1c61f9590e754.json"
+    },
+    {
+      "id": "2ada4495d11c103b108760d7",
+      "title": "Politics as the Engineering of Possibilities",
+      "url": "https://thetricontinental.org/art-bulletin-engineering-of-possibilities",
+      "author": "",
+      "source": "[:en]THE TRICONTINENTAL[:es]TRICONTINENTAL[:]",
+      "published_at": "2026-11-29T03:51:01+00:00",
+      "content_excerpt": "The Thirty-Third Art Bulletin (November 2026) This art bulletin presents an abridged English translation of the essay ‘La política como ingeniería de posibilidades’ (Politics as the Engineering of Possibilities) by Chilean musician and writer Jorge Coulon, a founding member of Inti-Illimani, and economist and essayist Jaime Bravo. It was originally published in the Chilean edition of Le Monde diplomatique in September 2026. Listen to ‘ Palimpsesto ’ (Palimpsest), the title track of Inti-Illimani’s 1981 album, recorded in Italy during the group’s exile from Chile following the 1973 military coup against Salvador Allende. A palimpsest is a text written over earlier inscriptions that remain visible beneath the surface – the sediment of earlier battles, in another register. A recent column by ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/2ada4495d11c103b108760d7.json"
     }
   ]
 }

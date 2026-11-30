@@ -1,12 +1,177 @@
 {
-  "generated_at": "2026-11-29T00:45:40.270592+00:00",
-  "generated_at_jst": "2026-11-29T09:45:40.270592+09:00",
-  "period_start": "2026-11-27T18:45:40.270592+00:00",
+  "generated_at": "2026-11-30T01:30:22.466437+00:00",
+  "generated_at_jst": "2026-11-30T10:30:22.466437+09:00",
+  "period_start": "2026-11-28T19:30:22.466437+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 20,
+  "article_count": 14,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "e4bd09e673a9bf3d68cbff1f",
+      "title": "On the Same Side of the Barricades",
+      "url": "https://democraticleft.dsausa.org/2026/11/29/on-the-same-side-of-the-barricades",
+      "author": "Democratic Left",
+      "source": "Democratic Left",
+      "published_at": "2026-11-29T22:47:53+00:00",
+      "content_excerpt": "Italian workers and students wage a general strike against economic precarity and war. The post On the Same Side of the Barricades appeared first on Democratic Left .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/e4bd09e673a9bf3d68cbff1f.json"
+    },
+    {
+      "id": "50e2ea334b4eb774f46f8af0",
+      "title": "Midterm U.S. Election Results Were Exciting: Where To Now?",
+      "url": "https://newpol.org/midterm-u-s-election-results-were-exciting-where-to-now",
+      "author": "Frieda Afary",
+      "source": "New Politics",
+      "published_at": "2026-11-29T20:02:08+00:00",
+      "content_excerpt": "This analysis was originally published by the Northeast Los Angeles Alliance for Democracy (nelafordemocracy.org) on November 22, 2026. The U.S. midterm election results exceeded our expectations in every way. In the entire country, but especially the Southwest and the South, The post Midterm U.S. Election Results Were Exciting: Where To Now? appeared first on New Politics .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/50e2ea334b4eb774f46f8af0.json"
+    },
+    {
+      "id": "cbc8adf2ff5d2d2bc4c2ded4",
+      "title": "Is Venus Warning Us?",
+      "url": "https://www.laprogressive.com/science-and-religion/is-venus-warning-us",
+      "author": "Paul deLespinasse",
+      "source": "LA Progressive",
+      "published_at": "2026-11-29T17:56:54+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Venus has been called Earth’s twin. Its diameter is about 95% of Earth’s. Aside from our Moon, it is our nearest neighbor. But not even Elon Musk is talking about living on Venus or even visiting it. Today, it is a hellhole, with a surface temperature of about 860 degrees Fahrenheit. About 96.5% of its atmosphere is carbon dioxide, the greenhouse gas that in extremely small concentrations is causing global warming on Earth. But what if Venus long ago was cool enough to have plants and animals ? Why might it have gotten so hot since then? Let’s imagine that Venus might have had intelligent life, but not quite intelligent enough. If there were something like people on Venus, ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/cbc8adf2ff5d2d2bc4c2ded4.json"
+    },
+    {
+      "id": "cf43d9829011b6c0f9c58d4c",
+      "title": "Myanmar Committed Genocide",
+      "url": "https://www.laprogressive.com/foreign-policy/myanmar-committed-genocide",
+      "author": "Lawrence S. Wittner",
+      "source": "LA Progressive",
+      "published_at": "2026-11-29T17:31:47+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. On November 19, 2026, when the International Court of Justice (ICJ) ruled that Myanmar had committed genocide against its ethnic Rohingya minority, the action raised an important question: Will nations be held accountable for this gravest of crimes? The ICJ (sometimes called the World Court) has made an impressive contribution to this project. Established in 1946 to deal with disputes among nations, it is the principal judicial organ of the United Nations. As such, the ICJ has just issued its first conviction of a nation for genocide . Explaining the ruling, court president Yuji Iwasawa stated that Myanmar had acted “in violation of its obligations under the Genocide Conven",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/cf43d9829011b6c0f9c58d4c.json"
+    },
+    {
+      "id": "4637c1a0963a97f9709d7a99",
+      "title": "Getting Grounded: ZAP Rochester, the Good Food NY Bill and Mixing the Buyers and Suppliers Who Will Make it Happen",
+      "url": "https://rocdsa.org/blog/getting-grounded-zap-rochester-the-good-food-ny-bill-and-mixing-the-buyers-and-suppliers-who-will-make-it-happen",
+      "author": "Rochester Red Star: News from Rochester DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-11-29T17:26:44+00:00",
+      "content_excerpt": "by Elizabeth Henderson There is one last chance to comment on ZAP, the Zoning code for Rochester! The City Council will vote on the final zoning language at its December meeting so people can sign up for Speak to Council, Thursday, November 12 at 6:00pm. To sign up to speak, you must call before 4:00pm that day at (585) 428-7538 or (585) 428-7421 or email council@cityofrochester.gov . It is still not too late to sign onto the Food Policy Council (FPC) Jotform that calls for land security for all the investments that go into successful community gardens with longer term permits for the use of city-owned land, limitations on the use of toxic pesticides/herbicides in maintaining properties, definitions of weeds that will protect ethnic gardeners, and increased allowances for season extenders ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/4637c1a0963a97f9709d7a99.json"
+    },
+    {
+      "id": "78eddc2b648e84c195fa7dea",
+      "title": "Evgeniy Kulikov: Address to the 2nd International Trade Union Symposium “Discussing with History”",
+      "url": "https://www.theoryandpraxis.eu/evgeniy-kulikov-address-to-the-2nd-international-trade-union-symposium-discussing-with-history",
+      "author": "admin",
+      "source": "theory and praxis",
+      "published_at": "2026-11-29T17:03:47+00:00",
+      "content_excerpt": "The 2nd International Trade Union Symposium, organised by the International Workers’ Institute, was held in Georgia from 6 to 9 November 2026 under the title “Discussing with History” and the central slogan “Yesterday as an asset for the present and future — Knowledge is power”. Fifteen speakers from Cuba, Greece, Turkey, Russia, France, Paraguay, Colombia, Argentina, Palestine, Czechia, and Kazakhstan took the floor. Below we publish the speech by Evgeniy Kulikov, on behalf of the SPR (Russia), member of the WFTU Presidential Council. Dear colleagues, dear comrades! It is a great honor for me to speak today at this scientific and practical conference, organized at the initiative of the International Workers’ Institute (IWI) of the World Federation of Trade Unions—an organization that for ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/78eddc2b648e84c195fa7dea.json"
+    },
+    {
+      "id": "0ca2ab9d0c5cad9848149732",
+      "title": "2nd International Trade Union Symposium “Discussing with History” : Key Note Speech by Marina Lavranou",
+      "url": "https://www.theoryandpraxis.eu/2nd-international-trade-union-symposium-discussing-with-history-key-note-speech-by-marina-lavranou",
+      "author": "admin",
+      "source": "theory and praxis",
+      "published_at": "2026-11-29T17:03:47+00:00",
+      "content_excerpt": "From 6 to 9 November 2026, the International Workers’ Institute held the 2nd International Trade Union Symposium in Georgia under the title “Discussing with History” and the central slogan “Yesterday as an asset for the present and future — Knowledge is power” . Fifteen speakers from Cuba, Greece, Turkey, Russia, France, Paraguay, Colombia, Argentina, Palestine, Czechia, and Kazakhstan addressed the symposium. Below, we publish the keynote speech delivered by Marina Lavranou. A new society, a new power, a new constitution: when workers’ rights become law! Dear colleagues, The decision by the INTERNATIONAL WORKERS’ INSTITUTE to hold a conference on the struggle against the falsification of history could not be more timely or necessary. Because today, more than ever, a coordinated global eff",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/0ca2ab9d0c5cad9848149732.json"
+    },
+    {
+      "id": "0eed49101a2163cfd1209a0b",
+      "title": "Palestinian Priest Denied U.S. Visa",
+      "url": "https://www.laprogressive.com/foreign-policy/palestinian-priest-denied-u-s-visa",
+      "author": "Ramzy Baroud",
+      "source": "LA Progressive",
+      "published_at": "2026-11-29T16:41:34+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. A Palestinian Christian priest, Father Issa Thaljieh, was denied a US visa this month, seemingly for no other reason than the fact he is Palestinian. “I believe the reason for the rejection is that I’m a Palestinian and live in this Holy Land,” he said. Around the same time, the US welcomed with open arms former Israeli Defense Minister Yoav Gallant, who is wanted on war crimes charges, allowing him to attend a conference in New York despite an outstanding arrest warrant issued by the International Criminal Court. The contrast is striking. But to call it mere hypocrisy is to miss the deeper contradiction it exposes: the deliberate distortion of how the Middle East and its p",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/0eed49101a2163cfd1209a0b.json"
+    },
+    {
+      "id": "d2bd0452d333c388289c6520",
+      "title": "Frankensteinian Creation",
+      "url": "https://www.laprogressive.com/techie-tips/frankensteinian-creation",
+      "author": "Walter G. Moss",
+      "source": "LA Progressive",
+      "published_at": "2026-11-29T16:16:46+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In January 2023, I noted that in her highly-praised These Truths: A History of the United States (2018), Jill Lepore writes that by deregulating the communications industry, the 1996 Telecommunications Act greatly reduced anti-monopoly stipulations, permitted media companies to consolidate, and prohibited “regulation of the Internet with catastrophic consequences.” Moreover, she states that social media, expanded by smartphones, “provided a breeding ground for fanaticism, authoritarianism, and nihilism.” And I added, “developments, especially Trumpian ones, which have occurred since her book first appeared . . . just confirm the accuracy of her observations.” In that same e",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/d2bd0452d333c388289c6520.json"
+    },
+    {
+      "id": "49586b263ad43fc087986a39",
+      "title": "Consumer Protection and Dietary Supplements",
+      "url": "https://www.laprogressive.com/spotlight/consumer-protection-and-dietary-supplements",
+      "author": "Guest Author",
+      "source": "LA Progressive",
+      "published_at": "2026-11-29T15:26:16+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Dietary supplements are a common part of many Americans’ health routines. From multivitamins and probiotics to protein powders, herbal extracts, and minerals, these products are widely available in pharmacies, grocery stores, gyms, and online marketplaces. While many supplements can support wellness when used appropriately, shoppers should understand that they are regulated differently from prescription and over-the-counter drugs. Consumers often assume that anything sold on a store shelf has been reviewed for safety and effectiveness before it reaches them. That assumption can lead people to search online for answers such as which zinc supplement is best without first cons",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/49586b263ad43fc087986a39.json"
+    },
+    {
+      "id": "b443fd5e3d507bae0e76d552",
+      "title": "A New World Order of Minilateralism Is Emerging",
+      "url": "https://jacobin.com/2026/11/un-eu-trump-international-order",
+      "author": "Stelios Foteinopoulos",
+      "source": "Jacobin",
+      "published_at": "2026-11-29T14:04:25+00:00",
+      "content_excerpt": "There’s a pub near where I live in London called The World’s End. I remember passing it at some point in July this year, right after the French national health agency announced that it had recorded 5,764 excess deaths during the heat wave in the second half of June. And I remember the feeling that, for the first time, the name of the pub, even though it’s approximately 150 years old, felt like an image from the future. More specifically, it felt like a future where all our arrangements and networks have fallen apart and everyone faces this alone. Of course, climate anxiety is not a new thing. Research published in The Lancet Planetary Health found that more than half of young people feel powerless when they think about the very real effects of the climate crisis on their lives. People fear",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/b443fd5e3d507bae0e76d552.json"
+    },
     {
       "id": "e5280cd14b8008fa4c4bc811",
       "title": "Belongings Damaged in a Crash",
@@ -51,261 +216,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/d6ecca2dabd08c3b66ddc9b9.json"
-    },
-    {
-      "id": "79d1b1789f53b28d05e41c33",
-      "title": "Consumer Protection and Dietary Supplements",
-      "url": "https://www.laprogressive.com/sponsored/consumer-protection-and-dietary-supplements",
-      "author": "Tiqua Jackson",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T19:29:22+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Dietary supplements are a common part of many Americans’ health routines. From multivitamins and probiotics to protein powders, herbal extracts, and minerals, these products are widely available in pharmacies, grocery stores, gyms, and online marketplaces. While many supplements can support wellness when used appropriately, shoppers should understand that they are regulated differently from prescription and over-the-counter drugs. Consumers often assume that anything sold on a store shelf has been reviewed for safety and effectiveness before it reaches them. That assumption can lead people to search online for answers such as which zinc supplement is best without first cons",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/79d1b1789f53b28d05e41c33.json"
-    },
-    {
-      "id": "13e864049c2ef658cbc5eb12",
-      "title": "GPS Fleet Tracking",
-      "url": "https://www.laprogressive.com/sponsored/gps-fleet-tracking",
-      "author": "Sejal Desai",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T19:18:24+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Expect to spend $1,147 to $3,235 to put GPS tracking on five trucks for a year, not counting tax or paid installation. Matrack GPS Fleet Tracking sits at the low end of that range, with a $50 MA Hardwire Classic tracker per truck, a $14.95 monthly plan and no contract. What drives the gap? Mostly the monthly rate, and after that, how long a vendor wants you locked in. Samsara's public list price is $39 per vehicle, more than double Matrack's, and Motive's typical agreement, Samsara's minimum term and Geotab's cheapest reseller plan all tie you up for about three years. That matters more than it sounds if you run one to five trucks. Sell a truck or park it for the season und",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/13e864049c2ef658cbc5eb12.json"
-    },
-    {
-      "id": "1688ff0db508a30b00636f39",
-      "title": "Best Employment Attorneys",
-      "url": "https://www.laprogressive.com/sponsored/best-employment-attorneys",
-      "author": "Britta Hedlund",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T18:53:20+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. You got fired, shorted on pay, or pushed out after you spoke up. Now you have to pick a lawyer. The trouble is that every firm says it fights for workers. This guide cuts through that. Below are six Los Angeles firms, what each one does best, and how to reach them today. Abramson Labor Group is the best employment law firm in Los Angeles for most workers. The Burbank team handles only employee cases, brings 55 years of combined experience, and has won $1.7 million for wrongful termination and $1.5 million for sexual harassment. It holds more than 500 five-star Google reviews. Lavi & Ebrahimian lead on wage and hour class actions. King & Siegel is the pick for pregnancy and ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/1688ff0db508a30b00636f39.json"
-    },
-    {
-      "id": "520a7c2f6c1cf30394b47003",
-      "title": "Christmas Market Returns",
-      "url": "https://www.laprogressive.com/sponsored/christmas-market-returns",
-      "author": "Tiqua Jackson",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T18:32:43+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The holiday season is bringing festive excitement back to Red Deer, Alberta, as Christmas markets and seasonal shopping events return throughout November and December 2026. With local artisans, handcrafted gifts, seasonal treats, and welcoming community gatherings, these markets offer residents and visitors a chance to celebrate the holidays while supporting local businesses. From charming craft fairs to larger holiday shopping events, Red Deer provides plenty of opportunities to discover unique presents and enjoy the Christmas atmosphere. Whether you're searching for thoughtful gifts or planning a festive family outing, the city's seasonal markets offer something worth exp",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/520a7c2f6c1cf30394b47003.json"
-    },
-    {
-      "id": "e3848b26e5cd911fe5b354f3",
-      "title": "Mommy Makeover",
-      "url": "https://www.laprogressive.com/sponsored/included-in-a-mommy-makeover",
-      "author": "Sejal Desai",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T18:31:28+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Pregnancy, childbirth, and breastfeeding can bring noticeable changes to the body, particularly around the breasts and abdomen. While these changes are completely natural, some women consider cosmetic surgery to address concerns that remain after pregnancy. A mommy makeover is one option, but many people are unsure what the procedure actually includes. Despite its name, a mommy makeover isn't one standardized operation. It combines selected cosmetic procedures based on individual anatomy, personal goals, and medical considerations. Understanding which treatments are commonly included and which may be considered additions helps patients make informed decisions. Understanding",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e3848b26e5cd911fe5b354f3.json"
-    },
-    {
-      "id": "8f3e42f20aee4dbdda84ba6d",
-      "title": "Reliable Phone Charging",
-      "url": "https://www.laprogressive.com/sponsored/reliable-phone-charging",
-      "author": "Britta Hedlund",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T18:19:42+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. A sudden power outage can interrupt far more than household lighting and appliances. It can also leave phones running low on battery just when families need emergency alerts, weather updates or a way to contact one another. Although electricity may return within hours, even a short disruption can create communication difficulties when people are unprepared. Reliable phone charging deserves a place in every household emergency plan because it helps preserve access to essential information and family connections. A portable battery cannot replace the wider electrical infrastructure, but it can provide a practical backup for compatible devices when ordinary charging becomes un",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/8f3e42f20aee4dbdda84ba6d.json"
-    },
-    {
-      "id": "0f8056ca65b2473a689df196",
-      "title": "Changing Financial Circumstances",
-      "url": "https://www.laprogressive.com/sponsored/changing-financial-circumstances",
-      "author": "Tiqua Jackson",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T18:13:23+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Your financial needs can often change depending on your circumstances. For example, starting a new job, starting a family, moving house, or receiving an unexpected expense can change how you handle your day-to-day spending, which therefore can change how much you’d like to borrow. It is always a good idea to think about your current circumstances if you need to borrow. Understanding how your personal situation, income, and economic factors affect your finances can help you make a more informed decision and get you thinking about your current commitments. Unexpected Expenses One of the most common reasons people think about their finances is due to unexpected expenses. This ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/0f8056ca65b2473a689df196.json"
-    },
-    {
-      "id": "1a0f62e3336dead7f8d3f523",
-      "title": "Full Time Working Class",
-      "url": "https://rocdsa.org/blog/full-time-working-class",
-      "author": "Rochester Red Star: News from Rochester DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-11-28T17:40:50+00:00",
-      "content_excerpt": "by Lillie The following comments were delivered as an introduction to Full Time (2021) on October 16, 2026, part of the Labor Film Series at George Eastman Museum’s Dryden Theater. In the opening scenes of Full Time , directed by Eric Gravel, Julie, played by Laure Calamy, is seen hopping from train to bus to walking to her job as a maid in a 5 star hotel in Paris. She’s a single mother to two kids, and relies on a neighbor for childcare – an ask that grows significantly as Julie’s commute grows longer and longer due to a transit strike. In this film, the strike most visibly affects the working class: those reliant on public transportation to get to work each day. The wealthiest Parisians live downtown while the working class has been pushed to the suburbs: in Julie’s case, the distant Col",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/1a0f62e3336dead7f8d3f523.json"
-    },
-    {
-      "id": "756988ac74e234c076c777d9",
-      "title": "Give Peace A Chance",
-      "url": "https://www.laprogressive.com/war-and-peace/powerful-forces-will-not-give-peace-a-chance",
-      "author": "Ann Wright",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T16:21:18+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Peace on our planet is up against powerful forces who make money out of war and do not want peace. The latest example is last week’s remarkable November 19, 2026 summit declaration from the leaders of the three biggest nuclear countries, the United States, Russian Federation and the People’s Republic of China, which “reaffirmed that a nuclear war cannot be won and must never be fought. The three countries will conduct a dialogue on reducing nuclear risks and preventing the proliferation of nuclear weapons.” The U.S. and Russia have 90% of the world’s nuclear warheads. To underscore how important this declaration is, we must recognize that for the first time since 1972, ther",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/756988ac74e234c076c777d9.json"
-    },
-    {
-      "id": "1cac287708c56719ee2b538e",
-      "title": "Trump's Presidency Could End",
-      "url": "https://www.laprogressive.com/progressive-issues/trumps-presidency-could-end",
-      "author": "Ted Vaill",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T15:43:26+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Somewhere in the White House, (unless Trump has covered it over with paint or superglued-on gold emblems) is a fireplace with the statement saying “May honest and wise men reside under this roof”.Unfortunately, for the next two plus years a dishonest and unwise man will be living there unless… The Constitution provides that Presidents will be elected every four years for four year terms. With Trump supposedly in the White House until January 20, 2029, even with a hostile Congress for his last two years, he could do a lot of damage implementing the rest of Project 2025 that he has not used in his first two years to destroy a lot of our 250-year-old democracy. What can be don",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/1cac287708c56719ee2b538e.json"
-    },
-    {
-      "id": "09e2ab64011372a1a618ab3a",
-      "title": "From Wounded Knee to Gaza",
-      "url": "https://www.laprogressive.com/foreign-policy/from-wounded-knee-to-gaza",
-      "author": "Chuck Yates",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T15:43:26+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Harry Truman recognized the state of Israel within moments after David Ben Gurion declared its existence in 1948. Every president since Truman has been a steadfast supporter, and none has censured Israeli behavior more severely than with a wag of the finger or a light slap on the wrist. Could there be something in our own history that helps to explain such consistent tolerance of Israel’s inhumane treatment of indigenous Palestinians? In 1637, Connecticut colonists surrounded the main village of the Pequot nation near Mystic River. The colonists had been at war with the Pequots over control of regional trade, and after trapping them in their fortified village, they set fire",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/09e2ab64011372a1a618ab3a.json"
-    },
-    {
-      "id": "dea08fd23cf5ef24b456fd21",
-      "title": "American Wages Catch Up",
-      "url": "https://www.laprogressive.com/economic-equality/american-wages-catch-up",
-      "author": "Sonali Kolhatkar",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T15:14:38+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. With a new crop of Democratic senators and representatives heading to Congress in January, many are calling for their first order of business to be raising the federal minimum wage . Even Rep. Hakeem Jeffries , who is vying for the position of House Speaker and is known for being cautious , says raising the minimum wage is imperative . An Associated Press survey of voters in November 2026 showed that “about 9 in 10 voters said the cost of living was a ‘crucial’ or ‘major’ factor in their vote for Congress.” Saru Jayaraman, the co-founder and president of One Fair Wage who represents 14 million restaurant workers , says Democrats have a “mandate” to improve affordability—but",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/dea08fd23cf5ef24b456fd21.json"
-    },
-    {
-      "id": "d31dd89bdb15213d7892ead1",
-      "title": "When We Win",
-      "url": "https://democraticleft.dsausa.org/2026/11/28/when-we-win",
-      "author": "Democratic Left",
-      "source": "Democratic Left",
-      "published_at": "2026-11-28T15:00:18+00:00",
-      "content_excerpt": "A member of the new DSA majority on the Burbank, Calif., City Council reflects on the losses that led up to a remarkable victory Nov. 3. Originally published in California Red. The post When We Win appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/d31dd89bdb15213d7892ead1.json"
-    },
-    {
-      "id": "fb27c0bad17677f06d385762",
-      "title": "Government-Controlled Capitalism",
-      "url": "https://www.laprogressive.com/economic-equality/government-controlled-capitalism",
-      "author": "Ivan Eland",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T14:07:21+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. During the 2026 midterm election campaign, the Republicans often cogently attacked the left wing of the Democratic Party (Democratic Socialists of America or DSA) for some of their sillier proposals, such as Medicare for All, abolishing prisons, universal free housing, and public ownership of key industries, such as energy or transportation. President Donald Trump has exaggerated and even labeled them (incorrectly) as communists. However, this may be the pot calling the kettle black. The classic definition of socialism is nationalization—government takeover—of the means of production, and Trump has, to date, taken a government stake in as many as 43 private companies worth ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/fb27c0bad17677f06d385762.json"
-    },
-    {
-      "id": "5b0011ca2041f84b534036bc",
-      "title": "Report: Inside the Horror of Saudi Arabia’s Kafala System",
-      "url": "https://jacobin.com/2026/11/kenyan-migrant-workers-kafala",
-      "author": "Jaclynn Ashly",
-      "source": "Jacobin",
-      "published_at": "2026-11-28T13:56:20+00:00",
-      "content_excerpt": "Nearly two years after Faith Wambui boarded a plane out of Kenya, hoping to build a better life for herself and her son as a domestic worker abroad, she gave birth on a bed inside a brothel in Riyadh, Saudi Arabia. The child was conceived after Wambui, now thirty-eight, was coerced into sex by her Saudi employer’s brother in exchange for food. She named him Bilal, after Bilal ibn Rabah, the African-born former slave who became one of the Prophet Muhammad’s most trusted companions. With the same razor used to cut the umbilical cord, Wambui carved the initials BW deep into the back of his shoulder. She had seen other women do the same. “There were so many women giving birth to half-Arab babies who all looked similar; we were worried our children would get mixed up,” Wambui tells me outside a",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/5b0011ca2041f84b534036bc.json"
-    },
-    {
-      "id": "4e3c01b9f24e81186b51e09b",
-      "title": "German Christian-Democrats Go Cold on LGBTQ Rights",
-      "url": "https://jacobin.com/2026/11/germany-cdu-afd-gender-sexuality-conservatism",
-      "author": "Alexander Görlach",
-      "source": "Jacobin",
-      "published_at": "2026-11-28T13:56:20+00:00",
-      "content_excerpt": "Former German Chancellor Angela Merkel, who has occasionally reflected publicly on her political legacy, recently acknowledged another mistake from her sixteen-year tenure. If she could decide again on the issue of marriage equality, she told the Kaffee und Fluchen podcast on November 13, “I would vote for it today, yes.” At the time, she had various concerns, particularly regarding surrogacy and children. She had already taken a self-critical look at her no vote in her memoir, titled Freedom . On June 30, 2017, the Bundestag voted 393 to 226 to expand marriage rights to same-sex couples. The majority ultimately reflected the reality in German society: In an Insa poll conducted for right-wing paper Bild the day before the vote, just under 75 percent of respondents supported marriage equali",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/4e3c01b9f24e81186b51e09b.json"
-    },
-    {
-      "id": "6441a03a8afe52dc8ea30aba",
-      "title": "Pro-Humanity Foreign Policy",
-      "url": "https://www.laprogressive.com/foreign-policy/pro-humanity-foreign-policy",
-      "author": "Peter Laarman",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T07:39:02+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. A Challenge for the New Democratic Congress So here is my biggest fear about how the new Congress will fail us: Democratic majorities in both houses will push, understandably, to stop the Iran War insanity and block Trump and Rubio from attempting to seize Cuba. They might even speak out against this country's ongoing enabling of genocide in the West Bank and Gaza. And then they will stop. They won't question the old \"world's only superpower\" mentality that has guided U.S. foreign policy since World War II. They might, in fact, even see their contestation of Trump's shameless embrace of China and Russia as restoring the proper arrangement, i.e., restoring the United States ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/6441a03a8afe52dc8ea30aba.json"
     }
   ]
 }
