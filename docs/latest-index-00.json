@@ -1,221 +1,221 @@
 {
-  "generated_at": "2026-11-30T01:30:22.466437+00:00",
-  "generated_at_jst": "2026-11-30T10:30:22.466437+09:00",
-  "period_start": "2026-11-28T19:30:22.466437+00:00",
+  "generated_at": "2026-12-01T09:02:02.002242+00:00",
+  "generated_at_jst": "2026-12-01T18:02:02.002242+09:00",
+  "period_start": "2026-11-30T03:02:02.002242+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
   "article_count": 14,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "e4bd09e673a9bf3d68cbff1f",
-      "title": "On the Same Side of the Barricades",
-      "url": "https://democraticleft.dsausa.org/2026/11/29/on-the-same-side-of-the-barricades",
+      "id": "ac96fe6608e1955f6b56b515",
+      "title": "DSA Los Angeles Goes Citywide",
+      "url": "https://democraticleft.dsausa.org/2026/11/30/dsa-los-angeles-goes-citywide",
       "author": "Democratic Left",
       "source": "Democratic Left",
-      "published_at": "2026-11-29T22:47:53+00:00",
-      "content_excerpt": "Italian workers and students wage a general strike against economic precarity and war. The post On the Same Side of the Barricades appeared first on Democratic Left .",
+      "published_at": "2026-12-01T01:20:18+00:00",
+      "content_excerpt": "A chapter co-chair spoke to Democratic Left about their strategy for the 2028 elections, which saw victories in campaigns for Los Angeles mayor and city attorney, a majority on Burbank City Council, and a congressional seat. The post DSA Los Angeles Goes Citywide appeared first on Democratic Left .",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/e4bd09e673a9bf3d68cbff1f.json"
+      "article_path": "articles/ac96fe6608e1955f6b56b515.json"
     },
     {
-      "id": "50e2ea334b4eb774f46f8af0",
-      "title": "Midterm U.S. Election Results Were Exciting: Where To Now?",
-      "url": "https://newpol.org/midterm-u-s-election-results-were-exciting-where-to-now",
-      "author": "Frieda Afary",
-      "source": "New Politics",
-      "published_at": "2026-11-29T20:02:08+00:00",
-      "content_excerpt": "This analysis was originally published by the Northeast Los Angeles Alliance for Democracy (nelafordemocracy.org) on November 22, 2026. The U.S. midterm election results exceeded our expectations in every way. In the entire country, but especially the Southwest and the South, The post Midterm U.S. Election Results Were Exciting: Where To Now? appeared first on New Politics .",
+      "id": "b13b3959e5d63d090a377fe7",
+      "title": "A Legacy of Sexism is Holding Back Our Movements. Here’s How to Move Forward. - The Forge",
+      "url": "https://forgeorganizing.org/article/a-legacy-of-sexism-is-holding-back-our-movements-heres-how-to-move-forward",
+      "author": "",
+      "source": "The Forge",
+      "published_at": "2026-12-01T01:19:57+00:00",
+      "content_excerpt": "The Women’s Organizing Network supported women and nonbinary organizers in New York City, particularly BIPOC, to advance their leadership, to integrate an intersectional gender analysis into their community organizing work, and to press for organizational change toward those two goals. I co-founded and led The Women’s Organizing Network together with a multiracial team of women and nonbinary organizers, from 2015 to 2023. We did this work primarily through a leadership cohort program and open workshops. We closed our doors two and a half years ago, and I want to take this opportunity to share our learnings. This article summarizes the original one to ones that formed our vision and the collective analysis that emerged from our work. I write this article primarily for organizational leaders",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/50e2ea334b4eb774f46f8af0.json"
+      "article_path": "articles/b13b3959e5d63d090a377fe7.json"
     },
     {
-      "id": "cbc8adf2ff5d2d2bc4c2ded4",
-      "title": "Is Venus Warning Us?",
-      "url": "https://www.laprogressive.com/science-and-religion/is-venus-warning-us",
-      "author": "Paul deLespinasse",
+      "id": "f5a0c0d668c8d88734f602f7",
+      "title": "The Drivers Cooperative II : Unions Can Raise the Floor, Co-Ops Can Raise the Ceiling - The Forge",
+      "url": "https://forgeorganizing.org/article/the-drivers-cooperative-ii-unions-can-raise-the-floor-co-ops-can-raise-the-ceiling",
+      "author": "",
+      "source": "The Forge",
+      "published_at": "2026-12-01T01:19:57+00:00",
+      "content_excerpt": "In every sector of the capitalist economy, firms have developed business practices that routinize the extraction of surplus value from workers through production of commodified goods and services. This appears as the designation of “Key Performance Indicators” toward which managers optimize the operations of the firm. This instrumental rationality hides a political choice—whose interests are we optimizing for? From experience, we have learned that the firm under worker ownership, or under a strong union contract, can optimize for the most pressing needs of workers, rather than for maximal wealth extraction for outside investors. This means that the worker-owned firm can demonstrate that “high road” labor practices are possible. The high-road firm will however exist in constant tension, int",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/f5a0c0d668c8d88734f602f7.json"
+    },
+    {
+      "id": "f891192287d34dc71f039484",
+      "title": "Danger of Business as Usual",
+      "url": "https://www.laprogressive.com/election-and-campaigns/danger-of-business-as-usual",
+      "author": "Mack Green",
       "source": "LA Progressive",
-      "published_at": "2026-11-29T17:56:54+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Venus has been called Earth’s twin. Its diameter is about 95% of Earth’s. Aside from our Moon, it is our nearest neighbor. But not even Elon Musk is talking about living on Venus or even visiting it. Today, it is a hellhole, with a surface temperature of about 860 degrees Fahrenheit. About 96.5% of its atmosphere is carbon dioxide, the greenhouse gas that in extremely small concentrations is causing global warming on Earth. But what if Venus long ago was cool enough to have plants and animals ? Why might it have gotten so hot since then? Let’s imagine that Venus might have had intelligent life, but not quite intelligent enough. If there were something like people on Venus, ",
+      "published_at": "2026-11-30T23:37:04+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. A special meeting took place the night of Obama’s inauguration, January 20, 2009, at a Washington D.C. steakhouse called the Caucus Room. A coterie of House Republicans, over the course of a delicious four-hour meal, plotted a campaign of obstruction against newly elected President Obama. Their plan was to obstruct their way to victory in future elections by showing that Obama and Democrats can’t get anything done. Throw in the backdrop of an ongoing culture war expounded through right wing media propaganda claiming Democrats want to pilfer away tax money to welfare queens, immigrant hordes, as well as \"take away our guns,\" the coterie of senior Republicans from the House a",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/cbc8adf2ff5d2d2bc4c2ded4.json"
+      "article_path": "articles/f891192287d34dc71f039484.json"
     },
     {
-      "id": "cf43d9829011b6c0f9c58d4c",
-      "title": "Myanmar Committed Genocide",
-      "url": "https://www.laprogressive.com/foreign-policy/myanmar-committed-genocide",
-      "author": "Lawrence S. Wittner",
+      "id": "41e332547a6ebe362c420cce",
+      "title": "Build the Gay Closet",
+      "url": "https://www.laprogressive.com/lgbtq/build-the-gay-closet",
+      "author": "Kayne Young",
       "source": "LA Progressive",
-      "published_at": "2026-11-29T17:31:47+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. On November 19, 2026, when the International Court of Justice (ICJ) ruled that Myanmar had committed genocide against its ethnic Rohingya minority, the action raised an important question: Will nations be held accountable for this gravest of crimes? The ICJ (sometimes called the World Court) has made an impressive contribution to this project. Established in 1946 to deal with disputes among nations, it is the principal judicial organ of the United Nations. As such, the ICJ has just issued its first conviction of a nation for genocide . Explaining the ruling, court president Yuji Iwasawa stated that Myanmar had acted “in violation of its obligations under the Genocide Conven",
+      "published_at": "2026-11-30T23:06:31+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In my recent essay A Gay Veteran’s Story: The Uniform Fit But The Closet Didn’t , I wrote about a moment in 1983 when I was trying to join the US Air Force. I was sitting in my underwear at a military processing station in Oakland when a sergeant asked me if I was a homosexual. I’d gone there expecting to have my body and mind evaluated for military fitness, which made sense to me. I was a young man who wanted to serve his country. I couldn’t make sense of why the government thought it needed to know who I might love before it would let me put on a uniform. At 62, I’m still thinking about that question. For the sergeant, it was routine and I want to know how it got that way",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/cf43d9829011b6c0f9c58d4c.json"
+      "article_path": "articles/41e332547a6ebe362c420cce.json"
     },
     {
-      "id": "4637c1a0963a97f9709d7a99",
-      "title": "Getting Grounded: ZAP Rochester, the Good Food NY Bill and Mixing the Buyers and Suppliers Who Will Make it Happen",
-      "url": "https://rocdsa.org/blog/getting-grounded-zap-rochester-the-good-food-ny-bill-and-mixing-the-buyers-and-suppliers-who-will-make-it-happen",
-      "author": "Rochester Red Star: News from Rochester DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-11-29T17:26:44+00:00",
-      "content_excerpt": "by Elizabeth Henderson There is one last chance to comment on ZAP, the Zoning code for Rochester! The City Council will vote on the final zoning language at its December meeting so people can sign up for Speak to Council, Thursday, November 12 at 6:00pm. To sign up to speak, you must call before 4:00pm that day at (585) 428-7538 or (585) 428-7421 or email council@cityofrochester.gov . It is still not too late to sign onto the Food Policy Council (FPC) Jotform that calls for land security for all the investments that go into successful community gardens with longer term permits for the use of city-owned land, limitations on the use of toxic pesticides/herbicides in maintaining properties, definitions of weeds that will protect ethnic gardeners, and increased allowances for season extenders ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/4637c1a0963a97f9709d7a99.json"
-    },
-    {
-      "id": "78eddc2b648e84c195fa7dea",
-      "title": "Evgeniy Kulikov: Address to the 2nd International Trade Union Symposium “Discussing with History”",
-      "url": "https://www.theoryandpraxis.eu/evgeniy-kulikov-address-to-the-2nd-international-trade-union-symposium-discussing-with-history",
-      "author": "admin",
-      "source": "theory and praxis",
-      "published_at": "2026-11-29T17:03:47+00:00",
-      "content_excerpt": "The 2nd International Trade Union Symposium, organised by the International Workers’ Institute, was held in Georgia from 6 to 9 November 2026 under the title “Discussing with History” and the central slogan “Yesterday as an asset for the present and future — Knowledge is power”. Fifteen speakers from Cuba, Greece, Turkey, Russia, France, Paraguay, Colombia, Argentina, Palestine, Czechia, and Kazakhstan took the floor. Below we publish the speech by Evgeniy Kulikov, on behalf of the SPR (Russia), member of the WFTU Presidential Council. Dear colleagues, dear comrades! It is a great honor for me to speak today at this scientific and practical conference, organized at the initiative of the International Workers’ Institute (IWI) of the World Federation of Trade Unions—an organization that for ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/78eddc2b648e84c195fa7dea.json"
-    },
-    {
-      "id": "0ca2ab9d0c5cad9848149732",
-      "title": "2nd International Trade Union Symposium “Discussing with History” : Key Note Speech by Marina Lavranou",
-      "url": "https://www.theoryandpraxis.eu/2nd-international-trade-union-symposium-discussing-with-history-key-note-speech-by-marina-lavranou",
-      "author": "admin",
-      "source": "theory and praxis",
-      "published_at": "2026-11-29T17:03:47+00:00",
-      "content_excerpt": "From 6 to 9 November 2026, the International Workers’ Institute held the 2nd International Trade Union Symposium in Georgia under the title “Discussing with History” and the central slogan “Yesterday as an asset for the present and future — Knowledge is power” . Fifteen speakers from Cuba, Greece, Turkey, Russia, France, Paraguay, Colombia, Argentina, Palestine, Czechia, and Kazakhstan addressed the symposium. Below, we publish the keynote speech delivered by Marina Lavranou. A new society, a new power, a new constitution: when workers’ rights become law! Dear colleagues, The decision by the INTERNATIONAL WORKERS’ INSTITUTE to hold a conference on the struggle against the falsification of history could not be more timely or necessary. Because today, more than ever, a coordinated global eff",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/0ca2ab9d0c5cad9848149732.json"
-    },
-    {
-      "id": "0eed49101a2163cfd1209a0b",
-      "title": "Palestinian Priest Denied U.S. Visa",
-      "url": "https://www.laprogressive.com/foreign-policy/palestinian-priest-denied-u-s-visa",
-      "author": "Ramzy Baroud",
+      "id": "e740f49d1a998706b561a23f",
+      "title": "Carolina Ampudia’s Florida",
+      "url": "https://www.laprogressive.com/election-and-campaigns/carolina-ampudias-florida",
+      "author": "Nadia Ahmad",
       "source": "LA Progressive",
-      "published_at": "2026-11-29T16:41:34+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. A Palestinian Christian priest, Father Issa Thaljieh, was denied a US visa this month, seemingly for no other reason than the fact he is Palestinian. “I believe the reason for the rejection is that I’m a Palestinian and live in this Holy Land,” he said. Around the same time, the US welcomed with open arms former Israeli Defense Minister Yoav Gallant, who is wanted on war crimes charges, allowing him to attend a conference in New York despite an outstanding arrest warrant issued by the International Criminal Court. The contrast is striking. But to call it mere hypocrisy is to miss the deeper contradiction it exposes: the deliberate distortion of how the Middle East and its p",
+      "published_at": "2026-11-30T22:16:33+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In the fall of 2025, the operators of four Florida nursing homes came to the bargaining table wanting to cut wages, hours and paid holidays for the workers who care for their residents. Across the table sat Dr. Carolina Ampudia, a formidable organizer and chief negotiator for 1199SEIU United Healthcare Workers East. She said the workers had pushed back and stopped some of the worst of those cuts, and she made clear the fight for fair contracts was not over. Ampudia is not a newcomer to hard negotiations. She is a physician, a veteran of the union drive that organized thousands of South Florida adjunct professors, a former president of the Democratic Progressive Caucus of Fl",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/0eed49101a2163cfd1209a0b.json"
+      "article_path": "articles/e740f49d1a998706b561a23f.json"
     },
     {
-      "id": "d2bd0452d333c388289c6520",
-      "title": "Frankensteinian Creation",
-      "url": "https://www.laprogressive.com/techie-tips/frankensteinian-creation",
-      "author": "Walter G. Moss",
+      "id": "f216ba550910b0db03091352",
+      "title": "Why Oppressed Peoples Endure",
+      "url": "https://www.laprogressive.com/firstpeoples/why-oppressed-peoples-endure",
+      "author": "Tom Hall",
       "source": "LA Progressive",
-      "published_at": "2026-11-29T16:16:46+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In January 2023, I noted that in her highly-praised These Truths: A History of the United States (2018), Jill Lepore writes that by deregulating the communications industry, the 1996 Telecommunications Act greatly reduced anti-monopoly stipulations, permitted media companies to consolidate, and prohibited “regulation of the Internet with catastrophic consequences.” Moreover, she states that social media, expanded by smartphones, “provided a breeding ground for fanaticism, authoritarianism, and nihilism.” And I added, “developments, especially Trumpian ones, which have occurred since her book first appeared . . . just confirm the accuracy of her observations.” In that same e",
+      "published_at": "2026-11-30T20:56:35+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Recent science news tells us that the James Webb Space Telescope has discovered a galaxy, LAP1-B, that formed when the universe was only about 800 million years old! Who cares? Compared with really sexy stuff like “How can progressives overcome the Schumer/Jeffries machine and move politics into the 21st century?” space science is just a bore. But science is real. Just as real as the efforts of ReTumplicans and Evangelicals to deny science, including evolution, DNA, modern medicine, and the harm done by processed meats. DNA is real. And it helps us understand that we are all almost identical and explain what causes some of our visible and invisible differences. Science is a",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/d2bd0452d333c388289c6520.json"
+      "article_path": "articles/f216ba550910b0db03091352.json"
     },
     {
-      "id": "49586b263ad43fc087986a39",
-      "title": "Consumer Protection and Dietary Supplements",
-      "url": "https://www.laprogressive.com/spotlight/consumer-protection-and-dietary-supplements",
-      "author": "Guest Author",
-      "source": "LA Progressive",
-      "published_at": "2026-11-29T15:26:16+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Dietary supplements are a common part of many Americans’ health routines. From multivitamins and probiotics to protein powders, herbal extracts, and minerals, these products are widely available in pharmacies, grocery stores, gyms, and online marketplaces. While many supplements can support wellness when used appropriately, shoppers should understand that they are regulated differently from prescription and over-the-counter drugs. Consumers often assume that anything sold on a store shelf has been reviewed for safety and effectiveness before it reaches them. That assumption can lead people to search online for answers such as which zinc supplement is best without first cons",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/49586b263ad43fc087986a39.json"
-    },
-    {
-      "id": "b443fd5e3d507bae0e76d552",
-      "title": "A New World Order of Minilateralism Is Emerging",
-      "url": "https://jacobin.com/2026/11/un-eu-trump-international-order",
-      "author": "Stelios Foteinopoulos",
+      "id": "61a1daf0f42638cc0829291d",
+      "title": "We Can Win a Real Right to Housing",
+      "url": "https://jacobin.com/2026/11/social-housing-right-policy-stein",
+      "author": "David Micah Greenberg",
       "source": "Jacobin",
-      "published_at": "2026-11-29T14:04:25+00:00",
-      "content_excerpt": "There’s a pub near where I live in London called The World’s End. I remember passing it at some point in July this year, right after the French national health agency announced that it had recorded 5,764 excess deaths during the heat wave in the second half of June. And I remember the feeling that, for the first time, the name of the pub, even though it’s approximately 150 years old, felt like an image from the future. More specifically, it felt like a future where all our arrangements and networks have fallen apart and everyone faces this alone. Of course, climate anxiety is not a new thing. Research published in The Lancet Planetary Health found that more than half of young people feel powerless when they think about the very real effects of the climate crisis on their lives. People fear",
+      "published_at": "2026-11-30T19:25:05+00:00",
+      "content_excerpt": "The feeling of politics, especially in its most public, gestural moments, can be a bundle of contradictions. Linking arms with a stranger at a rally, singing a cherished song, seeing a heart-rending sign, raising a cry against state-sanctioned murder in the streets — all can make change seem near and possible. And sometimes, simultaneously, comes the realization that the police watching over an event seem bored, a placard or chant is rote and uninspiring, the target of protest sneers and takes comfort in their contempt for us, the change we seek may be impossible, and the strength we felt a moment ago is a delusion. Samuel Stein’s A Right to Housing ? takes a chant heard at many housing rallies — “Fight, Fight, Fight, Housing Is a Human Right” — and addresses both the practical paths to ad",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/b443fd5e3d507bae0e76d552.json"
+      "article_path": "articles/61a1daf0f42638cc0829291d.json"
     },
     {
-      "id": "e5280cd14b8008fa4c4bc811",
-      "title": "Belongings Damaged in a Crash",
-      "url": "https://www.laprogressive.com/sponsored/belongings-damaged-in-a-crash",
-      "author": "Sejal Desai",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T20:01:53+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. After a car accident, the focus tends to be on injuries and vehicle damage. That makes sense. But the laptop that was on your back seat, the glasses that flew off your face on impact, the child car seat that can’t be reused after a collision, and the work tools in your trunk also have value. And yes, you can recover compensation for them. Most drivers don’t realize this. The at-fault driver’s property damage liability coverage extends beyond the vehicle itself to personal belongings inside it at the time of the crash. If you’re trying to figure out the process for getting compensation for damaged belongings in car accident claims , the short answer is that the process exist",
+      "id": "49e728d4c1dd42cad815436c",
+      "title": "It’s the End of the World as We Know It, and Everything’s Fine",
+      "url": "https://jacobin.com/2026/11/kyle-harper-last-animal-review",
+      "author": "Michael Ledger-Lomas",
+      "source": "Jacobin",
+      "published_at": "2026-11-30T18:44:54+00:00",
+      "content_excerpt": "Where did all the horned lizards go? This is the deceptively simple question with which Kyle Harper begins his canter through the history of humanity’s impact on biodiversity around the globe. Harper remembers catching these gentle critters with his grandfather when he grew up in Oklahoma, where he now teaches history. But his own children have never seen them — they have become vanishingly rare in the state. One of the chief culprits in their disappearance is the fire ant, an invasive species with a painful sting, which displaced the native species the lizards once ate. They likely traveled there after being scooped up with the Argentine soil that served as ballast in the ships importing beef to the United States. The lizards epitomize one of the chief assumptions of The Last Animal : we ",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/e5280cd14b8008fa4c4bc811.json"
+      "article_path": "articles/49e728d4c1dd42cad815436c.json"
     },
     {
-      "id": "dc93ca4dcee307f45db3a389",
-      "title": "Child Injured in a Car Crash",
-      "url": "https://www.laprogressive.com/sponsored/child-injured-in-a-car-crash",
-      "author": "Sejal Desai",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T19:56:22+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. When a child is injured in a crash, the normal rules of a settlement don't apply. Courts consider not just the medical bills incurred today, but the long shadow an injury can cast over a whole childhood and beyond. That added layer of protection changes the way these cases are valued, negotiated, and ultimately approved. That protection also means a child’s case goes through steps an adult’s never would. Knowing how a settlement for a child injured in a car accident is constructed, examined, and sealed helps families understand what to expect and why the process takes the care it does. The aim is always the same: to ensure that the money really gets to the child. A Minor's ",
+      "id": "5adebffaf600960f2bb6eb33",
+      "title": "COP31’s Failure Was a Predictable Fiasco for Climate Action",
+      "url": "https://jacobin.com/2026/11/cop31-climate-change-global-south",
+      "author": "Claudia Horn",
+      "source": "Jacobin",
+      "published_at": "2026-11-30T17:15:13+00:00",
+      "content_excerpt": "In 1902, Rosa Luxemburg wrote a sharp, short commentary on the hypocritical humanitarian promises of European powers after the catastrophic volcanic eruption of Mount Pelée on Martinique that killed forty thousand people. While the catastrophe at first seemed to transcend class divisions, killing rich and poor alike, it later emerged that colonial officials had withheld information about warning signs, worsening the human toll of the eruption. In Luxemburg’s words: “Mt. Pelee, great-hearted giant, you can laugh; you can look down in loathing at these benevolent murderers, at these weeping carnivores, at these beasts in Samaritan’s clothing.” The story of the disaster strikingly resembles the contemporary state of global climate politics, amplified by the breakdown of multilateral negotiati",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/dc93ca4dcee307f45db3a389.json"
+      "article_path": "articles/5adebffaf600960f2bb6eb33.json"
     },
     {
-      "id": "d6ecca2dabd08c3b66ddc9b9",
-      "title": "Pot Odds in Poker",
-      "url": "https://www.laprogressive.com/sponsored/pot-odds-in-poker",
-      "author": "Britta Hedlund",
-      "source": "LA Progressive",
-      "published_at": "2026-11-28T19:51:39+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Pot odds show whether the potential reward justifies the cost of calling a bet. By comparing the current pot with the amount needed to continue, players can determine the minimum equity required for a profitable call. This calculation is especially useful when playing drawing hands in Texas Hold'em. What Are Pot Odds in Poker? Pot odds express the relationship between the pot size and the cost of a call. For example, if the pot offers $150 and you need to call $50, you are getting 3:1 pot odds. The potential reward is three times the amount you must invest. Pot odds are only useful when considered alongside hand strength. A player holding a flush draw must assess how likely",
+      "id": "5f50565817da953fd249b13f",
+      "title": "It’s Time to Shut Down the Donroe Doctrine in Latin America",
+      "url": "https://jacobin.com/2026/11/donroe-doctrine-us-midterms",
+      "author": "Cruz Bonlarron Martínez",
+      "source": "Jacobin",
+      "published_at": "2026-11-30T15:57:38+00:00",
+      "content_excerpt": "The defeat of Donald Trump’s Republican Party and the victory of insurgent Democrats in the November 3 midterm elections made headlines worldwide. But it was a particularly important result for Latin America. In this region, Trump has openly intervened in elections to support the most extreme factions of the region’s right, from Argentine anarcho-capitalist leader Javier Milei to Colombia’s paramilitary President Abelardo de la Espriella and Flávio Bolsonaro, the son of Brazil’s imprisoned coup leader Jair Bolsonaro. It’s no wonder that many on the region’s left celebrated the Democratic victory as if it was their own. “Beautiful Morning” The next day, former leftist Chilean President Gabriel Boric praised the victory of the US Democrats along with Lula’s triumph a few days earlier during ",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/d6ecca2dabd08c3b66ddc9b9.json"
+      "article_path": "articles/5f50565817da953fd249b13f.json"
+    },
+    {
+      "id": "5f18cd5a7ee79270fa2770e0",
+      "title": "After Podemos, What’s Left of Ernesto Laclau?",
+      "url": "https://jacobin.com/2026/11/laclau-left-populism-podemos-syriza",
+      "author": "Jacopo Custodi",
+      "source": "Jacobin",
+      "published_at": "2026-11-30T15:27:08+00:00",
+      "content_excerpt": "On Sunday, the Spanish right won the general election, ousting the government headed by Pedro Sánchez’s Socialists (PSOE). While the PSOE vote fell only slightly, the biggest losers were to its left. Podemos, running alone and refusing any alliance with other national-level left-wing forces, virtually disappeared, scoring just 0.3 percent of the vote. The Frente Amplio, home to many who had come out of Podemos, stalled at a meager 5 percent: 2.7 percent in the poorest neighborhoods and 9.3 percent in the wealthiest , as clear a case of class dealignment as one could find. A decade ago, at the height of left populism, Podemos had won over 20 percent of the vote, with support spanning different social groups. Its decline did not begin on Sunday, and Podemos stopped being a left-populist part",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/5f18cd5a7ee79270fa2770e0.json"
+    },
+    {
+      "id": "8261b2ecf1b2d4826a220698",
+      "title": "A Conservative Tide Sweeps Through Spain",
+      "url": "https://jacobin.com/2026/11/spain-elections-sanchez-sumar-vox",
+      "author": "Pablo Castaño",
+      "source": "Jacobin",
+      "published_at": "2026-11-30T14:16:46+00:00",
+      "content_excerpt": "With the highest voter turnout since the end of Francisco Franco’s dictatorship, Sunday’s Spanish elections handed a majority to the conservative-far-right alliance. Prime Minister Pedro Sánchez’s center-left Socialists (PSOE) mostly held on (falling from 32 percent of the vote to 29). But the rise of Santiago Abascal’s Spanish-nationalist Vox (16 percent) and the collapse of the Left (7 percent) handed power to Partido Popular (PP) leader Alberto Núñez Feijóo. A conservative, Feijóo is now expected to head a coalition government together with Abascal. The result is the product of a longer rightward shift in Spanish society that had already made the PP the most-voted-for party in 2023. But more than that, the fact that so many voters turned out for the opposition reflects Sánchez’s failure",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/8261b2ecf1b2d4826a220698.json"
+    },
+    {
+      "id": "5fdd5eaf3a12e525f5589a0d",
+      "title": "Ruling on Myanmar",
+      "url": "https://www.laprogressive.com/foreign-policy/ruling-on-myanmar",
+      "author": "Stephen Rohde",
+      "source": "LA Progressive",
+      "published_at": "2026-11-30T05:21:46+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. For the first time in its 80-year history, the International Court of Justice (ICJ) has held a nation legally responsible for committing genocide. On November 19, the ICJ held the Myanmar military directly responsible for genocide against the Rohingya, a Muslim minority, during the government’s bloody counterinsurgency campaign from 2016 to 2017. The ICJ’s comprehensive 191-page decision, applying the 1948 Convention Against Genocide, sets several precedents under international law that strengthen the charges of genocide filed by South Africa against Israel in December 2023. When those charges were first filed, the Israeli Foreign Ministry promptly rejected them “with disgu",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/5fdd5eaf3a12e525f5589a0d.json"
     }
   ]
 }
