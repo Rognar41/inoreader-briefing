@@ -1,221 +1,311 @@
 {
-  "generated_at": "2026-12-01T09:02:02.002242+00:00",
-  "generated_at_jst": "2026-12-01T18:02:02.002242+09:00",
-  "period_start": "2026-11-30T03:02:02.002242+00:00",
+  "generated_at": "2026-12-02T15:43:27.840555+00:00",
+  "generated_at_jst": "2026-12-03T00:43:27.840555+09:00",
+  "period_start": "2026-12-01T09:43:27.840555+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 14,
+  "article_count": 20,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "ac96fe6608e1955f6b56b515",
-      "title": "DSA Los Angeles Goes Citywide",
-      "url": "https://democraticleft.dsausa.org/2026/11/30/dsa-los-angeles-goes-citywide",
-      "author": "Democratic Left",
-      "source": "Democratic Left",
-      "published_at": "2026-12-01T01:20:18+00:00",
-      "content_excerpt": "A chapter co-chair spoke to Democratic Left about their strategy for the 2028 elections, which saw victories in campaigns for Los Angeles mayor and city attorney, a majority on Burbank City Council, and a congressional seat. The post DSA Los Angeles Goes Citywide appeared first on Democratic Left .",
+      "id": "4a05d733763f5568ecc60c24",
+      "title": "Wall Named Chuck Schumer",
+      "url": "https://www.laprogressive.com/progressive-issues/wall-named-chuck-schumer",
+      "author": "Norman Solomon, Jeff Cohen",
+      "source": "LA Progressive",
+      "published_at": "2026-12-02T15:21:36+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Maya Angelou said, “When someone shows you who they are, believe them the first time.” That observation applies to what can be concluded from actions by members of the Senate Democratic Caucus on Tuesday. By a ratio of more than 3-to-1, they voted to make Sen. Chuck Schumer the majority leader beginning in January. The fact that just a dozen senators voted for an opponent of Israel’s murderous government, Sen. Chris Van Hollen – while 38 senators voted for an ardent supporter of that government, Schumer – underscores the huge task ahead to overcome the Democratic Party's anti-democratic forces in Congress. The policy disconnect is extreme. Polls in the first half of this ye",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/ac96fe6608e1955f6b56b515.json"
+      "article_path": "articles/4a05d733763f5568ecc60c24.json"
     },
     {
-      "id": "b13b3959e5d63d090a377fe7",
-      "title": "A Legacy of Sexism is Holding Back Our Movements. Here’s How to Move Forward. - The Forge",
-      "url": "https://forgeorganizing.org/article/a-legacy-of-sexism-is-holding-back-our-movements-heres-how-to-move-forward",
+      "id": "7e794b4850f3e737f364039d",
+      "title": "RECAP: 2026 Standing Committees and Employee Assistance Programs Institute",
+      "url": "https://uaw.org/recap-2026-sc-eap-institute",
+      "author": "Joe Simpson",
+      "source": "UAW",
+      "published_at": "2026-12-02T15:10:56+00:00",
+      "content_excerpt": "RECAP: 2026 Standing Committees & Employee Assistance Institutes From Participation to Power: Standing Committees and EAP Delegates Gather to Strengthen Local Union Programs “ Standing Committees and EAPs are vital building blocks of a local union ” – President, International Union, Shawn Fain ONAWAY, MI – Opening the 2026 Standing Committees & Employee Assistance Programs (EAP) Institute, President Shawn Fain described standing committees and EAPs as the “vital building blocks” of a local union. Standing committee delegates spent the week in fellowship and training as they learned how to strengthen their committees and build the power of their local union. Strategies included setting ambitious yet achievable goals, strengthening leadership and outreach skills, preparing committees to play",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/7e794b4850f3e737f364039d.json"
+    },
+    {
+      "id": "1209eb8c41941576434b84bc",
+      "title": "Electoral College Be Over",
+      "url": "https://www.laprogressive.com/election-and-campaigns/electoral-college-be-over",
+      "author": "Bill Blum",
+      "source": "LA Progressive",
+      "published_at": "2026-12-02T15:06:31+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In a televised interview with the McClatchy News Service in 1969, Earl Warren was asked to name the most important case of his 16 years on the bench. Warren, who had just retired as the 14th chief justice of the United States, cited Baker v. Carr , the 1962 judgment on redistricting that established the doctrine of “one person, one vote” — the principle that state and congressional districts must be drawn to ensure that voters have an equal voice in selecting their representatives. Although Warren didn’t have the Electoral College in mind, the principle at the heart of Baker v. Carr clearly applies to the Electoral College. But because of the antiquated system for electing ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/1209eb8c41941576434b84bc.json"
+    },
+    {
+      "id": "8609065c37a96b48ee0a6c68",
+      "title": "Fidel Castro’s Granma Landed in Cuba 70 Years Ago Today",
+      "url": "https://jacobin.com/2026/12/cuba-granma-dictatorship-castro-revolution",
+      "author": "Faustino Pérez",
+      "source": "Jacobin",
+      "published_at": "2026-12-02T15:01:47+00:00",
+      "content_excerpt": "The leader of the movement and the commander of the expedition set the departure date days earlier. From different and faraway places across the Mexican territory, where the camps and training grounds were situated, groups of recruits were to set out ahead of time. The Federal District, Veracruz, and Tamaulipas served as hubs for the quiet mobilization. Apart from a few individuals tasked with transporting arms and men, no one knew the destination of the journey. It was essential to move with extreme discretion. Police surveillance and the Tyranny’s lurking agents posed a constant danger. An important shipment and several key personnel had recently fallen into the hands of police. Speed and caution were the essential elements to avoid losing everything that so much effort and sacrifice had",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/8609065c37a96b48ee0a6c68.json"
+    },
+    {
+      "id": "a061c04627632e728ffcbadf",
+      "title": "UE Ally Unifor Wins First Amazon Union Contract in North America",
+      "url": "https://www.ueunion.org/ue-news/2026/ue-ally-unifor-wins-first-amazon-union-contract-in-north-america",
       "author": "",
-      "source": "The Forge",
-      "published_at": "2026-12-01T01:19:57+00:00",
-      "content_excerpt": "The Women’s Organizing Network supported women and nonbinary organizers in New York City, particularly BIPOC, to advance their leadership, to integrate an intersectional gender analysis into their community organizing work, and to press for organizational change toward those two goals. I co-founded and led The Women’s Organizing Network together with a multiracial team of women and nonbinary organizers, from 2015 to 2023. We did this work primarily through a leadership cohort program and open workshops. We closed our doors two and a half years ago, and I want to take this opportunity to share our learnings. This article summarizes the original one to ones that formed our vision and the collective analysis that emerged from our work. I write this article primarily for organizational leaders",
+      "source": "UE NEWS Updates | UE",
+      "published_at": "2026-12-02T13:59:23+00:00",
+      "content_excerpt": "On November 13, 800 Unifor members at Amazon's YVR2 fulfillment center became the first direct Amazon employees in North America to win a union contract. Unifor reports that the contract “includes wage increases bringing hourly rates to $29 by the end of the agreement, enhanced severance protections of up to 18 weeks, and an additional week of vacation for workers with 10 years of service.” Unifor is Canada’s largest private-sector union, and has been a close UE ally for a decade. In the late 2010s, UE and Unifor held several high-level meetings to discuss organizing strategy, including in the warehouse and logistics sector. Amazon has so far refused to settle a contract with its first union, the independent Amazon Labor Union, which won a National Labor Relations Board election at a fulfi",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/b13b3959e5d63d090a377fe7.json"
+      "article_path": "articles/a061c04627632e728ffcbadf.json"
     },
     {
-      "id": "f5a0c0d668c8d88734f602f7",
-      "title": "The Drivers Cooperative II : Unions Can Raise the Floor, Co-Ops Can Raise the Ceiling - The Forge",
-      "url": "https://forgeorganizing.org/article/the-drivers-cooperative-ii-unions-can-raise-the-floor-co-ops-can-raise-the-ceiling",
-      "author": "",
-      "source": "The Forge",
-      "published_at": "2026-12-01T01:19:57+00:00",
-      "content_excerpt": "In every sector of the capitalist economy, firms have developed business practices that routinize the extraction of surplus value from workers through production of commodified goods and services. This appears as the designation of “Key Performance Indicators” toward which managers optimize the operations of the firm. This instrumental rationality hides a political choice—whose interests are we optimizing for? From experience, we have learned that the firm under worker ownership, or under a strong union contract, can optimize for the most pressing needs of workers, rather than for maximal wealth extraction for outside investors. This means that the worker-owned firm can demonstrate that “high road” labor practices are possible. The high-road firm will however exist in constant tension, int",
+      "id": "6d0a071214b1e4af12d17c13",
+      "title": "Vladimír Sedláček (Czechia) : Address to the 2nd International Trade Union Symposium “Discussing with History”",
+      "url": "https://www.theoryandpraxis.eu/vladimir-sedlacek-czechia-address-to-the-2nd-international-trade-union-symposium-discussing-with-history",
+      "author": "admin",
+      "source": "theory and praxis",
+      "published_at": "2026-12-02T07:43:04+00:00",
+      "content_excerpt": "The 2nd International Trade Union Symposium, organised by the International Workers’ Institute, was held in Georgia from 6 to 9 November 2026 under the title “Discussing with History” and the central slogan “Yesterday as an asset for the present and future — Knowledge is power”. Fifteen speakers from Cuba, Greece, Turkey, Russia, France, Paraguay, Colombia, Argentina, Palestine, Czechia, and Kazakhstan took the floor. Below we publish the speech by Vladimír Sedláček , on behalf of the OSČMS (Czechia). Advantages of the Socialism Dear comrades, first of all, I’d like to give my thanks to the International Workers’ Institute for a good opportunity to say a few words about the advantages of the socialist order. I will not talk about mistakes and shortcomings. The advantages clearly prevailed.",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/f5a0c0d668c8d88734f602f7.json"
+      "article_path": "articles/6d0a071214b1e4af12d17c13.json"
     },
     {
-      "id": "f891192287d34dc71f039484",
-      "title": "Danger of Business as Usual",
-      "url": "https://www.laprogressive.com/election-and-campaigns/danger-of-business-as-usual",
-      "author": "Mack Green",
+      "id": "b19e231f48c8cd39d6796a4a",
+      "title": "Julio Gambina (TUI P&R): Address to the 2nd International Trade Union Symposium, “Discussing with History”",
+      "url": "https://www.theoryandpraxis.eu/julio-gambina-uis-pyj-ponencia-en-el-ii-simposio-sindical-teorico-discutiendo-con-la-historia",
+      "author": "admin",
+      "source": "theory and praxis",
+      "published_at": "2026-12-02T07:43:04+00:00",
+      "content_excerpt": "The 2nd International Trade Union Symposium, organised by the International Workers’ Institute, was held in Georgia from 6 to 9 November 2026 under the title “Discussing with History” and the central slogan “Yesterday as an asset for the present and future — Knowledge is power”. Fifteen speakers from Cuba, Greece, Turkey, Russia, France, Paraguay, Colombia, Argentina, Palestine, Czechia, and Kazakhstan took the floor. Below we publish the speech by Julio Gambina, representing the Trade Union International of Pensioners’ and Retirees’ Unions (TUI P&R). J. Gambina is Argentine, holds a Ph.D. in Social Sciences, and is a professor of political economy. He is a member of the Coordinating Committee of Retirees’ Organizations of the Argentine Republic and serves on the Executive Secretariat of t",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/b19e231f48c8cd39d6796a4a.json"
+    },
+    {
+      "id": "bc39de395307ed668ec85435",
+      "title": "New Survey: Democratic Socialists’ Base Is Growing but Has Gaps",
+      "url": "https://jacobin.com/2026/12/poll-voters-midterms-democratic-socialists",
+      "author": "Jared Abbott",
+      "source": "Jacobin",
+      "published_at": "2026-12-02T06:29:31+00:00",
+      "content_excerpt": "In this year’s midterms, the socialist left went from a novelty in Congress to a real bloc. Eight Democratic Socialists of America (DSA) –endorsed candidates won House races, which will quadruple the number of DSA-backed members of Congress from two to eight. That is by far the largest bloc of organized socialists Congress has ever seen. Even at its height around World War I, the old Socialist Party of America never had more than one member in the House at a time, as Victor Berger and Meyer London alternated in and out of office. And in more hopeful news for democratic socialism, DSA-backed candidates didn’t pay a price at the ballot box for running as open socialists. My postelection analysis showed that DSA’s House nominees ran about even with comparable Democrats, and some did better: C",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/bc39de395307ed668ec85435.json"
+    },
+    {
+      "id": "5fe814d7a10c394c7af1d6fd",
+      "title": "Gordon Goodwin Brings Fashion to the Northside Blue Line Steering Committee",
+      "url": "https://midwestsocialist.com/2026/12/01/gordon-goodwin-brings-fashion-to-the-northside-blue-line-steering-committee",
+      "author": "Midwestern Socialist -- Chicago DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-02T06:06:00+00:00",
+      "content_excerpt": "I sat down with Gordon to discuss the socialist way of life and goofy little outfits. If you’ve attended a Chicago DSA meeting in the past year, especially one in the North Side Blue Line, it has been difficult to miss Gordon Goodwin. Gordon has a tendency to stand out with stunning themed outfits and a sparkling personality, both of which most certainly had a role to play in him being elected to the North Side Blue Line steering committee this summer and more recently appointed as Chapter Treasurer. I caught up with Gordon at a non-DSA event and he agreed to answer a few questions. Violet: Can you tell me about your first DSA meeting? Gordon: My first DSA meeting was the 2025 December GCM. For me it was the perfect introductory meeting because I met a ton of people. Silvia Olson, our dear",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/5fe814d7a10c394c7af1d6fd.json"
+    },
+    {
+      "id": "cad173920855c783e957dc01",
+      "title": "Do Not Fear the Words “Democratic Socialism”",
+      "url": "https://religioussocialism.org/do-not-fear-the-words-democratic-socialism",
+      "author": "DSA Religion and Socialism Working Group",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-02T06:06:00+00:00",
+      "content_excerpt": "Raised Conservative Baptist, I attended—and eventually dropped out of—Wheaton College in Illinois in 1996, losing my religion through the study of philosophy . My sophomore-year roommate there was Russell Vought, the conservative firebrand who later became Donald Trump ’s director of the Office of Management and Budget, a prominent advocate of Christian nationalism , a key driver of the DOGE agenda, and one of the principal architects of Project 2025. After leaving Wheaton, I spent the next twenty years as an avowed scientific materialist and atheist, never doubting my worldview. Yet religion kept appearing at the edges of my life. While working my way through undergrad at Loyola University in Chicago, I took a job as direct care staff at Misericordia Heart of Mercy Village in Rogers Park.",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/cad173920855c783e957dc01.json"
+    },
+    {
+      "id": "d7b9603edd97de67ae7c010c",
+      "title": "Women Rising Against a World of Violence",
+      "url": "https://www.laprogressive.com/gender-discrimination/women-rising-against-a-world-of-violence",
+      "author": "Vijay Prashad",
       "source": "LA Progressive",
-      "published_at": "2026-11-30T23:37:04+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. A special meeting took place the night of Obama’s inauguration, January 20, 2009, at a Washington D.C. steakhouse called the Caucus Room. A coterie of House Republicans, over the course of a delicious four-hour meal, plotted a campaign of obstruction against newly elected President Obama. Their plan was to obstruct their way to victory in future elections by showing that Obama and Democrats can’t get anything done. Throw in the backdrop of an ongoing culture war expounded through right wing media propaganda claiming Democrats want to pilfer away tax money to welfare queens, immigrant hordes, as well as \"take away our guns,\" the coterie of senior Republicans from the House a",
+      "published_at": "2026-12-02T00:38:49+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. On 23 November 2026, two days before the International Day for the Elimination of Violence against Women, UN Women released a disturbing briefing , Access to Justice for Women Survivors of Violence . The report appeared alongside preparations for demonstrations across the world against the violence that structures the lives of hundreds of millions of women. The date 25 November commemorates the 1960 assassination of the three Mirabal sisters – Patria, Minerva, and María Teresa – by the dictatorship of Rafael Trujillo in the Dominican Republic. The sisters were revolutionaries who understood that the struggle against the oppression of women could not be separated from the st",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/f891192287d34dc71f039484.json"
+      "article_path": "articles/d7b9603edd97de67ae7c010c.json"
     },
     {
-      "id": "41e332547a6ebe362c420cce",
-      "title": "Build the Gay Closet",
-      "url": "https://www.laprogressive.com/lgbtq/build-the-gay-closet",
-      "author": "Kayne Young",
+      "id": "776d33e5d012bcb8d22a9fb6",
+      "title": "COP31: What Was Accomplished?",
+      "url": "https://www.laprogressive.com/climate-change/cop31-what-was-accomplished",
+      "author": "Walter G. Moss",
       "source": "LA Progressive",
-      "published_at": "2026-11-30T23:06:31+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In my recent essay A Gay Veteran’s Story: The Uniform Fit But The Closet Didn’t , I wrote about a moment in 1983 when I was trying to join the US Air Force. I was sitting in my underwear at a military processing station in Oakland when a sergeant asked me if I was a homosexual. I’d gone there expecting to have my body and mind evaluated for military fitness, which made sense to me. I was a young man who wanted to serve his country. I couldn’t make sense of why the government thought it needed to know who I might love before it would let me put on a uniform. At 62, I’m still thinking about that question. For the sergeant, it was routine and I want to know how it got that way",
+      "published_at": "2026-12-02T00:36:55+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. My first essay touching on our present climate crisis was entitled “Obama, Copenhagen, and the Global Warming Skeptics.” It first appeared on the History News Network in December 2009 and contrasted climate-crisis skeptics with President Obama’s view--“Few challenges facing America--and the world--are more urgent than combating climate change. The science is beyond dispute and the facts are clear. Sea levels are rising. Coastlines are shrinking. We’ve seen record drought, spreading famine, and storms that are growing stronger with each passing hurricane season.” Obama’s view was one he expressed about a year before the 15th session of the Conference of the Parties (COP15), ",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/41e332547a6ebe362c420cce.json"
+      "article_path": "articles/776d33e5d012bcb8d22a9fb6.json"
     },
     {
-      "id": "e740f49d1a998706b561a23f",
-      "title": "Carolina Ampudia’s Florida",
-      "url": "https://www.laprogressive.com/election-and-campaigns/carolina-ampudias-florida",
-      "author": "Nadia Ahmad",
+      "id": "6693b98b07d7ba6bb9f8a29b",
+      "title": "COP31: What Was Accomplished?",
+      "url": "https://www.laprogressive.com/climate-change/cop31-what-was-accomplished-",
+      "author": "Walter G. Moss",
       "source": "LA Progressive",
-      "published_at": "2026-11-30T22:16:33+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In the fall of 2025, the operators of four Florida nursing homes came to the bargaining table wanting to cut wages, hours and paid holidays for the workers who care for their residents. Across the table sat Dr. Carolina Ampudia, a formidable organizer and chief negotiator for 1199SEIU United Healthcare Workers East. She said the workers had pushed back and stopped some of the worst of those cuts, and she made clear the fight for fair contracts was not over. Ampudia is not a newcomer to hard negotiations. She is a physician, a veteran of the union drive that organized thousands of South Florida adjunct professors, a former president of the Democratic Progressive Caucus of Fl",
+      "published_at": "2026-12-02T00:36:28+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. My first essay touching on our present climate crisis was entitled “Obama, Copenhagen, and the Global Warming Skeptics.” It first appeared on the History News Network in December 2009 and contrasted climate-crisis skeptics with President Obama’s view--“Few challenges facing America--and the world--are more urgent than combating climate change. The science is beyond dispute and the facts are clear. Sea levels are rising. Coastlines are shrinking. We’ve seen record drought, spreading famine, and storms that are growing stronger with each passing hurricane season.” Obama’s view was one he expressed about a year before the 15th session of the Conference of the Parties (COP15), ",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/e740f49d1a998706b561a23f.json"
+      "article_path": "articles/6693b98b07d7ba6bb9f8a29b.json"
     },
     {
-      "id": "f216ba550910b0db03091352",
-      "title": "Why Oppressed Peoples Endure",
-      "url": "https://www.laprogressive.com/firstpeoples/why-oppressed-peoples-endure",
-      "author": "Tom Hall",
+      "id": "52ebdeb6189aae7481ce0f60",
+      "title": "We're All in the Same Ocean, but Certainly Not in the Same Boat",
+      "url": "https://www.laprogressive.com/economic-equality/were-all-in-the-same-ocean-but-certainly-not-in-the-same-boat-",
+      "author": "Charles D. Hayes",
       "source": "LA Progressive",
-      "published_at": "2026-11-30T20:56:35+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Recent science news tells us that the James Webb Space Telescope has discovered a galaxy, LAP1-B, that formed when the universe was only about 800 million years old! Who cares? Compared with really sexy stuff like “How can progressives overcome the Schumer/Jeffries machine and move politics into the 21st century?” space science is just a bore. But science is real. Just as real as the efforts of ReTumplicans and Evangelicals to deny science, including evolution, DNA, modern medicine, and the harm done by processed meats. DNA is real. And it helps us understand that we are all almost identical and explain what causes some of our visible and invisible differences. Science is a",
+      "published_at": "2026-12-02T00:32:43+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. For years, I’ve used physical height as a metaphor for wealth inequality, imagining a society in which the wealthiest among us tower into the stratosphere, others stand as tall as skyscrapers, ordinary working people are barely visible above the tall grass, and finding the working poor requires a magnifying glass. But suppose we traded that metaphor for boats. Imagine an enormous ocean crowded with vessels representing the wealth of every American. At one extreme, billionaires cruise aboard floating palaces the size of small cities, complete with helicopters, swimming pools, and enough provisions to survive almost any storm. Multimillionaires command luxurious yachts, while",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/f216ba550910b0db03091352.json"
+      "article_path": "articles/52ebdeb6189aae7481ce0f60.json"
     },
     {
-      "id": "61a1daf0f42638cc0829291d",
-      "title": "We Can Win a Real Right to Housing",
-      "url": "https://jacobin.com/2026/11/social-housing-right-policy-stein",
-      "author": "David Micah Greenberg",
-      "source": "Jacobin",
-      "published_at": "2026-11-30T19:25:05+00:00",
-      "content_excerpt": "The feeling of politics, especially in its most public, gestural moments, can be a bundle of contradictions. Linking arms with a stranger at a rally, singing a cherished song, seeing a heart-rending sign, raising a cry against state-sanctioned murder in the streets — all can make change seem near and possible. And sometimes, simultaneously, comes the realization that the police watching over an event seem bored, a placard or chant is rote and uninspiring, the target of protest sneers and takes comfort in their contempt for us, the change we seek may be impossible, and the strength we felt a moment ago is a delusion. Samuel Stein’s A Right to Housing ? takes a chant heard at many housing rallies — “Fight, Fight, Fight, Housing Is a Human Right” — and addresses both the practical paths to ad",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/61a1daf0f42638cc0829291d.json"
-    },
-    {
-      "id": "49e728d4c1dd42cad815436c",
-      "title": "It’s the End of the World as We Know It, and Everything’s Fine",
-      "url": "https://jacobin.com/2026/11/kyle-harper-last-animal-review",
-      "author": "Michael Ledger-Lomas",
-      "source": "Jacobin",
-      "published_at": "2026-11-30T18:44:54+00:00",
-      "content_excerpt": "Where did all the horned lizards go? This is the deceptively simple question with which Kyle Harper begins his canter through the history of humanity’s impact on biodiversity around the globe. Harper remembers catching these gentle critters with his grandfather when he grew up in Oklahoma, where he now teaches history. But his own children have never seen them — they have become vanishingly rare in the state. One of the chief culprits in their disappearance is the fire ant, an invasive species with a painful sting, which displaced the native species the lizards once ate. They likely traveled there after being scooped up with the Argentine soil that served as ballast in the ships importing beef to the United States. The lizards epitomize one of the chief assumptions of The Last Animal : we ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/49e728d4c1dd42cad815436c.json"
-    },
-    {
-      "id": "5adebffaf600960f2bb6eb33",
-      "title": "COP31’s Failure Was a Predictable Fiasco for Climate Action",
-      "url": "https://jacobin.com/2026/11/cop31-climate-change-global-south",
-      "author": "Claudia Horn",
-      "source": "Jacobin",
-      "published_at": "2026-11-30T17:15:13+00:00",
-      "content_excerpt": "In 1902, Rosa Luxemburg wrote a sharp, short commentary on the hypocritical humanitarian promises of European powers after the catastrophic volcanic eruption of Mount Pelée on Martinique that killed forty thousand people. While the catastrophe at first seemed to transcend class divisions, killing rich and poor alike, it later emerged that colonial officials had withheld information about warning signs, worsening the human toll of the eruption. In Luxemburg’s words: “Mt. Pelee, great-hearted giant, you can laugh; you can look down in loathing at these benevolent murderers, at these weeping carnivores, at these beasts in Samaritan’s clothing.” The story of the disaster strikingly resembles the contemporary state of global climate politics, amplified by the breakdown of multilateral negotiati",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/5adebffaf600960f2bb6eb33.json"
-    },
-    {
-      "id": "5f50565817da953fd249b13f",
-      "title": "It’s Time to Shut Down the Donroe Doctrine in Latin America",
-      "url": "https://jacobin.com/2026/11/donroe-doctrine-us-midterms",
-      "author": "Cruz Bonlarron Martínez",
-      "source": "Jacobin",
-      "published_at": "2026-11-30T15:57:38+00:00",
-      "content_excerpt": "The defeat of Donald Trump’s Republican Party and the victory of insurgent Democrats in the November 3 midterm elections made headlines worldwide. But it was a particularly important result for Latin America. In this region, Trump has openly intervened in elections to support the most extreme factions of the region’s right, from Argentine anarcho-capitalist leader Javier Milei to Colombia’s paramilitary President Abelardo de la Espriella and Flávio Bolsonaro, the son of Brazil’s imprisoned coup leader Jair Bolsonaro. It’s no wonder that many on the region’s left celebrated the Democratic victory as if it was their own. “Beautiful Morning” The next day, former leftist Chilean President Gabriel Boric praised the victory of the US Democrats along with Lula’s triumph a few days earlier during ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/5f50565817da953fd249b13f.json"
-    },
-    {
-      "id": "5f18cd5a7ee79270fa2770e0",
-      "title": "After Podemos, What’s Left of Ernesto Laclau?",
-      "url": "https://jacobin.com/2026/11/laclau-left-populism-podemos-syriza",
-      "author": "Jacopo Custodi",
-      "source": "Jacobin",
-      "published_at": "2026-11-30T15:27:08+00:00",
-      "content_excerpt": "On Sunday, the Spanish right won the general election, ousting the government headed by Pedro Sánchez’s Socialists (PSOE). While the PSOE vote fell only slightly, the biggest losers were to its left. Podemos, running alone and refusing any alliance with other national-level left-wing forces, virtually disappeared, scoring just 0.3 percent of the vote. The Frente Amplio, home to many who had come out of Podemos, stalled at a meager 5 percent: 2.7 percent in the poorest neighborhoods and 9.3 percent in the wealthiest , as clear a case of class dealignment as one could find. A decade ago, at the height of left populism, Podemos had won over 20 percent of the vote, with support spanning different social groups. Its decline did not begin on Sunday, and Podemos stopped being a left-populist part",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/5f18cd5a7ee79270fa2770e0.json"
-    },
-    {
-      "id": "8261b2ecf1b2d4826a220698",
-      "title": "A Conservative Tide Sweeps Through Spain",
-      "url": "https://jacobin.com/2026/11/spain-elections-sanchez-sumar-vox",
-      "author": "Pablo Castaño",
-      "source": "Jacobin",
-      "published_at": "2026-11-30T14:16:46+00:00",
-      "content_excerpt": "With the highest voter turnout since the end of Francisco Franco’s dictatorship, Sunday’s Spanish elections handed a majority to the conservative-far-right alliance. Prime Minister Pedro Sánchez’s center-left Socialists (PSOE) mostly held on (falling from 32 percent of the vote to 29). But the rise of Santiago Abascal’s Spanish-nationalist Vox (16 percent) and the collapse of the Left (7 percent) handed power to Partido Popular (PP) leader Alberto Núñez Feijóo. A conservative, Feijóo is now expected to head a coalition government together with Abascal. The result is the product of a longer rightward shift in Spanish society that had already made the PP the most-voted-for party in 2023. But more than that, the fact that so many voters turned out for the opposition reflects Sánchez’s failure",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/8261b2ecf1b2d4826a220698.json"
-    },
-    {
-      "id": "5fdd5eaf3a12e525f5589a0d",
-      "title": "Ruling on Myanmar",
-      "url": "https://www.laprogressive.com/foreign-policy/ruling-on-myanmar",
-      "author": "Stephen Rohde",
+      "id": "80804da132f6485b78d41f2a",
+      "title": "Lincoln, Twain, and Aaron Ford",
+      "url": "https://www.laprogressive.com/progressive-issues/lincoln-twain-and-aaron-ford",
+      "author": "Mark Bird",
       "source": "LA Progressive",
-      "published_at": "2026-11-30T05:21:46+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. For the first time in its 80-year history, the International Court of Justice (ICJ) has held a nation legally responsible for committing genocide. On November 19, the ICJ held the Myanmar military directly responsible for genocide against the Rohingya, a Muslim minority, during the government’s bloody counterinsurgency campaign from 2016 to 2017. The ICJ’s comprehensive 191-page decision, applying the 1948 Convention Against Genocide, sets several precedents under international law that strengthen the charges of genocide filed by South Africa against Israel in December 2023. When those charges were first filed, the Israeli Foreign Ministry promptly rejected them “with disgu",
+      "published_at": "2026-12-01T22:05:07+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In Nevada on November 3, Aaron Ford was elected the first Black governor west of the Mississippi River. On the same day, Mississippi elected Scott Colom its first Black senator in 150 years. Ford’s victory is especially historic as he won by seven points, the state has only 10 percent of residents who are Black, and the state had the pejorative nickname as the “Mississippi of the West.” California and other very blue states have never had a Black governor. Ford is Nevada’s current Attorney General. Previously he served as Nevada Senate Majority Leader. For years, he taught math in public schools. His website emphasizes he earned five degree “including a Ph.D. in education a",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/5fdd5eaf3a12e525f5589a0d.json"
+      "article_path": "articles/80804da132f6485b78d41f2a.json"
+    },
+    {
+      "id": "45d301f109e76d53afd224da",
+      "title": "Systems That Oppress Them",
+      "url": "https://www.laprogressive.com/progressive-issues/systems-that-oppress-them",
+      "author": "Carolina Ampudia",
+      "source": "LA Progressive",
+      "published_at": "2026-12-01T21:38:23+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Power does not survive through force alone. As political theorist Antonio Gramsci observed in his work on cultural hegemony, durable power also survives by manufacturing consent—teaching people to defend the very arrangements that diminish them . We have all seen it happen. A worker defends an employer who suppresses their wages, steals their time, and treats their body as disposable. A struggling family blames another struggling family for the economic scarcity both are enduring. A voter cheers for a billionaire who promises to fight “the elites” while surrounding himself with oligarchs. A party member protects a leader who has stopped serving the public because admitting ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/45d301f109e76d53afd224da.json"
+    },
+    {
+      "id": "8387844f100f556d51d55a6e",
+      "title": "Billionaires Who Control What America Knows",
+      "url": "https://www.laprogressive.com/the-media-in-the-united-states/billionaires-who-control-what-america-knows",
+      "author": "Adam Armstrong, Shealeigh Voitl, Mickey Huff, Steve Macek",
+      "source": "LA Progressive",
+      "published_at": "2026-12-01T19:14:53+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. On October 6, Paramount Skydance completed its $110.9 billion takeover of media giant Warner Bros. Discovery, creating a sprawling conglomerate that controls CBS, CNN, HBO, 30 percent of blockbuster film distribution, and 27 percent of all basic US cable channels. The resulting company, renamed Skydance, is owned by David Ellison and his billionaire father, Larry Ellison, a close ally of Donald Trump, with the sovereign wealth funds of Saudi Arabia, Qatar, and the UAE poised to own a combined 49.5 percent of the company’s equity. The merger faced opposition from press freedom and civil liberties groups, as well as an antitrust lawsuit brought by California and eleven other ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/8387844f100f556d51d55a6e.json"
+    },
+    {
+      "id": "0682bb6e7b9e92e18f03d351",
+      "title": "Politicize the Interest Rate",
+      "url": "https://jacobin.com/2026/12/interest-rates-credit-banks-economy",
+      "author": "Nuno Teles",
+      "source": "Jacobin",
+      "published_at": "2026-12-01T18:35:48+00:00",
+      "content_excerpt": "In a turbulent economy where war, climate change, and technological uncertainty intersect, a new source of instability has emerged: higher interest rates. In the United States and the eurozone, higher interest rates are biting into workers’ disposable income through mortgage and credit card payments. They even seem to put the long-running investment euphoria around artificial intelligence in peril. Adding insult to injury, government bond prices are declining, which raises the interest rates states must pay to borrow. In countries such as the UK and France, we hear cries of fiscal crisis and calls for spending cuts. Still, the concomitant financial stress affecting workers, states, and firms is presented as inevitable in an unstable world where prices keep rising. In this telling, high int",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/0682bb6e7b9e92e18f03d351.json"
+    },
+    {
+      "id": "51a74a4818d04af3935c06fd",
+      "title": "Renounce Reagan",
+      "url": "https://www.laprogressive.com/election-and-campaigns/renounce-reagan",
+      "author": "Rachel Bruhnke",
+      "source": "LA Progressive",
+      "published_at": "2026-12-01T17:56:51+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Well, Donald Trump will be visiting Cop City, I mean Simi Valley, at the end of this week at the controversial Ronald Reagan Library. It is very important that progressives NOT fall into the trap of favorably comparing Reagan to Trump, the \"well at least Reagan didn't...\" Yes, he did, and we should never ever give Reagan a pass. Ahead of Trump's visit, it is vital to remember the history of Reaganism, Reaganomics, and the \"Reagan Revolution\" that has not only helped get us in the mess we're in today, but actually changed the political culture of our country enough to allow for a Donald Trump to emerge. The sea change that occured in our country after the 1980 election canno",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/51a74a4818d04af3935c06fd.json"
+    },
+    {
+      "id": "e992acf5684a91665772419f",
+      "title": "Fighting Wars It Cannot Win",
+      "url": "https://www.laprogressive.com/war-and-peace/fighting-wars-it-cannot-win",
+      "author": "Tom Engelhardt",
+      "source": "LA Progressive",
+      "published_at": "2026-12-01T17:26:52+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Hey, this should cheer anyone up. As I began writing this piece, a third U.S. aircraft carrier, the USS Theodore Roosevelt, had just arrived in the Middle East—as had also been true last April after Donald Trump and Pete Hegseth launched their war against Iran. And what could possibly go wrong when we’re talking about ships named after American presidents (the other two being the USS George H.W. Bush and the USS George Washington)? I’m surprised, though, that “our” president hasn’t (yet) renamed at least one of them the USS Donald J. Trump. However, as it turns out, the U.S. Navy is indeed considering solving that problem by naming an aircraft carrier now under construction",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/e992acf5684a91665772419f.json"
     }
   ]
 }

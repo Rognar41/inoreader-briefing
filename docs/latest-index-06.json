@@ -1,236 +1,311 @@
 {
-  "generated_at": "2026-12-01T09:02:02.002242+00:00",
-  "generated_at_jst": "2026-12-01T18:02:02.002242+09:00",
-  "period_start": "2026-11-30T03:02:02.002242+00:00",
+  "generated_at": "2026-12-02T15:43:27.840555+00:00",
+  "generated_at_jst": "2026-12-03T00:43:27.840555+09:00",
+  "period_start": "2026-12-01T09:43:27.840555+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 15,
+  "article_count": 20,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "42dacc19ca28de69721b7911",
-      "title": "Spain’s right triumphs in snap elections",
-      "url": "https://breakthroughnews.org/2026/11/30/spains-right-triumphs-in-snap-elections",
-      "author": "Ana Vračar",
-      "source": "BT News",
-      "published_at": "2026-11-30T21:48:34+00:00",
-      "content_excerpt": "The right and far right in Spain are expected to form a new government after elections held on Sunday, November 29. The results will leave Europe without a left-of-center government among its major economies, with stakes rising in electoral contests scheduled for 2027. The right-wing People’s Party (Partido Popular, PP) emerged as the leading force in parliament with 132 seats, followed by the Socialist Party (PSOE) – which has led successive administrations since 2018 – with 116 seats. The far-right Vox became the third force with 52 seats, 19 more than in 2023. Together, the PP and Vox surpass the 176-strong majority needed to form a government. Read more: General strike brings Spain to a halt Progressive groupings recorded an underwhelming show of support. Parties and coalitions that em",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/42dacc19ca28de69721b7911.json"
-    },
-    {
-      "id": "7dedb42c392becbee048a6cb",
-      "title": "Stealing back our olives: a photo essay from the occupied West Bank",
-      "url": "https://mondoweiss.net/2026/11/stealing-back-our-olives-a-photo-essay-from-the-occupied-west-bank",
-      "author": "Zach Hussein",
+      "id": "7eeee81ab153ebac7e56e3f3",
+      "title": "Trump’s Board of Peace claims Gaza plan is advancing. The reality on the ground shows otherwise.",
+      "url": "https://mondoweiss.net/2026/12/trumps-board-of-peace-claims-gaza-plan-is-advancing-the-reality-on-the-ground-shows-otherwise",
+      "author": "Tareq S. Hajjaj",
       "source": "Mondoweiss",
-      "published_at": "2026-11-30T20:04:41+00:00",
-      "content_excerpt": "Every morning we return to our lands and steal back our olives, on our own land, under the nose of Israeli settlers.",
+      "published_at": "2026-12-02T14:45:42+00:00",
+      "content_excerpt": "The so-called peace plan has been delayed by Israel's refusal to cooperate, as Israeli forces continue to attack the Gaza Strip and ban anyone from entering.",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/7dedb42c392becbee048a6cb.json"
+      "article_path": "articles/7eeee81ab153ebac7e56e3f3.json"
     },
     {
-      "id": "12e61d4d368fb93775723c38",
-      "title": "Millions of workers demand decent wages as India’s unions mobilize in New Delhi",
-      "url": "https://breakthroughnews.org/2026/11/30/millions-of-workers-demand-decent-wages-as-indias-unions-mobilize-in-new-delhi",
-      "author": "Abdul Rahman",
-      "source": "BT News",
-      "published_at": "2026-11-30T19:43:34+00:00",
-      "content_excerpt": "Tens of thousands workers from across India are mobilizing to New Delhi from December 1 to 3 to demand a decent national minimum wage and an income for all working people. The three-day national mobilization was called by the left-wing Center for Indian Trade Unions (CITU), one of the largest trade union federations in India with a membership of over 7 million. The workers will also march from the city’s Ramlila Maidan to Jantar Mantar on the first day of the gathering. A R Sindhu, national secretary of CITU told BreakThrough News that the three-day mobilization is an attempt to put the issues of India’s common workers in front of the nation and to force the Prime Minister Narendra Modi-led ultra-right-wing government to heed their demands. The mobilization is part of the long-term battle ",
+      "id": "4e4755827bb9d1c2a9183cf8",
+      "title": "11 banned foods Americans should stop eating",
+      "url": "https://mronline.org/2026/12/02/11-banned-foods-americans-should-stop-eating",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-02T14:31:32+00:00",
+      "content_excerpt": "Many foods sold in the United States are banned or fiercely regulated in other countries due to potentially harmful additives, growth promoters, genetically engineered ingredients, herbicides, or dangerous ingredients. Find out what you need to know about these foods and how to protect yourself and your loved ones. The post 11 banned foods Americans should stop eating appeared first on MR Online .",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/12e61d4d368fb93775723c38.json"
+      "article_path": "articles/4e4755827bb9d1c2a9183cf8.json"
     },
     {
-      "id": "c2157e775fa93fb6514c81e2",
-      "title": "Burkina Faso opens tech academy to advance country’s industrial ambitions",
-      "url": "https://breakthroughnews.org/2026/11/30/burkina-faso-opens-tech-academy-to-advance-countrys-industrial-ambitions",
+      "id": "939f86b962bdfbf29e2dd266",
+      "title": "Galicia holds the line as Spain’s far right advances",
+      "url": "https://mronline.org/2026/12/02/galicia-holds-the-line-as-spains-far-right-advances",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-02T13:29:14+00:00",
+      "content_excerpt": "These are times to strengthen our organisation, increase our membership and intensify social mobilisation in the streets. Times to confront the Spanish-chauvinist reaction through the political, ideological and organisational strengthening of Galician nationalism. The post Galicia holds the line as Spain’s far right advances appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/939f86b962bdfbf29e2dd266.json"
+    },
+    {
+      "id": "5640c7c93a74937b31a7b165",
+      "title": "When will the French be called upon to sacrifice their children?",
+      "url": "https://mronline.org/2026/12/02/when-will-the-french-be-called-upon-to-sacrifice-their-children",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-02T12:25:17+00:00",
+      "content_excerpt": "So this is where things stand: a neo-fascist order designed to pave the way for supremacist wars–with the bloodshed yet to come as the next surprise!–imposed by Washington and endorsed by London, Paris and Berlin. One question remains unanswered: will the French be expected to sacrifice their children before or after the 2027 presidential election? The post When will the French be called upon to sacrifice their children? appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/5640c7c93a74937b31a7b165.json"
+    },
+    {
+      "id": "0ebb955491b73d27ebc79778",
+      "title": "Calling On Us to Call In! Spiritual Practice for These Times",
+      "url": "https://convergencemag.com/articles/calling-on-us-to-call-in-spiritual-practice-for-these-times",
+      "author": "Jacoby Ballard",
+      "source": "Convergence",
+      "published_at": "2026-12-02T12:03:36+00:00",
+      "content_excerpt": "Choirs of activists in Minneapolis, organized by Singing Resistance, stood in the cold outside the hotels that housed ICE agents in the winter of 2025-6. “It’s okay to change your mind, show us your courage, leave this behind. It’s okay to change your mind and you can join us, join us here any time,” they sang. By inviting the agents who had occupied their city to defect, they engaged in an old… Source",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/0ebb955491b73d27ebc79778.json"
+    },
+    {
+      "id": "7a27bce3f7ee4bcc099ab31d",
+      "title": "Atilio Borón: Venezuela’s concessions to Washington reflect weak resistance, not betrayal",
+      "url": "https://mronline.org/2026/12/02/atilio-boron-venezuelas-concessions-to-washington-reflect-weak-resistance-not-betrayal",
+      "author": "Atilio Borón",
+      "source": "MR Online",
+      "published_at": "2026-12-02T11:26:05+00:00",
+      "content_excerpt": "In an interview with Katya Colmenares published on November 28, Borón described the November 18 military cooperation agreement with Washington as particularly grave. The post Atilio Borón: Venezuela’s concessions to Washington reflect weak resistance, not betrayal appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/7a27bce3f7ee4bcc099ab31d.json"
+    },
+    {
+      "id": "2cdfa6791082ad153677bf29",
+      "title": "Arming genocide: Israel’s accomplices and the fight for accountability",
+      "url": "https://mronline.org/2026/12/02/arming-genocide-israels-accomplices-and-the-fight-for-accountability",
+      "author": "Alfred de Zayas",
+      "source": "MR Online",
+      "published_at": "2026-12-02T10:27:56+00:00",
+      "content_excerpt": "Alfred De Zayas examines Western complicity in Gaza’s genocide, urging international prosecutions, sanctions and boycotts to end Israel’s continuing impunity. The post Arming genocide: Israel’s accomplices and the fight for accountability appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/2cdfa6791082ad153677bf29.json"
+    },
+    {
+      "id": "b7737abf9e5db8e1468d2881",
+      "title": "Minnesotans Have Lessons for Newly Blue (or Bluer) States",
+      "url": "https://convergencemag.com/articles/minnesotans-have-lessons-for-newly-blue-or-bluer-states",
+      "author": "Dan McGrath",
+      "source": "Convergence",
+      "published_at": "2026-12-02T10:11:44+00:00",
+      "content_excerpt": "Democrats flipped 12 state legislative chambers and won six new trifectas in the midterm elections. Across race, place, gender, and age, voters elected Democrats to do one thing: make life more affordable. Now it’s our job as organizers to turn candidates’ campaign promises into real improvements for working people across race and region. But how do we do that? And how do we do that in states like… Source",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b7737abf9e5db8e1468d2881.json"
+    },
+    {
+      "id": "4c64f8aad0f55b484ebc7149",
+      "title": "Tunisian rights group demands probe into prisoner deaths",
+      "url": "https://breakthroughnews.org/2026/12/02/tunisian-rights-group-demands-probe-into-prisoner-deaths",
       "author": "Pavan Kulkarni",
       "source": "BT News",
-      "published_at": "2026-11-30T18:40:08+00:00",
-      "content_excerpt": "The Technological Academy of Burkina Faso (ATF), one of the most ambitious investments in technical education in the Sahelian country, has opened its doors to the first batch of 250 students. On November 23, Burkina Faso’s president, Captain Ibrahim Traore, inaugurated the campus, built in less than 11 months on 148.3 acres in Kadiogo region’s Pabré commune on the outskirts of the capital, Ouagadougou. “All the companies that took part in architecture, design, monitoring and construction are entirely Burkinabe,” he said, explaining no foreign companies were used in the project. The entire cost of USD 66 million was financed from state revenues “without any loans,” added Hamidou Sawadogo, Executive Director of the National Bureau for Major Projects of Burkina Faso (BN-GPB).​ By nationalizin",
+      "published_at": "2026-12-02T00:45:01+00:00",
+      "content_excerpt": "The Tunisian League for the Defense of Human Rights (LTDH) has called for an independent investigation into the deaths of 30 prisoners since June. “The situation in prisons is inhumane and catastrophic,” LTDH president Bassem Trifi told a press conference on Friday, November 27, 2026. With the incarcerated population increasing by 80% since 2021 – from 20,000 to 36,000 – many prisons are holding more than double the number of inmates they were built to house, according to the League. Held in overcrowded and poorly ventilated cells, with little access to healthcare, the prisoners have endured Tunisia’s hottest summer on record, with intense and prolonged heatwaves during July and August, when 26 of these deaths occurred. While warning of the dangers posed by the combination of such prison c",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/c2157e775fa93fb6514c81e2.json"
+      "article_path": "articles/4c64f8aad0f55b484ebc7149.json"
     },
     {
-      "id": "e7652752ce33edce901617d2",
-      "title": "Activists demand Turkey cut oil shipments to Israel during COP31",
-      "url": "https://mondoweiss.net/2026/11/activists-demand-turkey-cut-oil-shipments-to-israel-during-cop31",
-      "author": "Irfan Kovankaya",
-      "source": "Mondoweiss",
-      "published_at": "2026-11-30T17:44:18+00:00",
-      "content_excerpt": "The People's Climate Summit brought together activists from around the world to strategize, protest, and raise awareness about Turkey's complicity in Israel's genocide.",
+      "id": "0748bd2a5938fe205b06ae0b",
+      "title": "Thousands of Indian farmers mobilize on the sixth anniversary of Delhi protests",
+      "url": "https://breakthroughnews.org/2026/12/02/thousands-of-indian-farmers-mobilize-on-the-sixth-anniversary-of-delhi-protests",
+      "author": "Abdul Rahman",
+      "source": "BT News",
+      "published_at": "2026-12-02T00:45:01+00:00",
+      "content_excerpt": "Thousands of farmers took the streets across India on Thursday, November 26, to commemorate the sixth anniversary of the historic Delhi protests and to renew their push for a legal minimum support price (MSP) for farm produce. The farmers defied the security forces who attempted to stop the marches by detaining their leaders at various places and even withdrawing permissions at the last minute in order to declare the protests illegal. The protests were called by the Samyukta Kisan Morcha (SKM), a united front of all major farmers’ unions in India with millions of members each. The SKM had led the 2020-21 farmers’ protests at the borders of Delhi. Thousands of farmers also marched to one of Delhi’s borders to recreate the 2020-21 agitation. Beginning in 2020, tens of thousands of farmers mo",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/e7652752ce33edce901617d2.json"
+      "article_path": "articles/0748bd2a5938fe205b06ae0b.json"
     },
     {
-      "id": "8c01fd411e18662d5618504a",
-      "title": "“Human Rights Monitoring Is Not Terrorism”: Francesca Albanese on Being Denied Entry to Costa Rica",
-      "url": "https://www.democracynow.org/2026/11/30/costa_rica_refuses_entry_francesca_albanese",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-11-30T15:41:41+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : Coming up, we will go to The Hague to look at the trial of Rodrigo Duterte for crimes against humanity. But first, Costa Rica refused entry to Francesca Albanese, the U.N. special rapporteur on the Israeli-occupied Palestinian territories, a prominent critic of Israel’s conduct in Gaza and the West Bank. She traveled to the country to receive an honorary doctorate from the University of Costa Rica. She was stopped at the airport Thursday, spent two nights at the airport before being transferred to a hotel. She received her honorary doctorate via videolink while sitting on the airport floor. FRANCESCA ALBANESE : [translated] I’m speaking to you from Juan Santamaría International Airport. As you know, yesterday I was",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/8c01fd411e18662d5618504a.json"
-    },
-    {
-      "id": "eb7c91257447607d9f0d94a2",
-      "title": "Spain’s PM Pedro Sánchez Defeated; Far-Right to Enter Gov’t for First Time Since Franco Dictatorship",
-      "url": "https://www.democracynow.org/2026/11/30/sanchez_loses_spanish_election",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-11-30T15:41:41+00:00",
-      "content_excerpt": "Spanish voters ousted socialist Prime Minister Pedro Sánchez in national elections on Sunday, handing power to a conservative bloc led by Núñez Feijóo’s People’s Party and supported by Santiago Abascal’s far-right Vox party, which together passed the 175 seats needed for a parliamentary majority. Feijóo is set to become Spain’s next prime minister; Vox won an unprecedented 52 seats, making it all but certain that far-right nationalists will enter government for the first time since Spain’s dictatorship under Francisco Franco ended in 1975. Sánchez, who had called the snap elections to capture popular anger over housing and affordability, resigned as party leader following the electoral defeat. “Pedro Sánchez really embodied the resistance to Donald Trump,” says international human rights e",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/eb7c91257447607d9f0d94a2.json"
-    },
-    {
-      "id": "48e3988f0b5126864ce340a4",
-      "title": "Rodrigo Duterte’s Trial Begins in The Hague; Ex-Philippines Leader Accused of Crimes Against Humanity",
-      "url": "https://www.democracynow.org/2026/11/30/rodrigo_duterte_trial_icc",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-11-30T15:41:41+00:00",
-      "content_excerpt": "The landmark International Criminal Court trial of former Philippine President Rodrigo Duterte started Monday in The Hague. Duterte faces three counts of crimes against humanity tied to killings committed between 2011 and 2019, when human rights groups estimate as many as 30,000 people were killed during Duterte’s so-called war on drugs, first as mayor of Davao and later as president. The ICC case focuses on a fraction of those killings. Duterte pleaded not guilty as the trial opened. The proceedings are being closely followed in the Philippines, particularly by parents who lost children in the drug war. “Rodrigo Duterte basically turned violence into a form of governance,” says Carlos Conde, a former journalist and human rights researcher now serving as a commissioner for the Philippine T",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/48e3988f0b5126864ce340a4.json"
-    },
-    {
-      "id": "c2556dfd4536db0c175189ca",
-      "title": "Palestine has the right to a future: The Forty-Eighth Newsletter (2026)",
-      "url": "https://mronline.org/2026/11/30/palestine-has-the-right-to-a-future-the-forty-eighth-newsletter-2026",
-      "author": "Vijay Prashad",
-      "source": "MR Online",
-      "published_at": "2026-11-30T13:32:45+00:00",
-      "content_excerpt": "Denied political life, Palestinians are reduced to a humanitarian problem to be managed. Solidarity means defending them as political subjects, with the right to remain, return, organise, and govern themselves. The post Palestine has the right to a future: The Forty-Eighth Newsletter (2026) appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/c2556dfd4536db0c175189ca.json"
-    },
-    {
-      "id": "5f5af81acb21fb8d9a9574ed",
-      "title": "NYT urges Dems to ignore voters’ demands on data centers, Iran war, Schumer",
-      "url": "https://mronline.org/2026/11/30/nyt-urges-dems-to-ignore-voters-demands-on-data-centers-iran-war-schumer",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-11-30T13:32:45+00:00",
-      "content_excerpt": "The New York Times is pushing the Democratic Party back into the ditch it just crawled out of, and threatening to drive us all into the open arms of the next Trumpian strongman waiting in the wings. The post NYT urges Dems to ignore voters’ demands on data centers, Iran war, Schumer appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/5f5af81acb21fb8d9a9574ed.json"
-    },
-    {
-      "id": "b30b49b81a0175af09c53ac2",
-      "title": "“Silent Spring” in the USSR",
-      "url": "https://tempestmag.org/2026/11/silent-spring-in-the-ussr",
-      "author": "Marin Coudreau",
+      "id": "6e9927bc736994283106145a",
+      "title": "Indigenous internationalism",
+      "url": "https://tempestmag.org/2026/12/indigenous-internationalism",
+      "author": "Ashley Smith",
       "source": "Tempest",
-      "published_at": "2026-11-30T12:44:22+00:00",
-      "content_excerpt": "“What will life be like under communism? Everyone will have their own television and helicopter. For example, if you hear on television that milk is being sold in Sverdlovsk, you’ll jump in your helicopter and fly to Sverdlovsk to buy milk.” “What is the difference between a Soviet pessimist and a Soviet optimist? A Soviet pessimist thinks things cannot get worse, while a Soviet optimist thinks they will get worse.” Late Soviet jokes 1 Alexei Yurchak, Everything Was Forever, Until It Was No More: The Last Soviet Generation , Princeton University Press, Princeton and Oxford, 2005, p. 341. F our years after Russia’s large-scale imperial and colonial invasion of Ukraine and its genocidal war, how are we to understand the double catastrophe we are experiencing, from Europe, in the Anthropocene",
+      "published_at": "2026-12-01T23:46:52+00:00",
+      "content_excerpt": "Indigenous people around the world find themselves in the crosshairs of imperial powers and lesser, but no less oppressive states. Their land often becomes the battleground between rivals, challenging the Left to develop a principled internationalism that stands with the people, not states. In this interview, the Tempest Collective’s Ashley Smith speaks with Nepali indigenous activist Kencho Gurung about the recent disaster in Nepal and Tibet as well as her role as an activist in the Palestine solidarity movement and the Hawaiian struggle for sovereignty. She lays out an indigenous approach of solidarity from below. Gurung is an intersectional Indigenous Himalayan organizer based in occupied Hawai’i, passionate about racial, LGBTQ+, climate, and animal justice and works to strengthen progr",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/b30b49b81a0175af09c53ac2.json"
+      "article_path": "articles/6e9927bc736994283106145a.json"
     },
     {
-      "id": "254a197887243340328982a8",
-      "title": "American Doctor ‘decoy’ takes Gaza’s hospital horrors to U.S. audiences",
-      "url": "https://mronline.org/2026/11/30/american-doctor-decoy-takes-gazas-hospital-horrors-to-u-s-audiences",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-11-30T12:38:07+00:00",
-      "content_excerpt": "Earlier this week, the Academy announced that American Doctor, which is now playing in theaters in Britain and Ireland, qualifies for Oscar consideration. The post American Doctor ‘decoy’ takes Gaza’s hospital horrors to U.S. audiences appeared first on MR Online .",
+      "id": "1b86390d1667a8752c7ee7ce",
+      "title": "Ecuador’s opposition deals Noboa a crushing blow in regional elections",
+      "url": "https://breakthroughnews.org/2026/12/01/ecuadors-opposition-deals-noboa-a-crushing-blow-in-regional-elections",
+      "author": "BreakThrough News",
+      "source": "BT News",
+      "published_at": "2026-12-01T23:40:41+00:00",
+      "content_excerpt": "Elections were held in Ecuador on November 29. Nearly 14 million citizens were required to vote to elect provincial (prefectural) and local officials, specifically prefects, mayors, city council members, and parish council members. The results indicate a new political landscape in the country. On the one hand, the ruling party of right-wing President Daniel Noboa, National Democratic Action (ADN), has attempted to present a clear victory to its citizens by claiming it has won several prefectures and mayoral seats. But the truth is that even winning a single election would be an improvement, since ADN had no representation in local governments as a party, but only through alliances between the executive branch and those local governments. In addition, they have boasted of winning eight prov",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/254a197887243340328982a8.json"
+      "article_path": "articles/1b86390d1667a8752c7ee7ce.json"
     },
     {
-      "id": "63286103c1ff486e3bf3314a",
-      "title": "Global war",
-      "url": "https://mronline.org/2026/11/30/global-war",
-      "author": "Craig Murray",
-      "source": "MR Online",
-      "published_at": "2026-11-30T11:40:52+00:00",
-      "content_excerpt": "After the fall of the Iron Curtain, we hoped that our children would live free from the threat of nuclear destruction. The fools in power in the West have brought it closer than ever. The post Global war appeared first on MR Online .",
+      "id": "e25cc6dfe72dbdddff8f572b",
+      "title": "French MEP Rima Hassan sentenced over Palestine solidarity post",
+      "url": "https://breakthroughnews.org/2026/12/01/french-mep-rima-hassan-sentenced-over-palestine-solidarity-post",
+      "author": "Ana Vračar",
+      "source": "BT News",
+      "published_at": "2026-12-01T20:42:00+00:00",
+      "content_excerpt": "On Monday, November 30, Rima Hassan – a Member of the European Parliament from La France Insoumise – was handed a six-month suspended jail sentence for sharing a social media post on Japanese Red Army member Kozo Okamoto earlier this year. The post, published in late March and later deleted, included a quote attributed to Okamoto, who took part in the 1972 Lod airport attack, saying: “I gave my youth to the Palestinian cause. As long as there is oppression, resistance is not only a right, it is a duty.” Read more: French MEP Rima Hassan targeted over Palestine solidarity post Hassan was charged with “glorification of terrorism” over the post in a case supported by organizations including the European Jewish Organization (OJE). Prosecutors had sought a 10-month suspended sentence and two ye",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/63286103c1ff486e3bf3314a.json"
+      "article_path": "articles/e25cc6dfe72dbdddff8f572b.json"
     },
     {
-      "id": "e82cca3638118b31ea2dfdb7",
-      "title": "For a National Health Service",
-      "url": "https://mronline.org/2026/11/30/for-a-national-health-service",
-      "author": "Prabhat Patnaik",
-      "source": "MR Online",
-      "published_at": "2026-11-30T10:42:20+00:00",
-      "content_excerpt": "A study of childbirths across the country illustrates the pitfalls of the insurance route favoured by the government of India for healthcare succour (The Hindu July 21). The study shows that 82 percent of insured families still pay for child births out of their pockets. The post For a National Health Service appeared first on MR Online .",
+      "id": "58089901ef8ff9cf4851e1c2",
+      "title": "‘Open invasion’ by UAE: Somalia expels Emirati ambassador",
+      "url": "https://breakthroughnews.org/2026/12/01/open-invasion-by-uae-somalia-expels-emirati-ambassador",
+      "author": "Pavan Kulkarni",
+      "source": "BT News",
+      "published_at": "2026-12-01T20:42:00+00:00",
+      "content_excerpt": "Accusing the UAE of an “open invasion,” the Somali federal government withdrew its ambassador from Abu Dhabi and ordered the Emirati ambassador to leave the country within 72 hours, ending Sunday, November 22. Somali President Hassan Sheikh Mohamud said that the UAE had built military bases in the country, outside the Somali national command, while encouraging regional governments to defy the federal government. “All Somalis are urged to defend their country and unite against the open invasion [by]… the UAE against the sovereignty, security, land and unity of Somalis,” said information minister Abdifatah Mohamud. The most concrete manifestation of this “invasion” is the military bases the UAE has built on Somalia’s strategic ports of Berbera and Bosaso on its northern coastline on the Gulf",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/e82cca3638118b31ea2dfdb7.json"
+      "article_path": "articles/58089901ef8ff9cf4851e1c2.json"
     },
     {
-      "id": "76e9305b3e307046d7a33000",
-      "title": "Spanish Solitudes: Theorising Radical Historicity",
-      "url": "https://www.historicalmaterialism.org/spanish-solitudes-theorising-radical-historicity",
-      "author": "Panagiotis Sotiris",
-      "source": "Historical Materialism",
-      "published_at": "2026-11-30T07:19:00+00:00",
-      "content_excerpt": "La literatura en la sociedad (de)sacralizada. Juan Carlos Rodríguez. Madrid: Akal, 2025. Reviewed by Malcolm K. Read The posthumous publication of Literature in a (De)sacralised Society) (2025), along with that of Freud: The Writing, the Literature (2022), will, presumably, bring to a definitive conclusion the research programme of Rodríguez, who died unexpectedly in 2016. The programme’s beginnings were marked, as is often the case, by a chance event, recalled, anecdotally, by Rodríguez in a press interview in 1985. He happened to be listening to Dvorák’s New World Symphony, his account runs, when his brother, who was listening with him, inquired whether he had yet read his (Juan Carlos’) recently purchased copy of The Theoretical Revolution of Marx, a Spanish translation of Louis Althuss",
+      "id": "bc1bad45c1faff808b5a72e4",
+      "title": "Tenants Go To Union School w/ Kentucky Tenants Union",
+      "url": "https://convergencemag.com/podcast/tenants-go-to-union-school-w-kentucky-tenants-union",
+      "author": "Cayden Mak",
+      "source": "Convergence",
+      "published_at": "2026-12-01T20:13:16+00:00",
+      "content_excerpt": "We’ve discussed on this show how tenants are a potential constituency for an electoral majority during the New York City mayoral race of Zohran Mamdani. But big cities aren’t the only places tenants can build power. Organizers in the much redder and rural areas covered by the Kentucky Tenants Union are engaging in similar strategies. The organization, which prides itself on fighting for… Source",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/76e9305b3e307046d7a33000.json"
+      "article_path": "articles/bc1bad45c1faff808b5a72e4.json"
+    },
+    {
+      "id": "27cccc68adf73b614bc35dce",
+      "title": "Israeli prison system violates the “humanity and dignity” of Palestinian women",
+      "url": "https://breakthroughnews.org/2026/12/01/israeli-prison-system-violates-the-humanity-and-dignity-of-palestinian-women",
+      "author": "Aseel Saleh",
+      "source": "BT News",
+      "published_at": "2026-12-01T19:35:41+00:00",
+      "content_excerpt": "While the United States and other Western countries have used the rhetoric of liberating women in Iran as one of their pretexts for regime change, they turn a complete blind eye to the violations that Israel has committed for decades against Palestinian women. Palestinian women and girls of various ages have been subjected to daily killings, detention, and abuse by Israeli forces in both the Gaza Strip and the occupied West Bank. According to a fact sheet published by the United Nations Entity for Gender Equality and the Empowerment of Women in October 2026, over 38,000 women and girls have been killed and 11,700 others severely injured by Israel in Gaza since the genocide began in October 2023. Meanwhile, 88 Palestinian female prisoners, including three children, are being held in Israeli",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/27cccc68adf73b614bc35dce.json"
+    },
+    {
+      "id": "ff92ab05595b37e717f79472",
+      "title": "Pro-Israel establishment retains control of the Democratic Party, as Schumer Defeats Van Hollen",
+      "url": "https://mondoweiss.net/2026/12/pro-israel-establishment-retains-control-of-the-democratic-party-as-schumer-defeats-van-hollen",
+      "author": "Michael Arria",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-01T19:21:30+00:00",
+      "content_excerpt": "Chuck Schumer beat Chris Van Hollen's progressive challenge to lead Senate Democrats. Grassroots groups blasted the result, citing Schumer's pro-Israel record and polls showing most Democrats now view Israel unfavorably.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/ff92ab05595b37e717f79472.json"
+    },
+    {
+      "id": "45ea458e16248ad66142a24a",
+      "title": "BAAJA: Why Climate Activists & Indigenous Leaders Are Fighting the Permitting Bill",
+      "url": "https://www.democracynow.org/2026/12/1/baaja_permitting_reform_big_oil",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-01T16:42:05+00:00",
+      "content_excerpt": "The House of Representatives could vote as soon as today on a sweeping permitting reform bill that passed by a vote of 62 to 33 in the Senate in November. Critics say the Bipartisan American Affordability and Jobs Act, known as BAAJA , would weaken some of the nation’s bedrock environmental laws to speed approval of new housing, roads, energy projects and other infrastructure. Major labor unions, including the AFL - CIO and the Teamsters, have backed the legislation. While the bill would make it easier to build new transmission lines and wind and solar farms, critics argue it would also speed construction of fossil fuel infrastructure and data centers, including on public lands. Opponents include the NAACP and major environmental groups, as well as Indigenous leaders and advocacy groups wh",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/45ea458e16248ad66142a24a.json"
+    },
+    {
+      "id": "a3107a702d4766670f3529ec",
+      "title": "“Gaslit”: Jane Fonda Explores Local Communities Pushing Back Against Big Oil from Texas to Louisiana",
+      "url": "https://www.democracynow.org/2026/12/1/gaslit_documentary_jane_fonda_katie_camosy",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-01T16:42:05+00:00",
+      "content_excerpt": "Gaslit is a new documentary that follows legendary actor and activist Jane Fonda as she takes a road trip through Texas oil fields and Gulf Coast communities, where she meets people at the epicenter of the catastrophic health and climate devastation caused by oil and gas production. The film features local residents and activists who have fought back against the fossil fuel industry and plastic polluters for decades. Despite their efforts, petrochemical expansion continues as the United States has become the largest natural gas exporter in the world in recent years. “These companies will say they care about the environment in these places, but then they can just pay fines if they go past the permitted allowances of air pollution,” says Katie Camosy, director of Gaslit . “The gaslighting he",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/a3107a702d4766670f3529ec.json"
+    },
+    {
+      "id": "7eef554c4db4e64de0d27831",
+      "title": "100+ Countries Have Signed Nuclear Weapons Ban Treaty, But 9 Nuclear-Armed States Remain Holdouts",
+      "url": "https://www.democracynow.org/2026/12/1/nuclear_weapons_ban",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-01T16:42:05+00:00",
+      "content_excerpt": "Representatives from all over the world have gathered at the U.N. headquarters in New York this week for the first Review Conference of the Treaty on the Prohibition of Nuclear Weapons. The treaty was adopted in 2017 and came into force in 2021; 101 countries have joined it or are in the process of doing so. Notably absent are the nine known nuclear-armed powers: The United States, Russia, China, Britain, France, Pakistan, India, Israel and North Korea. Also absent are countries under the so-called nuclear deterrence umbrella of the United States: NATO countries, South Korea, Australia and Japan. Meanwhile, the last nuclear arms control treaty between the U.S. and Russia expired in February. We speak with Karina Lester, a Yankunytjatjara Anangu woman and a second-generation survivor of the",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/7eef554c4db4e64de0d27831.json"
     }
   ]
 }
