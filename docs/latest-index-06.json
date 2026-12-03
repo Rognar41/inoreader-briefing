@@ -1,12 +1,297 @@
 {
-  "generated_at": "2026-12-02T15:43:27.840555+00:00",
-  "generated_at_jst": "2026-12-03T00:43:27.840555+09:00",
-  "period_start": "2026-12-01T09:43:27.840555+00:00",
+  "generated_at": "2026-12-03T20:15:11.458045+00:00",
+  "generated_at_jst": "2026-12-04T05:15:11.458045+09:00",
+  "period_start": "2026-12-02T14:15:11.458045+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
   "article_count": 20,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "16df2ee19daa26bb67073269",
+      "title": "Israel transfers Palestinian detainee Qadri Samara to ‘death row’",
+      "url": "https://breakthroughnews.org/2026/12/03/israel-transfers-palestinian-detainee-qadri-samara-to-death-row",
+      "author": "Aseel Saleh",
+      "source": "BT News",
+      "published_at": "2026-12-03T18:58:56+00:00",
+      "content_excerpt": "Wearing a red uniform and shackled at the hands and feet, Palestinian detainee Qadri Samara was escorted by guards through a newly opened pre-death-row wing, in a video circulated by the Israeli Prison Service on Tuesday, December 1. The footage triggered panic among Palestinian grassroots and rights groups around the globe, as the video suggests that Israel seeks to execute a Palestinian prisoner who has neither been convicted nor sentenced. The fact that the execution will be carried out by an occupying power against an individual from the Indigenous population of the land makes the incident even more gruesome. Furthermore, the law already raised significant controversy when it was endorsed by the Israeli Knesset earlier in the year, due to its discriminatory nature, as it applies exclus",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/16df2ee19daa26bb67073269.json"
+    },
+    {
+      "id": "dd6fd6cf52caf2f2def871f2",
+      "title": "‘A Map of Dreams’: Self-Government along the Orinoco Delta (Part II)",
+      "url": "https://mronline.org/2026/12/03/a-map-of-dreams-self-government-along-the-orinoco-delta-part-ii",
+      "author": "Cira Pascual Marquina",
+      "source": "MR Online",
+      "published_at": "2026-12-03T18:45:02+00:00",
+      "content_excerpt": "\"Building a communal council, a circuit, or a commune isn’t easy. You have to rebuild trust, work directly with people, organize assemblies, and be very, very patient.\" The post ‘A Map of Dreams’: Self-Government along the Orinoco Delta (Part II) appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/dd6fd6cf52caf2f2def871f2.json"
+    },
+    {
+      "id": "37d4b215751d65f57a720c6a",
+      "title": "The reactionary fantasy of ‘thinking machines’",
+      "url": "https://mronline.org/2026/12/03/the-reactionary-fantasy-of-thinking-machines",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-03T18:45:02+00:00",
+      "content_excerpt": "Only a few months ago I was horrified to learn that most of the students at a high school where I once taught now have an AI counselor, with whom they share their most intimate problems, those too sensitive to mention to an actual, judgmental human being. The post The reactionary fantasy of ‘thinking machines’ appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/37d4b215751d65f57a720c6a.json"
+    },
+    {
+      "id": "660996677e27680f8723948c",
+      "title": "“Perpetual Witness to the Devastation of Nuclear War”: Bust of Burnt Mary from Bombed Nagasaki Church",
+      "url": "https://www.democracynow.org/2026/12/3/nagasaki_atomic_bombing_legacy",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-03T16:15:39+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : At the United Nations this week here in New York, representatives from around the world gathered for the first Review Conference on the Treaty on the Prohibition of Nuclear Weapons. Signatories to the treaty are gathering to take stock of progress since the treaty came into effect in 2021. The treaty prohibits the development, testing, production, acquisition, possession or threat to use nuclear weapons. A majority of the world’s countries have signed the treaty, but the nine nuclear-armed states — the United States, Russia, China, Britain, France, Pakistan, India, Israel and North Korea — are opposed, as are NATO countries, South Korea, Australia and Japan, all of which are under the so-called nuclear deterrence u",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/660996677e27680f8723948c.json"
+    },
+    {
+      "id": "2e65f1c5572c0d45784a5b9e",
+      "title": "Amid New Nuclear Arms Race, Archbishop of Santa Fe, New Mexico, Hails Global Treaty to Abolish Nukes",
+      "url": "https://www.democracynow.org/2026/12/3/treaty_on_prohibition_of_nuclear_weapons",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-03T16:15:39+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : This is Democracy Now! , democracynow.org, The War and Peace Report . I’m Amy Goodman. As we continue our discussion of the Treaty on the Prohibition of Nuclear Weapons, the first review conference on the treaty is happening at the United Nations this week. New Mexico is the birthplace of the atomic bomb. They were developed at a secret lab in Los Alamos. New Mexico remains the center of U.S. nuclear weapons program today. The Pentagon is in the midst of a multiyear, $2 trillion plan to build a new generation of nuclear weapons. Earlier this week, I sat down with Jay Coghlan, the longtime director of Nuclear Watch New Mexico, and the Archbishop of Santa Fe John C. Wester. I began by asking the archbishop about the ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/2e65f1c5572c0d45784a5b9e.json"
+    },
+    {
+      "id": "651ce2e0b13a097bf572116d",
+      "title": "Yemen Is on “Countdown to Horrific Catastrophe” Amid Intensifying War, Hunger & Displacement",
+      "url": "https://www.democracynow.org/2026/12/3/yemen_jan_egeland_humanitarian_crisis",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-03T16:15:39+00:00",
+      "content_excerpt": "Yemen’s humanitarian crisis is intensifying amid a surge in hostilities between Saudi-backed forces based in the northern part of the country and Ansar Allah, also known as the Houthis, who control the south. According to the World Health Organization, more than 380,000 people have been displaced since August, while more than 18 million are facing acute food insecurity and dozens of health facilities have been damaged amid a growing cholera outbreak. “In both the north and the south, there is horrific suffering,” says the Norwegian Refugee Council’s Jan Egeland, who’s just returned from Yemen. “Aid is being cut off by many of the biggest donors, and the biggest is the United States. … We’re on a countdown now to a horrific catastrophe.” Egeland also discusses the humanitarian crisis in Gaz",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/651ce2e0b13a097bf572116d.json"
+    },
+    {
+      "id": "c78763e7f77febfd9666308c",
+      "title": "Twenty years of BDS: the challenge of turning solidarity into political action",
+      "url": "https://mondoweiss.net/2026/12/twenty-years-of-bds-the-challenge-of-turning-solidarity-into-political-action",
+      "author": "Marianna Lentini",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-03T16:04:11+00:00",
+      "content_excerpt": "The BDS Movement's European Regional Conference mobilized hundreds of activists at a crucial moment in the struggle for Palestinian liberation.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c78763e7f77febfd9666308c.json"
+    },
+    {
+      "id": "4a2c09e9ef86b8e7923faa7d",
+      "title": "West Point professor says academy fired him for wanting to teach the truth about climate change",
+      "url": "https://mronline.org/2026/12/03/west-point-professor-says-academy-fired-him-for-wanting-to-teach-the-truth-about-climate-change",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-03T13:38:24+00:00",
+      "content_excerpt": "In a lawsuit, Adam Kalkstein said the U.S. Military Academy deceived its students by barring faculty from mentioning the human causes of global warming. The post West Point professor says academy fired him for wanting to teach the truth about climate change appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/4a2c09e9ef86b8e7923faa7d.json"
+    },
+    {
+      "id": "b9a824c4b64286faa1c71a1e",
+      "title": "Applause at the end of the world",
+      "url": "https://mronline.org/2026/12/03/applause-at-the-end-of-the-world",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-03T12:32:33+00:00",
+      "content_excerpt": "ON ALEJANDRO G. IÑÁRRITU’S DIGGER. - This is a review of Alejandro G.Iñárritu’s Digger. Spoilers for the movie ahead. The post Applause at the end of the world appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b9a824c4b64286faa1c71a1e.json"
+    },
+    {
+      "id": "4e9bad353f05ca4fd3fc99d5",
+      "title": "USAID didn’t support Nicaragua’s poorest families–but its richest",
+      "url": "https://mronline.org/2026/12/03/usaid-didnt-support-nicaraguas-poorest-families-but-its-richest",
+      "author": "John Perry",
+      "source": "MR Online",
+      "published_at": "2026-12-03T11:38:50+00:00",
+      "content_excerpt": "A newly released trove of files from the U.S. Agency for International Development (USAID) shows how the agency was spending U.S. taxpayers’ money. The post USAID didn’t support Nicaragua’s poorest families–but its richest appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/4e9bad353f05ca4fd3fc99d5.json"
+    },
+    {
+      "id": "ea0139d7bc0ff3ea05fc84de",
+      "title": "Personal Responsibility, Inc.: How Psychotherapy Turns Society’s Problems into Yours – book review",
+      "url": "https://mronline.org/2026/12/03/personal-responsibility-inc-how-psychotherapy-turns-societys-problems-into-yours-book-review",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-03T10:32:43+00:00",
+      "content_excerpt": "Tilsen’s book offers a powerful critique of neoliberal therapy, proposing collective struggle rather than individualised solutions, finds Fran Crowhurst. The post Personal Responsibility, Inc.: How Psychotherapy Turns Society’s Problems into Yours – book review appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/ea0139d7bc0ff3ea05fc84de.json"
+    },
+    {
+      "id": "a7c887e4c7a2884231a5e07b",
+      "title": "Israel intensifies attacks on Palestinian Christians ahead of Christmas",
+      "url": "https://breakthroughnews.org/2026/12/02/israel-intensifies-attacks-on-palestinian-christians-ahead-of-christmas",
+      "author": "Aseel Saleh",
+      "source": "BT News",
+      "published_at": "2026-12-02T23:54:48+00:00",
+      "content_excerpt": "Illegal Israeli settlers launched arson attacks on two churches in the central West Bank governorate of Ramallah and Al-Bireh in the early hours of Tuesday, December 1, as Palestinians in the occupied territory began preparations for the Christmas holiday. The first attack targeted Saint George Melkite Greek Catholic Church in the eastern village of Al-Taybeh, causing considerable damage to 80% of the building , according to its parish priest, Father Jack Abed. The attackers also desecrated the walls of the church with graffiti reading “religious war” and “remove all idols from the land.” “Unfortunately, our church was subjected to a devastating arson attack last night at the hands of a group of settlers – the damned Hilltop Youth – who violently hate every Arab and Palestinian. They damag",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/a7c887e4c7a2884231a5e07b.json"
+    },
+    {
+      "id": "f3146845f48679dca996ba76",
+      "title": "BT LIVE: Lebanon On The Brink | Spain’s Right Turn | ‘Block the Bombs’",
+      "url": "https://breakthroughnews.org/2026/12/02/dec-3-26",
+      "author": "BreakThrough News",
+      "source": "BT News",
+      "published_at": "2026-12-02T21:54:23+00:00",
+      "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/f3146845f48679dca996ba76.json"
+    },
+    {
+      "id": "c94105fb7b964a010a9be288",
+      "title": "Death of 15-year-old in detention due to ‘criminal negligence,’ say family members",
+      "url": "https://breakthroughnews.org/2026/12/02/death-of-15-year-old-in-detention-due-to-criminal-negligence-say-family-members",
+      "author": "Devin B. Martinez",
+      "source": "BT News",
+      "published_at": "2026-12-02T21:54:23+00:00",
+      "content_excerpt": "New Yorkers took the streets of Brownsville on December 1 to protest the death of 15-year-old Omari Harell in Brooklyn’s Crossroads Juvenile Center. Harell died in custody on Saturday, November 28. Just ten days earlier, he had been stabbed in the head and abdomen in Bushwick, Brooklyn. He was arrested in relation to an alleged armed robbery and taken to the hospital. After being treated for severe injuries at Wyckoff Heights Medical Center for just four days, he was taken into custody at the juvenile detention center. “I begged and pleaded with the hospital not to discharge my son, but they still did,” said his mother, Kameeka Pope. Pope says her son was sleeping on a mat on the floor of the overcrowded detention center. Families of incarcerated youth at Crossroads have long raised concer",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c94105fb7b964a010a9be288.json"
+    },
+    {
+      "id": "a024e56653aac697211c033b",
+      "title": "Nadia Beller exposes role of Cerimedo in far-right nexus between Latin America, the US, and Israel",
+      "url": "https://breakthroughnews.org/2026/12/02/nadia-beller-exposes-role-of-cerimedo-in-far-right-nexus-between-latin-america-the-us-and-israel",
+      "author": "Pablo Meriguet",
+      "source": "BT News",
+      "published_at": "2026-12-02T20:49:58+00:00",
+      "content_excerpt": "Several weeks have passed since news broke of the attempted assassination of Nadia Beller, a lawyer and former partner of Fernando Cerimedo, the powerful political advisor to Latin America’s new right-wing movements and a key figure in the political campaigns of Javier Milei in Argentina, Nasry Asfura in Honduras, Jair Bolsonaro in Brazil, and Rodrigo Paz in Bolivia. The news was even more shocking when Beller reported from the hospital that the alleged mastermind behind the attack was none other than Cerimedo, who was arrested shortly after while attempting to leave Bolivia. Messages were found on his phone that, according to the prosecution, directly link him to the attempted murder. Since then, Beller has consistently denounced Cerimedo’s alleged criminal acts, which supposedly link him",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/a024e56653aac697211c033b.json"
+    },
+    {
+      "id": "8760b61652b207784930279d",
+      "title": "Guinea-Bissau’s military government postpones elections to 2028",
+      "url": "https://breakthroughnews.org/2026/12/02/guinea-bissaus-military-government-postpones-elections-to-2028",
+      "author": "Nicholas Mwangi",
+      "source": "BT News",
+      "published_at": "2026-12-02T17:46:34+00:00",
+      "content_excerpt": "Guinea-Bissau’s military-led transitional government has postponed presidential and legislative elections until November 26, 2028, extending its hold on power by another two years and triggering fresh opposition criticism over the country’s political transition. The elections, initially scheduled for December 6, 2026, were postponed through Presidential Decree, issued on November 26 by the transitional president. According to the decree, the decision followed an assessment of electoral preparations, which found that the necessary technical, material, and financial conditions for conducting the elections were not in place. The government argued that proceeding with the elections under the current circumstances could undermine their transparency, inclusiveness and credibility, as well as pub",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/8760b61652b207784930279d.json"
+    },
+    {
+      "id": "6afd9f159d295c2f6e7c51f5",
+      "title": "“Under Pressure to Deliver”: David Dayen on Democratic Leadership Race, Ending Filibuster & More",
+      "url": "https://www.democracynow.org/2026/12/2/schumer_senate_majority_leader",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-02T16:17:54+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : On Tuesday, Senate Democrats reelected New York Senator Chuck Schumer as majority leader for the next Congress, defeating an insurgent challenge from Maryland Senator Chris Van Hollen. Unlike Schumer, Van Hollen has voted to block weapons sales to Israel. He’s also publicly backed ending the Senate filibuster. The caucus voted behind closed doors by secret ballot. Schumer reportedly won 38 to 12. After the vote, Senators Schumer and Van Hollen addressed reporters together. This is Maryland Senator Van Hollen. SEN . CHRIS VAN HOLLEN : My closing line was I respect the decision of the caucus and look forward to working with each and every member of the caucus on our agenda going forward. And I want to — I want to con",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/6afd9f159d295c2f6e7c51f5.json"
+    },
+    {
+      "id": "180127d72f97b69aca8f217e",
+      "title": "NAACP CEO Derrick Johnson: Democrats Must Act on Voting Rights, Economic Justice & Civil Rights",
+      "url": "https://www.democracynow.org/2026/12/2/naacp_civil_rights_new_congress",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-02T16:17:54+00:00",
+      "content_excerpt": "As Democrats prepare to take control of both houses of Congress in January, the NAACP and seven other major civil rights organizations are pressing the incoming majority to make voting rights, economic justice and civil rights enforcement central to its agenda. “What most Americans need in this moment, particularly African Americans, is accountability,” says Derrick Johnson, president and CEO of the NAACP . He also addresses the historic win of Senator-elect Scott Colom in Mississippi and the lack of financial support from the Democratic establishment for races across the South.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/180127d72f97b69aca8f217e.json"
+    },
+    {
+      "id": "c55806130a9e3b8683d93b7d",
+      "title": "Israel May Get a New Leader, But Real Change Requires “Pressure from the Outside”: Daniel Levy",
+      "url": "https://www.democracynow.org/2026/12/2/israeli_government_coalition",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-02T16:17:54+00:00",
+      "content_excerpt": "Israel is inching closer to having a new government, more than a month after an inconclusive election left neither major bloc with an outright majority in the Knesset. Gadi Eisenkot, who leads the so-called change camp, has been signing agreements with smaller parties to grow his coalition and seems likely to replace Benjamin Netanyahu as prime minister. Middle East analyst Daniel Levy says what has delayed and complicated the formation of a government is the insistence by both Netanyahu and Eisenkot on excluding the Arab-led parties from joining the government, despite a historic win of 19 seats. “Peace, ending occupation, ending settlements, ending the regional wars — none of that was on the ballot. None of that is on the agenda for the Eisenkot government.” Levy adds that while he has s",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c55806130a9e3b8683d93b7d.json"
+    },
     {
       "id": "7eeee81ab153ebac7e56e3f3",
       "title": "Trump’s Board of Peace claims Gaza plan is advancing. The reality on the ground shows otherwise.",
@@ -21,291 +306,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/7eeee81ab153ebac7e56e3f3.json"
-    },
-    {
-      "id": "4e4755827bb9d1c2a9183cf8",
-      "title": "11 banned foods Americans should stop eating",
-      "url": "https://mronline.org/2026/12/02/11-banned-foods-americans-should-stop-eating",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-02T14:31:32+00:00",
-      "content_excerpt": "Many foods sold in the United States are banned or fiercely regulated in other countries due to potentially harmful additives, growth promoters, genetically engineered ingredients, herbicides, or dangerous ingredients. Find out what you need to know about these foods and how to protect yourself and your loved ones. The post 11 banned foods Americans should stop eating appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/4e4755827bb9d1c2a9183cf8.json"
-    },
-    {
-      "id": "939f86b962bdfbf29e2dd266",
-      "title": "Galicia holds the line as Spain’s far right advances",
-      "url": "https://mronline.org/2026/12/02/galicia-holds-the-line-as-spains-far-right-advances",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-02T13:29:14+00:00",
-      "content_excerpt": "These are times to strengthen our organisation, increase our membership and intensify social mobilisation in the streets. Times to confront the Spanish-chauvinist reaction through the political, ideological and organisational strengthening of Galician nationalism. The post Galicia holds the line as Spain’s far right advances appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/939f86b962bdfbf29e2dd266.json"
-    },
-    {
-      "id": "5640c7c93a74937b31a7b165",
-      "title": "When will the French be called upon to sacrifice their children?",
-      "url": "https://mronline.org/2026/12/02/when-will-the-french-be-called-upon-to-sacrifice-their-children",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-02T12:25:17+00:00",
-      "content_excerpt": "So this is where things stand: a neo-fascist order designed to pave the way for supremacist wars–with the bloodshed yet to come as the next surprise!–imposed by Washington and endorsed by London, Paris and Berlin. One question remains unanswered: will the French be expected to sacrifice their children before or after the 2027 presidential election? The post When will the French be called upon to sacrifice their children? appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/5640c7c93a74937b31a7b165.json"
-    },
-    {
-      "id": "0ebb955491b73d27ebc79778",
-      "title": "Calling On Us to Call In! Spiritual Practice for These Times",
-      "url": "https://convergencemag.com/articles/calling-on-us-to-call-in-spiritual-practice-for-these-times",
-      "author": "Jacoby Ballard",
-      "source": "Convergence",
-      "published_at": "2026-12-02T12:03:36+00:00",
-      "content_excerpt": "Choirs of activists in Minneapolis, organized by Singing Resistance, stood in the cold outside the hotels that housed ICE agents in the winter of 2025-6. “It’s okay to change your mind, show us your courage, leave this behind. It’s okay to change your mind and you can join us, join us here any time,” they sang. By inviting the agents who had occupied their city to defect, they engaged in an old… Source",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/0ebb955491b73d27ebc79778.json"
-    },
-    {
-      "id": "7a27bce3f7ee4bcc099ab31d",
-      "title": "Atilio Borón: Venezuela’s concessions to Washington reflect weak resistance, not betrayal",
-      "url": "https://mronline.org/2026/12/02/atilio-boron-venezuelas-concessions-to-washington-reflect-weak-resistance-not-betrayal",
-      "author": "Atilio Borón",
-      "source": "MR Online",
-      "published_at": "2026-12-02T11:26:05+00:00",
-      "content_excerpt": "In an interview with Katya Colmenares published on November 28, Borón described the November 18 military cooperation agreement with Washington as particularly grave. The post Atilio Borón: Venezuela’s concessions to Washington reflect weak resistance, not betrayal appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/7a27bce3f7ee4bcc099ab31d.json"
-    },
-    {
-      "id": "2cdfa6791082ad153677bf29",
-      "title": "Arming genocide: Israel’s accomplices and the fight for accountability",
-      "url": "https://mronline.org/2026/12/02/arming-genocide-israels-accomplices-and-the-fight-for-accountability",
-      "author": "Alfred de Zayas",
-      "source": "MR Online",
-      "published_at": "2026-12-02T10:27:56+00:00",
-      "content_excerpt": "Alfred De Zayas examines Western complicity in Gaza’s genocide, urging international prosecutions, sanctions and boycotts to end Israel’s continuing impunity. The post Arming genocide: Israel’s accomplices and the fight for accountability appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/2cdfa6791082ad153677bf29.json"
-    },
-    {
-      "id": "b7737abf9e5db8e1468d2881",
-      "title": "Minnesotans Have Lessons for Newly Blue (or Bluer) States",
-      "url": "https://convergencemag.com/articles/minnesotans-have-lessons-for-newly-blue-or-bluer-states",
-      "author": "Dan McGrath",
-      "source": "Convergence",
-      "published_at": "2026-12-02T10:11:44+00:00",
-      "content_excerpt": "Democrats flipped 12 state legislative chambers and won six new trifectas in the midterm elections. Across race, place, gender, and age, voters elected Democrats to do one thing: make life more affordable. Now it’s our job as organizers to turn candidates’ campaign promises into real improvements for working people across race and region. But how do we do that? And how do we do that in states like… Source",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/b7737abf9e5db8e1468d2881.json"
-    },
-    {
-      "id": "4c64f8aad0f55b484ebc7149",
-      "title": "Tunisian rights group demands probe into prisoner deaths",
-      "url": "https://breakthroughnews.org/2026/12/02/tunisian-rights-group-demands-probe-into-prisoner-deaths",
-      "author": "Pavan Kulkarni",
-      "source": "BT News",
-      "published_at": "2026-12-02T00:45:01+00:00",
-      "content_excerpt": "The Tunisian League for the Defense of Human Rights (LTDH) has called for an independent investigation into the deaths of 30 prisoners since June. “The situation in prisons is inhumane and catastrophic,” LTDH president Bassem Trifi told a press conference on Friday, November 27, 2026. With the incarcerated population increasing by 80% since 2021 – from 20,000 to 36,000 – many prisons are holding more than double the number of inmates they were built to house, according to the League. Held in overcrowded and poorly ventilated cells, with little access to healthcare, the prisoners have endured Tunisia’s hottest summer on record, with intense and prolonged heatwaves during July and August, when 26 of these deaths occurred. While warning of the dangers posed by the combination of such prison c",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/4c64f8aad0f55b484ebc7149.json"
-    },
-    {
-      "id": "0748bd2a5938fe205b06ae0b",
-      "title": "Thousands of Indian farmers mobilize on the sixth anniversary of Delhi protests",
-      "url": "https://breakthroughnews.org/2026/12/02/thousands-of-indian-farmers-mobilize-on-the-sixth-anniversary-of-delhi-protests",
-      "author": "Abdul Rahman",
-      "source": "BT News",
-      "published_at": "2026-12-02T00:45:01+00:00",
-      "content_excerpt": "Thousands of farmers took the streets across India on Thursday, November 26, to commemorate the sixth anniversary of the historic Delhi protests and to renew their push for a legal minimum support price (MSP) for farm produce. The farmers defied the security forces who attempted to stop the marches by detaining their leaders at various places and even withdrawing permissions at the last minute in order to declare the protests illegal. The protests were called by the Samyukta Kisan Morcha (SKM), a united front of all major farmers’ unions in India with millions of members each. The SKM had led the 2020-21 farmers’ protests at the borders of Delhi. Thousands of farmers also marched to one of Delhi’s borders to recreate the 2020-21 agitation. Beginning in 2020, tens of thousands of farmers mo",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/0748bd2a5938fe205b06ae0b.json"
-    },
-    {
-      "id": "6e9927bc736994283106145a",
-      "title": "Indigenous internationalism",
-      "url": "https://tempestmag.org/2026/12/indigenous-internationalism",
-      "author": "Ashley Smith",
-      "source": "Tempest",
-      "published_at": "2026-12-01T23:46:52+00:00",
-      "content_excerpt": "Indigenous people around the world find themselves in the crosshairs of imperial powers and lesser, but no less oppressive states. Their land often becomes the battleground between rivals, challenging the Left to develop a principled internationalism that stands with the people, not states. In this interview, the Tempest Collective’s Ashley Smith speaks with Nepali indigenous activist Kencho Gurung about the recent disaster in Nepal and Tibet as well as her role as an activist in the Palestine solidarity movement and the Hawaiian struggle for sovereignty. She lays out an indigenous approach of solidarity from below. Gurung is an intersectional Indigenous Himalayan organizer based in occupied Hawai’i, passionate about racial, LGBTQ+, climate, and animal justice and works to strengthen progr",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/6e9927bc736994283106145a.json"
-    },
-    {
-      "id": "1b86390d1667a8752c7ee7ce",
-      "title": "Ecuador’s opposition deals Noboa a crushing blow in regional elections",
-      "url": "https://breakthroughnews.org/2026/12/01/ecuadors-opposition-deals-noboa-a-crushing-blow-in-regional-elections",
-      "author": "BreakThrough News",
-      "source": "BT News",
-      "published_at": "2026-12-01T23:40:41+00:00",
-      "content_excerpt": "Elections were held in Ecuador on November 29. Nearly 14 million citizens were required to vote to elect provincial (prefectural) and local officials, specifically prefects, mayors, city council members, and parish council members. The results indicate a new political landscape in the country. On the one hand, the ruling party of right-wing President Daniel Noboa, National Democratic Action (ADN), has attempted to present a clear victory to its citizens by claiming it has won several prefectures and mayoral seats. But the truth is that even winning a single election would be an improvement, since ADN had no representation in local governments as a party, but only through alliances between the executive branch and those local governments. In addition, they have boasted of winning eight prov",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/1b86390d1667a8752c7ee7ce.json"
-    },
-    {
-      "id": "e25cc6dfe72dbdddff8f572b",
-      "title": "French MEP Rima Hassan sentenced over Palestine solidarity post",
-      "url": "https://breakthroughnews.org/2026/12/01/french-mep-rima-hassan-sentenced-over-palestine-solidarity-post",
-      "author": "Ana Vračar",
-      "source": "BT News",
-      "published_at": "2026-12-01T20:42:00+00:00",
-      "content_excerpt": "On Monday, November 30, Rima Hassan – a Member of the European Parliament from La France Insoumise – was handed a six-month suspended jail sentence for sharing a social media post on Japanese Red Army member Kozo Okamoto earlier this year. The post, published in late March and later deleted, included a quote attributed to Okamoto, who took part in the 1972 Lod airport attack, saying: “I gave my youth to the Palestinian cause. As long as there is oppression, resistance is not only a right, it is a duty.” Read more: French MEP Rima Hassan targeted over Palestine solidarity post Hassan was charged with “glorification of terrorism” over the post in a case supported by organizations including the European Jewish Organization (OJE). Prosecutors had sought a 10-month suspended sentence and two ye",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/e25cc6dfe72dbdddff8f572b.json"
-    },
-    {
-      "id": "58089901ef8ff9cf4851e1c2",
-      "title": "‘Open invasion’ by UAE: Somalia expels Emirati ambassador",
-      "url": "https://breakthroughnews.org/2026/12/01/open-invasion-by-uae-somalia-expels-emirati-ambassador",
-      "author": "Pavan Kulkarni",
-      "source": "BT News",
-      "published_at": "2026-12-01T20:42:00+00:00",
-      "content_excerpt": "Accusing the UAE of an “open invasion,” the Somali federal government withdrew its ambassador from Abu Dhabi and ordered the Emirati ambassador to leave the country within 72 hours, ending Sunday, November 22. Somali President Hassan Sheikh Mohamud said that the UAE had built military bases in the country, outside the Somali national command, while encouraging regional governments to defy the federal government. “All Somalis are urged to defend their country and unite against the open invasion [by]… the UAE against the sovereignty, security, land and unity of Somalis,” said information minister Abdifatah Mohamud. The most concrete manifestation of this “invasion” is the military bases the UAE has built on Somalia’s strategic ports of Berbera and Bosaso on its northern coastline on the Gulf",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/58089901ef8ff9cf4851e1c2.json"
-    },
-    {
-      "id": "bc1bad45c1faff808b5a72e4",
-      "title": "Tenants Go To Union School w/ Kentucky Tenants Union",
-      "url": "https://convergencemag.com/podcast/tenants-go-to-union-school-w-kentucky-tenants-union",
-      "author": "Cayden Mak",
-      "source": "Convergence",
-      "published_at": "2026-12-01T20:13:16+00:00",
-      "content_excerpt": "We’ve discussed on this show how tenants are a potential constituency for an electoral majority during the New York City mayoral race of Zohran Mamdani. But big cities aren’t the only places tenants can build power. Organizers in the much redder and rural areas covered by the Kentucky Tenants Union are engaging in similar strategies. The organization, which prides itself on fighting for… Source",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/bc1bad45c1faff808b5a72e4.json"
-    },
-    {
-      "id": "27cccc68adf73b614bc35dce",
-      "title": "Israeli prison system violates the “humanity and dignity” of Palestinian women",
-      "url": "https://breakthroughnews.org/2026/12/01/israeli-prison-system-violates-the-humanity-and-dignity-of-palestinian-women",
-      "author": "Aseel Saleh",
-      "source": "BT News",
-      "published_at": "2026-12-01T19:35:41+00:00",
-      "content_excerpt": "While the United States and other Western countries have used the rhetoric of liberating women in Iran as one of their pretexts for regime change, they turn a complete blind eye to the violations that Israel has committed for decades against Palestinian women. Palestinian women and girls of various ages have been subjected to daily killings, detention, and abuse by Israeli forces in both the Gaza Strip and the occupied West Bank. According to a fact sheet published by the United Nations Entity for Gender Equality and the Empowerment of Women in October 2026, over 38,000 women and girls have been killed and 11,700 others severely injured by Israel in Gaza since the genocide began in October 2023. Meanwhile, 88 Palestinian female prisoners, including three children, are being held in Israeli",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/27cccc68adf73b614bc35dce.json"
-    },
-    {
-      "id": "ff92ab05595b37e717f79472",
-      "title": "Pro-Israel establishment retains control of the Democratic Party, as Schumer Defeats Van Hollen",
-      "url": "https://mondoweiss.net/2026/12/pro-israel-establishment-retains-control-of-the-democratic-party-as-schumer-defeats-van-hollen",
-      "author": "Michael Arria",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-01T19:21:30+00:00",
-      "content_excerpt": "Chuck Schumer beat Chris Van Hollen's progressive challenge to lead Senate Democrats. Grassroots groups blasted the result, citing Schumer's pro-Israel record and polls showing most Democrats now view Israel unfavorably.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/ff92ab05595b37e717f79472.json"
-    },
-    {
-      "id": "45ea458e16248ad66142a24a",
-      "title": "BAAJA: Why Climate Activists & Indigenous Leaders Are Fighting the Permitting Bill",
-      "url": "https://www.democracynow.org/2026/12/1/baaja_permitting_reform_big_oil",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-01T16:42:05+00:00",
-      "content_excerpt": "The House of Representatives could vote as soon as today on a sweeping permitting reform bill that passed by a vote of 62 to 33 in the Senate in November. Critics say the Bipartisan American Affordability and Jobs Act, known as BAAJA , would weaken some of the nation’s bedrock environmental laws to speed approval of new housing, roads, energy projects and other infrastructure. Major labor unions, including the AFL - CIO and the Teamsters, have backed the legislation. While the bill would make it easier to build new transmission lines and wind and solar farms, critics argue it would also speed construction of fossil fuel infrastructure and data centers, including on public lands. Opponents include the NAACP and major environmental groups, as well as Indigenous leaders and advocacy groups wh",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/45ea458e16248ad66142a24a.json"
-    },
-    {
-      "id": "a3107a702d4766670f3529ec",
-      "title": "“Gaslit”: Jane Fonda Explores Local Communities Pushing Back Against Big Oil from Texas to Louisiana",
-      "url": "https://www.democracynow.org/2026/12/1/gaslit_documentary_jane_fonda_katie_camosy",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-01T16:42:05+00:00",
-      "content_excerpt": "Gaslit is a new documentary that follows legendary actor and activist Jane Fonda as she takes a road trip through Texas oil fields and Gulf Coast communities, where she meets people at the epicenter of the catastrophic health and climate devastation caused by oil and gas production. The film features local residents and activists who have fought back against the fossil fuel industry and plastic polluters for decades. Despite their efforts, petrochemical expansion continues as the United States has become the largest natural gas exporter in the world in recent years. “These companies will say they care about the environment in these places, but then they can just pay fines if they go past the permitted allowances of air pollution,” says Katie Camosy, director of Gaslit . “The gaslighting he",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/a3107a702d4766670f3529ec.json"
-    },
-    {
-      "id": "7eef554c4db4e64de0d27831",
-      "title": "100+ Countries Have Signed Nuclear Weapons Ban Treaty, But 9 Nuclear-Armed States Remain Holdouts",
-      "url": "https://www.democracynow.org/2026/12/1/nuclear_weapons_ban",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-01T16:42:05+00:00",
-      "content_excerpt": "Representatives from all over the world have gathered at the U.N. headquarters in New York this week for the first Review Conference of the Treaty on the Prohibition of Nuclear Weapons. The treaty was adopted in 2017 and came into force in 2021; 101 countries have joined it or are in the process of doing so. Notably absent are the nine known nuclear-armed powers: The United States, Russia, China, Britain, France, Pakistan, India, Israel and North Korea. Also absent are countries under the so-called nuclear deterrence umbrella of the United States: NATO countries, South Korea, Australia and Japan. Meanwhile, the last nuclear arms control treaty between the U.S. and Russia expired in February. We speak with Karina Lester, a Yankunytjatjara Anangu woman and a second-generation survivor of the",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/7eef554c4db4e64de0d27831.json"
     }
   ]
 }
