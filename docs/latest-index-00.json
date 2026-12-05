@@ -1,311 +1,311 @@
 {
-  "generated_at": "2026-12-03T20:15:11.458045+00:00",
-  "generated_at_jst": "2026-12-04T05:15:11.458045+09:00",
-  "period_start": "2026-12-02T14:15:11.458045+00:00",
+  "generated_at": "2026-12-05T01:59:05.155621+00:00",
+  "generated_at_jst": "2026-12-05T10:59:05.155621+09:00",
+  "period_start": "2026-12-03T19:59:05.155621+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
   "article_count": 20,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "0278e98cdf35919ce28f00a1",
-      "title": "Negro Lover",
-      "url": "https://www.laprogressive.com/racism/negro-lover",
-      "author": "Desi Cortez",
+      "id": "510ea5ef30314271c94055db",
+      "title": "Scholars Sign Appeal in Defense of Iranian Economist, Mohammad Maljoo",
+      "url": "https://newpol.org/scholars-sign-appeal-in-defense-of-iranian-economist-mohammad-maljoo",
+      "author": "Various International Scholars",
+      "source": "New Politics",
+      "published_at": "2026-12-04T22:18:52+00:00",
+      "content_excerpt": "Leading academics, writers & public intellectuals call for the reversal of Maljoo’s prison sentence & the protection of academic freedom & freedom of expression in Iran. November 30, 2026 Nearly 250 academics, researchers, writers and human rights The post Scholars Sign Appeal in Defense of Iranian Economist, Mohammad Maljoo appeared first on New Politics .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/510ea5ef30314271c94055db.json"
+    },
+    {
+      "id": "24ec73a743435a9211e85ceb",
+      "title": "Anti-Billionaire Rhetoric Isn’t Enough",
+      "url": "https://jacobin.com/2026/12/democrats-midterms-progressive-economic-policy",
+      "author": "Jared Abbott",
+      "source": "Jacobin",
+      "published_at": "2026-12-04T19:52:31+00:00",
+      "content_excerpt": "In the 2026 midterms, Democrats became, at least rhetorically, the party of economic populism , and the populist turn reached deep into the party’s moderate wing. New Hampshire’s Chris Pappas, one of the most economically moderate Senate nominees in the field, promised to “stand up to Donald Trump and people that have rigged the economy in favor of the billionaire class and corporate special interests.” Bobby Pulido, a moderate running in South Texas, struck a similar note, complaining that “politicians have bent over backward to please Wall Street, and Main Street is just drowning.” Senate candidate Mary Peltola, from Alaska, echoed the same theme, warning that “corporate greed is bleeding our state dry.” And Gabe Vasquez, from New Mexico, put it even more bluntly, telling a debate audien",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/24ec73a743435a9211e85ceb.json"
+    },
+    {
+      "id": "ae149cf81bee0f7f674d2b0e",
+      "title": "Coffin Culture",
+      "url": "https://www.laprogressive.com/progressive-issues/coffin-culture",
+      "author": "Henry A. Giroux",
       "source": "LA Progressive",
-      "published_at": "2026-12-03T19:41:46+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. For centuries in America, being branded a despicable white “Negro lover” could get you hanged. Ponder that. A Republic of Racial Hostages: Black people’s freedom and the White man’s forbidden conscience Has America genuinely outgrown its contempt for white Americans who openly embrace Black humanity, or has it merely modernized the machinery of intimidation? Has the dreaded designation “Negro lover” lost its venom, or has it simply undergone a twenty-first-century political rebranding? Are white Americans finally free to exercise their conscience without being accused of betraying their complexion? Before we congratulate ourselves on our magnificent moral evolution, perhaps",
+      "published_at": "2026-12-04T18:16:37+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. There are many ways of killing.— Bertolt Brecht At a historical moment when the ghosts of fascism are once again haunting the centers of power, a culture is taking shape across the globe in which cruelty, violence, and death increasingly serve as organizing principles of politics, spectacles of power, and perverse measures of national greatness. Its roots run deep in American history, etched into the genocidal violence inflicted on Indigenous peoples, the barbarism of slavery and Jim Crow, and the brutality of imperial wars waged under the fraudulent banner of democracy. Its contemporary expression is painfully evident in the war on children, from the immigration detention ",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/0278e98cdf35919ce28f00a1.json"
+      "article_path": "articles/ae149cf81bee0f7f674d2b0e.json"
     },
     {
-      "id": "293a1c825762dc2007820fc2",
-      "title": "Chamorro Media Empire",
-      "url": "https://www.laprogressive.com/foreign-policy/chamorro-media-empire",
-      "author": "John Perry",
+      "id": "dbc7620b699355eb87fdce15",
+      "title": "The Local: Dec. 03, 2026 news roundup",
+      "url": "https://thenyclocal.substack.com/p/the-local-dec-03-2026-news-roundup",
+      "author": "The NYC Local - NYC DSA Labor Working Group",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-04T17:20:38+00:00",
+      "content_excerpt": "Welcome back to The Local, a publication of NYC-DSA Labor Working Group reporting every two weeks. Send any tips, corrections, and other feedback to thenyclocal@substack.com. In this issue, Amazon blitzes the NYC region with anti-Delivery Protection Act messaging as the bill moves closer to passage, journalists at Reuters authorize a strike, and NYC-DSA passes a resolution to orient itself towards building a mass labor-left movement in the city. Photo credit: Alexandra Chan at NYC-DSA’s convention 11/14. Organizing Workers at Elsewhere in Brooklyn have organized with IATSE Local 4 and won voluntary recognition. Midwives employed by Physician Affiliate Group and based at Lincoln Hospital and Harlem Hospital voted 7-0 to join 1199SEIU. Building service workers at 75 Lewis Avenue LLC voted 3-",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/dbc7620b699355eb87fdce15.json"
+    },
+    {
+      "id": "7e21bf286bd41961cbd63ba3",
+      "title": "Scott Colom and Mississippi’s Radical Black Past",
+      "url": "https://jacobin.com/2026/12/colom-mississippi-civil-rights-black-belt",
+      "author": "Robert Greene II",
+      "source": "Jacobin",
+      "published_at": "2026-12-04T17:13:01+00:00",
+      "content_excerpt": "Scott Colom’s victory in the Mississippi Senate race remains, nearly a month later, shocking. That a Democrat — nevermind a black Democrat — won a Senate seat from the Magnolia State has pushed many to reconsider previous assumptions about the Southern United States and the current power of black voters and organizers. But many organizers have long argued that the Deep South held within it a sleeping political giant, which only needed the right candidates, the right ideology, and the right investments to energize them into a powerful political bloc — especially in states like Mississippi, whose long-standing black working class has shown political dexterity and resolve in the past. In the Reconstruction period, black Mississippians, like their counterparts across the South, held unique vis",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/7e21bf286bd41961cbd63ba3.json"
+    },
+    {
+      "id": "996d4d5e24de3216dd4be148",
+      "title": "Keep Health Care Affordable",
+      "url": "https://www.laprogressive.com/healthcare/keep-health-care-affordable",
+      "author": "Mark Kreidler",
       "source": "LA Progressive",
-      "published_at": "2026-12-03T18:53:07+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. A newly released trove of files from the US Agency for International Development (USAID) shows how the agency was spending US taxpayers’ money. Much of the material is not new: for example, it was public knowledge that in just two fiscal years, 2023 and 2024, the agency spent an enormous $267 million to pay for at least 6,200 journalists in 707 worldwide media outlets aligned with US government views. Among these projects were two in Nicaragua worth almost $20 million in total, supporting Nicaragua’s so-called “independent” media. In reality, these are propaganda outlets aimed at destabilizing Nicaragua’s Sandinista government. However, the release also included an extraord",
+      "published_at": "2026-12-04T16:54:53+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. As public health experts predicted, the end of enhanced federal subsidies for Obamacare plans led to a sharp decline in the number of Americans enrolling for health insurance through the Affordable Care Act marketplace this year. California, though, fared better than most other states. By tapping a state health care affordability fund to keep some subsidies in place, its Covered California enrollment decline of 6% was half the national average, according to research by the health care foundation KFF. There’s a chance for the state to slice that decline in 2027, as state leaders have increased the amount of money from the affordability fund to be used to subsidize premium pa",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/293a1c825762dc2007820fc2.json"
+      "article_path": "articles/996d4d5e24de3216dd4be148.json"
     },
     {
-      "id": "4ee49aec87fccbe2aaf9af40",
-      "title": "What Voters Want from Democrats",
-      "url": "https://www.laprogressive.com/election-and-campaigns/what-voters-want-from-democrats",
-      "author": "Dimitris Eleas",
+      "id": "0fb6e1f441420bba840ca984",
+      "title": "Islamophobia Doesn't End",
+      "url": "https://www.laprogressive.com/racism/islamophobia-doesnt-end",
+      "author": "Farrah Hassen",
       "source": "LA Progressive",
-      "published_at": "2026-12-03T18:22:19+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Many new Democrats were elected at a state or federal level, and it’s time for all of them to start working harder for the poor and the working class. Can a vision for the future help achieve that? The short answer is a loud yes. A vision which can be above the personal interests or ambitions of each politician. Democrats won on affordability , and to keep independent voters and some moderate conservatives for decades to come, the party must replace short-term anti-Trump outrage with a concrete economic blueprint which will benefit everyone and propel America into the future. The voters gave them a mandate. And after that mandate, in what is popularly known as the Blue Wave",
+      "published_at": "2026-12-04T16:46:43+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Mohamed Yusuf was a 51-year-old Somali American from Minnesota — a husband, father of five, and cherished member of his community who worked as an Uber driver. On November 14, passenger Samit Apurva Patel allegedly attacked Yusuf near Minneapolis because he didn’t like the name Mohamed . Court documents say Patel strangled Yusuf with a seatbelt, ran Yusuf over three times with his own car, and left him in a ditch. After being hospitalized for two weeks with severe injuries , he died on November 28. Patel, 25, has been charged with second-degree intentional murder, while Yusuf’s family has called for a hate crime investigation. Related: The $1 Trillion Case for Medicare for ",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/4ee49aec87fccbe2aaf9af40.json"
+      "article_path": "articles/0fb6e1f441420bba840ca984.json"
     },
     {
-      "id": "8809e3288cb3a286b2d3d87b",
-      "title": "Dumpster Fire President",
-      "url": "https://www.laprogressive.com/the-environment/dumpster-fire-president",
-      "author": "Tom Engelhardt",
+      "id": "7ada2c0c91dc5827ce56fc97",
+      "title": "Black Xmas",
+      "url": "https://www.laprogressive.com/economic-equality/black-xmas",
+      "author": "Melina Abdullah",
       "source": "LA Progressive",
-      "published_at": "2026-12-03T18:02:34+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. I sometimes try to imagine telling my long-dead parents about Donald Trump, the (all too weird) resident of the White House and the (all too weird) president of the United States. Sadly, there’s no way to do so (and not just because they’re gone). After all, they experienced American presidents of many sorts, from Woodrow Wilson and Franklin D. Roosevelt to John F. Kennedy and Richard Nixon. But Donald Trump? Really? Consider him the Boss Tweed of presidents and I only wonder where our Thomas Nast is. You may remember that nineteenth-century cartoonist who essentially took down William Magear Tweed, who, unlike Trump, only controlled New York City, not the whole country. Na",
+      "published_at": "2026-12-04T16:19:30+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. White capitalism kills Black people. It always has. Most recently, the murder of 1-year-old Baby Kohen Wiley by police outside a Walmart store stands as the most horrendous example of their disdain for even the most innocent Black life. Rabid racist Mississippi Attorney General Lynn Fitch officially declared the murder “justified,” colluding with Walmart to bury video evidence that countered the story they originally peddled, alleging that the baby’s mother had stolen a pack of diapers. Walmart is, by far, the worst offender, using police as private bounty hunters, who kill Black patrons for even the slightest alleged infraction. Walmart is also behind the murders of John C",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/8809e3288cb3a286b2d3d87b.json"
+      "article_path": "articles/7ada2c0c91dc5827ce56fc97.json"
     },
     {
-      "id": "661a07f9c2349c0cd3147a69",
-      "title": "Is Turkey’s Labor Movement Rising Again?",
-      "url": "https://jacobin.com/2026/12/turkey-labor-movement-class-struggle",
-      "author": "Y. Doğan Çetinkaya",
+      "id": "f42782c47738811beff052a4",
+      "title": "The New Congress Can End Campus Attacks on Palestine Activism",
+      "url": "https://jacobin.com/2026/12/congress-palestine-universities-civil-liberties",
+      "author": "Lori Allen",
       "source": "Jacobin",
-      "published_at": "2026-12-03T17:20:58+00:00",
-      "content_excerpt": "Two gatherings a week apart are sharpening the question of whether Turkey’s labor movement is at a turning point. The mobilization for the November 29 rally in Istanbul’s Kartal district, called by fourteen unions affiliated with the Confederation of Progressive Trade Unions of Turkey (DİSK) alongside socialist organizations, has exposed a conflict between militant affiliates, notably the metalworkers’ union Birleşik Metal-İş, and a confederation leadership increasingly invested in accommodation with the political and economic establishment. The leadership’s resistance to an initiative outside its control reveals a deeper crisis of union organization: established structures can become obstacles to the collective mobilization they exist to advance. On December 6, Umut-Sen, a labor organizin",
+      "published_at": "2026-12-04T16:03:18+00:00",
+      "content_excerpt": "With last month’s resignation announcement of top Justice Department (DOJ) civil rights official Harmeet Dhillon, broader congressional shifts, and the increased number of Democratic governors (from twenty-four to thirty, controlling a majority of governorships for the first time in sixteen years), Democrats have major opportunities in higher education, a key battlefront on which Donald Trump’s administration moved swiftly to attack the supposed left-wing biases of college campuses and drastically curtail free speech. They should start with reorienting Title VI, which prohibits discrimination on the basis of race, color, or national origin in federally funded programs, back to its original purpose: fighting actual discrimination. The assaults on higher education that the Trump administrati",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/661a07f9c2349c0cd3147a69.json"
+      "article_path": "articles/f42782c47738811beff052a4.json"
     },
     {
-      "id": "e240b1c13beb75982f50c336",
-      "title": "The Iran War Could End — If Democrats Choose to End It",
-      "url": "https://jacobin.com/2026/12/iran-war-trump-democrats-shutdown",
-      "author": "Branko Marcetic",
+      "id": "9a7273f6029da9d0ddd7ffb2",
+      "title": "The Left Can Lead the Foreign Policy Debate. Here’s How.",
+      "url": "https://jacobin.com/2026/12/us-imperialism-foreign-policy-un",
+      "author": "David Adler",
       "source": "Jacobin",
-      "published_at": "2026-12-03T17:10:44+00:00",
-      "content_excerpt": "While the contests for House speaker and Senate majority leader have nearly monopolized attention the past month, the most important fight of the year in Congress is the one happening over the next week: the effort to defund the Iran War. Though some mainstream news coverage has misleadingly framed the situation as a matter of antiwar members of Congress threatening a shutdown if Donald Trump doesn’t end the war, this is not what’s happening. The only way a shutdown would actually happen is if Trump decided it was a price worth paying to keep the war going. At midnight on December 11, the federal government will run out of money to keep operating unless a continuing resolution (CR), which would need to be passed before then, keeps it funded. What a group of antiwar senators plans to do — a",
+      "published_at": "2026-12-04T15:13:55+00:00",
+      "content_excerpt": "The 2028 presidential cycle is upon us, and with it comes some questions that the American left can no longer dodge: What is our vision for this country’s place in the world? What are the principles and the policies that we wish to guide our government’s global engagements? And how can we build a broad political coalition to win them? The urgency is obvious. Over the past two years, the Trump administration has taken a wrecking ball to the remaining pillars of the international order. It sent commandos into Caracas, choked Cuba of fuel, and armed a genocide in Gaza while sanctioning the jurists who tried to stop it. Before the United Nations General Assembly, the president summed up his doctrine in six words: “To the victor belong the spoils.” Liberals, progressives, and leftists now agree",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/e240b1c13beb75982f50c336.json"
+      "article_path": "articles/9a7273f6029da9d0ddd7ffb2.json"
     },
     {
-      "id": "401dee05f6085c9eeeaa21e8",
-      "title": "Adolph Reed on the Class Politics of Black Leadership",
-      "url": "https://jacobin.com/2026/12/civil-rights-class-confronting-capitalism",
-      "author": "Adolph Reed",
+      "id": "150214dcac2b4e16990a4fff",
+      "title": "No, Warren Buffett Was Not a “Good Billionaire”",
+      "url": "https://jacobin.com/2026/12/warren-buffett-wealth-workers-inheritance",
+      "author": "Ben Burgis",
       "source": "Jacobin",
-      "published_at": "2026-12-03T15:58:33+00:00",
-      "content_excerpt": "The victories of the civil rights movement fundamentally changed black political involvement in the United States for the better. But since then, a stratum of professionals and elites have come to dominate what black politics means and who it represents. On this latest episode of the Jacobin Radio podcast Confronting Capitalism , Vivek Chibber and Melissa Naschek are once again joined by political scientist and longtime socialist organizer Adolph Reed Jr to discuss the evolution of black politics. They look at the ways race has played out in left-wing organizing, the class politics of race leaders, and how we can return to a more egalitarian form of racial justice. Confronting Capitalism with Vivek Chibber is produced by Catalyst: A Journal of Theory and Strategy and published by Jacobin .",
+      "published_at": "2026-12-04T15:13:55+00:00",
+      "content_excerpt": "You can learn a lot about a society by who it lionizes. The Thursday paper edition of The New York Times included eight articles about the billionaire Warren Buffett, who passed away on Tuesday. In every case, the tone was breathless praise. One ended with a parade of quotations about the “Oracle of Omaha,” as Buffett was nicknamed for his investment advice. Most of the quotes were supplied by other business titans, like Apple Chairman Tim Cook and JPMorgan Chase CEO Jamie Dimon. But former President Barack Obama was also in the mix, praising Buffett for his “integrity” and simple lifestyle. Over and over, the tributes to Buffett emphasize the same data points. Despite being one of the richest men in the world, he lived in a relatively modest ranch house. He drove his own car. He loved to ",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/401dee05f6085c9eeeaa21e8.json"
+      "article_path": "articles/150214dcac2b4e16990a4fff.json"
     },
     {
-      "id": "5c3ee4e6c7fe376b8acd5cfa",
-      "title": "Memphis voters react to GOP gerrymandering amid historic 'blue wave'",
-      "url": "https://scalawagmagazine.org/2026/12/memphis-voters-react-to-gop-gerrymandering-amid-historic-blue-wave",
-      "author": "Andrea Morales",
-      "source": "Scalawag",
-      "published_at": "2026-12-03T15:32:24+00:00",
-      "content_excerpt": "After more than 50 years of Democratic leadership, Republicans flipped District 9 on Tuesday, but it was hardly the comfortable victory they expected when they carved it into pieces. Read more via Scalawag : Memphis voters react to GOP gerrymandering amid historic 'blue wave' .",
+      "id": "0ca360d5d5a303fe3968422e",
+      "title": "Local 600 Invests in Stroner Union Leadership Through Officer Training",
+      "url": "https://uaw.org/local-600-leadership-training",
+      "author": "Joe Simpson",
+      "source": "UAW",
+      "published_at": "2026-12-04T14:25:35+00:00",
+      "content_excerpt": "UAW Local 600 Invests in Stronger Union Leadership Through Officer Training A week of education, leadership development, and solidarity. DEARBORN, MI – This past July, UAW Local 600 brought together approximately 70 to 80 newly elected and current union officers for an intensive week of officer training designed to strengthen their knowledge, sharpen their leadership skills, and better prepare them to represent their membership. The training marked one of many educational opportunities planned by UAW Local 600 leadership, reflecting an ongoing commitment to developing knowledgeable, confident, and effective union representatives. Throughout the week, participants received instruction in several critical areas of union representation, including grievance handling, the duty of fair represent",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/5c3ee4e6c7fe376b8acd5cfa.json"
+      "article_path": "articles/0ca360d5d5a303fe3968422e.json"
     },
     {
-      "id": "4389d4907a73cc650020f737",
-      "title": "Socialists in Congress Can Lead the Fight for Democracy",
-      "url": "https://jacobin.com/2026/12/dsa-congress-democratic-reform-constitution",
-      "author": "Luke Pickrell",
+      "id": "7a591973404b3ef67c378859",
+      "title": "The Shameful Ambush of Andreas Malm",
+      "url": "https://jacobin.com/2026/12/malm-arrest-france-authoritarian-islamo-leftism",
+      "author": "Harrison Stetler",
       "source": "Jacobin",
-      "published_at": "2026-12-03T14:58:08+00:00",
-      "content_excerpt": "After the midterms, the United States finds itself in a strange predicament. Voters delivered a massive rebuke to Donald Trump and Trumpism in the elections, giving Democrats both chambers of Congress and a majority of state governorships. The Democrats would have won even more House seats — perhaps even a veto-proof majority in that chamber — had it not been for rampant gerrymandering fueled by the Supreme Court. If the president were subordinate to Congress, like prime ministers are in parliamentary systems, Congress would now be choosing a new head of government. Trump would be history — just as he should have been in 2016, if not for the anti-majoritarian Electoral College, or in 2021, if not for the extraordinarily high bar for impeachment. Yet Americans labor under one of the world’s",
+      "published_at": "2026-12-04T13:43:15+00:00",
+      "content_excerpt": "Climate scholar and activist Andreas Malm was arrested in Paris late Thursday night after his talk on the topic of “breaking with fossil capitalism.” Plainclothes police officers stormed a neighboring restaurant where Malm and friends were dining after the event and arrested him, without giving any motive for his detention. In the scenes captured in video, now circulating on social media, the prominent intellectual and author of How to Blow Up a Pipeline was subsequently escorted to the street and taken into an unmarked car. Individuals challenging the arrest were also dispersed by pepper spray. “It felt like a political kidnapping,” said Marius Bickhardt, a PhD student who attended the talk hosted by the Menilmontant Cooperative, which drew some two hundred participants. “We had been fear",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/4389d4907a73cc650020f737.json"
+      "article_path": "articles/7a591973404b3ef67c378859.json"
     },
     {
-      "id": "9f90d1263e9481a852c8b6dd",
-      "title": "Marine Le Pen’s Cross-Class Appeal Has Its Limits",
-      "url": "https://jacobin.com/2026/12/le-pen-far-right-race-class-electorate",
-      "author": "Félicien Faury",
-      "source": "Jacobin",
-      "published_at": "2026-12-03T13:58:08+00:00",
-      "content_excerpt": "Marine Le Pen is heading into France’s presidential elections next spring in an unquestionably strong position. Credited with around one-third of the vote in most opinion polls for the April 18, 2027, first round, her far-right Rassemblement National (RN) party has eclipsed France’s traditional conservative establishment. It appeals to a cross-class electorate united by fears of immigration and ethnic minorities, French national decline, and eroding public norms. Sociologist Félicien Faury is the author of Des électeurs ordinaires (“Ordinary Voters,” 2024, untranslated), an ethnography of RN voters in the Provence region of southern France. Faury spoke with Jacobin ’s Harrison Stetler about his research into Rassemblement National voters and the “moral economy” of political reaction. Harri",
+      "id": "a709763735f19f1a08cf0544",
+      "title": "AOC, Mamdani, Trump, Vance: A Week of Amazon, Healthcare, Housing",
+      "url": "https://democraticleft.dsausa.org/2026/12/04/aoc-mamdani-trump-vance-a-week-of-amazon-healthcare-housing",
+      "author": "tfrasca@yahoo.com",
+      "source": "Democratic Left",
+      "published_at": "2026-12-04T12:14:45+00:00",
+      "content_excerpt": "Republicans fear \"communists\" will fix health care before they do, and DSA says it would work with Trump to do it. Amazon threatens to charge New York City more for deliveries and more in “Red All Over,\" Democratic Left’s weekly news roundup. The post AOC, Mamdani, Trump, Vance: A Week of Amazon, Healthcare, Housing appeared first on Democratic Left .",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/9f90d1263e9481a852c8b6dd.json"
+      "article_path": "articles/a709763735f19f1a08cf0544.json"
     },
     {
-      "id": "2e7a831c9bf187d13739c705",
-      "title": "Iokasti Vasiliadou (Greece) : Address to the 2nd International Trade Union Symposium “Discussing with History”",
-      "url": "https://www.theoryandpraxis.eu/iokasti-vasiliadou-greece-address-to-the-2nd-international-trade-union-symposium-discussing-with-history",
+      "id": "9fd466e0b7f856b11096bf78",
+      "title": "The Failure of the ISO Is a Lesson for DSA",
+      "url": "https://greenmountaindsa.org/blog/the-failure-of-the-iso-is-a-lesson-for-dsa",
+      "author": "Green Mountain DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-04T08:18:58+00:00",
+      "content_excerpt": "Note: posts by individual GMDSA members do not necessarily reflect the views of the broader membership or of its leadership and should not be regarded as official statements by the chapter. Photo Credit: Evening Standard / Hulton Archive / Getty Images In March 2019, members of the International Socialist Organization (ISO) voted to dissolve the group, which had existed since 1976, by a more than two-thirds majority. The decision followed revelations that, in 2013, the ISO’s steering committee covered up sexual assault allegations against a prominent member. I was a member of the ISO from 2012 to 2018, when I moved to Buffalo and joined that city’s DSA chapter. The ISO’s failures went beyond this one horrific instance of misconduct and the organization’s sclerosis and eventual collapse sho",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/9fd466e0b7f856b11096bf78.json"
+    },
+    {
+      "id": "df2164acb7bfd8a7cb91efd2",
+      "title": "Stella Tsekou (Greece) : Address to the 2nd International Trade Union Symposium “Discussing with History”",
+      "url": "https://www.theoryandpraxis.eu/stella-tsekou-greece-address-to-the-2nd-international-trade-union-symposium-discussing-with-history",
       "author": "admin",
       "source": "theory and praxis",
-      "published_at": "2026-12-03T10:18:18+00:00",
-      "content_excerpt": "The 2nd International Trade Union Symposium, organised by the International Workers’ Institute, was held in Georgia from 6 to 9 November 2026 under the title “Discussing with History” and the central slogan “Yesterday as an asset for the present and future — Knowledge is power”. Fifteen speakers from Cuba, Greece, Turkey, Russia, France, Paraguay, Colombia, Argentina, Palestine, Czechia, and Kazakhstan took the floor. Below we publish the speech by Iokasti Vasiliadou , high school student from Thessaloniki, Greece. Dear friends and comrades, My name is Iokasti Vasiliadou, and I am a high school student in the city of Thessaloniki, in Greece. I am active within the student community and my classmates have elected me to serve on my school’s student councils. I will first express my opinion o",
+      "published_at": "2026-12-04T07:58:22+00:00",
+      "content_excerpt": "The 2nd International Trade Union Symposium, organised by the International Workers’ Institute, was held in Georgia from 6 to 9 November 2026 under the title “Discussing with History” and the central slogan “Yesterday as an asset for the present and future — Knowledge is power”. Fifteen speakers from Cuba, Greece, Turkey, Russia, France, Paraguay, Colombia, Argentina, Palestine, Czechia, and Kazakhstan took the floor. Below we publish the speech by Stella Tsekou , postgraduate student in philosophy at the National and Kapodistrian University of Athens, Greece. Dear friends and colleagues, My name is Stella Tsekou, I am a postgraduate student in philosophy at the National and Kapodistrian University of Athens, having completed my undergraduate studies in sociology. I would like to discuss t",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/2e7a831c9bf187d13739c705.json"
+      "article_path": "articles/df2164acb7bfd8a7cb91efd2.json"
     },
     {
-      "id": "49f9b992beaeca8a7e99e6f6",
-      "title": "St. Petersburg Tenants Union to Hold Press Conference in Response to Chick-fil-A’s Planned…",
-      "url": "https://dsa-pinellas.medium.com/st-petersburg-tenants-union-to-hold-press-conference-in-response-to-chick-fil-as-planned-0c98984e0aca?source=rss-fc02be9a55f0------2",
-      "author": "Pinellas DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-03T10:15:50+00:00",
-      "content_excerpt": "St. Petersburg Tenants Union to Hold Press Conference in Response to Chick-fil-A’s Planned Destruction of Affordable Housing & Small Businesses for Parking Lot Expansion The St. Petersburg Tenants Union, along with residents, small business owners, and community members will hold a press conference on Tuesday, December 8th, 2026 at 4 PM outside of St. Petersburg City Hall. Seven households and several small businesses on 4th Street North have been told to relocate by the end of the year after the St. Petersburg City Council voted 7–1 on Nov. 5 to approve a rezoning for the Chick-fil-A expansion. The property that Chick-Fil-A wishes to expand on holds a seven-unit affordable housing apartment building and the Village Shoppes, home to several small businesses. The vote reversed the Community",
+      "id": "aced21871af6d0ec1c9fd631",
+      "title": "RUSSIA: Imperialism, Repression and Resistance",
+      "url": "https://newpol.org/russia-imperialism-repression-and-resistance",
+      "author": "Boris Kagarlitsky International Solidarity Campaign",
+      "source": "New Politics",
+      "published_at": "2026-12-04T06:04:43+00:00",
+      "content_excerpt": "Saturday, December 5, 2026 8:00 am Los Angeles/11:00 am New York/5:00pm Paris/7:00 pm Moscow The post RUSSIA: Imperialism, Repression and Resistance appeared first on New Politics .",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/49f9b992beaeca8a7e99e6f6.json"
+      "article_path": "articles/aced21871af6d0ec1c9fd631.json"
     },
     {
-      "id": "927158950e6d3189e3a099c1",
-      "title": "Not Just An Alderman Problem, But a Bureaucracy Problem",
-      "url": "https://midwestsocialist.com/2026/12/02/not-just-an-alderman-problem-but-a-bureaucracy-problem",
-      "author": "Midwestern Socialist -- Chicago DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-03T10:15:50+00:00",
-      "content_excerpt": "This piece does not represent the views of my employer or union. Mayor Brandon Johnson is facing a tough contest for re-election. To his credit, he is taking the challenge head-on rather than backing down or triangulating. A recent slogan by his supporters has proved to be enduring and pithy: “Chicago does not have a mayor problem, it has an alder problem.” The slogan’s effectiveness draws on the frustrations of Chicagoans dealing with an obviously corrupt local government. When Chicagoans have a problem, their alder’s constituent services team is often the first point of contact. These services are often haphazard and ineffective, and constituents notice when their concerns aren’t taken seriously. The slogan pins the blame on the City Council for the lack of progress on the Mayor’s agenda",
+      "id": "8cb33cca65e9c3eb3c605f1f",
+      "title": "On Data Centers, Construction Unions Inch Toward Compromise",
+      "url": "https://labornotes.org/2026/12/data-centers-construction-unions-inch-toward-compromise",
+      "author": "Keith Brower Brown",
+      "source": "",
+      "published_at": "2026-12-04T01:19:31+00:00",
+      "content_excerpt": "Grinding through 58-hour work weeks to build an Amazon data center at the edge of Silicon Valley, Electrical Workers (IBEW) steward Andres Gutierrez couldn’t wait to get off the job. “We’re working on top of each other—guys end up yelling at each other all the time to move ladders,” he said. Across the country in Columbus, Ohio, apprentice Sandra Boyd said data centers now make up 60 percent of her IBEW local’s work. (Boyd and Gutierrez are both using pseudonyms in this story because union officers don’t want members to publicly criticize the projects.) Boyd said her co-workers don’t always see these jobs as the “generational opportunity” their officers claim: “The old-timers tell me there’s a lot of things the contractors get away with” because their locals favor data center work. She als",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/927158950e6d3189e3a099c1.json"
+      "article_path": "articles/8cb33cca65e9c3eb3c605f1f.json"
     },
     {
-      "id": "24afb233aad9f0189a264529",
-      "title": "Chapter Notes: December 2026",
-      "url": "https://dsa-pinellas.medium.com/chapter-notes-december-2026-2e35689d3d6c?source=rss-fc02be9a55f0------2",
-      "author": "Pinellas DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-03T10:15:50+00:00",
-      "content_excerpt": "Hello again, comrade! It’s the final edition of the Pinellas DSA newsletter for 2026! It’s an exciting time. This weekend, we’ll be hosting the first-annual Pinellas DSA Chapter Convention! The Chapter Convention is where we’ll lay the groundwork for the year ahead. Our members will democratically elect a new Steering Committee for 2027, debate and vote on resolutions, reauthorize our working groups, and take part in trainings to build up our members’ organizing skills. You can check out the full schedule, review candidates’ survey responses, and more in the Convention Compendium. VIEW THE CONVENTION COMPENDIUM A Zoom option will be available, but we STRONGLY encourage members to attend in person if at all possible so they can participate fully in the convention and connect with fellow org",
+      "id": "7883e581af59845f4ae26e37",
+      "title": "Black Agenda Radio December 4, 2026",
+      "url": "https://blackagendareport.com/black-agenda-radio-december-4-2026",
+      "author": "bareditors",
+      "source": "Black Agenda Report",
+      "published_at": "2026-12-04T01:13:33+00:00",
+      "content_excerpt": "Black Agenda Radio December 4, 2026 Authors Black Agenda Radio with Margaret Kimberley bareditors Fri, 12/04/2026 - 06:02 Black Agenda Radio · Black Agenda Radio December 4, 2026 In this week’s segment, we discuss Spain's elections, the colonial legacy of its North African enclaves, its relations with Morocco, and Israel’s support for the winning parties. But we begin with a discussion about the Build and Fight formula and the need to counter the consolidation of right-wing power and duopoly collusion. US Politics Spain BAAJA Morocco Elections environment Build and Fight Formula Cooperation Jackson Israel duopoly",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/24afb233aad9f0189a264529.json"
+      "article_path": "articles/7883e581af59845f4ae26e37.json"
     },
     {
-      "id": "25a3ec8fbb519848ae8979da",
-      "title": "Rochester Red Star | December 2026 | (Issue 32)",
-      "url": "https://rocdsa.org/blog/rochester-red-star-december-2026-issue-32",
-      "author": "Rochester Red Star: News from Rochester DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-03T10:15:50+00:00",
-      "content_excerpt": "Monthly Newsletter of the Rochester Chapter of Democratic Socialists of America Welcome to the December issue of Rochester Red Star , ROC DSA’s monthly newsletter. This month, find essays on musician Greg Phillinganes, the Farm Bill, public utilities, our annual “Steering Committee Yearbook,” a report on the activities of Genesee County DSA, information on the upcoming Convention, and more. You’ll also find upcoming events and coverage of chapter activities. Interested in contributing? Send submissions to bit.ly/SubmitRedStar , or get involved with our Communications Committee. Reach out to steering@rocdsa.org and join DSA today! December 2026 Newsletter (Online) Download The post Rochester Red Star | December 2026 | (Issue 32) first appeared on Rochester Red Star .",
+      "id": "97fe869f2e7d39702bc90032",
+      "title": "Kali Akuno on the Build and Fight Formula",
+      "url": "https://blackagendareport.com/kali-akuno-need-build-and-fight-formula",
+      "author": "bareditors",
+      "source": "Black Agenda Report",
+      "published_at": "2026-12-04T01:13:33+00:00",
+      "content_excerpt": "Kali Akuno on the Build and Fight Formula Authors Black Agenda Radio with Margaret Kimberley bareditors Fri, 12/04/2026 - 05:52 Kali Akuno is co-founder and director of Cooperation Jackson in Jackson, Mississippi. He discusses the Build and Fight Formula, a project that has taken on new urgency as the right-wing consolidate power and collusion between the Democratic and Republican parties continues, as seen in the passage of the Bipartisan American Affordability and Jobs Act (BAAJA), which guts environmental regulations in the name of neo-liberal \"reform.\" US Politics Build and Fight Formula Cooperation Jackson",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/25a3ec8fbb519848ae8979da.json"
-    },
-    {
-      "id": "56762b4ccac1bbfb5899a608",
-      "title": "Konstantin Tomic (France): Address to the 2nd International Trade Union Symposium “Discussing with History”",
-      "url": "https://www.theoryandpraxis.eu/konstantin-tomic-france-address-to-the-2nd-international-trade-union-symposium-discussing-with-history",
-      "author": "admin",
-      "source": "theory and praxis",
-      "published_at": "2026-12-03T09:18:25+00:00",
-      "content_excerpt": "The 2nd International Trade Union Symposium, organised by the International Workers’ Institute, was held in Georgia from 6 to 9 November 2026 under the title “Discussing with History” and the central slogan “Yesterday as an asset for the present and future — Knowledge is power”. Fifteen speakers from Cuba, Greece, Turkey, Russia, France, Paraguay, Colombia, Argentina, Palestine, Czechia, and Kazakhstan took the floor. Below we publish the speech by Konstantin Tomic , on behalf of the Paris CGT Sanitation Workers union (CGT FTDNEEA) . Comrades, Our Paris CGT Sanitation Workers union (CGT FTDNEEA), representing over 1000 workers : garbage collectors, sewer workers, truck drivers, technicians, supervisory and administrative staff in the city Capital of Paris, France extends its militant, clas",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/56762b4ccac1bbfb5899a608.json"
-    },
-    {
-      "id": "be9308b5619e30bea6f355ce",
-      "title": "Hiroshima and Nagasaki",
-      "url": "https://www.laprogressive.com/war-and-peace/nagasaki-and-hiroshima",
-      "author": "Marjorie Cohn",
-      "source": "LA Progressive",
-      "published_at": "2026-12-03T04:36:38+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. W hen the United States dropped atomic bombs on Hiroshima and Nagasaki in August 1945, 70,000 Koreans who had been brought to Japan against their will became victims of the bombings. As a result, an estimated 40,000 of them died by the end of 1945. But despite overwhelming evidence of the horrific effects of the atomic bombings and clear violations of international law as it stood in 1945 and as well as today, the United States has never paid compensation to the Korean victims or even provided them with an apology. Twelve Korean Claimants — first-, second- and third-generation victims — brought claims to the historic Seoul International People’s Tribunal on the 1945 U.S. At",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/be9308b5619e30bea6f355ce.json"
-    },
-    {
-      "id": "d6319caf1860c13eba6f65e8",
-      "title": "Michael Caine Was a Left-Wing Tory and a Working-Class Hero",
-      "url": "https://jacobin.com/2026/12/michael-caine-obituary-class-film",
-      "author": "Eileen Jones",
-      "source": "Jacobin",
-      "published_at": "2026-12-02T22:18:21+00:00",
-      "content_excerpt": "Everyone’s recalling favorite moments from the career of the beloved English actor Michael Caine, who died yesterday at the age of ninety-three. His was a very long and successful career. For me, his defining scene is a relatively obscure moment in the 1988 comedy Dirty Rotten Scoundrels . Caine plays Lawrence Jamieson, an elegant upper-class British con artist who poses as a deposed prince in exile. His marks are rich, dowdy middle-aged women from the American Midwest who come to the French Riviera — Jamieson’s hunting ground — hungering for a classy romance and eager, after sufficient canoodling, to help the prince out financially. Trouble comes to Jamieson’s paradise when a younger working-class American conman, Freddy Benson (Steve Martin), starts plying his trade on Jamieson’s turf. J",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/d6319caf1860c13eba6f65e8.json"
-    },
-    {
-      "id": "8e7bc7b241e026006db807f2",
-      "title": "Paper Tiger and the Mystery of James Gray’s Career",
-      "url": "https://jacobin.com/2026/12/review-paper-tiger-gray-crime-drama",
-      "author": "Eileen Jones",
-      "source": "Jacobin",
-      "published_at": "2026-12-02T20:41:55+00:00",
-      "content_excerpt": "I’m baffled by the career of writer-director James Gray, who doesn’t have a famous name but does have the coveted “a film by” credit — a status once reserved for directors whose names were themselves a recognizable draw for the general public. Gray’s new crime drama, Paper Tiger , did well in limited release and is now playing across the country. That feat earned him glowing write-ups practically congratulating Gray on breaking his own modest record for per-screen average on an opening weekend. Box office tracking is a bizarre subset of entertainment journalism. Gray tends to make dramas, the adult-oriented film genre that largely migrated to television starting in the 2000s. That’s when it began to be regarded in Hollywood profit-analysis terms as too risky for the youth-dominated multipl",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/8e7bc7b241e026006db807f2.json"
-    },
-    {
-      "id": "8f8e0d8342357ee82ba6afc0",
-      "title": "Popular Payroll-Based LMS",
-      "url": "https://www.laprogressive.com/sponsored/popular-payroll-based-lms",
-      "author": "Sejal Desai",
-      "source": "LA Progressive",
-      "published_at": "2026-12-02T19:52:55+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. A payroll-based Learning Management System (LMS) connects employee learning with the Human Resources (HR) records that support pay, time, and workforce administration. That setup can reduce duplicate data entry and give training teams one employee record to manage. Software decisions, however, require more than a product description. Buyers need evidence about usability, support, reporting, and daily administration. The listing on eLearning Industry provides a useful starting point, especially because its current review count raises an important question for prospective buyers. The Paycom reviews page places the product in the Learning Management Systems category and descri",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/8f8e0d8342357ee82ba6afc0.json"
+      "article_path": "articles/97fe869f2e7d39702bc90032.json"
     }
   ]
 }
