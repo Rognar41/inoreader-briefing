@@ -1,12 +1,207 @@
 {
-  "generated_at": "2026-12-05T01:59:05.155621+00:00",
-  "generated_at_jst": "2026-12-05T10:59:05.155621+09:00",
-  "period_start": "2026-12-03T19:59:05.155621+00:00",
+  "generated_at": "2026-12-06T01:06:10.456564+00:00",
+  "generated_at_jst": "2026-12-06T10:06:10.456564+09:00",
+  "period_start": "2026-12-04T19:06:10.456564+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 20,
+  "article_count": 15,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "d345028873113d1bf5245723",
+      "title": "Mexico Travel Tips",
+      "url": "https://www.laprogressive.com/sponsored/mexico-travel-tips",
+      "author": "Tiqua Jackson",
+      "source": "LA Progressive",
+      "published_at": "2026-12-05T22:36:24+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Planning a trip to Mexico calls for a little more than saving restaurants and beaches to a map. The best Mexico travel tips are practical: plan your route by region, avoid money and ATM mistakes, pick transport that fits each leg, and make small health decisions before they become trip-disrupting problems. Mexico rewards travelers who prepare well. Cities, resorts, beach towns, rural areas, and jungle routes all work differently, and the smartest plan is the one that respects those differences without making the trip feel complicated. Safety and Regional Planning in Mexico Smart safety planning in Mexico is not about memorizing a list of dangerous places. It is about buildi",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/d345028873113d1bf5245723.json"
+    },
+    {
+      "id": "5414582802c90ddc7cd6892d",
+      "title": "In Pittsburgh, Animal Rescue Workers Keep up Union Fight",
+      "url": "https://democraticleft.dsausa.org/2026/12/05/animal-rescue-workers-keep-up-union-fight",
+      "author": "Democratic Left",
+      "source": "Democratic Left",
+      "published_at": "2026-12-05T22:03:21+00:00",
+      "content_excerpt": "Employees at Humane Animal Rescue of Pittsburgh are working toward their first contract after a long legal battle. Originally published in Pittsburgh DSA’s Steel City Socialist. The post In Pittsburgh, Animal Rescue Workers Keep up Union Fight appeared first on Democratic Left .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/5414582802c90ddc7cd6892d.json"
+    },
+    {
+      "id": "a9a76af1b165bcee9565d745",
+      "title": "Purchasing Custom Promotional Products",
+      "url": "https://www.laprogressive.com/sponsored/purchasing-custom-promotional-products",
+      "author": "Britta Hedlund",
+      "source": "LA Progressive",
+      "published_at": "2026-12-05T22:00:37+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Quick question: how many branded pens are sitting in your desk drawer right now? And how many of those company names can you actually remember? That's the problem with most promotional products. They're cheap, forgettable and gone within a week. Now picture a bright, branded umbrella popping open at a rainy Vancouver bus stop. Or a logo hanging high above a packed booth at a Toronto trade show, guiding buyers straight to it. Those are promotional products that work. Let’s look at what Canadian companies should consider to land in the second group. What Should the Product Actually Do? Before scrolling through catalogues, decide on the mission. Most promotional products fall ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/a9a76af1b165bcee9565d745.json"
+    },
+    {
+      "id": "8e111fe3ca630ef9a9311c6c",
+      "title": "Trucks on I-85",
+      "url": "https://www.laprogressive.com/sponsored/trucks-on-i-85",
+      "author": "Tiqua Jackson",
+      "source": "LA Progressive",
+      "published_at": "2026-12-05T21:56:08+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Interstate 85 across the Upstate is one of the busiest freight corridors in the Southeast. It links the Charlotte and Atlanta markets, passes major manufacturing plants and runs close to the inland port at Greer, so tractor-trailers make up a steady share of the traffic every hour of the day. Most of those trucks pass without incident. When one does not, the result for the people in the passenger vehicle is usually far worse than in an ordinary collision, and the legal questions that follow are more tangled than most drivers expect. Why Truck Crashes Do So Much Damage Physics explains most of it. A loaded tractor-trailer can weigh up to 80,000 pounds under federal limits, w",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/8e111fe3ca630ef9a9311c6c.json"
+    },
+    {
+      "id": "4d8593ad65bd261230dc2beb",
+      "title": "Referendum on Apartheid",
+      "url": "https://www.laprogressive.com/foreign-policy/israel-coalition-crisis-netanyahu",
+      "author": "H. Scott Prosterman",
+      "source": "LA Progressive",
+      "published_at": "2026-12-05T20:46:17+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The horse-trading process for coalition-building in any parliamentary government is always a messy and complex montage of turf wars, ego battles and intramural power struggles. In Israel, the chaos is compounded and complicated by the hubris of Prime Minister Benjamin Netanyahu, his alliance with convicted felon Donald Trump, and his far right-wing Likud party agenda. The latest twist involves former Israeli PM Naftali Bennett, who recently lost six of his own MKs in the 12-member B’Yachad faction when they defected from him to support the coalition-building effort of Gen. Gadi Eisenkot’s Yashar party. Some Israeli sources characterize Bennett’s self-contradictory position ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/4d8593ad65bd261230dc2beb.json"
+    },
+    {
+      "id": "4193028b9bb068fd76976747",
+      "title": "Lead Poisoning",
+      "url": "https://www.laprogressive.com/healthcare/lead-poisoning-environmental-racism-american-militarism",
+      "author": "Phil Wilson",
+      "source": "LA Progressive",
+      "published_at": "2026-12-05T19:21:37+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. With the Army blowing up five tons of lead azide in Iowa, this seems like an opportune time to examine the role that lead has played across the last century of US Imperialism. The US Army debacle is just the latest blip in a theme that has long been a dominating one (if well concealed). With global overheating and nuclear destruction yapping at our heels, we would deepen our understanding of our predicament by studying lead misuse - an omnipresent, vague shadow that has undergirded war, racism and capitalism. The United States journey toward fascism has been “fueled” by lead. A popular theory has waxed and waned across the decades about the link between widespread lead pois",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/4193028b9bb068fd76976747.json"
+    },
+    {
+      "id": "ad68cddab3a49454e893bc5d",
+      "title": "When Donors Matter More Than Voters",
+      "url": "https://www.laprogressive.com/election-and-campaigns/american-two-party-system-voter-disillusionment",
+      "author": "Dick Platkin",
+      "source": "LA Progressive",
+      "published_at": "2026-12-05T18:26:29+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. According to the New York Times in the recent US election about 56% of eligible voters did not vote . This is a startling statistic for a country which places voting at the pinnacle of public participation in the political process. Compared to other countries this is a surprising statistic since it is so low. This reasons for eligible voters not voting are worth examining. We have a high prison population that cannot vote. The two major parties in the United States are similar to each other. The views of elected officials reflect wealthy political donors, not potential voters. These and related reasons mean that a majority of potential voters are not involved in the politic",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/ad68cddab3a49454e893bc5d.json"
+    },
+    {
+      "id": "f7d38ddcb5aa3d13d3114f13",
+      "title": "achines No Longer Need Us",
+      "url": "https://www.laprogressive.com/techie-tips/ai-arms-race-artificial-superintelligence-dangers",
+      "author": "Michael Albert",
+      "source": "LA Progressive",
+      "published_at": "2026-12-05T17:58:34+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In many prior articles I have discussed how AI works and described benefits and dangers it may bring. I have even interviewed ChatGPT about itself and about AI companies and their CEOs. On the upside, AI’s potential benefits include medical, design, efficiency, knowledge enlarging, life-lengthening, and perhaps even literary and artistic marvels. On the downside, AI’s potential debits include perpetual surveillance, masterful manipulation, indefensible warfare, escalating unemployment, accelerated ecological dissolution, and human subordination and perhaps extinction. Nearly everyone reading this article has heard an endless barrage of information about possible AI conseque",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/f7d38ddcb5aa3d13d3114f13.json"
+    },
+    {
+      "id": "d348060c8851db9e9474beea",
+      "title": "Minneapolis Resistance",
+      "url": "https://www.laprogressive.com/progressive-issues/minnesota-resistance-trump-authoritarianism",
+      "author": "Megan Cornish",
+      "source": "LA Progressive",
+      "published_at": "2026-12-05T17:13:42+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. It’s been one year since the people of Minnesota became a model to the nation for fighting the Trump administration’s authoritarian push. Their efforts hinged on standing against ICE’s mass detentions and deportations of immigrants. And Minnesotans are leading the way in resisting the related federal attacks on free speech and the right to protest. This mobilization was built on a long history of labor and radical activism in Minneapolis and St. Paul, and the more recent massive 2020 protests provoked by the police murder of George Floyd. This kind of activism is more important than ever as the federal government expands its attempts to shut down free speech and the right o",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/d348060c8851db9e9474beea.json"
+    },
+    {
+      "id": "f313377d781f2c4e184e82ae",
+      "title": "Bill Gates’s African Miracle That Wasn’t",
+      "url": "https://jacobin.com/2026/12/philanthropy-tech-gates-africa-farming-hunger",
+      "author": "Timothy A. Wise",
+      "source": "Jacobin",
+      "published_at": "2026-12-05T16:16:03+00:00",
+      "content_excerpt": "Whatever you think of Bill Gates, his work in Africa is usually seen as beyond reproach. Much of that reputation rests on the “ Green Revolution ” Gates has spent two decades trying to unleash across the continent. It promised to raise yields, incomes, and nutrition by replacing traditional farming with commercial seeds and synthetic fertilizers. But the revolution may well have done more harm than good. In October, African faith leaders publicly called on the Gates Foundation to pay reparations for damages caused by its signature agriculture initiative, the Alliance for a Green Revolution in Africa (AGRA). The initiative, launched twenty years ago by the Gates and Rockefeller Foundations, promised to “catalyze a farming revolution” with the dissemination of commercial seed, fertilizers, a",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/f313377d781f2c4e184e82ae.json"
+    },
+    {
+      "id": "51ed35d0a76bad59afec7459",
+      "title": "Retirements Funds: The Leverage That We Aren’t Using",
+      "url": "https://jacobin.com/2026/12/retirement-funds-divestment-war-environment",
+      "author": "Andrew Ross",
+      "source": "Jacobin",
+      "published_at": "2026-12-05T15:37:11+00:00",
+      "content_excerpt": "Few things better illustrate our daily capture by capitalist speculation than our dependence on the stock market for retirement security. Most traditional company pensions, won on the back of postwar union power, have been phased out in favor of private plans whose money managers are legally bound to pursue the highest rates of investor return. Forty-five percent of the US civilian workforce are now on 401(k) or 401(k)-type retirement plans, wholly subject to the “animal spirits” of the financial markets. No matter how anti-capitalist your leanings, there’s a good chance that your future well-being is tied to the volatile investor psychology of Wall Street. On an individual basis, this quandary, as with many of our individual consumptive choices under capitalism, invites anguished self-exa",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/51ed35d0a76bad59afec7459.json"
+    },
+    {
+      "id": "59c829e7438ea74f38cdf734",
+      "title": "Russian Left-Wing Youth Leader Faces a Decade in Jail",
+      "url": "https://jacobin.com/2026/12/russia-morozov-arrest-political-dissent",
+      "author": "Kirill Medvedev",
+      "source": "Jacobin",
+      "published_at": "2026-12-05T14:56:02+00:00",
+      "content_excerpt": "Life in Russia in 2026 isn’t good. There are rising prices, Ukrainian drone strikes on online-shopping depots and oil refineries, internet shutdowns, fuel shortages, and fears of a new mobilization of men for the army. These day-to-day effects of the war play out against a wider backdrop of looming stagnation and a sharpening shift in government priorities towards military and security spending, which is now set to count for 44 percent of the state budget. For the first time in two decades, a majority of Russians say that the country’s economic situation is worsening. Public trust in the armed forces, the government, the integrity of elections, and the level of media freedom is declining. As war fatigue sets in, support for peace negotiations is growing. The number of enthusiasts for the “",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/59c829e7438ea74f38cdf734.json"
+    },
+    {
+      "id": "6c838c0f70f86e947d2c8029",
+      "title": "Germany Has a Problem With Anti-Zionist Jews",
+      "url": "https://jacobin.com/2026/12/germany-zionism-antisemitism-jews-israel",
+      "author": "Dave Braneck",
+      "source": "Jacobin",
+      "published_at": "2026-12-05T13:56:19+00:00",
+      "content_excerpt": "Israel’s genocidal response to Hamas’s chilling October 7 attacks hasn’t just unleashed unthinkable human horrors but rewritten much of our era. Israel and its Western accomplices have reshaped the Middle East, hollowed out whatever was left of international law, and perhaps even ensured Donald Trump’s reelection. It’s also forced a global reckoning on Israel, eroding public support even in longtime allies like the United States and Germany . Just a few years ago, we could hardly have imagined an anti-Zionist being elected mayor of the city with the biggest Jewish population outside of Israel, including by winning over angered liberal Zionists. Washington’s blind support for Israel has become a salient organizing issue for much of the left-of-center around the US. And many Jews around the ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/6c838c0f70f86e947d2c8029.json"
+    },
     {
       "id": "510ea5ef30314271c94055db",
       "title": "Scholars Sign Appeal in Defense of Iranian Economist, Mohammad Maljoo",
@@ -36,276 +231,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/24ec73a743435a9211e85ceb.json"
-    },
-    {
-      "id": "ae149cf81bee0f7f674d2b0e",
-      "title": "Coffin Culture",
-      "url": "https://www.laprogressive.com/progressive-issues/coffin-culture",
-      "author": "Henry A. Giroux",
-      "source": "LA Progressive",
-      "published_at": "2026-12-04T18:16:37+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. There are many ways of killing.— Bertolt Brecht At a historical moment when the ghosts of fascism are once again haunting the centers of power, a culture is taking shape across the globe in which cruelty, violence, and death increasingly serve as organizing principles of politics, spectacles of power, and perverse measures of national greatness. Its roots run deep in American history, etched into the genocidal violence inflicted on Indigenous peoples, the barbarism of slavery and Jim Crow, and the brutality of imperial wars waged under the fraudulent banner of democracy. Its contemporary expression is painfully evident in the war on children, from the immigration detention ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ae149cf81bee0f7f674d2b0e.json"
-    },
-    {
-      "id": "dbc7620b699355eb87fdce15",
-      "title": "The Local: Dec. 03, 2026 news roundup",
-      "url": "https://thenyclocal.substack.com/p/the-local-dec-03-2026-news-roundup",
-      "author": "The NYC Local - NYC DSA Labor Working Group",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-04T17:20:38+00:00",
-      "content_excerpt": "Welcome back to The Local, a publication of NYC-DSA Labor Working Group reporting every two weeks. Send any tips, corrections, and other feedback to thenyclocal@substack.com. In this issue, Amazon blitzes the NYC region with anti-Delivery Protection Act messaging as the bill moves closer to passage, journalists at Reuters authorize a strike, and NYC-DSA passes a resolution to orient itself towards building a mass labor-left movement in the city. Photo credit: Alexandra Chan at NYC-DSA’s convention 11/14. Organizing Workers at Elsewhere in Brooklyn have organized with IATSE Local 4 and won voluntary recognition. Midwives employed by Physician Affiliate Group and based at Lincoln Hospital and Harlem Hospital voted 7-0 to join 1199SEIU. Building service workers at 75 Lewis Avenue LLC voted 3-",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/dbc7620b699355eb87fdce15.json"
-    },
-    {
-      "id": "7e21bf286bd41961cbd63ba3",
-      "title": "Scott Colom and Mississippi’s Radical Black Past",
-      "url": "https://jacobin.com/2026/12/colom-mississippi-civil-rights-black-belt",
-      "author": "Robert Greene II",
-      "source": "Jacobin",
-      "published_at": "2026-12-04T17:13:01+00:00",
-      "content_excerpt": "Scott Colom’s victory in the Mississippi Senate race remains, nearly a month later, shocking. That a Democrat — nevermind a black Democrat — won a Senate seat from the Magnolia State has pushed many to reconsider previous assumptions about the Southern United States and the current power of black voters and organizers. But many organizers have long argued that the Deep South held within it a sleeping political giant, which only needed the right candidates, the right ideology, and the right investments to energize them into a powerful political bloc — especially in states like Mississippi, whose long-standing black working class has shown political dexterity and resolve in the past. In the Reconstruction period, black Mississippians, like their counterparts across the South, held unique vis",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/7e21bf286bd41961cbd63ba3.json"
-    },
-    {
-      "id": "996d4d5e24de3216dd4be148",
-      "title": "Keep Health Care Affordable",
-      "url": "https://www.laprogressive.com/healthcare/keep-health-care-affordable",
-      "author": "Mark Kreidler",
-      "source": "LA Progressive",
-      "published_at": "2026-12-04T16:54:53+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. As public health experts predicted, the end of enhanced federal subsidies for Obamacare plans led to a sharp decline in the number of Americans enrolling for health insurance through the Affordable Care Act marketplace this year. California, though, fared better than most other states. By tapping a state health care affordability fund to keep some subsidies in place, its Covered California enrollment decline of 6% was half the national average, according to research by the health care foundation KFF. There’s a chance for the state to slice that decline in 2027, as state leaders have increased the amount of money from the affordability fund to be used to subsidize premium pa",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/996d4d5e24de3216dd4be148.json"
-    },
-    {
-      "id": "0fb6e1f441420bba840ca984",
-      "title": "Islamophobia Doesn't End",
-      "url": "https://www.laprogressive.com/racism/islamophobia-doesnt-end",
-      "author": "Farrah Hassen",
-      "source": "LA Progressive",
-      "published_at": "2026-12-04T16:46:43+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Mohamed Yusuf was a 51-year-old Somali American from Minnesota — a husband, father of five, and cherished member of his community who worked as an Uber driver. On November 14, passenger Samit Apurva Patel allegedly attacked Yusuf near Minneapolis because he didn’t like the name Mohamed . Court documents say Patel strangled Yusuf with a seatbelt, ran Yusuf over three times with his own car, and left him in a ditch. After being hospitalized for two weeks with severe injuries , he died on November 28. Patel, 25, has been charged with second-degree intentional murder, while Yusuf’s family has called for a hate crime investigation. Related: The $1 Trillion Case for Medicare for ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/0fb6e1f441420bba840ca984.json"
-    },
-    {
-      "id": "7ada2c0c91dc5827ce56fc97",
-      "title": "Black Xmas",
-      "url": "https://www.laprogressive.com/economic-equality/black-xmas",
-      "author": "Melina Abdullah",
-      "source": "LA Progressive",
-      "published_at": "2026-12-04T16:19:30+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. White capitalism kills Black people. It always has. Most recently, the murder of 1-year-old Baby Kohen Wiley by police outside a Walmart store stands as the most horrendous example of their disdain for even the most innocent Black life. Rabid racist Mississippi Attorney General Lynn Fitch officially declared the murder “justified,” colluding with Walmart to bury video evidence that countered the story they originally peddled, alleging that the baby’s mother had stolen a pack of diapers. Walmart is, by far, the worst offender, using police as private bounty hunters, who kill Black patrons for even the slightest alleged infraction. Walmart is also behind the murders of John C",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/7ada2c0c91dc5827ce56fc97.json"
-    },
-    {
-      "id": "f42782c47738811beff052a4",
-      "title": "The New Congress Can End Campus Attacks on Palestine Activism",
-      "url": "https://jacobin.com/2026/12/congress-palestine-universities-civil-liberties",
-      "author": "Lori Allen",
-      "source": "Jacobin",
-      "published_at": "2026-12-04T16:03:18+00:00",
-      "content_excerpt": "With last month’s resignation announcement of top Justice Department (DOJ) civil rights official Harmeet Dhillon, broader congressional shifts, and the increased number of Democratic governors (from twenty-four to thirty, controlling a majority of governorships for the first time in sixteen years), Democrats have major opportunities in higher education, a key battlefront on which Donald Trump’s administration moved swiftly to attack the supposed left-wing biases of college campuses and drastically curtail free speech. They should start with reorienting Title VI, which prohibits discrimination on the basis of race, color, or national origin in federally funded programs, back to its original purpose: fighting actual discrimination. The assaults on higher education that the Trump administrati",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/f42782c47738811beff052a4.json"
-    },
-    {
-      "id": "9a7273f6029da9d0ddd7ffb2",
-      "title": "The Left Can Lead the Foreign Policy Debate. Here’s How.",
-      "url": "https://jacobin.com/2026/12/us-imperialism-foreign-policy-un",
-      "author": "David Adler",
-      "source": "Jacobin",
-      "published_at": "2026-12-04T15:13:55+00:00",
-      "content_excerpt": "The 2028 presidential cycle is upon us, and with it comes some questions that the American left can no longer dodge: What is our vision for this country’s place in the world? What are the principles and the policies that we wish to guide our government’s global engagements? And how can we build a broad political coalition to win them? The urgency is obvious. Over the past two years, the Trump administration has taken a wrecking ball to the remaining pillars of the international order. It sent commandos into Caracas, choked Cuba of fuel, and armed a genocide in Gaza while sanctioning the jurists who tried to stop it. Before the United Nations General Assembly, the president summed up his doctrine in six words: “To the victor belong the spoils.” Liberals, progressives, and leftists now agree",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/9a7273f6029da9d0ddd7ffb2.json"
-    },
-    {
-      "id": "150214dcac2b4e16990a4fff",
-      "title": "No, Warren Buffett Was Not a “Good Billionaire”",
-      "url": "https://jacobin.com/2026/12/warren-buffett-wealth-workers-inheritance",
-      "author": "Ben Burgis",
-      "source": "Jacobin",
-      "published_at": "2026-12-04T15:13:55+00:00",
-      "content_excerpt": "You can learn a lot about a society by who it lionizes. The Thursday paper edition of The New York Times included eight articles about the billionaire Warren Buffett, who passed away on Tuesday. In every case, the tone was breathless praise. One ended with a parade of quotations about the “Oracle of Omaha,” as Buffett was nicknamed for his investment advice. Most of the quotes were supplied by other business titans, like Apple Chairman Tim Cook and JPMorgan Chase CEO Jamie Dimon. But former President Barack Obama was also in the mix, praising Buffett for his “integrity” and simple lifestyle. Over and over, the tributes to Buffett emphasize the same data points. Despite being one of the richest men in the world, he lived in a relatively modest ranch house. He drove his own car. He loved to ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/150214dcac2b4e16990a4fff.json"
-    },
-    {
-      "id": "0ca360d5d5a303fe3968422e",
-      "title": "Local 600 Invests in Stroner Union Leadership Through Officer Training",
-      "url": "https://uaw.org/local-600-leadership-training",
-      "author": "Joe Simpson",
-      "source": "UAW",
-      "published_at": "2026-12-04T14:25:35+00:00",
-      "content_excerpt": "UAW Local 600 Invests in Stronger Union Leadership Through Officer Training A week of education, leadership development, and solidarity. DEARBORN, MI – This past July, UAW Local 600 brought together approximately 70 to 80 newly elected and current union officers for an intensive week of officer training designed to strengthen their knowledge, sharpen their leadership skills, and better prepare them to represent their membership. The training marked one of many educational opportunities planned by UAW Local 600 leadership, reflecting an ongoing commitment to developing knowledgeable, confident, and effective union representatives. Throughout the week, participants received instruction in several critical areas of union representation, including grievance handling, the duty of fair represent",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/0ca360d5d5a303fe3968422e.json"
-    },
-    {
-      "id": "7a591973404b3ef67c378859",
-      "title": "The Shameful Ambush of Andreas Malm",
-      "url": "https://jacobin.com/2026/12/malm-arrest-france-authoritarian-islamo-leftism",
-      "author": "Harrison Stetler",
-      "source": "Jacobin",
-      "published_at": "2026-12-04T13:43:15+00:00",
-      "content_excerpt": "Climate scholar and activist Andreas Malm was arrested in Paris late Thursday night after his talk on the topic of “breaking with fossil capitalism.” Plainclothes police officers stormed a neighboring restaurant where Malm and friends were dining after the event and arrested him, without giving any motive for his detention. In the scenes captured in video, now circulating on social media, the prominent intellectual and author of How to Blow Up a Pipeline was subsequently escorted to the street and taken into an unmarked car. Individuals challenging the arrest were also dispersed by pepper spray. “It felt like a political kidnapping,” said Marius Bickhardt, a PhD student who attended the talk hosted by the Menilmontant Cooperative, which drew some two hundred participants. “We had been fear",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/7a591973404b3ef67c378859.json"
-    },
-    {
-      "id": "a709763735f19f1a08cf0544",
-      "title": "AOC, Mamdani, Trump, Vance: A Week of Amazon, Healthcare, Housing",
-      "url": "https://democraticleft.dsausa.org/2026/12/04/aoc-mamdani-trump-vance-a-week-of-amazon-healthcare-housing",
-      "author": "tfrasca@yahoo.com",
-      "source": "Democratic Left",
-      "published_at": "2026-12-04T12:14:45+00:00",
-      "content_excerpt": "Republicans fear \"communists\" will fix health care before they do, and DSA says it would work with Trump to do it. Amazon threatens to charge New York City more for deliveries and more in “Red All Over,\" Democratic Left’s weekly news roundup. The post AOC, Mamdani, Trump, Vance: A Week of Amazon, Healthcare, Housing appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/a709763735f19f1a08cf0544.json"
-    },
-    {
-      "id": "9fd466e0b7f856b11096bf78",
-      "title": "The Failure of the ISO Is a Lesson for DSA",
-      "url": "https://greenmountaindsa.org/blog/the-failure-of-the-iso-is-a-lesson-for-dsa",
-      "author": "Green Mountain DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-04T08:18:58+00:00",
-      "content_excerpt": "Note: posts by individual GMDSA members do not necessarily reflect the views of the broader membership or of its leadership and should not be regarded as official statements by the chapter. Photo Credit: Evening Standard / Hulton Archive / Getty Images In March 2019, members of the International Socialist Organization (ISO) voted to dissolve the group, which had existed since 1976, by a more than two-thirds majority. The decision followed revelations that, in 2013, the ISO’s steering committee covered up sexual assault allegations against a prominent member. I was a member of the ISO from 2012 to 2018, when I moved to Buffalo and joined that city’s DSA chapter. The ISO’s failures went beyond this one horrific instance of misconduct and the organization’s sclerosis and eventual collapse sho",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/9fd466e0b7f856b11096bf78.json"
-    },
-    {
-      "id": "df2164acb7bfd8a7cb91efd2",
-      "title": "Stella Tsekou (Greece) : Address to the 2nd International Trade Union Symposium “Discussing with History”",
-      "url": "https://www.theoryandpraxis.eu/stella-tsekou-greece-address-to-the-2nd-international-trade-union-symposium-discussing-with-history",
-      "author": "admin",
-      "source": "theory and praxis",
-      "published_at": "2026-12-04T07:58:22+00:00",
-      "content_excerpt": "The 2nd International Trade Union Symposium, organised by the International Workers’ Institute, was held in Georgia from 6 to 9 November 2026 under the title “Discussing with History” and the central slogan “Yesterday as an asset for the present and future — Knowledge is power”. Fifteen speakers from Cuba, Greece, Turkey, Russia, France, Paraguay, Colombia, Argentina, Palestine, Czechia, and Kazakhstan took the floor. Below we publish the speech by Stella Tsekou , postgraduate student in philosophy at the National and Kapodistrian University of Athens, Greece. Dear friends and colleagues, My name is Stella Tsekou, I am a postgraduate student in philosophy at the National and Kapodistrian University of Athens, having completed my undergraduate studies in sociology. I would like to discuss t",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/df2164acb7bfd8a7cb91efd2.json"
-    },
-    {
-      "id": "aced21871af6d0ec1c9fd631",
-      "title": "RUSSIA: Imperialism, Repression and Resistance",
-      "url": "https://newpol.org/russia-imperialism-repression-and-resistance",
-      "author": "Boris Kagarlitsky International Solidarity Campaign",
-      "source": "New Politics",
-      "published_at": "2026-12-04T06:04:43+00:00",
-      "content_excerpt": "Saturday, December 5, 2026 8:00 am Los Angeles/11:00 am New York/5:00pm Paris/7:00 pm Moscow The post RUSSIA: Imperialism, Repression and Resistance appeared first on New Politics .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/aced21871af6d0ec1c9fd631.json"
-    },
-    {
-      "id": "8cb33cca65e9c3eb3c605f1f",
-      "title": "On Data Centers, Construction Unions Inch Toward Compromise",
-      "url": "https://labornotes.org/2026/12/data-centers-construction-unions-inch-toward-compromise",
-      "author": "Keith Brower Brown",
-      "source": "",
-      "published_at": "2026-12-04T01:19:31+00:00",
-      "content_excerpt": "Grinding through 58-hour work weeks to build an Amazon data center at the edge of Silicon Valley, Electrical Workers (IBEW) steward Andres Gutierrez couldn’t wait to get off the job. “We’re working on top of each other—guys end up yelling at each other all the time to move ladders,” he said. Across the country in Columbus, Ohio, apprentice Sandra Boyd said data centers now make up 60 percent of her IBEW local’s work. (Boyd and Gutierrez are both using pseudonyms in this story because union officers don’t want members to publicly criticize the projects.) Boyd said her co-workers don’t always see these jobs as the “generational opportunity” their officers claim: “The old-timers tell me there’s a lot of things the contractors get away with” because their locals favor data center work. She als",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/8cb33cca65e9c3eb3c605f1f.json"
-    },
-    {
-      "id": "7883e581af59845f4ae26e37",
-      "title": "Black Agenda Radio December 4, 2026",
-      "url": "https://blackagendareport.com/black-agenda-radio-december-4-2026",
-      "author": "bareditors",
-      "source": "Black Agenda Report",
-      "published_at": "2026-12-04T01:13:33+00:00",
-      "content_excerpt": "Black Agenda Radio December 4, 2026 Authors Black Agenda Radio with Margaret Kimberley bareditors Fri, 12/04/2026 - 06:02 Black Agenda Radio · Black Agenda Radio December 4, 2026 In this week’s segment, we discuss Spain's elections, the colonial legacy of its North African enclaves, its relations with Morocco, and Israel’s support for the winning parties. But we begin with a discussion about the Build and Fight formula and the need to counter the consolidation of right-wing power and duopoly collusion. US Politics Spain BAAJA Morocco Elections environment Build and Fight Formula Cooperation Jackson Israel duopoly",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/7883e581af59845f4ae26e37.json"
-    },
-    {
-      "id": "97fe869f2e7d39702bc90032",
-      "title": "Kali Akuno on the Build and Fight Formula",
-      "url": "https://blackagendareport.com/kali-akuno-need-build-and-fight-formula",
-      "author": "bareditors",
-      "source": "Black Agenda Report",
-      "published_at": "2026-12-04T01:13:33+00:00",
-      "content_excerpt": "Kali Akuno on the Build and Fight Formula Authors Black Agenda Radio with Margaret Kimberley bareditors Fri, 12/04/2026 - 05:52 Kali Akuno is co-founder and director of Cooperation Jackson in Jackson, Mississippi. He discusses the Build and Fight Formula, a project that has taken on new urgency as the right-wing consolidate power and collusion between the Democratic and Republican parties continues, as seen in the passage of the Bipartisan American Affordability and Jobs Act (BAAJA), which guts environmental regulations in the name of neo-liberal \"reform.\" US Politics Build and Fight Formula Cooperation Jackson",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/97fe869f2e7d39702bc90032.json"
     }
   ]
 }

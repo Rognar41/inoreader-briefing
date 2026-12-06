@@ -1,12 +1,132 @@
 {
-  "generated_at": "2026-12-05T01:59:05.155621+00:00",
-  "generated_at_jst": "2026-12-05T10:59:05.155621+09:00",
-  "period_start": "2026-12-03T19:59:05.155621+00:00",
+  "generated_at": "2026-12-06T01:06:10.456564+00:00",
+  "generated_at_jst": "2026-12-06T10:06:10.456564+09:00",
+  "period_start": "2026-12-04T19:06:10.456564+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 20,
+  "article_count": 11,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "79436aeb95e7daa2584fc63b",
+      "title": "Somalia: An African front of the U.S. war drive against China",
+      "url": "https://mronline.org/2026/12/05/somalia-an-african-front-of-the-u-s-war-drive-against-china",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-05T19:43:17+00:00",
+      "content_excerpt": "On Nov. 18, Ahmed Madobe, the president of Jubaland state in southern Somalia, inaugurated the first stage of the reconstruction of Kismayo port. The post Somalia: An African front of the U.S. war drive against China appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/79436aeb95e7daa2584fc63b.json"
+    },
+    {
+      "id": "e579950ad3d3c176710f9cb6",
+      "title": "Why do we keep using the word “Caucasian”?",
+      "url": "https://mronline.org/2026/12/05/why-do-we-keep-using-the-word-caucasian",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-05T19:43:17+00:00",
+      "content_excerpt": "A history of Caucasian terminology: When a term signifies something that does not exist, we need to examine our use of it. The post Why do we keep using the word “Caucasian”? appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/e579950ad3d3c176710f9cb6.json"
+    },
+    {
+      "id": "64339411ebc15c08bdb2352b",
+      "title": "With U.S. support, Cerimedo’s bots still attack Mexico and other governments",
+      "url": "https://mronline.org/2026/12/05/with-u-s-support-cerimedos-bots-still-attack-mexico-and-other-governments",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-05T19:43:17+00:00",
+      "content_excerpt": "Nadia Beller knows up close the foul breath of death. The post With U.S. support, Cerimedo’s bots still attack Mexico and other governments appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/64339411ebc15c08bdb2352b.json"
+    },
+    {
+      "id": "84b3ffecd5e22b91b3e94bd2",
+      "title": "ICE detention centers are the new concentration camps",
+      "url": "https://mronline.org/2026/12/05/ice-detention-centers-are-the-new-concentration-camps",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-05T18:46:24+00:00",
+      "content_excerpt": "Following the attack on Pearl Harbor, President Franklin D. Roosevelt signed Executive Order 9066 on February 19, 1942. This executive order forcibly incarcerated 120,000 people of Japanese descent, two-thirds of whom were U.S. citizens. The U.S. military justified internment by claiming that an “unascertained number” of potentially disloyal Japanese Americans lived in the U.S., and […] The post ICE detention centers are the new concentration camps appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/84b3ffecd5e22b91b3e94bd2.json"
+    },
+    {
+      "id": "19cd3f5a39d21f688a5a8c7c",
+      "title": "Ebola for the miners, gold for the vaults",
+      "url": "https://mronline.org/2026/12/05/ebola-for-the-miners-gold-for-the-vaults",
+      "author": "Gary Wilson",
+      "source": "MR Online",
+      "published_at": "2026-12-05T18:46:24+00:00",
+      "content_excerpt": "The gold dug out of the pits around Mongbwalu in eastern Congo ends up in bank vaults in London, Zurich and New York. What it leaves behind in Mongbwalu is the deadliest Ebola epidemic in Congo’s history. The post Ebola for the miners, gold for the vaults appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/19cd3f5a39d21f688a5a8c7c.json"
+    },
+    {
+      "id": "42a0c3af64b25d38ec1a66b1",
+      "title": "Nvidia Hearings, 40 Million AR-15s, US Troops To Gaza",
+      "url": "https://breakthroughnews.org/2026/12/05/in-the-news-nvidia-hearings-40-million-ar-15s-us-troops-to-gaza",
+      "author": "Brian Becker",
+      "source": "BT News",
+      "published_at": "2026-12-05T05:05:12+00:00",
+      "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/42a0c3af64b25d38ec1a66b1.json"
+    },
+    {
+      "id": "58af64c0ce2c31aab5d9c436",
+      "title": "Workers, tenants, and organizers in Mamdani’s NYC",
+      "url": "https://tempestmag.org/2026/12/workers-tenants-and-organizers-in-mamdanis-nyc",
+      "author": "Tempest (NYC) Organizing Committee",
+      "source": "Tempest",
+      "published_at": "2026-12-05T03:56:18+00:00",
+      "content_excerpt": "O ne full year has elapsed since Zohran Mamdani — a self-described “socialist” who claims as his “political home” both the Democratic Socialists of America (DSA) and the Democratic Party — acceded to the mayoralty of New York City. Over that time, socialist and radical organizers committed to building movements and struggles of working-class and oppressed people have had to grapple with and adapt to the opportunities, challenges, and contradictions presented by this new political reality. On the one hand, Mamdani’s rise to power was fueled by a rise in movement organizing, most notably in support of Palestine, widespread voter discontent with the status quo, and the desire for a more affordable city. On the other hand, Mamdani has displayed a determination to maintain continuity with previ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/58af64c0ce2c31aab5d9c436.json"
+    },
+    {
+      "id": "901b0a83e95ea3c57e4dc973",
+      "title": "Russia: imperialism, repression and resistance",
+      "url": "https://tempestmag.org/2026/12/russia-imperialism-repression-and-resistance",
+      "author": "Boris Kagarlitsky International Solidarity Campaign",
+      "source": "Tempest",
+      "published_at": "2026-12-05T03:56:18+00:00",
+      "content_excerpt": "A nyone who follows with concern Russia’s war-driven shift to increasingly authoritarian rule will have an invaluable opportunity to increase their understanding by taking part in this Saturday’s teleconference on “Russia: imperialism, repression and resistance”. The conference, hotsed by the Boris Kagarlitsky International Solidarity Campaign, will feature a unique combination of direct reports from war resisters, deserters and supporters of political prisoners, along with discussion by leading analysts of the economic and political evolution of Putin’s Russia. Highlights will be: Debate on the nature of Russian imperialism between Ilya Matveev and Ilya Budraitskis (co-authors of Russia’s New Imperialism-Capital and Ideology ) and Dimitri Pozhidaev (co-author with Boris Kagarlitsky of Rus",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/901b0a83e95ea3c57e4dc973.json"
+    },
     {
       "id": "ea59920cc47cdac59cc67054",
       "title": "Inside the plan to shut down Israel’s US weapons Pipeline",
@@ -51,261 +171,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/bedec66372fc4d886f2da6a8.json"
-    },
-    {
-      "id": "5875359df1539063fa090795",
-      "title": "Cuba denounces violation of its airspace and threats to national security",
-      "url": "https://breakthroughnews.org/2026/12/04/cuba-denounces-violation-of-its-airspace-and-threats-to-national-security",
-      "author": "Pablo Meriguet",
-      "source": "BT News",
-      "published_at": "2026-12-04T19:04:52+00:00",
-      "content_excerpt": "Cuban President Miguel Díaz-Canel denounced that on December 4, an aircraft violated the country’s airspace. Media outlets reported that the small plane had dropped leaflets with a message against the Cuban government under the title: “The Declaration of Independence of the Cuban People.” According to images circulating on social media , the pamphlet states: “We hold these truths to be self-evident: that all people are created equal, endowed by their Creator with the rights to life, liberty, and the pursuit of happiness. Governments exist to protect these rights, not to take them away. Their authority comes from the people, not from political parties, dictators, or ideologies.” For his part, President Díaz-Canel stated : “We denounce before the world this flagrant violation of Cuban airspa",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/5875359df1539063fa090795.json"
-    },
-    {
-      "id": "84805be65a2093d94440be43",
-      "title": "Capitalising on catastrophe",
-      "url": "https://mronline.org/2026/12/04/capitalising-on-catastrophe",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-04T16:58:32+00:00",
-      "content_excerpt": "The infrastructure and ideology of technofascism. The post Capitalising on catastrophe appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/84805be65a2093d94440be43.json"
-    },
-    {
-      "id": "a221c10cc888567bbc82dd87",
-      "title": "Nvidia CEO Huang Faces Bipartisan Grilling over China, Chip Policy, Corporate Power & Corruption",
-      "url": "https://www.democracynow.org/2026/12/4/nvidia_huang",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-04T15:11:43+00:00",
-      "content_excerpt": "Senators from both parties grilled Nvidia CEO Jensen Huang for more than three hours in a public hearing on Capitol Hill Thursday. Lawmakers pressed Huang over how his company’s advanced AI chips ended up in China despite export controls, and whether Huang knowingly turned a blind eye to illegal transfers in order to boost company profits. They accused Huang of incompetence and arrogance for carrying on an affair with Alice Huang, CEO of the Singapore-based cloud computing firm Megaspeed, even after his own company had been informed that Megaspeed was under investigation for allegedly diverting advanced Nvidia AI chips to China. During the hearing, Jensen Huang acknowledged that Nvidia chips were making their way to China. Senators said the investigation into Nvidia would continue into the",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/a221c10cc888567bbc82dd87.json"
-    },
-    {
-      "id": "fbf1371f45d514360e64becb",
-      "title": "“It Is State Terrorism”: Palestinian Reverend Munther Isaac on Settler Attacks on West Bank Churches",
-      "url": "https://www.democracynow.org/2026/12/4/west_bank_churches",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-04T15:11:43+00:00",
-      "content_excerpt": "Israeli settlers on Tuesday attacked Christian holy sites across the occupied West Bank. In the village of Aboud, settlers sprayed graffiti on the walls of a Catholic church and set cars on fire. In the Christian village of Taybeh, settlers set a church ablaze and scrawled the words “religious war” on its walls, while settlers in a separate attack targeted a fourth-century monastery. Amid international outcry — including from U.S. Ambassador to Israel Mike Huckabee — Israel carried out a rare military action on Wednesday, saying it demolished six settler outposts near Ramallah, arrested 13 settlers and confiscated half a dozen vehicles. “The settlers and the state are one entity,” says Munther Isaac, the Palestinian pastor of the Lutheran Church in Ramallah and director of the Bethlehem In",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/fbf1371f45d514360e64becb.json"
-    },
-    {
-      "id": "3e15fe81b30fc0ead1c1836f",
-      "title": "How China took 111,000 fishing boats off the Yangtze",
-      "url": "https://mronline.org/2026/12/04/how-china-took-111000-fishing-boats-off-the-yangtze",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-04T15:02:53+00:00",
-      "content_excerpt": "China’s socialist planners took 111,000 boats out of the fishery and met part of the cost out of public funds. Officials helped former fishers find jobs, offered pension insurance and provided social assistance. The post How China took 111,000 fishing boats off the Yangtze appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/3e15fe81b30fc0ead1c1836f.json"
-    },
-    {
-      "id": "4d54579ae83a97d1dbcbe0d2",
-      "title": "Global temperatures surpass 2 degrees above pre-industrial levels for first consecutive week on record",
-      "url": "https://mronline.org/2026/12/04/global-temperatures-surpass-2-degrees-above-pre-industrial-levels-for-first-consecutive-week-on-record",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-04T15:02:53+00:00",
-      "content_excerpt": "This month is on track to be the warmest November on record, following the warmest August and October, also measured this year. The post Global temperatures surpass 2 degrees above pre-industrial levels for first consecutive week on record appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/4d54579ae83a97d1dbcbe0d2.json"
-    },
-    {
-      "id": "bbcdea80e5aabb575a3cd8c4",
-      "title": "As winter storms batter Gaza, displaced families desperately improvise ways to survive the deadly rains",
-      "url": "https://mondoweiss.net/2026/12/as-winter-storms-batter-gaza-displaced-families-desperately-improvise-ways-to-survive-the-deadly-rains",
-      "author": "Tareq S. Hajjaj",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-04T13:41:45+00:00",
-      "content_excerpt": "With every rainfall in Gaza, displaced Palestinians are at risk of flooding, landslides, disease outbreaks, and other disasters that should be preventable.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/bbcdea80e5aabb575a3cd8c4.json"
-    },
-    {
-      "id": "3015f795683385b7c36b1f1a",
-      "title": "When women rise against a world of violence",
-      "url": "https://breakthroughnews.org/2026/12/04/when-women-rise-against-a-world-of-violence",
-      "author": "Vijay Prashad",
-      "source": "BT News",
-      "published_at": "2026-12-04T13:02:24+00:00",
-      "content_excerpt": "On November 23, 2026, two days before the International Day for the Elimination of Violence against Women, UN Women released a disturbing briefing , “Access to Justice for Women Survivors of Violence.” The report appeared alongside preparations for demonstrations across the world against the violence that structures the lives of hundreds of millions of women. The date November 25 commemorates the 1960 assassination of the three Mirabal sisters – Patria, Minerva, and María Teresa – by the dictatorship of Rafael Trujillo in the Dominican Republic. The sisters were revolutionaries who understood that the struggle against the oppression of women could not be separated from the struggle against the political and economic order that sustained that oppression. Their memory animates a movement tha",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/3015f795683385b7c36b1f1a.json"
-    },
-    {
-      "id": "18518a82aac298cefa908fa8",
-      "title": "What is fundamental is to fight!",
-      "url": "https://tempestmag.org/2026/12/what-is-fundamental-is-to-fight",
-      "author": "Anderson Bean and Shireen Akram-Boshar",
-      "source": "Tempest",
-      "published_at": "2026-12-04T12:57:30+00:00",
-      "content_excerpt": "Anderson Bean & Shireen Akram-Boshar: Milei has been in office for almost three years now. How would you describe the current political situation in Argentina? How has the balance of power shifted since he came to power, both in terms of support for his government and the ability of workers and popular movements to resist his agenda? Mercedes Trimarchi: The far-right government of Javier Milei is pushing policies that impose austerity on the working class and the popular sectors, and that hand over Argentine territory and its resources to multinational corporations. The economic and social crisis is very serious. Unemployment has risen due to business closures and layoffs in the public sector. Wages are not sufficient to cover the most urgent needs, such as rent or food. As a result, milli",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/18518a82aac298cefa908fa8.json"
-    },
-    {
-      "id": "76f6695d02c3b694a9149bbe",
-      "title": "Israel claims winter aid is reaching Gaza, but reality on the ground says otherwise",
-      "url": "https://mronline.org/2026/12/04/israel-claims-winter-aid-is-reaching-gaza-but-reality-on-the-ground-says-otherwise",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-04T11:51:39+00:00",
-      "content_excerpt": "While Israel has claimed that tents, shelter materials and winter supplies are entering Gaza, humanitarian organizations have warned that continued restrictions on aid deliveries have left hundreds of thousands of displaced Palestinians exposed to heavy rain, flooding and freezing temperatures, as a new winter storm further deepens the enclave's humanitarian crisis. The post Israel claims winter aid is reaching Gaza, but reality on the ground says otherwise appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/76f6695d02c3b694a9149bbe.json"
-    },
-    {
-      "id": "860dfb73e048be0b24dddb34",
-      "title": "Will Lebanon become the next flashpoint in US and Israel’s multi-front war in West Asia?",
-      "url": "https://breakthroughnews.org/2026/12/04/will-lebanon-become-the-next-flashpoint-in-us-and-israels-multi-front-war-in-west-asia",
-      "author": "Aseel Saleh",
-      "source": "BT News",
-      "published_at": "2026-12-04T05:00:16+00:00",
-      "content_excerpt": "Lebanon has come back to the fore in the last few days after mass protests led by Hezbollah supporters swept the streets of the capital, Beirut, following the Lebanese government’s referral of a seized weapons shipment case to the Supreme Council of Justice on Tuesday, December 1. The case, which involves 13 Hezbollah members, stems from the Lebanese Internal Security Forces’ interception of a Beirut-bound truck carrying roughly 500 to 780 kilograms of explosives in Dahr al-Baidar, Mount Lebanon Governorate, last October. Hezbollah claimed ownership of the explosives, stating they were meant for combating Israeli forces occupying southern Lebanon. A Lebanese soldier died on Tuesday, December 1, after a vehicle hit him while he was stationed near Beirut’s airport road during the protests. H",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/860dfb73e048be0b24dddb34.json"
-    },
-    {
-      "id": "956d862ab251de0265715a45",
-      "title": "Indian opposition accuses BJP of consolidating power with constitutional amendments",
-      "url": "https://breakthroughnews.org/2026/12/04/indian-opposition-accuses-bjp-of-consolidating-power-with-constitutional-amendments",
-      "author": "Abdul Rahman",
-      "source": "BT News",
-      "published_at": "2026-12-04T05:00:16+00:00",
-      "content_excerpt": "India’s centrist and left opposition claim the ruling ultra-right-wing and Hindu-supremacist Bharatiya Janata Party (BJP) is attempting to have permanent control over power in the country by rushing changes in the constitution through intimidation and threats. The opposition made the allegations during the debate in the parliament over a new constitutional amendment bill mandating a significant increase in the total number of seats in the lower house or Lok Sabha from 550 to 850. The 132nd Constitutional Amendment Bill was adopted by the Lok Sabha (House of the People) with 363 members voting in favor and 166 against on Tuesday. The upper house or the Rajya Sabha (the Council of State) adopted the bill on Thursday, December 3, with 177 votes in favor and 65 against. The opposition, led by ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/956d862ab251de0265715a45.json"
-    },
-    {
-      "id": "bc4a4e7fa473a51e9427f72d",
-      "title": "UN Special Rapporteur on Palestine denied entry to Costa Rica",
-      "url": "https://breakthroughnews.org/2026/12/04/un-special-rapporteur-on-palestine-denied-entry-to-costa-rica",
-      "author": "Pablo Meriguet",
-      "source": "BT News",
-      "published_at": "2026-12-04T05:00:16+00:00",
-      "content_excerpt": "A few days ago, Latin American social media was abuzz with the news that the Costa Rican government, led by right-wing President Laura Fernández Delgado, denied entry to the country on November 26 to the UN Special Rapporteur on Palestinian Territories, Francesca Albanese. According to the Costa Rican government , she was denied entry into the country – even though she had already landed and was at Juan Santamaría Airport – because an international security alert had been issued regarding her “links to terrorist acts.” However, Albanese told BreakThrough News that the reason the Costa Rican government did not allow her to enter the country is another: “The OFAC list. They may have decided to cite terrorism to divert attention from the extraterritorial application of the OFAC list and US de",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/bc4a4e7fa473a51e9427f72d.json"
-    },
-    {
-      "id": "f23d809c761f44ac8d05c974",
-      "title": "Progressive Luka Mesec elected mayor of Ljubljana",
-      "url": "https://breakthroughnews.org/2026/12/04/progressive-luka-mesec-elected-mayor-of-ljubljana",
-      "author": "Ana Vračar",
-      "source": "BT News",
-      "published_at": "2026-12-04T04:03:53+00:00",
-      "content_excerpt": "As the right wing declared victory in Spain’s snap election , progressive forces in Slovenia made a different kind of announcement. On Sunday, November 29, Luka Mesec of the party Levica (The Left) was elected mayor of Ljubljana, the country’s capital, ending the 20-year rule of Zoran Janković. “Support means trust, and trust means responsibility,” Mesec said on Sunday. “As the new mayor, I will do everything I can to live up to that trust and to begin implementing the priorities we set during the election campaign starting tomorrow.” Mesec secured over 51% of the vote to Janković’s 48.5%. Similar breaks with establishment or long-tenured candidates were observed in other cities, including Celje and Maribor, bringing hope to some that new energy might help address long-ignored priorities. ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/f23d809c761f44ac8d05c974.json"
-    },
-    {
-      "id": "5cf995c499b811c95cd98413",
-      "title": "Spain’s far right wins power, Sánchez paved the way | w/ Irene Zugasti",
-      "url": "https://breakthroughnews.org/2026/12/04/spains-far-right-wins-power-sanchez-paved-the-way-w-irene-zugasti",
-      "author": "Rania Khalek",
-      "source": "BT News",
-      "published_at": "2026-12-04T01:05:55+00:00",
-      "content_excerpt": "The far right is set to enter Spain’s national government for the first time since Franco; Irene Zugasti, journalist and analyst at Canal Red, tells Rania Khalek it was Pedro Sánchez who opened the door: “They did nothing to stop the beast. They had eight years to change things.” Eighteen days after four million workers walked off the job in the country’s first general strike in 14 years, the conservative Partido Popular and far-right Vox won a majority in a snap election on Sunday to bring down Sánchez’s liberal government, and Zugasti says the results weren’t a surprise. Sánchez drained all meaning from the movement’s slogans on the housing crisis and Palestine, she explains, hollowing out a “tamed” left and leaving the PSOE’s junior coalition partners with little to offer voters. She un",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/5cf995c499b811c95cd98413.json"
-    },
-    {
-      "id": "085920e9bdcfd440bd7835a5",
-      "title": "Is the US pushing Lebanon toward civil war?",
-      "url": "https://breakthroughnews.org/2026/12/04/is-the-us-pushing-lebanon-toward-civil-war",
-      "author": "Rania Khalek",
-      "source": "BT News",
-      "published_at": "2026-12-04T01:05:55+00:00",
-      "content_excerpt": "“A new sort of Palestinian Authority in Lebanon” to enforce Israel’s occupation. That’s how Lebanese political analyst Dr. Anis Germani describes what Washington is building in Beirut, after the Lebanese cabinet referred Hezbollah to the Judicial Council, under reported pressure from the US and Saudi Arabia, over a truckload of explosives the group says were meant for fighting Israeli forces in the south. Hezbollah sees the move as an existential threat in the push to disarm the resistance. Mass protests by its supporters have flooded the streets of Beirut. Germani joins Rania Khalek to unpack how the US-installed, Saudi-backed government of Joseph Aoun and Nawaf Salam is being strong-armed into fighting Hezbollah for Israel – from threats of US sanctions to Washington blocking a deal to r",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/085920e9bdcfd440bd7835a5.json"
-    },
-    {
-      "id": "ca7567454af915d6e329fb12",
-      "title": "Counter-Institutions: The Absorption Strategy That Makes Us Ungovernable",
-      "url": "https://convergencemag.com/articles/counter-institutions-the-absorption-strategy-that-makes-us-ungovernable",
-      "author": "Rachel O&#8217;Leary Carmona",
-      "source": "Convergence",
-      "published_at": "2026-12-03T22:30:11+00:00",
-      "content_excerpt": "Mass mobilizations can grow the base. Millions of people discover they are not alone, find each other, find their own capacity to refuse the fascism that has been growing in the United States and globally. That ability to resist is the raw material of power, and our movements can do a better job at harnessing it. We have treated post-mobilization absorption as the answer: people show up… Source",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/ca7567454af915d6e329fb12.json"
     }
   ]
 }
