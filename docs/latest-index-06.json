@@ -1,12 +1,117 @@
 {
-  "generated_at": "2026-12-06T01:06:10.456564+00:00",
-  "generated_at_jst": "2026-12-06T10:06:10.456564+09:00",
-  "period_start": "2026-12-04T19:06:10.456564+00:00",
+  "generated_at": "2026-12-07T01:24:40.582664+00:00",
+  "generated_at_jst": "2026-12-07T10:24:40.582664+09:00",
+  "period_start": "2026-12-05T19:24:40.582664+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 11,
+  "article_count": 10,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "ae67bcaee6acfd1743926334",
+      "title": "Israel approves initial pilot deployment of ISF into Gaza",
+      "url": "https://breakthroughnews.org/2026/12/06/israel-approves-initial-pilot-deployment-of-isf-into-gaza",
+      "author": "Aseel Saleh",
+      "source": "BT News",
+      "published_at": "2026-12-06T17:55:18+00:00",
+      "content_excerpt": "More than one year after Trump’s 20-point plan for post-war Gaza was announced, Israel’s security cabinet endorsed an initial pilot deployment of troops affiliated with the International Stabilization Force (ISF) to the besieged enclave on Sunday, November 29. A limited deployment of the ISF was first approved last July but was frozen by Israeli caretaker Prime Minister Benjamin Netanyahu following pressure from far-right ministers, who objected to Trump’s Board of Peace (BoP) roadmap, which made the phased disarmament of Hamas contingent on a parallel, gradual withdrawal of Israeli forces from the Gaza Strip. Read more: Hamas agrees to phased disarmament in exchange for gradual withdrawal of IOF from Gaza Israeli journalist Barak Ravid said in a report published by Axios that the cabinet’",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/ae67bcaee6acfd1743926334.json"
+    },
+    {
+      "id": "14f92ac14efcc55d849b1407",
+      "title": "The defeats of Trump, Bolsonarism, and Peña",
+      "url": "https://breakthroughnews.org/2026/12/06/the-defeats-of-trump-bolsonarism-and-pena",
+      "author": "Carmen Navas Reyes",
+      "source": "BT News",
+      "published_at": "2026-12-06T17:55:18+00:00",
+      "content_excerpt": "On November 3, the Democratic Party regained control of both chambers of the US Congress. Trump had turned the election into a referendum on himself and asked his supporters to vote as if his name was on the ballot. The result was a clear rejection: the Democrats even made gains in strongholds like Texas. For Latin America, what matters most is not the change in party control, but the weakening of the center of gravity of the reactionary international . Trump served as a role model, symbolic financier, and political guarantor for Flávio Bolsonaro, Javier Milei, and Santiago Peña, among others. When the imperial center loses internal strength, its satellites lose support. Read more: Democrats take control of US Congress in major rebuke of Trump. What comes next? Here it is worth recalling A",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/14f92ac14efcc55d849b1407.json"
+    },
+    {
+      "id": "39a13231610c72f724a06eb6",
+      "title": "Serbia’s Student List promises break with cheap labor model",
+      "url": "https://breakthroughnews.org/2026/12/06/serbias-student-list-promises-break-with-cheap-labor-model",
+      "author": "Ana Vračar",
+      "source": "BT News",
+      "published_at": "2026-12-06T16:58:03+00:00",
+      "content_excerpt": "The Student List – the new majority in Serbia’s parliament after last month’s defeat of Aleksandar Vučić and the Serbian Progressive Party (SNS) – has released more details of its program. The plans cover the country’s economy, international policy, and the functioning of public services, among other things. Read more: Student List defeats Vučić’s Serbian Progressive Party The program still leans heavily on the tropes of an expert-led government and liberal transparency. Yet large parts of it represent a significant breakthrough, not only for Serbia – whose economy and production remain marked by Western sanctions and a subsequent aggressive turn to neoliberalism – but potentially as inspiration for other countries in the region. Getting rid of the cheap labor model The program has signifi",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/39a13231610c72f724a06eb6.json"
+    },
+    {
+      "id": "ba059c5e6f0b81d46413efb1",
+      "title": "Ukraine turns Africa into a battleground against Russia; Libya is the latest flashpoint",
+      "url": "https://breakthroughnews.org/2026/12/06/ukraine-turns-africa-into-a-battleground-against-russia-libya-is-the-latest-flashpoint",
+      "author": "Pavan Kulkarni",
+      "source": "BT News",
+      "published_at": "2026-12-06T16:58:03+00:00",
+      "content_excerpt": "“We do not accept that the war between Russia and Ukraine should spread to our region,” Algeria’s foreign minister, Ahmed Attaf, said at a press conference on Thursday, November 26. He condemned Ukraine’s attack on Russian ships in Libya as “a violation of Libya’s sovereignty and an unacceptable attack on the integrity of its territory.”​ Early in the morning of November 22, multiple drones attacked the Russian corvette, Merkury, which was docked at the Benghazi Port for fuel and supplies. The naval ship exploded and sank. Another Russian cargo vessel was also struck in Libyan waters just off the coast of Benghazi.​ Insisting that “Libya’s sovereignty, territorial integrity and the security of its citizens and assets must be fully respected,” the UN Support Mission in Libya (UNSMIL) called",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/ba059c5e6f0b81d46413efb1.json"
+    },
+    {
+      "id": "14904b1d83d62e7a42aa78e8",
+      "title": "Swedish academic Andreas Malm arrested in France, issued deportation order",
+      "url": "https://breakthroughnews.org/2026/12/06/swedish-academic-andreas-malm-arrested-in-france-issued-deportation-order",
+      "author": "Ana Vračar",
+      "source": "BT News",
+      "published_at": "2026-12-06T16:58:03+00:00",
+      "content_excerpt": "Swedish academic Andreas Malm was placed in police custody and issued a deportation order by French authorities during the night of December 3-4, while in Paris for a series of lectures. Malm’s arrest, as a prominent supporter of Palestinian liberation, came only days after Rima Hassan , a left-wing Member of the European Parliament from La France Insoumise, was sentenced over a social media post advocating solidarity with Palestine. Malm was arrested by a dozen police officers, some disguised as delivery workers, on December 3. Source: Emma Fourreau/X Progressive scholars and activists denounced the move as a new escalation against dissenting voices, including student protesters and left-wing politicians. The publishing house La Fabrique Éditions said Malm was “arrested in a restaurant by",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/14904b1d83d62e7a42aa78e8.json"
+    },
+    {
+      "id": "0d8a224e5fdf6a62dc23e121",
+      "title": "Europe wants to recognize Palestine as a state. Without material commitments, such recognition means little.",
+      "url": "https://mondoweiss.net/2026/12/europe-wants-to-recognize-palestine-as-a-state-without-material-commitments-such-recognition-means-little",
+      "author": "Zubaida Khaleel",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-06T14:03:39+00:00",
+      "content_excerpt": "More than a year after Europe recognized Palestine, a look at trade, arms, and settlements shows how little has changed on the ground.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/0d8a224e5fdf6a62dc23e121.json"
+    },
+    {
+      "id": "09c1f396a3458250140f9081",
+      "title": "‘American Doctor’ bears witness to Gaza without the comfort of closure",
+      "url": "https://mondoweiss.net/2026/12/american-doctor-bears-witness-to-gaza-without-the-comfort-of-closure",
+      "author": "Davide Abbatescianni",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-06T12:43:51+00:00",
+      "content_excerpt": "Poh Si Teng’s documentary follows three American physicians through Gaza’s hospitals, tracing how their testimony reverberates through the U.S. political debate.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/09c1f396a3458250140f9081.json"
+    },
     {
       "id": "79436aeb95e7daa2584fc63b",
       "title": "Somalia: An African front of the U.S. war drive against China",
@@ -51,126 +156,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/64339411ebc15c08bdb2352b.json"
-    },
-    {
-      "id": "84b3ffecd5e22b91b3e94bd2",
-      "title": "ICE detention centers are the new concentration camps",
-      "url": "https://mronline.org/2026/12/05/ice-detention-centers-are-the-new-concentration-camps",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-05T18:46:24+00:00",
-      "content_excerpt": "Following the attack on Pearl Harbor, President Franklin D. Roosevelt signed Executive Order 9066 on February 19, 1942. This executive order forcibly incarcerated 120,000 people of Japanese descent, two-thirds of whom were U.S. citizens. The U.S. military justified internment by claiming that an “unascertained number” of potentially disloyal Japanese Americans lived in the U.S., and […] The post ICE detention centers are the new concentration camps appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/84b3ffecd5e22b91b3e94bd2.json"
-    },
-    {
-      "id": "19cd3f5a39d21f688a5a8c7c",
-      "title": "Ebola for the miners, gold for the vaults",
-      "url": "https://mronline.org/2026/12/05/ebola-for-the-miners-gold-for-the-vaults",
-      "author": "Gary Wilson",
-      "source": "MR Online",
-      "published_at": "2026-12-05T18:46:24+00:00",
-      "content_excerpt": "The gold dug out of the pits around Mongbwalu in eastern Congo ends up in bank vaults in London, Zurich and New York. What it leaves behind in Mongbwalu is the deadliest Ebola epidemic in Congo’s history. The post Ebola for the miners, gold for the vaults appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/19cd3f5a39d21f688a5a8c7c.json"
-    },
-    {
-      "id": "42a0c3af64b25d38ec1a66b1",
-      "title": "Nvidia Hearings, 40 Million AR-15s, US Troops To Gaza",
-      "url": "https://breakthroughnews.org/2026/12/05/in-the-news-nvidia-hearings-40-million-ar-15s-us-troops-to-gaza",
-      "author": "Brian Becker",
-      "source": "BT News",
-      "published_at": "2026-12-05T05:05:12+00:00",
-      "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/42a0c3af64b25d38ec1a66b1.json"
-    },
-    {
-      "id": "58af64c0ce2c31aab5d9c436",
-      "title": "Workers, tenants, and organizers in Mamdani’s NYC",
-      "url": "https://tempestmag.org/2026/12/workers-tenants-and-organizers-in-mamdanis-nyc",
-      "author": "Tempest (NYC) Organizing Committee",
-      "source": "Tempest",
-      "published_at": "2026-12-05T03:56:18+00:00",
-      "content_excerpt": "O ne full year has elapsed since Zohran Mamdani — a self-described “socialist” who claims as his “political home” both the Democratic Socialists of America (DSA) and the Democratic Party — acceded to the mayoralty of New York City. Over that time, socialist and radical organizers committed to building movements and struggles of working-class and oppressed people have had to grapple with and adapt to the opportunities, challenges, and contradictions presented by this new political reality. On the one hand, Mamdani’s rise to power was fueled by a rise in movement organizing, most notably in support of Palestine, widespread voter discontent with the status quo, and the desire for a more affordable city. On the other hand, Mamdani has displayed a determination to maintain continuity with previ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/58af64c0ce2c31aab5d9c436.json"
-    },
-    {
-      "id": "901b0a83e95ea3c57e4dc973",
-      "title": "Russia: imperialism, repression and resistance",
-      "url": "https://tempestmag.org/2026/12/russia-imperialism-repression-and-resistance",
-      "author": "Boris Kagarlitsky International Solidarity Campaign",
-      "source": "Tempest",
-      "published_at": "2026-12-05T03:56:18+00:00",
-      "content_excerpt": "A nyone who follows with concern Russia’s war-driven shift to increasingly authoritarian rule will have an invaluable opportunity to increase their understanding by taking part in this Saturday’s teleconference on “Russia: imperialism, repression and resistance”. The conference, hotsed by the Boris Kagarlitsky International Solidarity Campaign, will feature a unique combination of direct reports from war resisters, deserters and supporters of political prisoners, along with discussion by leading analysts of the economic and political evolution of Putin’s Russia. Highlights will be: Debate on the nature of Russian imperialism between Ilya Matveev and Ilya Budraitskis (co-authors of Russia’s New Imperialism-Capital and Ideology ) and Dimitri Pozhidaev (co-author with Boris Kagarlitsky of Rus",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/901b0a83e95ea3c57e4dc973.json"
-    },
-    {
-      "id": "ea59920cc47cdac59cc67054",
-      "title": "Inside the plan to shut down Israel’s US weapons Pipeline",
-      "url": "https://breakthroughnews.org/2026/12/04/inside-the-plan-to-shut-down-israels-us-weapons-pipeline",
-      "author": "Rania Khalek",
-      "source": "BT News",
-      "published_at": "2026-12-04T22:09:23+00:00",
-      "content_excerpt": "As Capitol Hill war hawks quietly finalize a $1.15 trillion NDAA that would deepen US-Israeli military integration, Francesca M. of the Democratic Socialists of America’s National Political Committee joins Rania Khalek to break down the Block the Bombs Act – as both a historic step and a ceiling for Democrats short of the full arms embargo on Israel the movement for Palestine demands. She lays out the DSA Arms Embargo campaign’s targets: United Airlines, a “movable target” which she says has shipped more military cargo to Israel than any other US carrier; and Israeli weapons giant Elbit Systems, rebranded recently in the US as Twenty-Six Defense, which she calls “existentially tied to Israeli militarism.” Francesca makes the case that a full arms embargo is more than a moral demand – it’s ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/ea59920cc47cdac59cc67054.json"
-    },
-    {
-      "id": "14d465d2def08cb78905907a",
-      "title": "Israeli settlers attack churches in the West Bank as residents prepare for Christmas",
-      "url": "https://mondoweiss.net/2026/12/israeli-settlers-attack-churches-in-the-west-bank-as-residents-prepare-for-christmas",
-      "author": "Monjed Jadou",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-04T20:05:46+00:00",
-      "content_excerpt": "A day after EU diplomats visited the village of Taybeh, settlers burned the altar of the village church and attacked another in Aboud. Palestinian residents say the attacks are a continuation of a campaign that began with the olive harvest.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/14d465d2def08cb78905907a.json"
-    },
-    {
-      "id": "bedec66372fc4d886f2da6a8",
-      "title": "What do the political changes in the U.S. and Israel mean for Palestine and Iran?",
-      "url": "https://mondoweiss.net/2026/12/what-do-the-political-changes-in-the-u-s-and-israel-mean-for-palestine-and-iran",
-      "author": "Mitchell Plitnick",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-04T19:36:54+00:00",
-      "content_excerpt": "Following the midterms, progressives must consolidate the political gains from the blue wave, including ensuring that Democrats don't fall for the lie that the new Israeli government will benefit Palestinians.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/bedec66372fc4d886f2da6a8.json"
     }
   ]
 }

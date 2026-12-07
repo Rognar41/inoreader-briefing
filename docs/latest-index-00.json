@@ -1,12 +1,147 @@
 {
-  "generated_at": "2026-12-06T01:06:10.456564+00:00",
-  "generated_at_jst": "2026-12-06T10:06:10.456564+09:00",
-  "period_start": "2026-12-04T19:06:10.456564+00:00",
+  "generated_at": "2026-12-07T01:24:40.582664+00:00",
+  "generated_at_jst": "2026-12-07T10:24:40.582664+09:00",
+  "period_start": "2026-12-05T19:24:40.582664+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 15,
+  "article_count": 14,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "42878e4ca9680bb0a3fa061d",
+      "title": "Hundreds Join De-ICE Protests around the Country",
+      "url": "https://newpol.org/hundreds-join-de-ice-protests-around-the-country",
+      "author": "Dan La Botx",
+      "source": "New Politics",
+      "published_at": "2026-12-06T16:56:37+00:00",
+      "content_excerpt": "“I think we need to shine a light on all the companies that are investing or working together with ICE, which means, to me, they have blood on their hands,” said Rose Fabia with We of Action Virginia. The post Hundreds Join De-ICE Protests around the Country appeared first on New Politics .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/42878e4ca9680bb0a3fa061d.json"
+    },
+    {
+      "id": "a643e35751f9c1e2cc61aab4",
+      "title": "Public Money Built America",
+      "url": "https://www.laprogressive.com/economic-equality/national-debt-crisis-lincoln-greenbacks-digital-dollar",
+      "author": "Ellen Brown/Web of Debt",
+      "source": "LA Progressive",
+      "published_at": "2026-12-06T15:41:25+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In his “Cross of Gold” speech to the Democratic convention in 1896, William Jennings Bryan argued in support of his party’s platform that “the right to coin and issue money is a function of government.” He went on: “Those who are opposed to this proposition tell us that the issue of paper money is a function of the bank, and that the Government ought to go out of the banking business. I stand with Jefferson rather than with them, and tell them, as he did, that the issue of money is a function of government, and that the banks ought to go out of the governing business.”Bryan lost the election, and the bankers won the argument. Today most of our money is created by private ba",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/a643e35751f9c1e2cc61aab4.json"
+    },
+    {
+      "id": "06e6250e9f4cb2d879bc9753",
+      "title": "Google AI ultimatum",
+      "url": "https://www.laprogressive.com/techie-tips/google-ai-ultimatum-public-schools",
+      "author": "Phil Pasquini",
+      "source": "LA Progressive",
+      "published_at": "2026-12-06T15:36:07+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In August of this year, Google, without prior notice to schools, installed a new version of its widely used Google Classroom program on K-12 student Chromebook computers that are used in 80 percent of American classrooms. This seemingly innocuous installation came with one caveat: an ultimatum that the frequently used Google search, turned off by default, would only be accessible to schools that opt into Google AI tools on all student devices. Any school that refuses to do so would no longer have access to its essential Google Search program on students’ devices. Activists charge that the “monopolistic” ultimatum, “is a clear exploitation of the institutional dependency tha",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/06e6250e9f4cb2d879bc9753.json"
+    },
+    {
+      "id": "0610164e96b68787ad2aac2c",
+      "title": "Can America’s Labor Movement Turn the Blue Wave Into a Union Wave?",
+      "url": "https://www.laprogressive.com/labor-social-justice/american-labor-movement-union-revival",
+      "author": "Steve Early",
+      "source": "LA Progressive",
+      "published_at": "2026-12-06T14:42:59+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Among the many signs of post mid-term election elation this month was a press release from the national AFL-CIO. The labor federation was pleased to report that 639 card-carrying union members had been swept into public office, high and low, across the country. “The blue wave was union-made,” declared AFL-CIO President Liz Shuler. Nationwide, voters in union households favored Democratic candidates over Republicans aligned with President Trump by a 21 percent margin; just two years ago, when Trump was seeking a second term, Democrats out-performed Republicans by only nine points in the same demographic. The defeat of so many anti-union Republicans—and the success of candida",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/0610164e96b68787ad2aac2c.json"
+    },
+    {
+      "id": "5119f2a5b797785298cbe1a8",
+      "title": "Nidal Hasan execution",
+      "url": "https://www.laprogressive.com/law-and-justice/nidal-hasan-execution-moral-responsibility",
+      "author": "Martina Moneke",
+      "source": "LA Progressive",
+      "published_at": "2026-12-06T14:08:31+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The US Army executed Nidal Hasan by firing squad at Fort Hood, Texas, on December 5, 2026. President Donald Trump had canceled Defense Secretary Pete Hegseth’s proposed livestream . The execution proceeded before authorized witnesses, including journalists, survivors, and victims’ relatives. The people Hasan murdered in 2009, and those whose lives his attack changed, belong at the center of any account of the crime. Their suffering deserves recognition without assuming that survivors and families share one understanding of justice or closure. Examining the state’s response does not diminish the lives taken. Preventing a death from becoming a public spectacle can protect dig",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/5119f2a5b797785298cbe1a8.json"
+    },
+    {
+      "id": "1ea85bcaa4f0702f9bbad2be",
+      "title": "Israeli Settlers Aren’t a Break From the Zionist Project",
+      "url": "https://jacobin.com/2026/12/palestine-west-bank-israeli-settlements-zionism",
+      "author": "Shane Burley",
+      "source": "Jacobin",
+      "published_at": "2026-12-06T14:07:22+00:00",
+      "content_excerpt": "“I’d just look away,” Mohammad Barakat, who works with the Green Olive Collective, told me as a settler left Carmel and took the village’s dirt road. “She’s already filming you.” I had been in the Palestinian Bedouin village of Umm al-Khair the day before with activists doing “solidarity presence,” participating in the olive harvest there with the hope that large numbers of observers would dissuade settler violence. Some volunteers returned, preparing to stay the night to keep watch for Israeli settlers who may try to steal livestock, damage homes, or even just storm residences to point automatic weapons at unarmed women and children. One had her camera pointed directly at me. “Everything is controlled by the settlers,” Khalil Hathaleen, a member of Umm al-Khair’s village council, told me ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/1ea85bcaa4f0702f9bbad2be.json"
+    },
+    {
+      "id": "29fc940736c9d579b444189e",
+      "title": "Nietzsche’s Politics Have Been Whitewashed",
+      "url": "https://jacobin.com/2026/12/review-montinari-nietzsche-anti-egalitarian-philosophy",
+      "author": "Daniel Tutt",
+      "source": "Jacobin",
+      "published_at": "2026-12-06T14:07:22+00:00",
+      "content_excerpt": "In April 1961, the Italian communist Mazzino Montinari arrived in Weimar, East Germany, to sift through thousands of pages of Friedrich Nietzsche’s unpublished papers at the Goethe and Schiller Archive. Weimar became his base for much of the next decade, and his former teacher, the Italian antifascist philosopher Giorgio Colli , traveled there regularly to work with him. The notebooks, drafts, and loose sheets they deciphered eventually filled about five thousand printed pages, some fifteen hundred more than the most extensive previous edition of Nietzsche’s posthumous philosophical writings. That work gives Montinari’s biography of the German philosopher, What Nietzsche Really Said , now available in English, its authority. The book follows Nietzsche from childhood through his mental coll",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/29fc940736c9d579b444189e.json"
+    },
+    {
+      "id": "0758aea91b68d243718d63c7",
+      "title": "Elections Without Democracy in France’s Ex-Colonies",
+      "url": "https://jacobin.com/2026/12/france-neocolonialism-africa-elections-democracy",
+      "author": "Gregory Valdespino",
+      "source": "Jacobin",
+      "published_at": "2026-12-06T14:07:22+00:00",
+      "content_excerpt": "“France takes us for idiots ,” Imam Abdoulaziz Abdoulaye Amadou told BBC reporters in 2023, as he explained why he supported the recent coup against the elected government in his native Niger. Amadou decried the hypocrisy of French authorities’ refusal to recognize Niger’s new military government, even as they embraced regimes that came to power through similarly violent means in Gabon or Chad. Amadou claimed this double standard undermined not only French authority in its former colony but also the promise of democracy itself. These frustrations have exploded in recent years. Since 2020 , a string of coups d’état has toppled Paris-backed governments across France’s former African colonies. To the surprise of many Western observers, crowds of young people have flooded the streets of Ouagad",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/0758aea91b68d243718d63c7.json"
+    },
+    {
+      "id": "5e9e0375c5e9e504f610cabb",
+      "title": "Construction Projects in Alabama",
+      "url": "https://www.laprogressive.com/sponsored/construction-projects-in-alabama",
+      "author": "Britta Hedlund",
+      "source": "LA Progressive",
+      "published_at": "2026-12-06T02:15:56+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. A larger construction contract can open doors to new clients, better margins, and a steadier flow of work. Yet a business that handles small retail renovations well may not be ready to build an entire commercial property. In Alabama, the jump to bigger jobs can change the type of license you need. It can also affect how much you can bid and which records you must file. You may also need to finance several months of work before receiving the final payment. Bonding deserves attention early in the process. If a new trade license or local permit requires financial security, securing a contract license bond before you apply can help keep the approval process on track. For instan",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/5e9e0375c5e9e504f610cabb.json"
+    },
     {
       "id": "d345028873113d1bf5245723",
       "title": "Mexico Travel Tips",
@@ -81,156 +216,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/4d8593ad65bd261230dc2beb.json"
-    },
-    {
-      "id": "4193028b9bb068fd76976747",
-      "title": "Lead Poisoning",
-      "url": "https://www.laprogressive.com/healthcare/lead-poisoning-environmental-racism-american-militarism",
-      "author": "Phil Wilson",
-      "source": "LA Progressive",
-      "published_at": "2026-12-05T19:21:37+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. With the Army blowing up five tons of lead azide in Iowa, this seems like an opportune time to examine the role that lead has played across the last century of US Imperialism. The US Army debacle is just the latest blip in a theme that has long been a dominating one (if well concealed). With global overheating and nuclear destruction yapping at our heels, we would deepen our understanding of our predicament by studying lead misuse - an omnipresent, vague shadow that has undergirded war, racism and capitalism. The United States journey toward fascism has been “fueled” by lead. A popular theory has waxed and waned across the decades about the link between widespread lead pois",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/4193028b9bb068fd76976747.json"
-    },
-    {
-      "id": "ad68cddab3a49454e893bc5d",
-      "title": "When Donors Matter More Than Voters",
-      "url": "https://www.laprogressive.com/election-and-campaigns/american-two-party-system-voter-disillusionment",
-      "author": "Dick Platkin",
-      "source": "LA Progressive",
-      "published_at": "2026-12-05T18:26:29+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. According to the New York Times in the recent US election about 56% of eligible voters did not vote . This is a startling statistic for a country which places voting at the pinnacle of public participation in the political process. Compared to other countries this is a surprising statistic since it is so low. This reasons for eligible voters not voting are worth examining. We have a high prison population that cannot vote. The two major parties in the United States are similar to each other. The views of elected officials reflect wealthy political donors, not potential voters. These and related reasons mean that a majority of potential voters are not involved in the politic",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ad68cddab3a49454e893bc5d.json"
-    },
-    {
-      "id": "f7d38ddcb5aa3d13d3114f13",
-      "title": "achines No Longer Need Us",
-      "url": "https://www.laprogressive.com/techie-tips/ai-arms-race-artificial-superintelligence-dangers",
-      "author": "Michael Albert",
-      "source": "LA Progressive",
-      "published_at": "2026-12-05T17:58:34+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In many prior articles I have discussed how AI works and described benefits and dangers it may bring. I have even interviewed ChatGPT about itself and about AI companies and their CEOs. On the upside, AI’s potential benefits include medical, design, efficiency, knowledge enlarging, life-lengthening, and perhaps even literary and artistic marvels. On the downside, AI’s potential debits include perpetual surveillance, masterful manipulation, indefensible warfare, escalating unemployment, accelerated ecological dissolution, and human subordination and perhaps extinction. Nearly everyone reading this article has heard an endless barrage of information about possible AI conseque",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/f7d38ddcb5aa3d13d3114f13.json"
-    },
-    {
-      "id": "d348060c8851db9e9474beea",
-      "title": "Minneapolis Resistance",
-      "url": "https://www.laprogressive.com/progressive-issues/minnesota-resistance-trump-authoritarianism",
-      "author": "Megan Cornish",
-      "source": "LA Progressive",
-      "published_at": "2026-12-05T17:13:42+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. It’s been one year since the people of Minnesota became a model to the nation for fighting the Trump administration’s authoritarian push. Their efforts hinged on standing against ICE’s mass detentions and deportations of immigrants. And Minnesotans are leading the way in resisting the related federal attacks on free speech and the right to protest. This mobilization was built on a long history of labor and radical activism in Minneapolis and St. Paul, and the more recent massive 2020 protests provoked by the police murder of George Floyd. This kind of activism is more important than ever as the federal government expands its attempts to shut down free speech and the right o",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/d348060c8851db9e9474beea.json"
-    },
-    {
-      "id": "f313377d781f2c4e184e82ae",
-      "title": "Bill Gates’s African Miracle That Wasn’t",
-      "url": "https://jacobin.com/2026/12/philanthropy-tech-gates-africa-farming-hunger",
-      "author": "Timothy A. Wise",
-      "source": "Jacobin",
-      "published_at": "2026-12-05T16:16:03+00:00",
-      "content_excerpt": "Whatever you think of Bill Gates, his work in Africa is usually seen as beyond reproach. Much of that reputation rests on the “ Green Revolution ” Gates has spent two decades trying to unleash across the continent. It promised to raise yields, incomes, and nutrition by replacing traditional farming with commercial seeds and synthetic fertilizers. But the revolution may well have done more harm than good. In October, African faith leaders publicly called on the Gates Foundation to pay reparations for damages caused by its signature agriculture initiative, the Alliance for a Green Revolution in Africa (AGRA). The initiative, launched twenty years ago by the Gates and Rockefeller Foundations, promised to “catalyze a farming revolution” with the dissemination of commercial seed, fertilizers, a",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/f313377d781f2c4e184e82ae.json"
-    },
-    {
-      "id": "51ed35d0a76bad59afec7459",
-      "title": "Retirements Funds: The Leverage That We Aren’t Using",
-      "url": "https://jacobin.com/2026/12/retirement-funds-divestment-war-environment",
-      "author": "Andrew Ross",
-      "source": "Jacobin",
-      "published_at": "2026-12-05T15:37:11+00:00",
-      "content_excerpt": "Few things better illustrate our daily capture by capitalist speculation than our dependence on the stock market for retirement security. Most traditional company pensions, won on the back of postwar union power, have been phased out in favor of private plans whose money managers are legally bound to pursue the highest rates of investor return. Forty-five percent of the US civilian workforce are now on 401(k) or 401(k)-type retirement plans, wholly subject to the “animal spirits” of the financial markets. No matter how anti-capitalist your leanings, there’s a good chance that your future well-being is tied to the volatile investor psychology of Wall Street. On an individual basis, this quandary, as with many of our individual consumptive choices under capitalism, invites anguished self-exa",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/51ed35d0a76bad59afec7459.json"
-    },
-    {
-      "id": "59c829e7438ea74f38cdf734",
-      "title": "Russian Left-Wing Youth Leader Faces a Decade in Jail",
-      "url": "https://jacobin.com/2026/12/russia-morozov-arrest-political-dissent",
-      "author": "Kirill Medvedev",
-      "source": "Jacobin",
-      "published_at": "2026-12-05T14:56:02+00:00",
-      "content_excerpt": "Life in Russia in 2026 isn’t good. There are rising prices, Ukrainian drone strikes on online-shopping depots and oil refineries, internet shutdowns, fuel shortages, and fears of a new mobilization of men for the army. These day-to-day effects of the war play out against a wider backdrop of looming stagnation and a sharpening shift in government priorities towards military and security spending, which is now set to count for 44 percent of the state budget. For the first time in two decades, a majority of Russians say that the country’s economic situation is worsening. Public trust in the armed forces, the government, the integrity of elections, and the level of media freedom is declining. As war fatigue sets in, support for peace negotiations is growing. The number of enthusiasts for the “",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/59c829e7438ea74f38cdf734.json"
-    },
-    {
-      "id": "6c838c0f70f86e947d2c8029",
-      "title": "Germany Has a Problem With Anti-Zionist Jews",
-      "url": "https://jacobin.com/2026/12/germany-zionism-antisemitism-jews-israel",
-      "author": "Dave Braneck",
-      "source": "Jacobin",
-      "published_at": "2026-12-05T13:56:19+00:00",
-      "content_excerpt": "Israel’s genocidal response to Hamas’s chilling October 7 attacks hasn’t just unleashed unthinkable human horrors but rewritten much of our era. Israel and its Western accomplices have reshaped the Middle East, hollowed out whatever was left of international law, and perhaps even ensured Donald Trump’s reelection. It’s also forced a global reckoning on Israel, eroding public support even in longtime allies like the United States and Germany . Just a few years ago, we could hardly have imagined an anti-Zionist being elected mayor of the city with the biggest Jewish population outside of Israel, including by winning over angered liberal Zionists. Washington’s blind support for Israel has become a salient organizing issue for much of the left-of-center around the US. And many Jews around the ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/6c838c0f70f86e947d2c8029.json"
-    },
-    {
-      "id": "510ea5ef30314271c94055db",
-      "title": "Scholars Sign Appeal in Defense of Iranian Economist, Mohammad Maljoo",
-      "url": "https://newpol.org/scholars-sign-appeal-in-defense-of-iranian-economist-mohammad-maljoo",
-      "author": "Various International Scholars",
-      "source": "New Politics",
-      "published_at": "2026-12-04T22:18:52+00:00",
-      "content_excerpt": "Leading academics, writers & public intellectuals call for the reversal of Maljoo’s prison sentence & the protection of academic freedom & freedom of expression in Iran. November 30, 2026 Nearly 250 academics, researchers, writers and human rights The post Scholars Sign Appeal in Defense of Iranian Economist, Mohammad Maljoo appeared first on New Politics .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/510ea5ef30314271c94055db.json"
-    },
-    {
-      "id": "24ec73a743435a9211e85ceb",
-      "title": "Anti-Billionaire Rhetoric Isn’t Enough",
-      "url": "https://jacobin.com/2026/12/democrats-midterms-progressive-economic-policy",
-      "author": "Jared Abbott",
-      "source": "Jacobin",
-      "published_at": "2026-12-04T19:52:31+00:00",
-      "content_excerpt": "In the 2026 midterms, Democrats became, at least rhetorically, the party of economic populism , and the populist turn reached deep into the party’s moderate wing. New Hampshire’s Chris Pappas, one of the most economically moderate Senate nominees in the field, promised to “stand up to Donald Trump and people that have rigged the economy in favor of the billionaire class and corporate special interests.” Bobby Pulido, a moderate running in South Texas, struck a similar note, complaining that “politicians have bent over backward to please Wall Street, and Main Street is just drowning.” Senate candidate Mary Peltola, from Alaska, echoed the same theme, warning that “corporate greed is bleeding our state dry.” And Gabe Vasquez, from New Mexico, put it even more bluntly, telling a debate audien",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/24ec73a743435a9211e85ceb.json"
     }
   ]
 }
