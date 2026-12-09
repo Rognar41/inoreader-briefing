@@ -1,27 +1,266 @@
 {
-  "generated_at": "2026-12-08T06:30:30.837028+00:00",
-  "generated_at_jst": "2026-12-08T15:30:30.837028+09:00",
-  "period_start": "2026-12-07T00:30:30.837028+00:00",
+  "generated_at": "2026-12-09T04:15:18.468698+00:00",
+  "generated_at_jst": "2026-12-09T13:15:18.468698+09:00",
+  "period_start": "2026-12-07T22:15:18.468698+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
   "article_count": 20,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "03e53c5a16b35e162b7a2fb6",
-      "title": "Envisioning a socialist society",
-      "url": "https://socialistforum.dsausa.org/uncategorized/envisioning-a-socialist-society",
-      "author": "Socialist Forum",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-07T22:33:19+00:00",
-      "content_excerpt": "Mike Beggs, Ben Burgis, Bhaskar Sunkara, The Blueprint: How Socialism Can Work in the Real World. London and New York, Verso, 2026, 424 pp. The dramatic victories of DSA and DSA-aligned candidates in local, state, and national politics have demonstrated paths to power that were almost unimaginable just a few years ago. These victories came not as flukes but as the products of organizing, messaging, and the increasingly powerful resonance between socialist policy perspectives and the desire of many voters for alternatives to the economic inequalities, elite corruption, and authoritarianism that present-day capitalism has brought upon us. Zohran Mamdani’s sweeping election as New York City’s mayor in 2025 – crushing the massively funded establishment candidates – was just the most prominent ",
+      "id": "cb5f24dcf3c64485e7130685",
+      "title": "The Gambia: Barrow secures third term amid economic discontent and reforms",
+      "url": "https://breakthroughnews.org/2026/12/09/the-gambia-barrow-secures-third-term-amid-economic-discontent-and-reforms",
+      "author": "Nicholas Mwangi",
+      "source": "BT News",
+      "published_at": "2026-12-09T03:50:06+00:00",
+      "content_excerpt": "Gambian President Adama Barrow has secured a third five-year term after winning the country’s presidential election held on December 5, extending his rule to 2032, despite growing public dissatisfaction over the cost of living, electricity shortages, unemployment and the slow pace of democratic reforms. Barrow, the candidate of the ruling National People’s Party (NPP), received 309,774 votes, representing 39.3% of the valid ballots, according to results announced by the Independent Electoral Commission (IEC) on Sunday. His main challenger, Ousainou Darboe of the United Democratic Party (UDP)-led Gambia First Coalition, received 272,222 votes, or 34.5%. Talib Ahmed Bensouda of the UNITE party finished third with 104,489 votes (13.2%), while independent candidate Almameh Gibba received 89,59",
       "source_folders": [
-        "00_毎日確認",
         "06_左派ニュース・社会主義戦略"
       ],
-      "priority": 1,
+      "priority": 2,
       "date_missing": false,
-      "article_path": "articles/03e53c5a16b35e162b7a2fb6.json"
+      "article_path": "articles/cb5f24dcf3c64485e7130685.json"
+    },
+    {
+      "id": "3e4899ad722c9926f5d1d957",
+      "title": "Attacked at home, attackers abroad: Syria’s new rulers and US-dictated security policies",
+      "url": "https://breakthroughnews.org/2026/12/09/attacked-at-home-attackers-abroad-syrias-new-rulers-and-us-dictated-security-policies",
+      "author": "Aseel Saleh",
+      "source": "BT News",
+      "published_at": "2026-12-09T03:50:06+00:00",
+      "content_excerpt": "Two years after Ahmad al-Sharaa and his inner circle took over Syria, controversial developments continue to unfold over their role in both local and regional dynamics. Over this period, Syria’s new rulers have been powerless to stop Israeli incursions and aerial assaults across large swathes of southern Syria, which, in some cases, have reached the capital, Damascus. This happened even though forces affiliated with Syria’s interim government have cracked down on minorities opposing their rule with an iron fist. Read more: Israel launches airstrikes on Syria as sectarian violence continues to spiral The Al-Sharaa administration has further deepened the contradiction in its security policy by allegedly sending troops to Saudi Arabia to support the Mohammed bin Salman administration in its a",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/3e4899ad722c9926f5d1d957.json"
+    },
+    {
+      "id": "620cb92c57517eb529cd19d9",
+      "title": "French government concedes to student mobilizations with education budget boost",
+      "url": "https://breakthroughnews.org/2026/12/08/french-government-concedes-to-student-mobilizations-with-education-budget-boost",
+      "author": "Ana Vračar",
+      "source": "BT News",
+      "published_at": "2026-12-08T21:41:42+00:00",
+      "content_excerpt": "The French government has announced a €2 billion increase for education in the coming budget cycle. Prime Minister Sébastien Lecornu presented the package on Monday, December 7, after more than two months of youth mobilizations . The plan includes additional university places, caps on secondary school class sizes, and a promise to improve study conditions. Read more: Anti-austerity protests continue with force in France During the past months, students galvanized a general uprising against austerity measures imposed by Lecornu and President Emmanuel Macron. In the same period, they led roughly 18 national protests and brought millions of people to the streets. They also joined forces with trade unions and progressive political groups to press for a break with the direction taken by the gov",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/620cb92c57517eb529cd19d9.json"
+    },
+    {
+      "id": "b15225d408dfc3e316cc1ca2",
+      "title": "Sudan welcomes UAE exit from Quad ‘peace effort’, demands end to interference",
+      "url": "https://breakthroughnews.org/2026/12/08/sudan-welcomes-uae-exit-from-quad-peace-effort-demands-end-to-interference",
+      "author": "Pavan Kulkarni",
+      "source": "BT News",
+      "published_at": "2026-12-08T21:41:42+00:00",
+      "content_excerpt": "Welcoming the UAE’s decision to withdraw from the Quad, Sudan’s government said the move will enable positive engagement with other members of the group, namely Saudi Arabia, Egypt, and the US. Formed in September 2025, the Quad was meant to coordinate international efforts to end the war in Sudan. However, one of its members, the UAE, has itself been fueling the war, arming and funding the paramilitary Rapid Support Forces (RSF), which turned against the army in April 2023, hurling the country into a civil war that continues into its fourth year now.​ This has been shown in multiple investigations, including by a UN Panel of Experts in 2024, a UN Fact-Finding Mission in 2026, human rights watchdogs, and several media organizations. Barely a month after the Quad was formed, weapons and mer",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b15225d408dfc3e316cc1ca2.json"
+    },
+    {
+      "id": "1737caf75f45724c1233a20d",
+      "title": "Google Ran Illegal Adds During Brazil’s 2026 Election, Study Reveals",
+      "url": "https://www.brasildefato.com.br/2026/12/08/google-ran-illegal-adds-during-brazils-2026-election-study-reveals",
+      "author": "",
+      "source": "Brasil de Fato",
+      "published_at": "2026-12-08T20:22:02+00:00",
+      "content_excerpt": "A study by Rio de Janeiro Federal University’s NetLab shows that Google repeatedly broke Brazil’s electoral laws during the 2026 election season by running paid ads for candidates on its platforms. The study, which was first reported on by Folha de S. Paulo, shows that some of the ads ran on election day itself, when the law bans any kind of political advertising whatsoever. Brazil’s election laws stipulate that online campaign advertising is only permitted on platforms that formally register with the Superior Electoral Court (Tribunal Superior Eleitoral/TSE) and adhere to mandatory transparency standards. In 2024, Google announced that it was suspending the service in Brazil because it did not agree with the transparency requirements. With Google out, only Meta and the Kwai platform were ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/1737caf75f45724c1233a20d.json"
+    },
+    {
+      "id": "3f0481be8eefa60956193fee",
+      "title": "At this pace, it will take 171 years to achieve gender equality: The Forty-Ninth Newsletter (2026)",
+      "url": "https://mronline.org/2026/12/08/at-this-pace-it-will-take-171-years-to-achieve-gender-equality-the-forty-ninth-newsletter-2026",
+      "author": "Vijay Prashad",
+      "source": "MR Online",
+      "published_at": "2026-12-08T18:13:49+00:00",
+      "content_excerpt": "Gender equality is held back by austerity, debt repayment, and cuts to public services that shift the costs of sustaining life onto women, especially those of the working class. The post At this pace, it will take 171 years to achieve gender equality: The Forty-Ninth Newsletter (2026) appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/3f0481be8eefa60956193fee.json"
+    },
+    {
+      "id": "52ad2cbcf07a43962ac45b48",
+      "title": "Attention Economy Navigator – Year of 2026 w/ Sarah Jaffe",
+      "url": "https://convergencemag.com/podcast/attention-economy-navigator-december-2026",
+      "author": "Cayden Mak",
+      "source": "Convergence",
+      "published_at": "2026-12-08T17:56:21+00:00",
+      "content_excerpt": "This week we are building our Attention Economy Navigator for the entire year of 2026. It’s our guide to what you should be paying more attention to, and what you can probably pay less attention to. And why those stories might not be what you’d assume. Joining to help build this month’s Attention Economy Navigator in real time are journalist and author of From the Ashes: Grief and Revolution… Source",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/52ad2cbcf07a43962ac45b48.json"
+    },
+    {
+      "id": "424228ad2a378d1feaa9172a",
+      "title": "NSA Push to Nationalize AI Encryption Research Is Dangerous Threat to Speech & Security",
+      "url": "https://www.democracynow.org/2026/12/8/ai_threat_to_encryption_security",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-08T16:41:09+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : The National Security Agency, or NSA , the largest U.S. intelligence agency, which dwarfs the CIA , has directed three major AI companies — Google, OpenAI and Anthropic — to limit their research on cryptography, following recent breakthroughs by artificial intelligence systems that found weaknesses in the math behind an encryption standard widely used across the internet and could impact global financial transactions. The directive would also cut off academic researchers’ access to AI tools for encryption research, placing power in the NSA and only its approved researchers to conduct the work. It’s not clear what legal authority the NSA has to impose restrictions. In a press release, the NSA also urged owners of Na",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/424228ad2a378d1feaa9172a.json"
+    },
+    {
+      "id": "b423bc25afa2bdf034407dcb",
+      "title": "Spending Spree: Why Is DHS Overpaying by Hundreds of Millions to Buy ICE Jails & Empty Warehouses?",
+      "url": "https://www.democracynow.org/2026/12/8/delaney_hall_geo_group_dhs_sale",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-08T16:41:09+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : This is Democracy Now! , democracynow.org. I’m Amy Goodman, with Juan González. Over the weekend, the independent investigative outlet Project Salt Box revealed Trump’s Homeland Security Department has agreed to buy New Jersey’s Delaney Hall ICE jail from GEO Group subsidiary CPT Operating Partnership. Several New Jersey elected officials, including Newark Mayor Ras Baraka, warn this is likely an attempt to hinder local and state oversight, as well as civil rights investigations into Delaney Hall amidst mounting reports of medical neglect and abuse. This is Democratic New Jersey Governor Mikie Sherrill. GOV . MIKIE SHERRILL : I don’t think Delaney Hall should be open, and we need to close it. And this doesn’t chang",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b423bc25afa2bdf034407dcb.json"
+    },
+    {
+      "id": "43d7451e876992093638f907",
+      "title": "Hunger Strikes Launched at 8 ICE Jails; Detained Men & NJ Lawmakers Decry Conditions at Delaney Hall",
+      "url": "https://www.democracynow.org/2026/12/8/delaney_hall_jail_conditions_hunger_strike",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-08T16:41:09+00:00",
+      "content_excerpt": "There have been at least eight hunger strikes inside ICE jails across the United States in recent days. One was launched last week at Delaney Hall, the ICE jail in Newark, New Jersey, amid dangerous and inhumane conditions at the facility. This comes after an estimated 300 immigrants joined a labor and hunger strike at Delaney Hall over the summer. At least three immigrants who were detained at Delaney Hall have died in the past year. The ICE jail is operated by the private prison company GEO Group. “Inside, things were awful. They did not give me the medicine I needed,” says Celso René Carías Estrada, an immigrant from Guatemala who suffered an epileptic episode while he was detained at Delaney Hall. “This is a facility that isn’t equipped to properly care for everyone who requires medica",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/43d7451e876992093638f907.json"
+    },
+    {
+      "id": "d742d6a7d3bb65ef3154aa61",
+      "title": "How a statewide grassroots campaign put BDS on the ballot in Illinois",
+      "url": "https://mondoweiss.net/2026/12/how-a-statewide-grassroots-campaign-put-bds-on-the-ballot-in-illinois",
+      "author": "Bryan Maxwell",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-08T16:14:19+00:00",
+      "content_excerpt": "Activists across Illinois ran a historic campaign this election season to hold local referenda supporting the right to boycott. Despite fierce pro-Israel opposition, the campaign demonstrated widespread opposition to the state's anti-BDS law.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/d742d6a7d3bb65ef3154aa61.json"
+    },
+    {
+      "id": "32c47337bb0aae0d09aeff38",
+      "title": "AI: heading for the Holy Grail?",
+      "url": "https://mronline.org/2026/12/08/ai-heading-for-the-holy-grail",
+      "author": "Michael Roberts",
+      "source": "MR Online",
+      "published_at": "2026-12-08T10:01:40+00:00",
+      "content_excerpt": "In a landmark 1965 paper, the British mathematician IJ Good envisaged an “ultraintelligent machine” capable of designing machines more intelligent than itself, which would in turn design even more intelligent machines. The post AI: heading for the Holy Grail? appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/32c47337bb0aae0d09aeff38.json"
+    },
+    {
+      "id": "34adec6b7a127262a2cee043",
+      "title": "No, surveillance pricing bans are not anti-consumer",
+      "url": "https://mronline.org/2026/12/08/no-surveillance-pricing-bans-are-not-anti-consumer",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-08T10:01:40+00:00",
+      "content_excerpt": "The Federal Trade Commission announced on October 28 that nine firms with notoriously opaque algorithm-based pricing methodologies—Delta Air Lines, United Airlines, JetBlue, Lyft, Uber, DoorDash, Instacart, Target and Walmart—have been required to “provide detailed information that will allow the agency to study the use of personal data to set prices and compensation.” The post No, surveillance pricing bans are not anti-consumer appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/34adec6b7a127262a2cee043.json"
+    },
+    {
+      "id": "9a08d3f463325a6876604a67",
+      "title": "Rubio’s “Thymos” and the ideological insecurity of the West",
+      "url": "https://mronline.org/2026/12/08/rubios-thymos-and-the-ideological-insecurity-of-the-west",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-08T10:01:40+00:00",
+      "content_excerpt": "Plato’s deepest fear was the danger of civic disintegration, which arises when the exercise of power (thymos) detaches itself from Reason and Moderation, or when the executive instrument becomes subordinated to private interests. By removing these critical contexts, the rhetoric on the Pnyx elevates a truncated, unbridled thymos into a supreme value. The post Rubio’s “Thymos” and the ideological insecurity of the West appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/9a08d3f463325a6876604a67.json"
+    },
+    {
+      "id": "f86285c0bfb95cf6c788ade1",
+      "title": "The silence over neoliberalism",
+      "url": "https://mronline.org/2026/12/08/the-silence-over-neoliberalism",
+      "author": "Prabhat Patnaik",
+      "source": "MR Online",
+      "published_at": "2026-12-08T10:01:40+00:00",
+      "content_excerpt": "The defeat of the NDA government, though a necessary condition for the defeat of neo-fascism, is by no means a sufficient condition. The post The silence over neoliberalism appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/f86285c0bfb95cf6c788ade1.json"
+    },
+    {
+      "id": "caad89c445286ba6544107a0",
+      "title": "Swedish academic Andreas Malm arrested in France, issued deportation order",
+      "url": "https://mronline.org/2026/12/08/swedish-academic-andreas-malm-arrested-in-france-issued-deportation-order",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-08T08:56:05+00:00",
+      "content_excerpt": "Swedish academic Andreas Malm, a prominent pro-Palestine activist, was detained and issued a deportation order while giving lectures in Paris. The post Swedish academic Andreas Malm arrested in France, issued deportation order appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/caad89c445286ba6544107a0.json"
+    },
+    {
+      "id": "7839611b4b386d94c549cf19",
+      "title": "Ethiopia and Its Contradictions",
+      "url": "https://thetricontinental.org/dossier-ethiopia-and-its-contradictions",
+      "author": "",
+      "source": "[:en]THE TRICONTINENTAL[:es]TRICONTINENTAL[:]",
+      "published_at": "2026-12-08T08:38:56+00:00",
+      "content_excerpt": "This dossier features artwork by Dagim Abebe, a visual artist, writer, and curator based in Addis Ababa, Ethiopia. He holds a BFA in painting and an MFA from the Alle School of Fine Arts and Design, Addis Ababa University, and writes on Ethiopian contemporary art with a focus on memory, identity, and collective experiences. Follow his work on Instagram: @dagim_d_abebe . Cover: Dagim Abebe, Shift in the Mass , 2025. Acrylic on canvas, 120 x 120 cm. Map of the Regions of Ethiopia. Adapted by Tricontinental: Institute for Social Research from a map by Joan Francés Blanc, originally created in 2020 and subsequently updated, via Wikimedia Commons (CC BY-SA 4.0). Adapted map licensed under CC BY-SA 4.0. Introduction: The Logic of Contradiction In November 1969, twenty-four-year-old Wallelign Mek",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/7839611b4b386d94c549cf19.json"
     },
     {
       "id": "e47d67586c341ddd19a3864b",
@@ -67,246 +306,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/e977a63f725358e9aab966fe.json"
-    },
-    {
-      "id": "d11d9eb83b63a5300f4ec3fd",
-      "title": "The US must act to open Strait of Hormuz, says Iran",
-      "url": "https://breakthroughnews.org/2026/12/08/the-us-must-act-to-open-strait-of-hormuz-says-iran",
-      "author": "Abdul Rahman",
-      "source": "BT News",
-      "published_at": "2026-12-08T01:44:06+00:00",
-      "content_excerpt": "Iran’s Foreign Minister Abbas Araghchi reiterated that his country is ready to have a negotiated settlement and normalize transit through the Strait of Hormuz if the US is willing to fulfill his country’s demands, raised earlier. “If they are serious about diplomacy and seeking a negotiated solution, the way is now open. Our proposal is on the table, and they can act on it” as the “ball is entirely in America’s court,” Araghchi said in a TV interview on Sunday, December 6. Iran had submitted its proposal for a negotiated settlement to the US during the UN General Assembly session in September. It had demanded the US fulfill seven of its demands, including the end of the war on all fronts, the lifting of the naval blockade and sanctions imposed during the war, and access to its frozen asset",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/d11d9eb83b63a5300f4ec3fd.json"
-    },
-    {
-      "id": "de85e1d7f4f318327a2efcf2",
-      "title": "As El Niño peaks, Africa braces for worsening hunger crisis",
-      "url": "https://breakthroughnews.org/2026/12/08/as-el-nino-peaks-africa-braces-for-worsening-hunger-crisis",
-      "author": "Pavan Kulkarni",
-      "source": "BT News",
-      "published_at": "2026-12-08T01:44:06+00:00",
-      "content_excerpt": "“The strongest El Niño on record is turning an already overheated world into a planetary pressure cooker,” UN Secretary-General António Guterres warned last week. A weather pattern caused by periodic warming of surface water temperatures in the central and eastern equatorial Pacific Ocean, El Niño disrupts atmospheric circulation, causing droughts, floods, and extreme temperatures worldwide. Beginning in May, the 2026-27 El Niño is peaking. The World Meteorological Organization (WMO) forecasted that the surface temperatures in the central and eastern equatorial Pacific Ocean in December will be 3.7°C higher than normal. In January 2027, it is expected to rise to 3.8°C above the monthly normal, before dropping to 3.4°C above normal in February.​ For the first time ever, the WMO’s Global Pro",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/de85e1d7f4f318327a2efcf2.json"
-    },
-    {
-      "id": "9bd9d3e9a4c5fa02832f2748",
-      "title": "Canada’s role in the global push towards militarization",
-      "url": "https://breakthroughnews.org/2026/12/08/canadas-role-in-the-global-push-towards-militarization",
-      "author": "Peoples Health Dispatch",
-      "source": "BT News",
-      "published_at": "2026-12-08T01:44:06+00:00",
-      "content_excerpt": "Since his election in 2025, Canada’s Prime Minister Mark Carney has brought the country back into the spotlight through his “Elbows Up” ice hockey metaphor against US imperial power. Notwithstanding this rhetoric, Canada is not so distanced from US imperialism – and especially militarization – as Carney’s narrative would suggest. Indeed, Canada has a long history of violent military action both at home and abroad, understanding Canada’s longstanding role is fundamental in order to engage critically with the government’s international posturing. In particular, challenging its role as a benevolent middle power dedicated to peacekeeping and peace-building. Read more: One million students across Europe strike against war and rearmament The reality is starkly different. Beginning with its found",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/9bd9d3e9a4c5fa02832f2748.json"
-    },
-    {
-      "id": "ceb584fc8369e4855e483a3f",
-      "title": "BT LIVE: Will Democrats Cave on Iran? | Europe’s Ukraine ‘Spoilers’ | Hormuz Standoff",
-      "url": "https://breakthroughnews.org/2026/12/07/dec-8-26",
-      "author": "BreakThrough News",
-      "source": "BT News",
-      "published_at": "2026-12-07T23:40:14+00:00",
-      "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/ceb584fc8369e4855e483a3f.json"
-    },
-    {
-      "id": "b8f662a5f29ca71e6d2d0c77",
-      "title": "Staff union and the rank and file",
-      "url": "https://tempestmag.org/2026/12/staff-union-and-the-rank-and-file",
-      "author": "Avery Wear",
-      "source": "Tempest",
-      "published_at": "2026-12-07T23:33:08+00:00",
-      "content_excerpt": "L abor organizers and militants have long debated the relationship between rank-and-file union members and unionized staff. Can rank-and-file members struggling for democracy and control against top officials trust the staff employed by those officials? Do staff unions’ demands for better pay hurt members? Are union staff even necessary? Are these individuals fellow workers? This article recounts recent experience in SEIU 221 in San Diego (the County workers’ union) and PNSWU (Pacific Northwest Staff Workers’ Union), the union representing 221 staffers, to shed light on the above questions. In May of this year, PNSWU struck to raise their pay to the statewide median for SEIU staff. Shortly before the strike, almost half of the PNSWU members attended a Zoom meeting of San Diego Socialists, ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/b8f662a5f29ca71e6d2d0c77.json"
-    },
-    {
-      "id": "908e328d38d1903f18fdcb8f",
-      "title": "“Chilling Effect”: Colorado Immigration Activists Speak Out After Masked Armed Agents Raid Their Home",
-      "url": "https://www.democracynow.org/2026/12/7/colorado_immigrant_rights_activists_raid",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-07T16:28:09+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : Last Tuesday morning around 10 a.m. in Colorado Springs, federal agents raided the home of two immigrant rights activists, Mel Flores and Gabriel Reyes, and seized their electronic devices. The couple co-founded Migra Watch and volunteer with the Colorado Rapid Response Network. Mel Flores is a U.S. Army veteran. Home security footage captured the scene outside the couple’s front door. In the video, half a dozen masked agents with Homeland Security Investigations — that’s HSI , a unit of ICE — arrive at the house and force entry with a battering ram. Shouting from inside, Flores and Reyes can be heard asking agents who they’re looking for and to see a warrant. Mel Flores is then pulled outside and thrown to the gro",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/908e328d38d1903f18fdcb8f.json"
-    },
-    {
-      "id": "c1a5d2520afd0b964b076215",
-      "title": "ICE Agent in San Antonio, TX, Shoots Immigrant José Marcos Izaguirre in the Back, Now Hospitalized",
-      "url": "https://www.democracynow.org/2026/12/7/san_antonio_ice_shooting",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-07T16:28:09+00:00",
-      "content_excerpt": "A 48-year-old Honduran immigrant remains hospitalized after a federal immigration officer shot him in San Antonio, Texas, on Friday. José Marcos Izaguirre was shot outside a shopping center on the city’s North Side after ICE agents pursued him, according to eyewitnesses. Video of the encounter shows Izaguirre bleeding out on the ground after the shooting while ICE agents mill about seemingly without offering aid. The shooting is the latest in a series of violent ICE encounters in Texas, including the shooting of Lorenzo Salgado Araujo in Houston, the shooting of Wilber Rafael Garcés Pérez in Austin and the shooting of Ruben Ray Martinez, a U.S. citizen from San Antonio, in South Padre Island. “Clearly, there is a mandate out of this administration to go after Latino communities,” says Rola",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/c1a5d2520afd0b964b076215.json"
-    },
-    {
-      "id": "d3a7541d01a54ccce697b096",
-      "title": "“My Undesirable Friends: Part II”: Documentary Follows Six Russian Journalists Living in Exile",
-      "url": "https://www.democracynow.org/2026/12/7/my_undesirable_friends",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-07T16:28:09+00:00",
-      "content_excerpt": "We speak with filmmaker Julia Loktev about her films exploring the erosion of press freedom in Russia. My Undesirable Friends: Part II — Exile is a nearly six-hour documentary following independent Russian journalists who fled Russia after the 2022 invasion of Ukraine. Many work at the independent network TV Rain, which launched in Russia in 2010 but was forced into exile in 2022 and now broadcasts from Amsterdam. The film is a follow-up to Julia Loktev’s 2024 film My Undesirable Friends: Part I — Last Air in Moscow , which tracked the journalists in Russia before they went into exile. Loktev says she started filming in Russia as the government “was naming all of these journalists foreign agents,” months before the war started. “Nobody knew at the time that this was all a lead-up to the fu",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/d3a7541d01a54ccce697b096.json"
-    },
-    {
-      "id": "63fee87159453b8f0a339dde",
-      "title": "Analog Players Society – Home In America (feat. Masta Ace)",
-      "url": "https://mronline.org/2026/12/07/analog-players-society-home-in-america-feat-masta-ace",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-07T15:59:51+00:00",
-      "content_excerpt": "“What is Home?” is the enormous question legendary Brooklyn rapper Masta Ace poses on “Home in America,” the critically acclaimed single from Analog Players Society that was released Friday, June 18th via Ropeadope. The post Analog Players Society – Home In America (feat. Masta Ace) appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/63fee87159453b8f0a339dde.json"
-    },
-    {
-      "id": "e99b5d955f753c079aef0ff5",
-      "title": "Inside the DSA campaign to stop Israel-bound explosives from passing through U.S. airports",
-      "url": "https://mondoweiss.net/2026/12/inside-the-dsa-campaign-to-stop-israel-bound-explosives-from-passing-through-u-s-airports",
-      "author": "Joseph Mogul",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-07T15:01:39+00:00",
-      "content_excerpt": "A campaign in New York City to stop the weapon supply chain to Israel from passing through JFK Airport is gaining support among activists, workers, and legislators. Organizers hope the effort can become a national model.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/e99b5d955f753c079aef0ff5.json"
-    },
-    {
-      "id": "084eb721baaf430481391e85",
-      "title": "Israel is attacking Wikipedia (to manipulate AI)",
-      "url": "https://mronline.org/2026/12/07/israel-is-attacking-wikipedia-to-manipulate-ai",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-07T14:57:12+00:00",
-      "content_excerpt": "Wikipedia is under attack from the Israel Lobby and its allies in the U.S. government, who are running a campaign providing “sustained, multi-front external pressure on the platform”. The post Israel is attacking Wikipedia (to manipulate AI) appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/084eb721baaf430481391e85.json"
-    },
-    {
-      "id": "275bf36c3ba62a22848aea30",
-      "title": "Book Review: Decolonization before equality",
-      "url": "https://mondoweiss.net/2026/12/book-review-decolonization-before-equality",
-      "author": "Josh Ruebner",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-07T14:02:35+00:00",
-      "content_excerpt": "In \"Confronting Zionism: Decolonizing Palestine and Building the World Anew,\" Noura Erakat and John Reynold argue that racist and settler-colonial ideologies must be dismantled first to achieve justice and peace between the river and the sea.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/275bf36c3ba62a22848aea30.json"
-    },
-    {
-      "id": "54affeb1d47de75fa0288cf8",
-      "title": "Cuba: Is it a dictatorship or a democracy?",
-      "url": "https://mronline.org/2026/12/07/cuba-is-it-a-dictatorship-or-a-democracy",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-07T13:01:33+00:00",
-      "content_excerpt": "Cuba does not fit the liberal definition of democracy, but it has not been and is not a dictatorship; it is a popular democracy in permanent construction, with its own institutions and verifiable social achievements. The post Cuba: Is it a dictatorship or a democracy? appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/54affeb1d47de75fa0288cf8.json"
-    },
-    {
-      "id": "306e7b5c53e568daa3e7a84c",
-      "title": "Towards a Digital Left International against digital capitalism",
-      "url": "https://mronline.org/2026/12/07/towards-a-digital-left-international-against-digital-capitalism",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-07T13:01:33+00:00",
-      "content_excerpt": "Algorithms and digital platforms are not class neutral. They reflect the interests of those who own them, and their domination has extended from the economy into the shaping of consciousness, surveillance, and warfare. Their growing convergence with the far right heightens the dangers of digital fascism. The post Towards a Digital Left International against digital capitalism appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/306e7b5c53e568daa3e7a84c.json"
-    },
-    {
-      "id": "69890f55b0caedbff7690ef9",
-      "title": "Anne Applebaum on how to sell war with Russia to a reluctant Public: A European 9/11?",
-      "url": "https://mronline.org/2026/12/07/anne-applebaum-on-how-to-sell-war-with-russia-to-a-reluctant-public-a-european-9-11",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-07T11:01:32+00:00",
-      "content_excerpt": "Western warmongers are starting to whisper about the need for a false flag, and the Western mainstream is saying not a single word. The post Anne Applebaum on how to sell war with Russia to a reluctant Public: A European 9/11? appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/69890f55b0caedbff7690ef9.json"
-    },
-    {
-      "id": "8391065b6b590d6b8115a935",
-      "title": "President Maduro from prison: Phone calls, books, and memories of January 3",
-      "url": "https://mronline.org/2026/12/07/president-maduro-from-prison-phone-calls-books-and-memories-of-january-3",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-07T11:01:32+00:00",
-      "content_excerpt": "Currently, Nicolás Maduro is in a general population cell at the Brooklyn prison, which he shares with about fifteen other inmates. The post President Maduro from prison: Phone calls, books, and memories of January 3 appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/8391065b6b590d6b8115a935.json"
     }
   ]
 }
