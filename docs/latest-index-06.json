@@ -1,12 +1,297 @@
 {
-  "generated_at": "2026-12-09T04:15:18.468698+00:00",
-  "generated_at_jst": "2026-12-09T13:15:18.468698+09:00",
-  "period_start": "2026-12-07T22:15:18.468698+00:00",
+  "generated_at": "2026-12-10T08:29:12.325170+00:00",
+  "generated_at_jst": "2026-12-10T17:29:12.325170+09:00",
+  "period_start": "2026-12-09T02:29:12.325170+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
   "article_count": 20,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "59456192e7bc1ece6975a3d0",
+      "title": "Ecuador’s Citizen Revolution party suspended for another 15 months",
+      "url": "https://breakthroughnews.org/2026/12/10/ecuadors-citizen-revolution-party-suspended-for-another-15-months",
+      "author": "BreakThrough News",
+      "source": "BT News",
+      "published_at": "2026-12-10T01:39:46+00:00",
+      "content_excerpt": "A few hours ago, Ecuador’s Contentious-Electoral Tribunal (TCE) announced that it would extend the suspension currently imposed on the main opposition party, the pro-Correa Citizens’ Revolution (RC). This was announced by Joaquín Viteri, a judge on the TCE. With this decision, the TCE will impose the maximum suspension period allowed for a political party, namely 24 months. According to TCE officials , the measure was extended after the Attorney General’s Office requested it due to a prior investigation into the alleged crime of organized criminal activity against RC, in a case known as “Caja Chica.” The Correísmo camp quickly reiterated its accusations against the executive branch, which it accused of using the Attorney General’s Office to persecute opponents and pressure political figure",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/59456192e7bc1ece6975a3d0.json"
+    },
+    {
+      "id": "3915675aaec5bf59d0a27e23",
+      "title": "China says US-Israeli war on Iran has caused serious damage to world economy",
+      "url": "https://breakthroughnews.org/2026/12/10/china-says-us-israeli-war-on-iran-has-caused-serious-damage-to-world-economy",
+      "author": "Abdul Rahman",
+      "source": "BT News",
+      "published_at": "2026-12-10T01:39:46+00:00",
+      "content_excerpt": "China blamed the US and Israel for violating international norms by attacking peaceful nuclear sites in Iran, also claiming the move plunged the region into war which has caused serious consequences for the global economy and prospects of development. “The US and Israel’s brazen military strikes against Iranian nuclear facilities under the supervision of the International Atomic Energy Agency (IAEA) further plunged the Middle East into war, causing serious negative impacts on the world economy and development,” Sun Lei, China’s deputy permanent representative to the UN, said on Monday, December 7, during an open meeting of the UN Security Council. Talking about the current deadlock around Iran’s nuclear program Sun Lei pointed out how the unilateral US withdrawal from the Joint Comprehensi",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/3915675aaec5bf59d0a27e23.json"
+    },
+    {
+      "id": "dcc7ce166042042e1eae2cd6",
+      "title": "BT LIVE: Section 219 Bait-and-Switch? | Noboa’s Drug Trade Scandal | South Korean Troops to Iran?",
+      "url": "https://breakthroughnews.org/2026/12/09/dec-10-26",
+      "author": "BreakThrough News",
+      "source": "BT News",
+      "published_at": "2026-12-09T21:51:22+00:00",
+      "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/dcc7ce166042042e1eae2cd6.json"
+    },
+    {
+      "id": "049047271a2034b641eb6ce9",
+      "title": "Hormuz standoff: Why Iran is betting Trump breaks first | w/ Negar Mortazavi",
+      "url": "https://breakthroughnews.org/2026/12/09/hormuz-standoff-why-iran-is-betting-trump-breaks-first-w-negar-mortazavi",
+      "author": "Rania Khalek",
+      "source": "BT News",
+      "published_at": "2026-12-09T21:51:22+00:00",
+      "content_excerpt": "Iran is ready to reopen the Strait of Hormuz tomorrow if the US lifts its naval blockade today. That’s the message from Tehran, says Negar Mortazavi, senior fellow at the Center for International Policy and host of The Iran Podcast – part of its strategy of “diplomacy and defiance.” Ten months into Trump’s deeply unpopular, stalled-out Iran war, foreign minister Abbas Araghchi is calling it “neither war nor peace,” with no ceasefire or peace deal in sight and each side betting the other breaks first. Mortazavi joins Rania Khalek and Zoe Alexandra to break down why Tehran won’t let the US blockade become a comfortable status quo for Washington, and why it’s willing to escalate step by step in Hormuz if Trump won’t deal. For Iran this is an existential, regime-change war it can outlast, she ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/049047271a2034b641eb6ce9.json"
+    },
+    {
+      "id": "9cb4e25b0c54c4c6dfb32539",
+      "title": "Is Europe blocking peace in Ukraine? | w/ Dr. Anatol Lieven",
+      "url": "https://breakthroughnews.org/2026/12/09/is-europe-blocking-peace-in-ukraine-w-dr-anatol-lieven",
+      "author": "Rania Khalek",
+      "source": "BT News",
+      "published_at": "2026-12-09T21:51:22+00:00",
+      "content_excerpt": "Europe says it wants peace in Ukraine. Anatol Lieven says its conditions are making a deal impossible. After trilateral US-Russia-Ukraine peace talks in Abu Dhabi stalled out last month with no more planned before January, Dr. Anatol Lieven, Director of the Eurasia Program at the Quincy Institute for Responsible Statecraft, joins Zoe Alexandra and Rania Khalek to unpack why Europe’s demands, like deploying troops in Ukraine after the fighting stops, are a nonstarter for Putin, as European governments hype the Russian threat to sell soaring military budgets to angry workers squeezed by austerity at home. Lieven digs into how the Ukraine war is spreading to Africa and Latin America, from Zelensky bragging about sinking a Russian warship in Libya to mercenaries from Colombia, Mexico and Brazi",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/9cb4e25b0c54c4c6dfb32539.json"
+    },
+    {
+      "id": "9bb24524613616febc4b48f4",
+      "title": "Why Trump can’t break Cuba: US oil blockade hits one year",
+      "url": "https://breakthroughnews.org/2026/12/08/why-trump-cant-break-cuba-us-oil-blockade-hits-one-year",
+      "author": "Rania Khalek",
+      "source": "BT News",
+      "published_at": "2026-12-09T21:51:22+00:00",
+      "content_excerpt": "Trump says Cuba’s day is “coming soon.” But a year into the brutal US oil blockade, Havana isn’t blinking. Trump told defense industry insiders at the Reagan Library on Friday that Cuba is “at the end,” and that Marco Rubio will “probably be the one that gets that assignment.” It’s the latest in a year of escalating US threats, since Washington cut off Venezuelan oil shipments to the island in December 2025 before kidnapping Venezuelan President Nicolás Maduro and his wife, Cilia Flores, in January. Zoe Alexandra and Rania Khalek break down how the near-total fuel blockade has pushed Cuba into chronic blackouts and dangerous shortages, and why the latest provocations, including a Canadian pilot who flew from Florida to drop anti-government leaflets over Havana, amount to a campaign to forc",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/9bb24524613616febc4b48f4.json"
+    },
+    {
+      "id": "c4b88e063d298d164aef44ce",
+      "title": "Surging armed violence in DRC will make Ebola containment ‘nearly impossible’: WHO chief",
+      "url": "https://breakthroughnews.org/2026/12/09/surging-armed-violence-in-drc-will-make-ebola-containment-nearly-impossible-who-chief",
+      "author": "Pavan Kulkarni",
+      "source": "BT News",
+      "published_at": "2026-12-09T20:47:00+00:00",
+      "content_excerpt": "Amid a surge in violence, as multiple armed groups fight to grab the mineral-rich regions in the eastern and northeastern Democratic Republic of Congo (DRC), the WHO’s director-general, Tedros Ghebreyesus, warned that containing the Ebola virus “will become nearly impossible.” ​ Caused by the Bundibugyo strain of the virus, the disease, which has no approved treatment yet, has killed at least 6,416 people, nearly half of the 12,888 confirmed cases as of December 7 , in less than seven months since the epidemic was declared on May 15. It is the fastest-spreading Ebola outbreak on record even though the official figures are almost certainly a significant undercount due to poor surveillance coverage, combined with the fact that community transmission had already begun by mid-February, months ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c4b88e063d298d164aef44ce.json"
+    },
+    {
+      "id": "297711cfd33fda6aeedfb51f",
+      "title": "Will the Democrats end the Iran war this week?",
+      "url": "https://breakthroughnews.org/2026/12/08/will-the-democrats-end-the-iran-war-this-week",
+      "author": "Rania Khalek",
+      "source": "BT News",
+      "published_at": "2026-12-09T20:47:00+00:00",
+      "content_excerpt": "Democrats are positioned to cut off funding for Trump’s war on Iran – the first time since Vietnam that Congress could defund an active US war. With the December 11 deadline fast approaching for what could be the fourth government shutdown in Trump’s second term, Nathan Thompson, senior policy advisor at Just Foreign Policy, joins Rania Khalek and Zoe Alexandra to break down the fight on Capitol Hill over whether the must-pass continuing resolution (CR) will keep funding his war on Iran. On Tuesday Sens. Tammy Duckworth and Tim Kaine said they’re in “shouting distance” of a deal to cut Pentagon funding for offensive operations, which they say must include the US naval blockade of Iran in the Strait of Hormuz. But weeks after their party swept the midterms on a clear mandate to really, actu",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/297711cfd33fda6aeedfb51f.json"
+    },
+    {
+      "id": "c853212d20f12ca79e7e295f",
+      "title": "Protests spread across Lebanon as government moves to prosecute the resistance",
+      "url": "https://mondoweiss.net/2026/12/protests-spread-across-lebanon-as-government-moves-to-prosecute-the-resistance",
+      "author": "Roqayah Chamseddine",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-09T16:26:50+00:00",
+      "content_excerpt": "As Israeli forces continue to occupy parts of southern Lebanon, resistance supporters challenge a state they say has failed to defend them.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c853212d20f12ca79e7e295f.json"
+    },
+    {
+      "id": "4f9cdf68c3cf50c0c375d18b",
+      "title": "Alexandria Ocasio-Cortez Runs for Senate: How She Has Already Changed the Democratic Party",
+      "url": "https://www.democracynow.org/2026/12/9/aoc_senate_run",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-09T16:19:30+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. ANJALI KAMAT : New York Congresswoman Alexandria Ocasio-Cortez has announced she will run for U.S. Senate in 2028, seeking to fill the seat held by Senator Chuck Schumer, who said on Sunday that he will not seek reelection. AOC has been a leading progressive voice in Washington since pulling off a historic upset in 2018. Her announcement on Tuesday ended speculation that she might run for president in 2028. In November, she was voted overwhelmingly by members of the Democratic Socialists of America as the favorite for the presidential contest. This is part of the video she released on Tuesday. REP . ALEXANDRIA OCASIO - CORTEZ : Since our election in 2018, everyday people across New York state and the country have begun to elect ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/4f9cdf68c3cf50c0c375d18b.json"
+    },
+    {
+      "id": "3c03b916151cc352d8f6957f",
+      "title": "Tax the Rich: NYC Mayor Mamdani Pushes Sweeping New Plan to Raise $8 billion",
+      "url": "https://www.democracynow.org/2026/12/9/mamdani_tax_the_rich",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-09T16:19:30+00:00",
+      "content_excerpt": "We continue our conversation with Bhaskar Sunkara, president of The Nation and founding editor of Jacobin , about the state of the political left in the United States. He says populist demands like taxing the rich have gained mainstream acceptance, as evidenced by New York Governor Kathy Hochul’s proposal to raise $3 billion annually in new revenue for childcare by taxing corporations and wealthy individuals. New York Mayor Zohran Mamdani, meanwhile, is pushing for even more aggressive taxes on the rich. “We’re trying to fund the public services that allow New Yorkers, working class New Yorkers, to stay in the city, and we are truly talking about a program that increases the tax rate of around 1% of the population, but benefits 100% of the population,” says Sunkara.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/3c03b916151cc352d8f6957f.json"
+    },
+    {
+      "id": "584cb240aa98a4afab57804f",
+      "title": "“We Are Jacky”: Seeking Justice for Chinese Immigrant Killed in NYC Without Sowing Racial Division",
+      "url": "https://www.democracynow.org/2026/12/9/jacky_liang",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-09T16:19:30+00:00",
+      "content_excerpt": "Community members in New York City are demanding justice for Liang Jie Cai, a 42-year-old Chinese immigrant chef known as Jacky, who died last week, nine days after being brutally beaten on a subway platform on Thanksgiving eve. Cai suffered a fractured skull, brain bleeding and paralysis. Three young people — 17, 15 and 13 years old — were arrested in connection with the attack and face charges. The killing has reignited concerns among Asian Americans about discrimination and violence, which spiked during the COVID -19 pandemic, but many community leaders also warn that the tragedy must not be exploited to fuel anti-Black racism. “Our community since 2020 has experienced nonstop violence, harassment, racial bias, immigration enforcement, that has gotten us to a place of a breaking point,”",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/584cb240aa98a4afab57804f.json"
+    },
+    {
+      "id": "14c979a150c41fea3f842a93",
+      "title": "Climate Scholar Andreas Malm Speaks Out After Being Deported by France, Barred by U.K. over Palestine",
+      "url": "https://www.democracynow.org/2026/12/9/andreas_malm",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-09T16:19:30+00:00",
+      "content_excerpt": "Swedish climate scholar and activist Andreas Malm was deported from France Friday after being detained in Paris, where he was set to speak at an academic conference. French authorities accused Malm of promoting “radical ecology” and said he posed a threat to public order. “Before the seminar was going to take place, the state decided to send in these cops to abduct me and deport me,” says Malm, speaking to Democracy Now! from Malmö, Sweden. “No one has heard of a case like that before in academia.” Malm is an associate professor at Lund University and author of the best-selling book How to Blow Up a Pipeline , as well as an outspoken advocate for Palestinian rights. He was previously barred from entering the United Kingdom to speak alongside Huda Ammori, the co-founder of the proscribed gr",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/14c979a150c41fea3f842a93.json"
+    },
+    {
+      "id": "ebde91a05567c0ca18d29078",
+      "title": "Protests are mounting in southern Syria as locals fight back Israeli encroachment",
+      "url": "https://mondoweiss.net/2026/12/protests-are-mounting-in-southern-syria-as-locals-fight-back-israeli-encroachment",
+      "author": "Huda Mattar",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-09T14:47:30+00:00",
+      "content_excerpt": "For nearly two years, residents of Quneitra and Daraa have held demonstrations, negotiated with UN peacekeepers, and blocked roads in response to Israel's military presence in Syria.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/ebde91a05567c0ca18d29078.json"
+    },
+    {
+      "id": "3fe201dbf981618501ccbac2",
+      "title": "University of Toronto proves its critics right by rejecting racism report",
+      "url": "https://mronline.org/2026/12/09/university-of-toronto-proves-its-critics-right-by-rejecting-racism-report",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-09T14:22:34+00:00",
+      "content_excerpt": "A major report on campus discrimination is met with deflection and denial. The post University of Toronto proves its critics right by rejecting racism report appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/3fe201dbf981618501ccbac2.json"
+    },
+    {
+      "id": "2f993f655557c56849e00cec",
+      "title": "The privatisation of history",
+      "url": "https://mronline.org/2026/12/09/the-privatisation-of-history",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-09T13:18:18+00:00",
+      "content_excerpt": "Terina Hine on dinosaur prospecting and the insatiable appetite of the super-rich. The post The privatisation of history appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/2f993f655557c56849e00cec.json"
+    },
+    {
+      "id": "3a1fb789f14df2920a4eec61",
+      "title": "Should Nonprofit Workers Join a General Strike?",
+      "url": "https://convergencemag.com/articles/should-nonprofit-workers-join-a-general-strike",
+      "author": "Whitney Washington",
+      "source": "Convergence",
+      "published_at": "2026-12-09T13:14:50+00:00",
+      "content_excerpt": "I went to a speed dating event recently and the topic of my job came up in several of the 6-minute mini-dates I had that night. Once I said I worked for a nonprofit, the man across from me would inevitably mention that I was “noble” or “compassionate.” Those exact perceptions of nonprofit workers leave many of us vulnerable to exploitation. We face long hours, brutal treatment… Source",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/3a1fb789f14df2920a4eec61.json"
+    },
+    {
+      "id": "0bda1f2801b12bd1a975dacb",
+      "title": "Bronx nurses replaced by A.I.",
+      "url": "https://mronline.org/2026/12/09/bronx-nurses-replaced-by-a-i",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-09T11:15:29+00:00",
+      "content_excerpt": "Montefiore Hospital in the Bronx laid off a dozen registered nurses, to be replaced by an outsourced A.I. program, according to the New York State Nurses Association. The post Bronx nurses replaced by A.I. appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/0bda1f2801b12bd1a975dacb.json"
+    },
+    {
+      "id": "bc08ef37ab0e6eb9d8791789",
+      "title": "UN General Assembly renews UNRWA mandate for another three years",
+      "url": "https://mronline.org/2026/12/09/un-general-assembly-renews-unrwa-mandate-for-another-three-years",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-09T10:19:37+00:00",
+      "content_excerpt": "The UN renewed the mandate ofUNRWA for another three years, with 148 countries voting in favour, 11 against and 20 abstaining. The post UN General Assembly renews UNRWA mandate for another three years appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/bc08ef37ab0e6eb9d8791789.json"
+    },
     {
       "id": "cb5f24dcf3c64485e7130685",
       "title": "The Gambia: Barrow secures third term amid economic discontent and reforms",
@@ -21,291 +306,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/cb5f24dcf3c64485e7130685.json"
-    },
-    {
-      "id": "3e4899ad722c9926f5d1d957",
-      "title": "Attacked at home, attackers abroad: Syria’s new rulers and US-dictated security policies",
-      "url": "https://breakthroughnews.org/2026/12/09/attacked-at-home-attackers-abroad-syrias-new-rulers-and-us-dictated-security-policies",
-      "author": "Aseel Saleh",
-      "source": "BT News",
-      "published_at": "2026-12-09T03:50:06+00:00",
-      "content_excerpt": "Two years after Ahmad al-Sharaa and his inner circle took over Syria, controversial developments continue to unfold over their role in both local and regional dynamics. Over this period, Syria’s new rulers have been powerless to stop Israeli incursions and aerial assaults across large swathes of southern Syria, which, in some cases, have reached the capital, Damascus. This happened even though forces affiliated with Syria’s interim government have cracked down on minorities opposing their rule with an iron fist. Read more: Israel launches airstrikes on Syria as sectarian violence continues to spiral The Al-Sharaa administration has further deepened the contradiction in its security policy by allegedly sending troops to Saudi Arabia to support the Mohammed bin Salman administration in its a",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/3e4899ad722c9926f5d1d957.json"
-    },
-    {
-      "id": "620cb92c57517eb529cd19d9",
-      "title": "French government concedes to student mobilizations with education budget boost",
-      "url": "https://breakthroughnews.org/2026/12/08/french-government-concedes-to-student-mobilizations-with-education-budget-boost",
-      "author": "Ana Vračar",
-      "source": "BT News",
-      "published_at": "2026-12-08T21:41:42+00:00",
-      "content_excerpt": "The French government has announced a €2 billion increase for education in the coming budget cycle. Prime Minister Sébastien Lecornu presented the package on Monday, December 7, after more than two months of youth mobilizations . The plan includes additional university places, caps on secondary school class sizes, and a promise to improve study conditions. Read more: Anti-austerity protests continue with force in France During the past months, students galvanized a general uprising against austerity measures imposed by Lecornu and President Emmanuel Macron. In the same period, they led roughly 18 national protests and brought millions of people to the streets. They also joined forces with trade unions and progressive political groups to press for a break with the direction taken by the gov",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/620cb92c57517eb529cd19d9.json"
-    },
-    {
-      "id": "b15225d408dfc3e316cc1ca2",
-      "title": "Sudan welcomes UAE exit from Quad ‘peace effort’, demands end to interference",
-      "url": "https://breakthroughnews.org/2026/12/08/sudan-welcomes-uae-exit-from-quad-peace-effort-demands-end-to-interference",
-      "author": "Pavan Kulkarni",
-      "source": "BT News",
-      "published_at": "2026-12-08T21:41:42+00:00",
-      "content_excerpt": "Welcoming the UAE’s decision to withdraw from the Quad, Sudan’s government said the move will enable positive engagement with other members of the group, namely Saudi Arabia, Egypt, and the US. Formed in September 2025, the Quad was meant to coordinate international efforts to end the war in Sudan. However, one of its members, the UAE, has itself been fueling the war, arming and funding the paramilitary Rapid Support Forces (RSF), which turned against the army in April 2023, hurling the country into a civil war that continues into its fourth year now.​ This has been shown in multiple investigations, including by a UN Panel of Experts in 2024, a UN Fact-Finding Mission in 2026, human rights watchdogs, and several media organizations. Barely a month after the Quad was formed, weapons and mer",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/b15225d408dfc3e316cc1ca2.json"
-    },
-    {
-      "id": "1737caf75f45724c1233a20d",
-      "title": "Google Ran Illegal Adds During Brazil’s 2026 Election, Study Reveals",
-      "url": "https://www.brasildefato.com.br/2026/12/08/google-ran-illegal-adds-during-brazils-2026-election-study-reveals",
-      "author": "",
-      "source": "Brasil de Fato",
-      "published_at": "2026-12-08T20:22:02+00:00",
-      "content_excerpt": "A study by Rio de Janeiro Federal University’s NetLab shows that Google repeatedly broke Brazil’s electoral laws during the 2026 election season by running paid ads for candidates on its platforms. The study, which was first reported on by Folha de S. Paulo, shows that some of the ads ran on election day itself, when the law bans any kind of political advertising whatsoever. Brazil’s election laws stipulate that online campaign advertising is only permitted on platforms that formally register with the Superior Electoral Court (Tribunal Superior Eleitoral/TSE) and adhere to mandatory transparency standards. In 2024, Google announced that it was suspending the service in Brazil because it did not agree with the transparency requirements. With Google out, only Meta and the Kwai platform were ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/1737caf75f45724c1233a20d.json"
-    },
-    {
-      "id": "3f0481be8eefa60956193fee",
-      "title": "At this pace, it will take 171 years to achieve gender equality: The Forty-Ninth Newsletter (2026)",
-      "url": "https://mronline.org/2026/12/08/at-this-pace-it-will-take-171-years-to-achieve-gender-equality-the-forty-ninth-newsletter-2026",
-      "author": "Vijay Prashad",
-      "source": "MR Online",
-      "published_at": "2026-12-08T18:13:49+00:00",
-      "content_excerpt": "Gender equality is held back by austerity, debt repayment, and cuts to public services that shift the costs of sustaining life onto women, especially those of the working class. The post At this pace, it will take 171 years to achieve gender equality: The Forty-Ninth Newsletter (2026) appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/3f0481be8eefa60956193fee.json"
-    },
-    {
-      "id": "52ad2cbcf07a43962ac45b48",
-      "title": "Attention Economy Navigator – Year of 2026 w/ Sarah Jaffe",
-      "url": "https://convergencemag.com/podcast/attention-economy-navigator-december-2026",
-      "author": "Cayden Mak",
-      "source": "Convergence",
-      "published_at": "2026-12-08T17:56:21+00:00",
-      "content_excerpt": "This week we are building our Attention Economy Navigator for the entire year of 2026. It’s our guide to what you should be paying more attention to, and what you can probably pay less attention to. And why those stories might not be what you’d assume. Joining to help build this month’s Attention Economy Navigator in real time are journalist and author of From the Ashes: Grief and Revolution… Source",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/52ad2cbcf07a43962ac45b48.json"
-    },
-    {
-      "id": "424228ad2a378d1feaa9172a",
-      "title": "NSA Push to Nationalize AI Encryption Research Is Dangerous Threat to Speech & Security",
-      "url": "https://www.democracynow.org/2026/12/8/ai_threat_to_encryption_security",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-08T16:41:09+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : The National Security Agency, or NSA , the largest U.S. intelligence agency, which dwarfs the CIA , has directed three major AI companies — Google, OpenAI and Anthropic — to limit their research on cryptography, following recent breakthroughs by artificial intelligence systems that found weaknesses in the math behind an encryption standard widely used across the internet and could impact global financial transactions. The directive would also cut off academic researchers’ access to AI tools for encryption research, placing power in the NSA and only its approved researchers to conduct the work. It’s not clear what legal authority the NSA has to impose restrictions. In a press release, the NSA also urged owners of Na",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/424228ad2a378d1feaa9172a.json"
-    },
-    {
-      "id": "b423bc25afa2bdf034407dcb",
-      "title": "Spending Spree: Why Is DHS Overpaying by Hundreds of Millions to Buy ICE Jails & Empty Warehouses?",
-      "url": "https://www.democracynow.org/2026/12/8/delaney_hall_geo_group_dhs_sale",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-08T16:41:09+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : This is Democracy Now! , democracynow.org. I’m Amy Goodman, with Juan González. Over the weekend, the independent investigative outlet Project Salt Box revealed Trump’s Homeland Security Department has agreed to buy New Jersey’s Delaney Hall ICE jail from GEO Group subsidiary CPT Operating Partnership. Several New Jersey elected officials, including Newark Mayor Ras Baraka, warn this is likely an attempt to hinder local and state oversight, as well as civil rights investigations into Delaney Hall amidst mounting reports of medical neglect and abuse. This is Democratic New Jersey Governor Mikie Sherrill. GOV . MIKIE SHERRILL : I don’t think Delaney Hall should be open, and we need to close it. And this doesn’t chang",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/b423bc25afa2bdf034407dcb.json"
-    },
-    {
-      "id": "43d7451e876992093638f907",
-      "title": "Hunger Strikes Launched at 8 ICE Jails; Detained Men & NJ Lawmakers Decry Conditions at Delaney Hall",
-      "url": "https://www.democracynow.org/2026/12/8/delaney_hall_jail_conditions_hunger_strike",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-08T16:41:09+00:00",
-      "content_excerpt": "There have been at least eight hunger strikes inside ICE jails across the United States in recent days. One was launched last week at Delaney Hall, the ICE jail in Newark, New Jersey, amid dangerous and inhumane conditions at the facility. This comes after an estimated 300 immigrants joined a labor and hunger strike at Delaney Hall over the summer. At least three immigrants who were detained at Delaney Hall have died in the past year. The ICE jail is operated by the private prison company GEO Group. “Inside, things were awful. They did not give me the medicine I needed,” says Celso René Carías Estrada, an immigrant from Guatemala who suffered an epileptic episode while he was detained at Delaney Hall. “This is a facility that isn’t equipped to properly care for everyone who requires medica",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/43d7451e876992093638f907.json"
-    },
-    {
-      "id": "d742d6a7d3bb65ef3154aa61",
-      "title": "How a statewide grassroots campaign put BDS on the ballot in Illinois",
-      "url": "https://mondoweiss.net/2026/12/how-a-statewide-grassroots-campaign-put-bds-on-the-ballot-in-illinois",
-      "author": "Bryan Maxwell",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-08T16:14:19+00:00",
-      "content_excerpt": "Activists across Illinois ran a historic campaign this election season to hold local referenda supporting the right to boycott. Despite fierce pro-Israel opposition, the campaign demonstrated widespread opposition to the state's anti-BDS law.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/d742d6a7d3bb65ef3154aa61.json"
-    },
-    {
-      "id": "32c47337bb0aae0d09aeff38",
-      "title": "AI: heading for the Holy Grail?",
-      "url": "https://mronline.org/2026/12/08/ai-heading-for-the-holy-grail",
-      "author": "Michael Roberts",
-      "source": "MR Online",
-      "published_at": "2026-12-08T10:01:40+00:00",
-      "content_excerpt": "In a landmark 1965 paper, the British mathematician IJ Good envisaged an “ultraintelligent machine” capable of designing machines more intelligent than itself, which would in turn design even more intelligent machines. The post AI: heading for the Holy Grail? appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/32c47337bb0aae0d09aeff38.json"
-    },
-    {
-      "id": "34adec6b7a127262a2cee043",
-      "title": "No, surveillance pricing bans are not anti-consumer",
-      "url": "https://mronline.org/2026/12/08/no-surveillance-pricing-bans-are-not-anti-consumer",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-08T10:01:40+00:00",
-      "content_excerpt": "The Federal Trade Commission announced on October 28 that nine firms with notoriously opaque algorithm-based pricing methodologies—Delta Air Lines, United Airlines, JetBlue, Lyft, Uber, DoorDash, Instacart, Target and Walmart—have been required to “provide detailed information that will allow the agency to study the use of personal data to set prices and compensation.” The post No, surveillance pricing bans are not anti-consumer appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/34adec6b7a127262a2cee043.json"
-    },
-    {
-      "id": "9a08d3f463325a6876604a67",
-      "title": "Rubio’s “Thymos” and the ideological insecurity of the West",
-      "url": "https://mronline.org/2026/12/08/rubios-thymos-and-the-ideological-insecurity-of-the-west",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-08T10:01:40+00:00",
-      "content_excerpt": "Plato’s deepest fear was the danger of civic disintegration, which arises when the exercise of power (thymos) detaches itself from Reason and Moderation, or when the executive instrument becomes subordinated to private interests. By removing these critical contexts, the rhetoric on the Pnyx elevates a truncated, unbridled thymos into a supreme value. The post Rubio’s “Thymos” and the ideological insecurity of the West appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/9a08d3f463325a6876604a67.json"
-    },
-    {
-      "id": "f86285c0bfb95cf6c788ade1",
-      "title": "The silence over neoliberalism",
-      "url": "https://mronline.org/2026/12/08/the-silence-over-neoliberalism",
-      "author": "Prabhat Patnaik",
-      "source": "MR Online",
-      "published_at": "2026-12-08T10:01:40+00:00",
-      "content_excerpt": "The defeat of the NDA government, though a necessary condition for the defeat of neo-fascism, is by no means a sufficient condition. The post The silence over neoliberalism appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/f86285c0bfb95cf6c788ade1.json"
-    },
-    {
-      "id": "caad89c445286ba6544107a0",
-      "title": "Swedish academic Andreas Malm arrested in France, issued deportation order",
-      "url": "https://mronline.org/2026/12/08/swedish-academic-andreas-malm-arrested-in-france-issued-deportation-order",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-08T08:56:05+00:00",
-      "content_excerpt": "Swedish academic Andreas Malm, a prominent pro-Palestine activist, was detained and issued a deportation order while giving lectures in Paris. The post Swedish academic Andreas Malm arrested in France, issued deportation order appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/caad89c445286ba6544107a0.json"
-    },
-    {
-      "id": "7839611b4b386d94c549cf19",
-      "title": "Ethiopia and Its Contradictions",
-      "url": "https://thetricontinental.org/dossier-ethiopia-and-its-contradictions",
-      "author": "",
-      "source": "[:en]THE TRICONTINENTAL[:es]TRICONTINENTAL[:]",
-      "published_at": "2026-12-08T08:38:56+00:00",
-      "content_excerpt": "This dossier features artwork by Dagim Abebe, a visual artist, writer, and curator based in Addis Ababa, Ethiopia. He holds a BFA in painting and an MFA from the Alle School of Fine Arts and Design, Addis Ababa University, and writes on Ethiopian contemporary art with a focus on memory, identity, and collective experiences. Follow his work on Instagram: @dagim_d_abebe . Cover: Dagim Abebe, Shift in the Mass , 2025. Acrylic on canvas, 120 x 120 cm. Map of the Regions of Ethiopia. Adapted by Tricontinental: Institute for Social Research from a map by Joan Francés Blanc, originally created in 2020 and subsequently updated, via Wikimedia Commons (CC BY-SA 4.0). Adapted map licensed under CC BY-SA 4.0. Introduction: The Logic of Contradiction In November 1969, twenty-four-year-old Wallelign Mek",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/7839611b4b386d94c549cf19.json"
-    },
-    {
-      "id": "e47d67586c341ddd19a3864b",
-      "title": "Israel assassinates new Al-Qassam commander Nafez Sabih in Gaza",
-      "url": "https://breakthroughnews.org/2026/12/08/israel-assassinates-new-al-qassam-commander-nafez-sabih-in-gaza",
-      "author": "Aseel Saleh",
-      "source": "BT News",
-      "published_at": "2026-12-08T02:42:34+00:00",
-      "content_excerpt": "At least six people , including a child, were killed after Israeli warplanes launched airstrikes on a residential apartment in Gaza City on Sunday, December 6. Twelve other people were reportedly injured in the offensive. The Israeli forces announced that the head of the Al-Qassam Brigades, the military wing of Hamas, Nafez Sabih was assassinated in the assault and that the operation was carried out in cooperation with the Israel Security Agency (also known as Shin Bet or Shabak ). Sabih is the fifth Al-Qassam commander to be killed by Israel since it began the genocidal aggression on Gaza on October 7, 2023, following Mohammad al-Deif , Mohammad Sinwar, Izz al-Din al-Haddad , and Mohammed Odeh . Read more: Hamas confirms the assassination of Abu Obaida and four other Al-Qassam commanders ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/e47d67586c341ddd19a3864b.json"
-    },
-    {
-      "id": "d9333c8713d13f9274f1b875",
-      "title": "Modern Money Lab U.S.",
-      "url": "https://mronline.org/2026/12/07/modern-money-lab-u-s",
-      "author": "Scott Ferguson",
-      "source": "MR Online",
-      "published_at": "2026-12-08T01:53:57+00:00",
-      "content_excerpt": "This month on Money on the Left, we speak with Patrick Loftus and Trip Powers, Communications and Advocacy leads for Modern Money Lab U.S. (MML U.S.). The post Modern Money Lab U.S. appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/d9333c8713d13f9274f1b875.json"
-    },
-    {
-      "id": "e977a63f725358e9aab966fe",
-      "title": "Haitian and Salvadoran movements sound the alarm as Bukele celebrates troop deployment to Haiti",
-      "url": "https://breakthroughnews.org/2026/12/08/haitian-and-salvadoran-movements-sound-the-alarm-as-bukele-celebrates-troop-deployment-to-haiti",
-      "author": "Pablo Meriguet",
-      "source": "BT News",
-      "published_at": "2026-12-08T01:44:06+00:00",
-      "content_excerpt": "El Salvador’s deployment of nearly 2,500 soldiers to Haiti marks a new escalation in foreign military involvement in the Caribbean nation, raising serious questions about Haitian sovereignty and the future of the country’s political crisis. While President Nayib Bukele presents the operation as a contribution to combating gang violence, Haitian and Salvadoran social movements denounce it as another act of foreign interference. Grassroots organizers in Haiti argue that the country’s crisis has structural roots (poverty, social exclusion, and the arms trade) that will only be exacerbated by foreign military force. Salvadoran organizers, meanwhile, warn that the intervention is also an attempt to export Bukele’s model of militarization, mass incarceration, and the erosion of democratic rights",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/e977a63f725358e9aab966fe.json"
     }
   ]
 }
