@@ -1,311 +1,311 @@
 {
-  "generated_at": "2026-12-10T08:29:12.325170+00:00",
-  "generated_at_jst": "2026-12-10T17:29:12.325170+09:00",
-  "period_start": "2026-12-09T02:29:12.325170+00:00",
+  "generated_at": "2026-12-11T09:49:34.157274+00:00",
+  "generated_at_jst": "2026-12-11T18:49:34.157274+09:00",
+  "period_start": "2026-12-10T03:49:34.157274+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
   "article_count": 20,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "ec4e4cb7bedf48457657fe8b",
-      "title": "Ending Violence Against Women and Girls",
-      "url": "https://newpol.org/ending-violence-against-women-and-girls",
-      "author": "Elahe Amani",
-      "source": "New Politics",
-      "published_at": "2026-12-10T06:28:08+00:00",
-      "content_excerpt": "The 16 Days of Activism campaign reminds us that violence against women and girls is not inevitable. It is preventable, and ending it is a collective responsibility. Justice Cannot Wait: Ending Violence Against Women and Girls—Global Commitments, U.S. Abstention, and The post Ending Violence Against Women and Girls appeared first on New Politics .",
+      "id": "9ff32854bf240aaa02437bc0",
+      "title": "Will Politics Really Change",
+      "url": "https://www.laprogressive.com/election-and-campaigns/will-politics-really-change",
+      "author": "Melina Abdullah",
+      "source": "LA Progressive",
+      "published_at": "2026-12-11T02:57:15+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. “Go, WOMEN!!!!” yelled the 25-year-old blonde behind the coffee bar on Monday morning. Just before the official inauguration of California’s legislature, Close the Gap was celebrating the hard won fight for gender parity. The K Street restaurant was abuzz with state assemblymembers and senators – most of them women, with a few progressive men, labor leaders, community organizers, and lobbyists…lots of lobbyists. For the rest of the day and into the evening, nearly every capitol-area venue overflowed. A day of political partyhopping. Folks were almost giddy…hugs all around, selfies, food, open bars, and laughter. The biggest was the afternoon mixer for the diversity caucuses",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/ec4e4cb7bedf48457657fe8b.json"
+      "article_path": "articles/9ff32854bf240aaa02437bc0.json"
     },
     {
-      "id": "a7d56d9cc112292be2e77198",
-      "title": "If You Want to Win, Learn to Think From Other People’s Perspective",
-      "url": "https://convergencemag.com/articles/if-you-want-to-win-learn-to-think-from-other-peoples-perspective",
+      "id": "b78419edf207a5b5af407f71",
+      "title": "Gaza Genocide Debate",
+      "url": "https://www.laprogressive.com/foreign-policy/gaza-genocide-debate",
+      "author": "Jamal Kanj",
+      "source": "LA Progressive",
+      "published_at": "2026-12-11T02:57:15+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Israel’s genocide in Gaza is being perpetrated on two fronts. The first is the physical destruction of a people and their homeland. The second is the effort to normalise that destruction through a chorus of prominent apologists, in suits and ties, excusing Israel’s genocide and minimising Palestinian suffering. You would never have seen pundits on mainstream media attempting to normalise the Holocaust, slavery, or war crimes in Cambodia, Bosnia, or Myanmar. Yet, Zionist Jewish personalities such as French philosopher Bernard-Henri Lévy, US author Sam Harris, and US lawyer Alan Dershowitz, and many others are repeatedly given platforms to whitewash Israel’s war crimes. They ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/b78419edf207a5b5af407f71.json"
+    },
+    {
+      "id": "fc7e3554305bdd58321b6b9f",
+      "title": "Black Agenda Radio December 11, 2026",
+      "url": "https://blackagendareport.com/black-agenda-radio-december-11-2026",
+      "author": "bareditors",
+      "source": "Black Agenda Report",
+      "published_at": "2026-12-11T02:03:52+00:00",
+      "content_excerpt": "Black Agenda Radio December 11, 2026 Authors Black Agenda Radio with Margaret Kimberley bareditors Fri, 12/11/2026 - 07:06 Black Agenda Radio · Black Agenda Radio December 11, 2026 In this week’s segment, we discuss how a killing on a New York City subway has become a flashpoint, amplifying erroneous claims that Black people, often the victims of hate crimes, are viewed as the worst perpetrators. But we begin with a discussion of a newly published book about how Christians can model their activism after the abolitionist martyr John Brown. US Politics New York City Christianity John Brown Jacky Jie Cai Liang Racism white supremacy liberation Anti-Racism",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/fc7e3554305bdd58321b6b9f.json"
+    },
+    {
+      "id": "931603bdf49019508705cc99",
+      "title": "We Need John Brown Christians: Embracing Christianity That Confronts Power",
+      "url": "https://blackagendareport.com/we-need-john-brown-christians-embracing-christianity-confronts-power",
+      "author": "bareditors",
+      "source": "Black Agenda Report",
+      "published_at": "2026-12-11T02:03:52+00:00",
+      "content_excerpt": "We Need John Brown Christians: Embracing Christianity That Confronts Power Authors Black Agenda Radio with Margaret Kimberley bareditors Fri, 12/11/2026 - 06:55 Jacqueline Luqman is an activist and organizer with Black Alliance for Peace based in Washington, D.C., and a co-founder of the media outlet Luqman Nation, where she hosts the podcast Darker Than Blue . She joins us to talk about her new book, \"We Need John Brown Christians: Embracing Christianity That Confronts Power,\" published by Broadleaf Books. US Politics Christianity Religion John Brown Anti-Racism white supremacy liberation",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/931603bdf49019508705cc99.json"
+    },
+    {
+      "id": "24b0ef5b969bff8404adb62f",
+      "title": "Racism, Hate Crimes, and the Struggle for Justice",
+      "url": "https://blackagendareport.com/racism-hate-crimes-and-struggle-justice",
+      "author": "bareditors",
+      "source": "Black Agenda Report",
+      "published_at": "2026-12-11T02:03:52+00:00",
+      "content_excerpt": "Racism, Hate Crimes, and the Struggle for Justice Authors Black Agenda Radio with Margaret Kimberley bareditors Fri, 12/11/2026 - 06:48 Thandisizwe Chimurenga is a Los Angeles-based journalist and host of Rootwork , which airs on Black Liberation Media’s YouTube channel . She joins us from Los Angeles to discuss the public reaction to the killing of Jie Cai Liang in New York City. Liang, a cook in a Chinese restaurant, died after a fight with 3 Black youth, the youngest being 12 at the time and the oldest being 17. After Liang died of his injuries, the trope of Black “Asian hate” was resurrected. African America New York City Racism Jacky Jie Cai Liang Anti-Asian Hate",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/24b0ef5b969bff8404adb62f.json"
+    },
+    {
+      "id": "0d387070d324516c95da5028",
+      "title": "How much does it cost to start a union?",
+      "url": "https://workerorganizing.org/resources/guide/basics/cost-union",
+      "author": "Emergency Workplace Organizing Committee",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-11T01:54:47+00:00",
+      "content_excerpt": "Learn which costs to expect and the benefits of organizing when you're building a union with your co-workers. The post How much does it cost to start a union? appeared first on EWOC .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/0d387070d324516c95da5028.json"
+    },
+    {
+      "id": "9949f116f5eb69ce0cf05dc2",
+      "title": "Socialism for Elites, Capitalism for the Rest of Us",
+      "url": "https://jacobin.com/2026/12/state-intervention-class-inequality-health",
+      "author": "Jatinder Hayre",
+      "source": "Jacobin",
+      "published_at": "2026-12-10T19:38:59+00:00",
+      "content_excerpt": "When the livelihood of a billionaire is threatened, the machinery of the state can seemingly be mobilized with extraordinary haste. However, when the livelihood of a working-class family is threatened, the state is seemingly immobile and immovable. The intervention of Donald Trump in the reinstatement of Nvidia’s chief executive, Jensen Huang, may seem extraordinary. It is anything but. It simply exposes a long-standing contradiction within the minds of free market cheerleaders: the virtues of capitalism are preached most fervently to those afforded the least protection from its vicissitudes. For those basking in capitalism’s sunlit uplands, the exigencies of the market are rather more limited. The justification offered for Huang’s reinstatement from the outset, and repeated since, is Nvid",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/9949f116f5eb69ce0cf05dc2.json"
+    },
+    {
+      "id": "1c4c70043d3569a5c36bf567",
+      "title": "Learning from COINTELPRO’s Survivors: Accountability and Repair - The Forge",
+      "url": "https://forgeorganizing.org/article/learning-from-cointelpros-survivors-accountability-and-repair",
       "author": "",
-      "source": "Tag: Labor",
-      "published_at": "2026-12-10T02:10:56+00:00",
-      "content_excerpt": "Featured illustration: Kimmie Dearest A Necker cube does something interesting if you look at it long enough. The image stays the same, but the cube suddenly flips. One minute the left side looks closest to you, then the next moment it looks further away. The underlying facts never change. The lines remain exactly in the same place. What changes is how you perceive those lines. Differences in perspective come up all the time in union contract campaigns, where many people can be present together in the same situation, but come away with very different pictures. Challenging the boss and winning concrete demands can be one of the most transformative experiences of a worker’s life, but only if workers can overcome the fear, uncertainty and division that employers use to prevent workers from un",
+      "source": "The Forge",
+      "published_at": "2026-12-10T19:07:56+00:00",
+      "content_excerpt": "“Stiner,” a San Quentin Prison correctional officer yelled. “You’ve got mail.” Nearly fifty years after COINTELPRO tore through the Black liberation movement, Watani Stiner found himself staring at a letter he was afraid to open. On the envelope was a name he never expected to see: Ericka Huggins. Although Watani had not pulled the trigger that killed Ericka’s husband, the Black Panther Party leader John Huggins, as well as another party leader, Alprentice “Bunchy” Carter, he had known for decades that there was some accountability for having been part of something larger that made such violence possible. After attending a restorative justice workshop inside San Quentin, he found himself compelled to write to her–not to defend himself or explain away the past, but simply to share his truth",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/a7d56d9cc112292be2e77198.json"
+      "article_path": "articles/1c4c70043d3569a5c36bf567.json"
     },
     {
-      "id": "062726a355f20e833c8b5a4f",
-      "title": "Taking the Bait: Eric Blanc’s Revisionist History of the Twin Cities Anti-ICE Struggle",
-      "url": "https://twincitiesdsa.org/2026/12/taking-the-bait-eric-blancs-revisionist-history-of-the-twin-cities-anti-ice-struggle",
-      "author": "Twin Cities DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-10T00:12:22+00:00",
-      "content_excerpt": "The best way to honor Renée Good and Alex Pretti — and to thank the people of Minneapolis for their courage and sacrifice — is to learn from what they achieved. Eric Blanc, “Minneapolis Refused to Take the Bait. It Paid Off.” By Jan Haftek Operation Metro Surge was announced one year ago today. For […]",
+      "id": "458bb44a359e77f02a1bb43f",
+      "title": "New Central Oregon Chapter Campaigns for Local Democracy",
+      "url": "https://democraticleft.dsausa.org/2026/12/10/new-central-oregon-chapter-campaigns-for-local-democracy",
+      "author": "Democratic Left",
+      "source": "Democratic Left",
+      "published_at": "2026-12-10T18:36:45+00:00",
+      "content_excerpt": "Central Oregon, known for its desert landscapes, mountains, and pristine rivers, has a new DSA chapter, which is taking up the cause of working people who don’t see the benefits of the region’s tourism. The post New Central Oregon Chapter Campaigns for Local Democracy appeared first on Democratic Left .",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/062726a355f20e833c8b5a4f.json"
+      "article_path": "articles/458bb44a359e77f02a1bb43f.json"
     },
     {
-      "id": "faca0f421827cc0265171e65",
-      "title": "DSA Supports the Major League Baseball Players Association (MLBPA)",
-      "url": "https://www.dsausa.org/statements/dsa-supports-the-major-league-baseball-players-association-mlbpa",
-      "author": "DSA National Statements",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-10T00:12:22+00:00",
-      "content_excerpt": "This week, Major League Baseball’s thirty owners began a historic lockout of the players who generate hundreds of millions of dollars for their franchises. In an era of growing revenues and excitement around the game, the owners have decided to put baseball on an indefinite hiatus as they seek to claw even more profits back from the workers. Their demand for a salary cap, which the Major League Baseball Players Association has resolutely resisted for over six decades, will erode the rights of players, reward owners for fielding uncompetitive teams, and concentrate more wealth in the hands of the billionaire class. DSA supports the ongoing fight of the MLBPA, its member-leaders, and its staff in their negotiations with Major League Baseball. Labor disputes in professional sports are no diff",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/faca0f421827cc0265171e65.json"
-    },
-    {
-      "id": "ee851dcd12b63f6f12e99410",
-      "title": "Weekly Roundup: December 8, 2026",
-      "url": "https://dsasf.org/weekly-roundup-december-8-2026",
-      "author": "San Francisco DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-10T00:12:22+00:00",
-      "content_excerpt": "Events & Actions Tuesday, December 8 (5:30 PM – 7:00 PM) Social Housing Working Group (zoom and in person at 1916 McAllister) Wednesday, December 9 (7:00 PM – 9:00 PM) DSA SF General Meeting (zoom and in person at 220 Golden Gate Ave) Thursday, December 10 (5:00 PM – 6:30 PM) International Human Rights Day Rally (in person at Harry Bridges Plaza, The Embarcadero) Friday, December 11 (9:30 AM – 11:00 AM) D1 Coffee with Comrades (Breck’s, 2 Clement St) Friday, December 11 (6:00 PM – 8:00 AM) Writing Corner (in person at 1916 McAllister) Sunday, December 13 (1:00 PM – 2:30 PM) What is DSA? (1916 McAllister st) Sunday, December 13 (2:00 PM – 4:00 PM) EWOC Direct Canvassing (in person at Arsicault Bakery, 397 Arguello Blvd) Sunday, December 13 (6:15 PM – 7:30 PM) Working Class Gender Liberation",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ee851dcd12b63f6f12e99410.json"
-    },
-    {
-      "id": "3dd25ee719f25039ffa66073",
-      "title": "Vermont Socialist: December 2026",
-      "url": "https://greenmountaindsa.org/blog/vermont-socialist-december-2026",
-      "author": "Green Mountain DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-10T00:12:22+00:00",
-      "content_excerpt": "JOIN US FOR OUR DECEMBER GENERAL MEETING Close out the year with your comrades! Join Green Mountain DSA to hear organizing updates, consider candidate endorsements, and help shape the work ahead. Whether you’re a longtime member or attending for the first time, we’d love to see you. Saturday, December 12 | 10:30 a.m.–1:30 p.m. Join us at Fletcher Free Library in Burlington, at our Brattleboro gathering, or on Zoom. The Brattleboro location and Zoom link are provided when you RSVP. RSVP for the December General Meeting MONTHLY RECAP Welcome to the December issue of The Vermont Socialist! As we close out 2026, we’re looking toward another year of building working-class power across Vermont. That work depends on members showing up, sharing their skills, and making room for more people to join",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/3dd25ee719f25039ffa66073.json"
-    },
-    {
-      "id": "e227a057b99fb61959a05e2b",
-      "title": "The Rise and Fall of the Union Steward",
-      "url": "https://working-mass.com/2026/12/08/the-rise-and-fall-of-the-union-steward",
-      "author": "Working Mass: The Massachusetts DSA Labor Outlet",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-10T00:12:22+00:00",
-      "content_excerpt": "By: Marc Kagan This was originally published in n+1 on November 19, 2026. In early 2026, thousands of striking nurses from NYSNA, the New York State Nurses Association, spent over six weeks walking picket lines in the bitter cold. The length of the strike, which targeted three of New York City’s biggest hospital networks, was not a product of “bread-and-butter” disputes over wages or benefits. Instead, the central conflict concerned workplace safety and, especially, nurse-to-patient staffing ratios: bargaining subjects that determine both the quality of care available at a hospital, and the quality of a nurse’s working life. In 2023, a three-day strike at two of those networks—Mt. Sinai and Montefiore—had established more favorable staffing ratios for nurses, as well as a strict enforcemen",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e227a057b99fb61959a05e2b.json"
-    },
-    {
-      "id": "967a9e0cb592dee83bbd33b4",
-      "title": "The Bread & Roses Vision for NYC-DSA in 2027",
-      "url": "https://socialistcall.com/2026/12/09/the-bread-roses-vision-for-nyc-dsa-in-2027",
-      "author": "Carly Abraham",
-      "source": "The Call",
-      "published_at": "2026-12-09T23:02:52+00:00",
-      "content_excerpt": "Elections for chapter leadership are underway in the New York City chapter of the Democratic Socialists of America, and the stakes feel higher than ever in our chapter’s history. Partly this is because of the context we’re living in: Working-class New Yorkers face daily authoritarian threats from ICE and Donald Trump’s administration. The cost of living crisis continues. It feels like the responsibility for fighting back has passed to Mayor Zohran Mamdani, NYC-DSA, and the rest of our socialists in office. But there have been changes inside our chapter, too. Following Zohran’s mayoral campaign, DSA (and especially NYC-DSA) has exploded in both members and visibility. Along with that visibility has come far more media coverage, including our chapter co-chairs frequently appearing on major n",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/967a9e0cb592dee83bbd33b4.json"
-    },
-    {
-      "id": "b44e877e918b97d34f5430fc",
-      "title": "What a Los Angeles ER Visit Revealed About Homelessness",
-      "url": "https://www.laprogressive.com/economic-equality/er-visit-revealed-about-homelessness",
-      "author": "Sharon Kyle",
+      "id": "84d3f13dec879d45ffbd89a4",
+      "title": "Billionaire Wealth",
+      "url": "https://www.laprogressive.com/economic-equality/billionaire-wealth",
+      "author": "Magdalena Sepúlveda",
       "source": "LA Progressive",
-      "published_at": "2026-12-09T21:14:55+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Monday night I had to take Dick to the emergency room. It started while I was in a Zoom meeting. Dick was sitting beside me, headphones on, watching a football game. Never one to sit idle, he decided to give himself a pedicure while he watched. BAD IDEA. I had no idea he’d hurt himself. Apparently, he didn’t realize how badly he’d cut himself either. He saw blood, put a paper towel over his toes, pulled on a sock and went right back to watching football. By the time my meeting ended at 7:45, Dick was sitting in a puddle of blood. A LOT of blood. Content warning — There’s a photo of the blood at the very bottom of this article. But before cleaning up, I grabbed some medical ",
+      "published_at": "2026-12-10T17:56:04+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. “When young people rise up in a society, in France or anywhere else, it means the political system is drawing its last breath,” said Bally Bagayoko, mayor of Saint-Denis, as he stepped in to hold back police repression during this year’s youth protests . The warning deserves to be taken seriously. In Serbia, a student movement organized in assemblies challenged a political structure perceived as increasingly closed and captured the imagination of a generation weary of corruption and impunity. In France, thousands of students protested the deterioration of their schools. In India, young people mobilized by the lack of opportunity and by frustration with institutions they see",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/b44e877e918b97d34f5430fc.json"
+      "article_path": "articles/84d3f13dec879d45ffbd89a4.json"
     },
     {
-      "id": "c417f5f808bf7813e046ed97",
-      "title": "Cubans Want Electricity and Food",
-      "url": "https://www.laprogressive.com/foreign-policy/cubans-want-electricity-and-food",
-      "author": "John Perry",
+      "id": "aab9d56615a9dd80c868e37f",
+      "title": "Empire of Defeat",
+      "url": "https://www.laprogressive.com/war-and-peace/empire-of-defeat",
+      "author": "Tom Engelhardt",
       "source": "LA Progressive",
-      "published_at": "2026-12-09T20:32:53+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. President Trump said in November that he is “considering using military force to take over Cuba.” According to a subsequent poll, over 40% of Cubans believe that their compatriots would support Trump’s threatened attack. This finding was greeted with skepticism: it was comprehensively debunked by Cuba-based The Belly of the Beast, and even the poll’s organizers concede that the sample was not nationally representative. Nevertheless, many commentators are asking : What do Cubans really think about the causes of and solutions to the current crisis? What do Cubans want? Last month I had the chance to ask these questions myself, talking to Cubans in the province of Pinar del Ri",
+      "published_at": "2026-12-10T17:56:04+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Donald Trump’s world couldn’t be weirder. Our president inhabits a universe in which there’s one ever stranger (or do I mean eerier?) thing after another to write about. Everything is so extreme and unexpectedly different. Who could, for instance, ever have imagined quite such an intensification (if that’s a word I can even use for it) of wealth in the United States and globally? It’s left our once-upon-a-time billionaires like the Rockefeller family of the past in the nearest historical ditch. Money no one once could have imagined in the hands of more than a very few people—a billion dollars or more—is now possessed by close to 3,500 people globally , a stunning 989 of who",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/c417f5f808bf7813e046ed97.json"
+      "article_path": "articles/aab9d56615a9dd80c868e37f.json"
     },
     {
-      "id": "84fb3a4d4a3f862199159fd1",
-      "title": "A Union Made It Possible",
-      "url": "https://www.laprogressive.com/labor-social-justice/a-union-made-it-possible",
-      "author": "Mark Kreidler",
-      "source": "LA Progressive",
-      "published_at": "2026-12-09T20:06:12+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Elrika Aritonang had a job as a mental health worker and a short commute to UC Davis Medical Center in Sacramento, but she also had a problem: persistent black mold in the primary bathroom of her house, which she shared with her four children, one of whom was suffering from increasingly serious asthma issues. But although she didn’t realize it at first, Aritonang had something else: a path around that problem that would allow her to remain safely in her home. By tapping a housing stability fund established through an agreement between the University of California, Davis, and her union, Aritonang was able to secure the more than $20,000 needed to remodel the bathroom and eli",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/84fb3a4d4a3f862199159fd1.json"
-    },
-    {
-      "id": "ddcfe58a9d0b735454450753",
-      "title": "Press Freedom Under Siege",
-      "url": "https://www.laprogressive.com/the-media-in-the-united-states/press-freedom-under-siege",
-      "author": "Shealeigh Voitl, Mickey Huff",
-      "source": "LA Progressive",
-      "published_at": "2026-12-09T20:06:12+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. To say the past year has been a grim one for journalism would be a colossal understatement. The Trump administration has unleashed unprecedented attacks and challenges to press freedom and free expression. From the Federal Communications Commission (FCC) seeking to revoke broadcast licenses over content and the administration subpoenaing reporters to reveal sources to crackdowns on academic freedom and censoring late-night entertainers, the First Amendment is getting quite a thrashing. That the corporate media finds itself in the crosshairs of weaponized agencies under Trump’s authority should alarm anyone concerned about press freedom. Major networks and broadcast outlets ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ddcfe58a9d0b735454450753.json"
-    },
-    {
-      "id": "7f8711f69ab915296822780c",
-      "title": "The Socialist Movement Is Bigger Than One Candidate",
-      "url": "https://jacobin.com/2026/12/ocasio-cortez-presidential-race-socialist-movement",
-      "author": "Branko Marcetic",
+      "id": "4afe524e01c80e71761911fa",
+      "title": "Construction Unions Are Seeking Compromise on Data Centers",
+      "url": "https://jacobin.com/2026/12/building-trade-unions-data-centers-ai",
+      "author": "Keith Brower Brown",
       "source": "Jacobin",
-      "published_at": "2026-12-09T19:21:03+00:00",
-      "content_excerpt": "There’s no way around the fact that Alexandria Ocasio-Cortez’s decision not to run for president in 2028 is a big blow to the socialist left. A significant amount of organizing time, energy, and political capital was expended within Democratic Socialists of America (DSA) on both pushing Ocasio-Cortez to launch a campaign and persuading the organization as a whole to get behind it — and for good reason. The New York socialist congresswoman inspired genuine excitement among both DSA members and ordinary liberals alike, conditions seemed ripe for a socialist candidate to catch fire, and her relationship with DSA’s New York City chapter meant a campaign would have, at minimum, fed the organization’s exploding growth and given its chapters a unifying national project, if not catapulting it to a",
+      "published_at": "2026-12-10T17:49:34+00:00",
+      "content_excerpt": "Grinding through fifty-eight-hour workweeks to build an Amazon data center at the edge of Silicon Valley, Electrical Workers (IBEW) steward Andres Gutierrez couldn’t wait to get off the job. “We’re working on top of each other — guys end up yelling at each other all the time to move ladders,” he said. Across the country in Columbus, Ohio, apprentice Sandra Boyd said data centers now make up 60 percent of her IBEW local’s work. (Boyd and Gutierrez are both using pseudonyms in this story because union officers don’t want members to publicly criticize the projects.) Boyd said her coworkers don’t always see these jobs as the “generational opportunity” their officers claim: “The old-timers tell me there’s a lot of things the contractors get away with” because their locals favor data center work",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/7f8711f69ab915296822780c.json"
+      "article_path": "articles/4afe524e01c80e71761911fa.json"
     },
     {
-      "id": "244d082c846ac5812d5b219a",
-      "title": "AOC Won’t Be President, but the Left Can Still Win in 2028",
-      "url": "https://jacobin.com/2026/12/aoc-president-2028-van-hollen",
-      "author": "Eric Blanc",
+      "id": "88de98f4bc1424fd3231205f",
+      "title": "The Postliberals Aren’t Finished Yet",
+      "url": "https://jacobin.com/2026/12/postliberalism-gurman-authoritarian-right-dig",
+      "author": "Hannah Gurman",
       "source": "Jacobin",
-      "published_at": "2026-12-09T19:00:50+00:00",
-      "content_excerpt": "Don’t freak out. Rep. Alexandria Ocasio Cortez’s decision not to run for president is not a disaster for the US left or our country. There’s still a strong path to defeating establishment politics in 2028 and passing a transformational agenda. The Left’s overriding goal now in the Democratic presidential primary is to defeat all corporate Democrats and, eventually, to coalesce around an antiestablishment candidacy. It’s doable. There’s almost no chance that we’ll see a repeat of 2024, when an establishment Democrat ran unopposed; the primary field is far too open right now, and the Democratic base far too supportive of economic populism (and distrustful of business-as-usual politics generally) for such a repeat. Though it’s too early to say who our candidate will be, I expect the broad Lef",
+      "published_at": "2026-12-10T16:59:43+00:00",
+      "content_excerpt": "Postliberalism isn’t a coherent doctrine so much as an amalgam of several different tendencies: ethnonationalism on the Israeli model; Catholic integralism, which would subordinate state power to a theocratic moral vision; and reactionary feminism, which wants a return to traditional gender roles. What holds them together is a hostility to liberal cosmopolitanism and, at minimum, a skepticism about democracy, to put it gently. Some of these tendencies’ leading lights are academics, like Patrick Deneen of Notre Dame and Adrian Vermeule of Harvard Law School. Others, like Yoram Hazony, organizer of the National Conservatism Conference (NatCon), are policy entrepreneurs. And still others, like the reactionary feminist Mary Harrington, are journalists. They have traction with the Trump right a",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/244d082c846ac5812d5b219a.json"
+      "article_path": "articles/88de98f4bc1424fd3231205f.json"
     },
     {
-      "id": "1249330940f9ce70a1b10b62",
-      "title": "Nithya Raman Inherits a City in Crisis",
-      "url": "https://www.laprogressive.com/los-angeles-2/nithya-raman-inherits-a-city-in-crisis",
-      "author": "Joe Mathews",
-      "source": "LA Progressive",
-      "published_at": "2026-12-09T18:59:25+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. MEMO To: Los Angeles Mayor-Elect Raman From: Joe Mathews Re: How to Save Yourself from the Setup Nithya! Look out! You’re walking into a trap! I know you’re being celebrated for winning November’s mayoral election, defeating an incumbent mayor, and auguring a new progressive and (maybe) socialist era in Southern California politics. But you need to see the mayoral campaign for what it was: a strategic retreat by L.A.’s leading elected and appointed officials, labor unions, law firms, and corporations. This aging and corrupt political establishment remains competent at one thing. Self-preservation. The establishment’s mayor, Karen Bass, was beyond saving. She’d been a politi",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/1249330940f9ce70a1b10b62.json"
-    },
-    {
-      "id": "96c82aa9efd1d799be4fcf83",
-      "title": "Southern Human Rights Organizers Conference 2026: Black Working Class Struggle by Building from our Southern Roots — The Black Alliance for Peace",
-      "url": "https://blackallianceforpeace.com/bapstatements/shroc2026",
+      "id": "26f7759d15bee6c77a894b00",
+      "title": "Local 155 Secures One of Their Best Contracts at Portescap",
+      "url": "https://www.ueunion.org/ue-news/2026/local-155-secures-one-of-their-best-contracts-at-portescap",
       "author": "",
-      "source": "The Black Alliance for Peace",
-      "published_at": "2026-12-09T17:55:22+00:00",
-      "content_excerpt": "A Statement from the Black Alliance for Peace on the Occasion of International Human Rights Day. The upcoming 2026 Southern Human Rights Organizers’ Conference (SHROC) convenes at Jackson State University in Jackson, Mississippi, December 10–13, under the theme “ Two Legacies, One Movement: Celebrating 30 Years of Fighting for Workplace Dignity and Human Rights. ” This year SHROC and the Mississippi Workers’ Center for Human Rights turn 30. The Black Alliance for Peace (BAP) is honored to participate in this historic gathering beginning on Dec 10th, International Human Rights Day, and to work alongside the Mississippi Workers’ Center in the struggle for self-determination, dignity, and people(s)-centered human rights from the foundation of Black working-class struggle. This commitment to a",
+      "source": "UE NEWS Updates | UE",
+      "published_at": "2026-12-10T16:28:41+00:00",
+      "content_excerpt": "Members of UE Local 155 ratified a new three-year contract with Portsecap on November 30. The contract includes raises of 3.5 percent in both the first and second years and four percent in the third year. The members also won up to $4.50 an hour in additional seniority pay, more paid sick days, more paid vacation, and an increased shift differential. Local 155 Chief Steward Christopher Caraballo said, “I think it is probably one of the best contracts I’ve seen. It touches my heart because a person on the seniority list, out of the 50 years he’s been there, he said this is the best contract he’s seen too.” Caraballo said one of the greatest wins during bargaining was the inclusion of seniority pay in the contract. “They deserve it. They were the ones that set the foundation and laid the pat",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/96c82aa9efd1d799be4fcf83.json"
+      "article_path": "articles/26f7759d15bee6c77a894b00.json"
     },
     {
-      "id": "8dfec6f0495f2e57ab51325a",
-      "title": "Amazon Is Just Making Stuff Up Against NYC’s Driver Proposal",
-      "url": "https://jacobin.com/2026/12/amazon-nyc-delivery-wages-insurance",
-      "author": "Benjamin Y. Fong",
+      "id": "452a3cfb4565115a53f024cc",
+      "title": "The MLB’s Lockout Isn't “Saving” Baseball",
+      "url": "https://jacobin.com/2026/12/baseball-lockout-fisher-oakland-athletics",
+      "author": "Ryan Zickgraf",
       "source": "Jacobin",
-      "published_at": "2026-12-09T17:22:41+00:00",
-      "content_excerpt": "In recent weeks, New York City customers of Amazon have seen a new website banner — or in-app pop-up — warning that the New York City Council “could add up to $5 per order.” The ominous note, encouraging customers to email the council to avoid such an outcome, is in response to the proposed Delivery Protection Act (DPA), which the council is expected to vote on in the near future. The act, sponsored by Democratic Socialists of America City Councilmember Tiffany Cabán and backed by Mayor Zohran Mamdani, would require that all delivery drivers in the city be direct employees of the company they deliver for, and that last-mile delivery stations be licensed with the city. Currently, Amazon relies on contracted third-party Delivery Service Providers (or DSPs) to handle their last-mile operation",
+      "published_at": "2026-12-10T15:17:09+00:00",
+      "content_excerpt": "Last Wednesday, Major League Baseball’s owners locked out their players for the second time in five years, this time — they say — on behalf of the long-suffering fans of small-market baseball. Professional baseball’s billionaire owners are crying poor, saying salary caps are needed for competitive balance. Commissioner Rob Manfred laid out the owners’ case in a letter to fans, blaming the players’ union for the lockout. “Baseball is thriving in many ways, but we cannot allow that progress to obscure a fundamental problem that Clubs in our small and medium markets continue to operate at a profound disadvantage,” wrote Manfred. “MLB’s main objective in the negotiations is to create a more level playing field for all Clubs in all cities.” What Manfred didn’t mention is that major league baseb",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/8dfec6f0495f2e57ab51325a.json"
+      "article_path": "articles/452a3cfb4565115a53f024cc.json"
     },
     {
-      "id": "631a2d1b6a40c965c52df936",
-      "title": "Rule by the Old Distorts Democracy and Prevents Progress",
-      "url": "https://jacobin.com/2026/12/moyn-aging-inequality-democracy-socialism",
-      "author": "Samuel Moyn",
+      "id": "764e80744b52ac2e35731b99",
+      "title": "Democratic Socialism: An Introduction",
+      "url": "https://jacobin.com/2026/12/democratic-socialism-capitalism-economy-dsa",
+      "author": "Neal Meyer",
       "source": "Jacobin",
-      "published_at": "2026-12-09T16:22:43+00:00",
-      "content_excerpt": "Samuel Moyn is a professor of law and history at Yale University and a leading historian of human rights and liberalism. In his latest book , Gerontocracy in America: How the Old Are Hoarding Power and Wealth — and What to Do About It , Moyn argues that the United States has been transformed in a gerontocratic direction. The median member of Congress is over sixty and the median federal judge is sixty-eight, but he contends that the deeper problem is the age of the electorate and the concentration of wealth among the old. In America today, he writes, “age is the modality in which class is lived.” Jacobin ’s Asher Dupuy-Spencer spoke with Moyn about the evidence for gerontocracy; how longer lives and rising asset prices produced it; remedies ranging from higher taxes to proxy and weighted v",
+      "published_at": "2026-12-10T14:18:54+00:00",
+      "content_excerpt": "Imagine that you and I are slaves in ancient Rome. We are, very understandably, opposed to an economy built on slavery. One sunny day, picking olives in an orchard, we start talking about whether a world without slavery, a better world for people like us, will ever be possible. A Roman slaveowner happens to be riding by on a chariot, and he catches the gist of what we’re saying. He is sure he has the answer. He puffs out his chest, straightens his toga, and exclaims: “Show me a place where that actually works! Carthage and Persia have slavery too. Sadly, my friends, there is no alternative.” Now jump ahead one thousand years. We are serfs in medieval England talking about whether feudalism is the only alternative to a slave-based economy. We might similarly wonder aloud if any alternative ",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/631a2d1b6a40c965c52df936.json"
+      "article_path": "articles/764e80744b52ac2e35731b99.json"
     },
     {
-      "id": "ce9162af1d3626599c1879f9",
-      "title": "Will AI Break the Internet?",
-      "url": "https://jacobin.com/2026/12/artificial-intelligence-cybersecurity-corporate-tech",
-      "author": "Daniel Colligan",
+      "id": "60e0a008205ceb42046f591c",
+      "title": "Capitalists Against Democracy",
+      "url": "https://jacobin.com/2026/12/capitalists-against-democracy",
+      "author": "Vivek Chibber",
       "source": "Jacobin",
-      "published_at": "2026-12-09T14:50:33+00:00",
-      "content_excerpt": "While the detractors and some supporters of the further development of artificial intelligence technology continue to speculate about the apocalyptic consequences of AI’s growing power, the social turmoil that the technology has already caused has become all too apparent . The chaos has extended into the realm of cybersecurity, where AI has created new threats. In the wake of AI’s role in helping to craft the proof of the Riemann hypothesis, possibly the most important long-standing unsolved problem in pure mathematics, it is clear that the most powerful AI models have become sufficiently advanced to be able to assist mathematical breakthroughs that have so far eluded unaided human practitioners. This supercharged mathematical ability, on one hand an impressive scientific achievement, may ",
+      "published_at": "2026-12-10T14:18:54+00:00",
+      "content_excerpt": "Libertarian thinkers like Milton Friedman like to say that capitalism not only gave birth to democracy; it’s also the ideal economic system to complement democracy. While capitalism may have created the conditions for democracy, though, it’s actually the main obstacle to securing full democratic rights. Catalyst editor Vivek Chibber spoke with Melissa Naschek about the worker struggles central to the rise of democracy — and why, in a system built around profit, the ruling class opposes it. Melissa Naschek There’s been a lot of discussion about the state of democracy, in the United States but also around the world. People are very concerned about how stable democracy is in the modern capitalist world. Let’s look at the big-picture relationship between capitalism and democracy. Vivek Chibber",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/ce9162af1d3626599c1879f9.json"
+      "article_path": "articles/60e0a008205ceb42046f591c.json"
     },
     {
-      "id": "eaaef2b69a8f62dd7afdc05c",
-      "title": "Germany’s Firewall Against the Far Right Did Not Hold",
-      "url": "https://jacobin.com/2026/12/germany-afd-far-right-elections",
-      "author": "Alexander Görlach",
+      "id": "c2daf577368d855b0078be2c",
+      "title": "Halls of Fame",
+      "url": "https://jacobin.com/2026/12/halls-of-fame",
+      "author": "",
       "source": "Jacobin",
-      "published_at": "2026-12-09T14:29:19+00:00",
-      "content_excerpt": "On Tuesday, the state parliament of Saxony-Anhalt elected Ulrich Siegmund of the Alternative für Deutschland (AfD) as minister-president. The state’s domestic intelligence service classifies the AfD’s regional branch as “confirmed right-wing extremist;” since the founding of the Federal Republic in 1949, every democratic party had refused to put a far-right force into office. With Siegmund’s election, that postwar consensus is being dismantled. To be elected minister-president, Siegmund needed forty-two of the eighty-three votes in the state parliament in Magdeburg. In the second-round vote he got forty-four votes, although the AfD itself has only thirty-nine seats. Shortly before he was sworn in, a fire alarm went off and the building had to be evacuated. The state parliament’s president,",
+      "published_at": "2026-12-10T14:18:54+00:00",
+      "content_excerpt": "New York City HallCompleted: 1812Architectural Style: FederalOne of the oldest American city halls still used for municipal purposes, New York City Hall is an iconic tribute to the ancient ideal of self-rule. The structure’s federal-style architecture consciously evokes the history of Greek democracy and Roman republicanism — though the classical allusion is perhaps complicated by a distinctive French influence noticeable in the building’s arched windows and ornamentation. New York City Hall was inspired by the ancient Greeks in another, subtler way as well: it takes its shape from the winning blueprint in an architectural design competition, a tradition dating back to 448 BCE.Milwaukee City HallCompleted: 1895Architectural Style: Flemish Renaissance RevivalThe third-tallest structure in t",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/eaaef2b69a8f62dd7afdc05c.json"
+      "article_path": "articles/c2daf577368d855b0078be2c.json"
+    },
+    {
+      "id": "1bfc284e722ae90ca70ecae6",
+      "title": "A Seat Without Power",
+      "url": "https://jacobin.com/2026/12/a-seat-without-power",
+      "author": "Loren Balhorn",
+      "source": "Jacobin",
+      "published_at": "2026-12-10T14:18:54+00:00",
+      "content_excerpt": "September 30, 2026, may very well go down in modern German history as the beginning of the end of the country’s robust class compromise between workers and employers. In a tersely worded press release , Volkswagen announced it would unilaterally terminate several of its in-house collective bargaining agreements with industrial union IG Metall, effective December 31 — ten of thirteen, by the union’s count. The 5 percent pay raise demanded by the union was simply “not compatible with the current situation of the company or the industry,” VW claimed, and withdrawing from the agreements would “secure the necessary room to maneuver” in the “extremely tense market environment” brought about by pressure from Chinese competitors. Though the announcement did not entail immediate job or wage cuts — ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/1bfc284e722ae90ca70ecae6.json"
+    },
+    {
+      "id": "faf26fe2b465d0f871841567",
+      "title": "Could This Be the End of Modi?",
+      "url": "https://jacobin.com/2026/12/could-this-be-the-end-of-modi",
+      "author": "Prajwal Bhat",
+      "source": "Jacobin",
+      "published_at": "2026-12-10T14:18:54+00:00",
+      "content_excerpt": "It started as an online joke after a top judge compared jobless young people to cockroaches. It has become the most serious challenge to Narendra Modi’s rule in years. On October 10, India’s capital city, New Delhi, was turned into a fortress as protesters massed against a countrywide exercise to revise the electoral rolls. The protests were called by the Cockroach Janta Party (CJP), the Gen Z movement that forced India’s education minister to resign in July, together with left-wing student groups. In response, the Indian government deployed more than twenty thousand police officers and paramilitary personnel, suspended internet access in central Delhi, and barricaded the city center. Thousands of protesters, including the leaders of the CJP and prominent opposition politicians, were detai",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/faf26fe2b465d0f871841567.json"
     }
   ]
 }

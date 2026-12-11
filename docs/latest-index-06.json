@@ -1,311 +1,251 @@
 {
-  "generated_at": "2026-12-10T08:29:12.325170+00:00",
-  "generated_at_jst": "2026-12-10T17:29:12.325170+09:00",
-  "period_start": "2026-12-09T02:29:12.325170+00:00",
+  "generated_at": "2026-12-11T09:49:34.157274+00:00",
+  "generated_at_jst": "2026-12-11T18:49:34.157274+09:00",
+  "period_start": "2026-12-10T03:49:34.157274+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 20,
+  "article_count": 16,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "59456192e7bc1ece6975a3d0",
-      "title": "Ecuador’s Citizen Revolution party suspended for another 15 months",
-      "url": "https://breakthroughnews.org/2026/12/10/ecuadors-citizen-revolution-party-suspended-for-another-15-months",
-      "author": "BreakThrough News",
-      "source": "BT News",
-      "published_at": "2026-12-10T01:39:46+00:00",
-      "content_excerpt": "A few hours ago, Ecuador’s Contentious-Electoral Tribunal (TCE) announced that it would extend the suspension currently imposed on the main opposition party, the pro-Correa Citizens’ Revolution (RC). This was announced by Joaquín Viteri, a judge on the TCE. With this decision, the TCE will impose the maximum suspension period allowed for a political party, namely 24 months. According to TCE officials , the measure was extended after the Attorney General’s Office requested it due to a prior investigation into the alleged crime of organized criminal activity against RC, in a case known as “Caja Chica.” The Correísmo camp quickly reiterated its accusations against the executive branch, which it accused of using the Attorney General’s Office to persecute opponents and pressure political figure",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/59456192e7bc1ece6975a3d0.json"
-    },
-    {
-      "id": "3915675aaec5bf59d0a27e23",
-      "title": "China says US-Israeli war on Iran has caused serious damage to world economy",
-      "url": "https://breakthroughnews.org/2026/12/10/china-says-us-israeli-war-on-iran-has-caused-serious-damage-to-world-economy",
-      "author": "Abdul Rahman",
-      "source": "BT News",
-      "published_at": "2026-12-10T01:39:46+00:00",
-      "content_excerpt": "China blamed the US and Israel for violating international norms by attacking peaceful nuclear sites in Iran, also claiming the move plunged the region into war which has caused serious consequences for the global economy and prospects of development. “The US and Israel’s brazen military strikes against Iranian nuclear facilities under the supervision of the International Atomic Energy Agency (IAEA) further plunged the Middle East into war, causing serious negative impacts on the world economy and development,” Sun Lei, China’s deputy permanent representative to the UN, said on Monday, December 7, during an open meeting of the UN Security Council. Talking about the current deadlock around Iran’s nuclear program Sun Lei pointed out how the unilateral US withdrawal from the Joint Comprehensi",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/3915675aaec5bf59d0a27e23.json"
-    },
-    {
-      "id": "dcc7ce166042042e1eae2cd6",
-      "title": "BT LIVE: Section 219 Bait-and-Switch? | Noboa’s Drug Trade Scandal | South Korean Troops to Iran?",
-      "url": "https://breakthroughnews.org/2026/12/09/dec-10-26",
-      "author": "BreakThrough News",
-      "source": "BT News",
-      "published_at": "2026-12-09T21:51:22+00:00",
-      "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/dcc7ce166042042e1eae2cd6.json"
-    },
-    {
-      "id": "049047271a2034b641eb6ce9",
-      "title": "Hormuz standoff: Why Iran is betting Trump breaks first | w/ Negar Mortazavi",
-      "url": "https://breakthroughnews.org/2026/12/09/hormuz-standoff-why-iran-is-betting-trump-breaks-first-w-negar-mortazavi",
+      "id": "63ba2733e8e884835b1aef8d",
+      "title": "The US-Israel military merger is out. What’s still in?",
+      "url": "https://breakthroughnews.org/2026/12/11/the-us-israel-military-merger-is-out-whats-still-in",
       "author": "Rania Khalek",
       "source": "BT News",
-      "published_at": "2026-12-09T21:51:22+00:00",
-      "content_excerpt": "Iran is ready to reopen the Strait of Hormuz tomorrow if the US lifts its naval blockade today. That’s the message from Tehran, says Negar Mortazavi, senior fellow at the Center for International Policy and host of The Iran Podcast – part of its strategy of “diplomacy and defiance.” Ten months into Trump’s deeply unpopular, stalled-out Iran war, foreign minister Abbas Araghchi is calling it “neither war nor peace,” with no ceasefire or peace deal in sight and each side betting the other breaks first. Mortazavi joins Rania Khalek and Zoe Alexandra to break down why Tehran won’t let the US blockade become a comfortable status quo for Washington, and why it’s willing to escalate step by step in Hormuz if Trump won’t deal. For Iran this is an existential, regime-change war it can outlast, she ",
+      "published_at": "2026-12-11T01:13:49+00:00",
+      "content_excerpt": "AIPAC just lost its top priority in this year’s defense bill. Section 219 has disappeared from the National Defense Authorization Act (NDAA). The provision sought to merge the US and Israeli militaries, stripping congressional oversight over funding for Tel Aviv, requiring the co-production of weapons technology and AI, and integrating the two countries’ surveillance and intelligence networks. Miranda, an organizer with the Palestinian Youth Movement (PYM), joins Zoe Alexandra to explain how grassroots pressure forced it out. She says tens of thousands of calls to Congress and a mass sit-in on Capitol Hill made Section 219 too toxic to pass, but she cautions the final defense bill still leaves the rest of the US-Israel military pipeline intact. She breaks down what’s still in the NDAA, fro",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/049047271a2034b641eb6ce9.json"
+      "article_path": "articles/63ba2733e8e884835b1aef8d.json"
     },
     {
-      "id": "9cb4e25b0c54c4c6dfb32539",
-      "title": "Is Europe blocking peace in Ukraine? | w/ Dr. Anatol Lieven",
-      "url": "https://breakthroughnews.org/2026/12/09/is-europe-blocking-peace-in-ukraine-w-dr-anatol-lieven",
-      "author": "Rania Khalek",
+      "id": "dc25cce044be8071f66817ed",
+      "title": "Neoliberalism: Myths and Reality",
+      "url": "https://mronline.org/2026/12/10/neoliberalism-myths-and-reality",
+      "author": "Martin Hart-Landsberg",
+      "source": "MR Online",
+      "published_at": "2026-12-10T22:45:32+00:00",
+      "content_excerpt": "It is capitalism (as a dynamic and exploitative system), rather than neoliberalism (as a set of policies), that must be challenged and overcome. The post Neoliberalism: Myths and Reality appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/dc25cce044be8071f66817ed.json"
+    },
+    {
+      "id": "fb9a8edf5970cf5b497bf342",
+      "title": "How should educators fight fascism?",
+      "url": "https://tempestmag.org/2026/12/how-should-educators-fight-fascism",
+      "author": "Hakan Yilmaz",
+      "source": "Tempest",
+      "published_at": "2026-12-10T22:41:35+00:00",
+      "content_excerpt": "R andi Weingarten, the longtime president of the 1.8-million-member American Federation of Teachers (AFT), argues in her new book, Why Fascists Fear Teachers , that the union has stood on the frontline against authoritarianism. She is alarmed by the billionaires’ and fascists’ obliteration of the post-war social contract and targeting of democratic institutions like public schools. Yet Weingarten glosses over her decades of compromise. Without a more honest engagement with her own record, it is difficult to view this book as anything other than Weingarten’s effort to reposition herself in a new moment of radicalization on the Left and in teachers’ unions. Weingarten’s contradictory self-conception Weingarten introduces herself as a “schoolteacher, lawyer, and union leader,” even though her",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/fb9a8edf5970cf5b497bf342.json"
+    },
+    {
+      "id": "0cd95356df9b996946a2fe7f",
+      "title": "Class Struggle Against the Tech Oligarchs",
+      "url": "https://tempestmag.org/2026/12/class-struggle-against-the-tech-oligarchs",
+      "author": "Ashley Smith",
+      "source": "Tempest",
+      "published_at": "2026-12-10T21:46:04+00:00",
+      "content_excerpt": "I n their new book, Against Tech Oligarchy: Workers Resistance in the World’s Most Powerful Industry , JS Tan and Clarissa Redwine recount the emergence of the tech worker movement and its political and economic battle against today’s robber barons: the billionaire and trillionaire class of tech bosses. Tech workers have begun, and currently continue, to rise up against these oligarchs in a variety of ways, from political campaigns against their complicity with the US military, Immigration and Customs Enforcement (ICE), and the Israeli occupation of Palestine, to heroic strikes against companies like Kickstarter and The New York Times. No armchair analysts, Tan and Redwine are tech worker leaders who have been at the heart of many of these fights. In this interview, they discuss the moveme",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/0cd95356df9b996946a2fe7f.json"
+    },
+    {
+      "id": "9323e9240914a9fa3732c6a1",
+      "title": "Mexican government raises the minimum wage and reduces the workweek",
+      "url": "https://breakthroughnews.org/2026/12/10/mexican-government-raises-the-minimum-wage-and-reduces-the-workweek",
+      "author": "Pablo Meriguet",
       "source": "BT News",
-      "published_at": "2026-12-09T21:51:22+00:00",
-      "content_excerpt": "Europe says it wants peace in Ukraine. Anatol Lieven says its conditions are making a deal impossible. After trilateral US-Russia-Ukraine peace talks in Abu Dhabi stalled out last month with no more planned before January, Dr. Anatol Lieven, Director of the Eurasia Program at the Quincy Institute for Responsible Statecraft, joins Zoe Alexandra and Rania Khalek to unpack why Europe’s demands, like deploying troops in Ukraine after the fighting stops, are a nonstarter for Putin, as European governments hype the Russian threat to sell soaring military budgets to angry workers squeezed by austerity at home. Lieven digs into how the Ukraine war is spreading to Africa and Latin America, from Zelensky bragging about sinking a Russian warship in Libya to mercenaries from Colombia, Mexico and Brazi",
+      "published_at": "2026-12-10T21:15:56+00:00",
+      "content_excerpt": "On December 7, the progressive government of President Claudia Sheinbaum announced that it would raise Mexico’s minimum wage. According to the president, the increase will be 10.5% across most of the country, except for the border region with the United States, where it will be 5%, as a special wage regime applies there. Consequently, in almost all of Mexico, a worker’s daily minimum wage will rise from 315.5 pesos to 348.12 pesos. Meanwhile, in the Northern Border Free Zone, it will increase from 440.87 pesos to 462.91 pesos. This means that the minimum wage for workers in most of the country will reach approximately 10,588.65 pesos per month (about $535), while in the Northern Free Trade Zone it will reach 14,080.18 pesos (nearly $710 per month). According to Sheinbaum, the measure was p",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/9cb4e25b0c54c4c6dfb32539.json"
+      "article_path": "articles/9323e9240914a9fa3732c6a1.json"
     },
     {
-      "id": "9bb24524613616febc4b48f4",
-      "title": "Why Trump can’t break Cuba: US oil blockade hits one year",
-      "url": "https://breakthroughnews.org/2026/12/08/why-trump-cant-break-cuba-us-oil-blockade-hits-one-year",
-      "author": "Rania Khalek",
+      "id": "03af8cea4e5aa3ea202f2870",
+      "title": "Movimientos haitianos y salvadoreños alertan sobre despliegue de tropas en Haití celebrado por Bukele",
+      "url": "https://breakthroughnews.org/2026/12/10/movimientos-haitianos-y-salvadorenos-alertan-sobre-despliegue-de-tropas-en-haiti-celebrado-por-bukele",
+      "author": "Pablo Meriguet",
       "source": "BT News",
-      "published_at": "2026-12-09T21:51:22+00:00",
-      "content_excerpt": "Trump says Cuba’s day is “coming soon.” But a year into the brutal US oil blockade, Havana isn’t blinking. Trump told defense industry insiders at the Reagan Library on Friday that Cuba is “at the end,” and that Marco Rubio will “probably be the one that gets that assignment.” It’s the latest in a year of escalating US threats, since Washington cut off Venezuelan oil shipments to the island in December 2025 before kidnapping Venezuelan President Nicolás Maduro and his wife, Cilia Flores, in January. Zoe Alexandra and Rania Khalek break down how the near-total fuel blockade has pushed Cuba into chronic blackouts and dangerous shortages, and why the latest provocations, including a Canadian pilot who flew from Florida to drop anti-government leaflets over Havana, amount to a campaign to forc",
+      "published_at": "2026-12-10T21:15:56+00:00",
+      "content_excerpt": "Read in English here El despliegue de cerca de 2.500 soldados salvadoreños en Haití marca una nueva escalada de la intervención militar extranjera en el país caribeño y plantea serios interrogantes sobre la soberanía haitiana y el futuro de la crisis política que atraviesa la nación. Mientras el presidente Nayib Bukele presenta la operación como una contribución a la lucha contra la violencia generada por las pandillas, movimientos sociales haitianos y salvadoreños la denuncian como un nuevo acto de injerencia extranjera. Organizaciones populares de Haití sostienen que la crisis del país tiene raíces estructurales (la pobreza, la exclusión social y el tráfico de armas) que solo se agravarán con la intervención de fuerzas militares extranjeras. Por su parte, organizaciones salvadoreñas advi",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/9bb24524613616febc4b48f4.json"
+      "article_path": "articles/03af8cea4e5aa3ea202f2870.json"
     },
     {
-      "id": "c4b88e063d298d164aef44ce",
-      "title": "Surging armed violence in DRC will make Ebola containment ‘nearly impossible’: WHO chief",
-      "url": "https://breakthroughnews.org/2026/12/09/surging-armed-violence-in-drc-will-make-ebola-containment-nearly-impossible-who-chief",
-      "author": "Pavan Kulkarni",
-      "source": "BT News",
-      "published_at": "2026-12-09T20:47:00+00:00",
-      "content_excerpt": "Amid a surge in violence, as multiple armed groups fight to grab the mineral-rich regions in the eastern and northeastern Democratic Republic of Congo (DRC), the WHO’s director-general, Tedros Ghebreyesus, warned that containing the Ebola virus “will become nearly impossible.” ​ Caused by the Bundibugyo strain of the virus, the disease, which has no approved treatment yet, has killed at least 6,416 people, nearly half of the 12,888 confirmed cases as of December 7 , in less than seven months since the epidemic was declared on May 15. It is the fastest-spreading Ebola outbreak on record even though the official figures are almost certainly a significant undercount due to poor surveillance coverage, combined with the fact that community transmission had already begun by mid-February, months ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/c4b88e063d298d164aef44ce.json"
-    },
-    {
-      "id": "297711cfd33fda6aeedfb51f",
-      "title": "Will the Democrats end the Iran war this week?",
-      "url": "https://breakthroughnews.org/2026/12/08/will-the-democrats-end-the-iran-war-this-week",
-      "author": "Rania Khalek",
-      "source": "BT News",
-      "published_at": "2026-12-09T20:47:00+00:00",
-      "content_excerpt": "Democrats are positioned to cut off funding for Trump’s war on Iran – the first time since Vietnam that Congress could defund an active US war. With the December 11 deadline fast approaching for what could be the fourth government shutdown in Trump’s second term, Nathan Thompson, senior policy advisor at Just Foreign Policy, joins Rania Khalek and Zoe Alexandra to break down the fight on Capitol Hill over whether the must-pass continuing resolution (CR) will keep funding his war on Iran. On Tuesday Sens. Tammy Duckworth and Tim Kaine said they’re in “shouting distance” of a deal to cut Pentagon funding for offensive operations, which they say must include the US naval blockade of Iran in the Strait of Hormuz. But weeks after their party swept the midterms on a clear mandate to really, actu",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/297711cfd33fda6aeedfb51f.json"
-    },
-    {
-      "id": "c853212d20f12ca79e7e295f",
-      "title": "Protests spread across Lebanon as government moves to prosecute the resistance",
-      "url": "https://mondoweiss.net/2026/12/protests-spread-across-lebanon-as-government-moves-to-prosecute-the-resistance",
-      "author": "Roqayah Chamseddine",
+      "id": "7aafe888ed1de14c8a7fd4a1",
+      "title": "The Shift: U.S.-Israel integration section to be removed from NDAA",
+      "url": "https://mondoweiss.net/2026/12/the-shift-u-s-israel-integration-section-to-be-removed-from-ndaa",
+      "author": "Michael Arria",
       "source": "Mondoweiss",
-      "published_at": "2026-12-09T16:26:50+00:00",
-      "content_excerpt": "As Israeli forces continue to occupy parts of southern Lebanon, resistance supporters challenge a state they say has failed to defend them.",
+      "published_at": "2026-12-10T20:14:44+00:00",
+      "content_excerpt": "Amid mounting grassroots pressure, Congress has reportedly removed sections from the NDAA that would have integrated the U.S. and Israeli militaries",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/c853212d20f12ca79e7e295f.json"
+      "article_path": "articles/7aafe888ed1de14c8a7fd4a1.json"
     },
     {
-      "id": "4f9cdf68c3cf50c0c375d18b",
-      "title": "Alexandria Ocasio-Cortez Runs for Senate: How She Has Already Changed the Democratic Party",
-      "url": "https://www.democracynow.org/2026/12/9/aoc_senate_run",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-09T16:19:30+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. ANJALI KAMAT : New York Congresswoman Alexandria Ocasio-Cortez has announced she will run for U.S. Senate in 2028, seeking to fill the seat held by Senator Chuck Schumer, who said on Sunday that he will not seek reelection. AOC has been a leading progressive voice in Washington since pulling off a historic upset in 2018. Her announcement on Tuesday ended speculation that she might run for president in 2028. In November, she was voted overwhelmingly by members of the Democratic Socialists of America as the favorite for the presidential contest. This is part of the video she released on Tuesday. REP . ALEXANDRIA OCASIO - CORTEZ : Since our election in 2018, everyday people across New York state and the country have begun to elect ",
+      "id": "efbaaa61e7ada65dc051389c",
+      "title": "What does Trump mean when he says, “I want to get Cuba done”?",
+      "url": "https://mronline.org/2026/12/10/what-does-trump-mean-when-he-says-i-want-to-get-cuba-done",
+      "author": "John Perry",
+      "source": "MR Online",
+      "published_at": "2026-12-10T18:36:44+00:00",
+      "content_excerpt": "President Trump said in November that he is “considering using military force to take over Cuba.” The post What does Trump mean when he says, “I want to get Cuba done”? appeared first on MR Online .",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/4f9cdf68c3cf50c0c375d18b.json"
+      "article_path": "articles/efbaaa61e7ada65dc051389c.json"
     },
     {
-      "id": "3c03b916151cc352d8f6957f",
-      "title": "Tax the Rich: NYC Mayor Mamdani Pushes Sweeping New Plan to Raise $8 billion",
-      "url": "https://www.democracynow.org/2026/12/9/mamdani_tax_the_rich",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-09T16:19:30+00:00",
-      "content_excerpt": "We continue our conversation with Bhaskar Sunkara, president of The Nation and founding editor of Jacobin , about the state of the political left in the United States. He says populist demands like taxing the rich have gained mainstream acceptance, as evidenced by New York Governor Kathy Hochul’s proposal to raise $3 billion annually in new revenue for childcare by taxing corporations and wealthy individuals. New York Mayor Zohran Mamdani, meanwhile, is pushing for even more aggressive taxes on the rich. “We’re trying to fund the public services that allow New Yorkers, working class New Yorkers, to stay in the city, and we are truly talking about a program that increases the tax rate of around 1% of the population, but benefits 100% of the population,” says Sunkara.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/3c03b916151cc352d8f6957f.json"
-    },
-    {
-      "id": "584cb240aa98a4afab57804f",
-      "title": "“We Are Jacky”: Seeking Justice for Chinese Immigrant Killed in NYC Without Sowing Racial Division",
-      "url": "https://www.democracynow.org/2026/12/9/jacky_liang",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-09T16:19:30+00:00",
-      "content_excerpt": "Community members in New York City are demanding justice for Liang Jie Cai, a 42-year-old Chinese immigrant chef known as Jacky, who died last week, nine days after being brutally beaten on a subway platform on Thanksgiving eve. Cai suffered a fractured skull, brain bleeding and paralysis. Three young people — 17, 15 and 13 years old — were arrested in connection with the attack and face charges. The killing has reignited concerns among Asian Americans about discrimination and violence, which spiked during the COVID -19 pandemic, but many community leaders also warn that the tragedy must not be exploited to fuel anti-Black racism. “Our community since 2020 has experienced nonstop violence, harassment, racial bias, immigration enforcement, that has gotten us to a place of a breaking point,”",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/584cb240aa98a4afab57804f.json"
-    },
-    {
-      "id": "14c979a150c41fea3f842a93",
-      "title": "Climate Scholar Andreas Malm Speaks Out After Being Deported by France, Barred by U.K. over Palestine",
-      "url": "https://www.democracynow.org/2026/12/9/andreas_malm",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-09T16:19:30+00:00",
-      "content_excerpt": "Swedish climate scholar and activist Andreas Malm was deported from France Friday after being detained in Paris, where he was set to speak at an academic conference. French authorities accused Malm of promoting “radical ecology” and said he posed a threat to public order. “Before the seminar was going to take place, the state decided to send in these cops to abduct me and deport me,” says Malm, speaking to Democracy Now! from Malmö, Sweden. “No one has heard of a case like that before in academia.” Malm is an associate professor at Lund University and author of the best-selling book How to Blow Up a Pipeline , as well as an outspoken advocate for Palestinian rights. He was previously barred from entering the United Kingdom to speak alongside Huda Ammori, the co-founder of the proscribed gr",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/14c979a150c41fea3f842a93.json"
-    },
-    {
-      "id": "ebde91a05567c0ca18d29078",
-      "title": "Protests are mounting in southern Syria as locals fight back Israeli encroachment",
-      "url": "https://mondoweiss.net/2026/12/protests-are-mounting-in-southern-syria-as-locals-fight-back-israeli-encroachment",
-      "author": "Huda Mattar",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-09T14:47:30+00:00",
-      "content_excerpt": "For nearly two years, residents of Quneitra and Daraa have held demonstrations, negotiated with UN peacekeepers, and blocked roads in response to Israel's military presence in Syria.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/ebde91a05567c0ca18d29078.json"
-    },
-    {
-      "id": "3fe201dbf981618501ccbac2",
-      "title": "University of Toronto proves its critics right by rejecting racism report",
-      "url": "https://mronline.org/2026/12/09/university-of-toronto-proves-its-critics-right-by-rejecting-racism-report",
+      "id": "74be065908e7c38f1f2daa4c",
+      "title": "Marco Rubio and the spectre of Marx",
+      "url": "https://mronline.org/2026/12/10/marco-rubio-and-the-spectre-of-marx",
       "author": "Editor",
       "source": "MR Online",
-      "published_at": "2026-12-09T14:22:34+00:00",
-      "content_excerpt": "A major report on campus discrimination is met with deflection and denial. The post University of Toronto proves its critics right by rejecting racism report appeared first on MR Online .",
+      "published_at": "2026-12-10T17:31:33+00:00",
+      "content_excerpt": "U.S. Secretary of State Marco Rubio has remarked in a speech that although the Soviet Union has collapsed, Marx’s ideas and thought remain alive to this day.U.S. Secretary of State Marco Rubio has remarked in a speech that although the Soviet Union has collapsed, Marx’s ideas and thought remain alive to this day. The post Marco Rubio and the spectre of Marx appeared first on MR Online .",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/3fe201dbf981618501ccbac2.json"
+      "article_path": "articles/74be065908e7c38f1f2daa4c.json"
     },
     {
-      "id": "2f993f655557c56849e00cec",
-      "title": "The privatisation of history",
-      "url": "https://mronline.org/2026/12/09/the-privatisation-of-history",
+      "id": "2aacad92f8bed5f4e3dca0f0",
+      "title": "Studies show immigrants commit fewer crimes than citizens",
+      "url": "https://mronline.org/2026/12/10/studies-show-immigrants-commit-fewer-crimes-than-citizens",
       "author": "Editor",
       "source": "MR Online",
-      "published_at": "2026-12-09T13:18:18+00:00",
-      "content_excerpt": "Terina Hine on dinosaur prospecting and the insatiable appetite of the super-rich. The post The privatisation of history appeared first on MR Online .",
+      "published_at": "2026-12-10T17:31:33+00:00",
+      "content_excerpt": "Republicans are calling for stricter immigration enforcement following a recent Minneapolis shooting The post Studies show immigrants commit fewer crimes than citizens appeared first on MR Online .",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/2f993f655557c56849e00cec.json"
+      "article_path": "articles/2aacad92f8bed5f4e3dca0f0.json"
     },
     {
-      "id": "3a1fb789f14df2920a4eec61",
-      "title": "Should Nonprofit Workers Join a General Strike?",
-      "url": "https://convergencemag.com/articles/should-nonprofit-workers-join-a-general-strike",
-      "author": "Whitney Washington",
-      "source": "Convergence",
-      "published_at": "2026-12-09T13:14:50+00:00",
-      "content_excerpt": "I went to a speed dating event recently and the topic of my job came up in several of the 6-minute mini-dates I had that night. Once I said I worked for a nonprofit, the man across from me would inevitably mention that I was “noble” or “compassionate.” Those exact perceptions of nonprofit workers leave many of us vulnerable to exploitation. We face long hours, brutal treatment… Source",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/3a1fb789f14df2920a4eec61.json"
-    },
-    {
-      "id": "0bda1f2801b12bd1a975dacb",
-      "title": "Bronx nurses replaced by A.I.",
-      "url": "https://mronline.org/2026/12/09/bronx-nurses-replaced-by-a-i",
-      "author": "Editor",
+      "id": "587f4b3a8e3d17fac77b53df",
+      "title": "Two genocides and their accomplices",
+      "url": "https://mronline.org/2026/12/10/two-genocides-and-their-accomplices",
+      "author": "Atilio Borón",
       "source": "MR Online",
-      "published_at": "2026-12-09T11:15:29+00:00",
-      "content_excerpt": "Montefiore Hospital in the Bronx laid off a dozen registered nurses, to be replaced by an outsourced A.I. program, according to the New York State Nurses Association. The post Bronx nurses replaced by A.I. appeared first on MR Online .",
+      "published_at": "2026-12-10T16:29:11+00:00",
+      "content_excerpt": "Today we live in a world teetering on the brink of an abyss. The post Two genocides and their accomplices appeared first on MR Online .",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/0bda1f2801b12bd1a975dacb.json"
+      "article_path": "articles/587f4b3a8e3d17fac77b53df.json"
     },
     {
-      "id": "bc08ef37ab0e6eb9d8791789",
-      "title": "UN General Assembly renews UNRWA mandate for another three years",
-      "url": "https://mronline.org/2026/12/09/un-general-assembly-renews-unrwa-mandate-for-another-three-years",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-09T10:19:37+00:00",
-      "content_excerpt": "The UN renewed the mandate ofUNRWA for another three years, with 148 countries voting in favour, 11 against and 20 abstaining. The post UN General Assembly renews UNRWA mandate for another three years appeared first on MR Online .",
+      "id": "151c481706ae59fe9d8dd08c",
+      "title": "2026 Nobel Peace Prize: Navi Pillay Accepts Award, Defends Int’l Law & Blasts Attacks on ICC",
+      "url": "https://www.democracynow.org/2026/12/10/nobel_peace_prize_navi_pillay",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-10T16:19:16+00:00",
+      "content_excerpt": "South African human rights lawyer and international jurist Navi Pillay accepted the 2026 Nobel Peace Prize for her lifelong defense of international law on Thursday. Pillay has served as the United Nations high commissioner for human rights and as a judge at the International Criminal Court and on the international tribunal investigating the 1994 Rwanda genocide. Most recently, she led the independent international U.N. commission of inquiry that concluded Israel committed genocide in Gaza. She has also been outspoken against attacks on institutions of international law, including U.S. sanctions against the ICC . Pillay was born into an Indian Tamil family in apartheid South Africa. “Today, I am reminded how improbable this journey of mine has been, from the dirt roads of Clairwood in Durb",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/bc08ef37ab0e6eb9d8791789.json"
+      "article_path": "articles/151c481706ae59fe9d8dd08c.json"
     },
     {
-      "id": "cb5f24dcf3c64485e7130685",
-      "title": "The Gambia: Barrow secures third term amid economic discontent and reforms",
-      "url": "https://breakthroughnews.org/2026/12/09/the-gambia-barrow-secures-third-term-amid-economic-discontent-and-reforms",
+      "id": "a6cbbd468ad5bcadde689b73",
+      "title": "Deportees Sent to “Third Countries” Often Face Abuse. The Trump Admin Wants to Expand the Program",
+      "url": "https://www.democracynow.org/2026/12/10/third_country_deportations_scotus",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-10T16:19:16+00:00",
+      "content_excerpt": "The Supreme Court on Wednesday heard oral arguments on third-country deportations, a bedrock policy of the Trump administration’s deportation agenda. Under Trump’s second term, nearly 30,000 immigrants the U.S. is barred from deporting to their home countries have instead been sent to dozens of nations they have no ties to. Lower courts declared it unlawful for deportees to be sent to third countries without a chance to show harms they could face there. The Trump administration appealed, and now the Supreme Court will decide. A Senate report released this week reveals that the State Department admitted to Congress that it does not monitor whether deported immigrants are languishing in prolonged imprisonment, facing torture or being returned to their countries of origin. “My reporting this ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/a6cbbd468ad5bcadde689b73.json"
+    },
+    {
+      "id": "721b7edb224c2b79c2764acd",
+      "title": "Conflict in DRC deepens as FRN fighters advance towards Uvira",
+      "url": "https://breakthroughnews.org/2026/12/10/conflict-in-drc-deepens-as-frn-fighters-advance-towards-uvira",
       "author": "Nicholas Mwangi",
       "source": "BT News",
-      "published_at": "2026-12-09T03:50:06+00:00",
-      "content_excerpt": "Gambian President Adama Barrow has secured a third five-year term after winning the country’s presidential election held on December 5, extending his rule to 2032, despite growing public dissatisfaction over the cost of living, electricity shortages, unemployment and the slow pace of democratic reforms. Barrow, the candidate of the ruling National People’s Party (NPP), received 309,774 votes, representing 39.3% of the valid ballots, according to results announced by the Independent Electoral Commission (IEC) on Sunday. His main challenger, Ousainou Darboe of the United Democratic Party (UDP)-led Gambia First Coalition, received 272,222 votes, or 34.5%. Talib Ahmed Bensouda of the UNITE party finished third with 104,489 votes (13.2%), while independent candidate Almameh Gibba received 89,59",
+      "published_at": "2026-12-10T15:09:41+00:00",
+      "content_excerpt": "Conflict in eastern Democratic Republic of Congo (DRC) is intensifying as fighters from the newly established Front for the Refoundation of the Nation (FRN), led by former president Joseph Kabila, advance towards Uvira in South Kivu. The offensive has raised fears of further territorial losses for government forces and renewed displacement of civilians. The latest escalation comes as the country continues to battle the outbreak of Ebola . The renewed fighting is also unfolding despite several diplomatic initiatives, including the Doha peace process and the Washington-brokered agreement between the DRC and Rwanda. FRN fighters reportedly captured Luvungi, north of Uvira, following clashes with Congolese government forces. The advance has heightened concerns over the security of Uvira, a str",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/cb5f24dcf3c64485e7130685.json"
+      "article_path": "articles/721b7edb224c2b79c2764acd.json"
+    },
+    {
+      "id": "c6e3efb003c40d54ab8b39b3",
+      "title": "Israel’s re-arrest and interrogation of Khalida Jarrar marks dangerous escalation",
+      "url": "https://breakthroughnews.org/2026/12/10/israels-re-arrest-and-interrogation-of-khalida-jarrar-marks-dangerous-escalation",
+      "author": "Aseel Saleh",
+      "source": "BT News",
+      "published_at": "2026-12-10T14:13:07+00:00",
+      "content_excerpt": "Less than two years following her release as part of a Gaza ceasefire and prisoners-for-captives swap deal, veteran Palestinian left leader Khalida Jarrar was briefly re-arrested by Israeli forces at her home in the central West Bank city of Al-Bireh in the early hours of Wednesday, December 9. Jarrar was released that afternoon after undergoing an interrogation. According to media reports , the Israeli military arrested 40 other Palestinian, including a 14-year-old child and many ex-Palestinian detainees during the sweeping raid. Jarrar’s arrest came two days before the founding anniversary of the Popular Front for the Liberation of Palestine (PFLP), a move that many believe aims to prevent any mass gatherings or celebrations commemorating the occasion. Khalida Jarrar’s arrest and detenti",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c6e3efb003c40d54ab8b39b3.json"
+    },
+    {
+      "id": "bd9e9031b10dd6279e67378b",
+      "title": "Book Review: If you will it, it is no dream — but a nightmare",
+      "url": "https://mondoweiss.net/2026/12/book-review-if-you-will-it-it-is-no-dream-but-a-nightmare",
+      "author": "William Noah Glucroft",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-10T14:08:23+00:00",
+      "content_excerpt": "Benjamin Moser’s 'Anti-Zionism: A Jewish History' is the latest intervention in the urgent intergenerational effort to decolonize Jewish minds and to liberate Palestinian bodies from the violent grip of Zionism.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/bd9e9031b10dd6279e67378b.json"
     }
   ]
 }
