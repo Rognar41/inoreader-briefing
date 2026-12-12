@@ -1,251 +1,266 @@
 {
-  "generated_at": "2026-12-11T09:49:34.157274+00:00",
-  "generated_at_jst": "2026-12-11T18:49:34.157274+09:00",
-  "period_start": "2026-12-10T03:49:34.157274+00:00",
+  "generated_at": "2026-12-12T10:14:06.569154+00:00",
+  "generated_at_jst": "2026-12-12T19:14:06.569154+09:00",
+  "period_start": "2026-12-11T04:14:06.569154+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 16,
+  "article_count": 17,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "63ba2733e8e884835b1aef8d",
-      "title": "The US-Israel military merger is out. What’s still in?",
-      "url": "https://breakthroughnews.org/2026/12/11/the-us-israel-military-merger-is-out-whats-still-in",
-      "author": "Rania Khalek",
+      "id": "5660421288771701fba6d941",
+      "title": "In the News: Trump and Rubio Threaten Cuba, Netanyahu Is Out",
+      "url": "https://breakthroughnews.org/2026/12/12/in-the-news-trump-and-rubio-threaten-cuba-netanyahu-is-out",
+      "author": "Brian Becker",
       "source": "BT News",
-      "published_at": "2026-12-11T01:13:49+00:00",
-      "content_excerpt": "AIPAC just lost its top priority in this year’s defense bill. Section 219 has disappeared from the National Defense Authorization Act (NDAA). The provision sought to merge the US and Israeli militaries, stripping congressional oversight over funding for Tel Aviv, requiring the co-production of weapons technology and AI, and integrating the two countries’ surveillance and intelligence networks. Miranda, an organizer with the Palestinian Youth Movement (PYM), joins Zoe Alexandra to explain how grassroots pressure forced it out. She says tens of thousands of calls to Congress and a mass sit-in on Capitol Hill made Section 219 too toxic to pass, but she cautions the final defense bill still leaves the rest of the US-Israel military pipeline intact. She breaks down what’s still in the NDAA, fro",
+      "published_at": "2026-12-12T08:36:46+00:00",
+      "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/63ba2733e8e884835b1aef8d.json"
+      "article_path": "articles/5660421288771701fba6d941.json"
     },
     {
-      "id": "dc25cce044be8071f66817ed",
-      "title": "Neoliberalism: Myths and Reality",
-      "url": "https://mronline.org/2026/12/10/neoliberalism-myths-and-reality",
-      "author": "Martin Hart-Landsberg",
-      "source": "MR Online",
-      "published_at": "2026-12-10T22:45:32+00:00",
-      "content_excerpt": "It is capitalism (as a dynamic and exploitative system), rather than neoliberalism (as a set of policies), that must be challenged and overcome. The post Neoliberalism: Myths and Reality appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/dc25cce044be8071f66817ed.json"
-    },
-    {
-      "id": "fb9a8edf5970cf5b497bf342",
-      "title": "How should educators fight fascism?",
-      "url": "https://tempestmag.org/2026/12/how-should-educators-fight-fascism",
-      "author": "Hakan Yilmaz",
+      "id": "ff5f268023caecd5e2679662",
+      "title": "Against Market Socialism",
+      "url": "https://tempestmag.org/2026/12/against-market-socialism",
+      "author": "Simon Hannah",
       "source": "Tempest",
-      "published_at": "2026-12-10T22:41:35+00:00",
-      "content_excerpt": "R andi Weingarten, the longtime president of the 1.8-million-member American Federation of Teachers (AFT), argues in her new book, Why Fascists Fear Teachers , that the union has stood on the frontline against authoritarianism. She is alarmed by the billionaires’ and fascists’ obliteration of the post-war social contract and targeting of democratic institutions like public schools. Yet Weingarten glosses over her decades of compromise. Without a more honest engagement with her own record, it is difficult to view this book as anything other than Weingarten’s effort to reposition herself in a new moment of radicalization on the Left and in teachers’ unions. Weingarten’s contradictory self-conception Weingarten introduces herself as a “schoolteacher, lawyer, and union leader,” even though her",
+      "published_at": "2026-12-12T02:05:56+00:00",
+      "content_excerpt": "Simon Hannah assesses the vision of post-capitalist society provided by Bhaskar Sunkara, Ben Burgis, and Mike Beggs, disagreeing with the authors’ claims that the market is both a neutral tool for a socialist society and that markets are essential for allocation of consumer preference. The logic of the market, competition, production of exchange values, and profit point will always undermine democratic decision-making, and production for use values. “Only conscious organisation of social production, in which production and distribution are carried on in a planned way, can lift mankind above the rest of the animal world.” —Friedrich Engels, Dialectics of Nature A re markets necessary to ensure a dynamic society that meets people’s needs? What kind of society will we have after we have overt",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/fb9a8edf5970cf5b497bf342.json"
+      "article_path": "articles/ff5f268023caecd5e2679662.json"
     },
     {
-      "id": "0cd95356df9b996946a2fe7f",
-      "title": "Class Struggle Against the Tech Oligarchs",
-      "url": "https://tempestmag.org/2026/12/class-struggle-against-the-tech-oligarchs",
-      "author": "Ashley Smith",
-      "source": "Tempest",
-      "published_at": "2026-12-10T21:46:04+00:00",
-      "content_excerpt": "I n their new book, Against Tech Oligarchy: Workers Resistance in the World’s Most Powerful Industry , JS Tan and Clarissa Redwine recount the emergence of the tech worker movement and its political and economic battle against today’s robber barons: the billionaire and trillionaire class of tech bosses. Tech workers have begun, and currently continue, to rise up against these oligarchs in a variety of ways, from political campaigns against their complicity with the US military, Immigration and Customs Enforcement (ICE), and the Israeli occupation of Palestine, to heroic strikes against companies like Kickstarter and The New York Times. No armchair analysts, Tan and Redwine are tech worker leaders who have been at the heart of many of these fights. In this interview, they discuss the moveme",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/0cd95356df9b996946a2fe7f.json"
-    },
-    {
-      "id": "9323e9240914a9fa3732c6a1",
-      "title": "Mexican government raises the minimum wage and reduces the workweek",
-      "url": "https://breakthroughnews.org/2026/12/10/mexican-government-raises-the-minimum-wage-and-reduces-the-workweek",
-      "author": "Pablo Meriguet",
+      "id": "5a7d7c03cdf1fb301e0c5367",
+      "title": "Why does cocaine keep showing up in Daniel Noboa’s bananas?",
+      "url": "https://breakthroughnews.org/2026/12/10/why-does-cocaine-keep-showing-up-in-daniel-noboas-bananas",
+      "author": "Zoe Alexandra",
       "source": "BT News",
-      "published_at": "2026-12-10T21:15:56+00:00",
-      "content_excerpt": "On December 7, the progressive government of President Claudia Sheinbaum announced that it would raise Mexico’s minimum wage. According to the president, the increase will be 10.5% across most of the country, except for the border region with the United States, where it will be 5%, as a special wage regime applies there. Consequently, in almost all of Mexico, a worker’s daily minimum wage will rise from 315.5 pesos to 348.12 pesos. Meanwhile, in the Northern Border Free Zone, it will increase from 440.87 pesos to 462.91 pesos. This means that the minimum wage for workers in most of the country will reach approximately 10,588.65 pesos per month (about $535), while in the Northern Free Trade Zone it will reach 14,080.18 pesos (nearly $710 per month). According to Sheinbaum, the measure was p",
+      "published_at": "2026-12-11T21:38:25+00:00",
+      "content_excerpt": "Ecuador’s president Daniel Noboa is waging a war on cartels, but cocaine keeps turning up in his family’s banana shipments. Daniel Bilbao says that’s because the key Trump ally’s militarized war on crime was never meant to touch the money behind the drugs. Quito insists Noboa Trading was the victim of organized crime after Ecuadorian police, Europol and French authorities seized 7.5 metric tons of cocaine in a massive bust targeting a network linked to Los Lagartos, Colombia’s Gulf Clan and the Italian mafia. But Bilbao, an Ecuador-based researcher and content creator who posts as @DannyComunista, says cocaine has turned up in Noboa Trading shipments since 2020, with traffickers bragging about exclusive access to its containers. Bilbao digs into how constant states of emergency, warrantles",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/9323e9240914a9fa3732c6a1.json"
+      "article_path": "articles/5a7d7c03cdf1fb301e0c5367.json"
     },
     {
-      "id": "03af8cea4e5aa3ea202f2870",
-      "title": "Movimientos haitianos y salvadoreños alertan sobre despliegue de tropas en Haití celebrado por Bukele",
-      "url": "https://breakthroughnews.org/2026/12/10/movimientos-haitianos-y-salvadorenos-alertan-sobre-despliegue-de-tropas-en-haiti-celebrado-por-bukele",
-      "author": "Pablo Meriguet",
+      "id": "1ba21e3f7f3bdc8d28e651ce",
+      "title": "Is South Korea about to join Trump’s war on Iran?",
+      "url": "https://breakthroughnews.org/2026/12/11/is-south-korea-about-to-join-trumps-war-on-iran",
+      "author": "Zoe Alexandra",
       "source": "BT News",
-      "published_at": "2026-12-10T21:15:56+00:00",
-      "content_excerpt": "Read in English here El despliegue de cerca de 2.500 soldados salvadoreños en Haití marca una nueva escalada de la intervención militar extranjera en el país caribeño y plantea serios interrogantes sobre la soberanía haitiana y el futuro de la crisis política que atraviesa la nación. Mientras el presidente Nayib Bukele presenta la operación como una contribución a la lucha contra la violencia generada por las pandillas, movimientos sociales haitianos y salvadoreños la denuncian como un nuevo acto de injerencia extranjera. Organizaciones populares de Haití sostienen que la crisis del país tiene raíces estructurales (la pobreza, la exclusión social y el tráfico de armas) que solo se agravarán con la intervención de fuerzas militares extranjeras. Por su parte, organizaciones salvadoreñas advi",
+      "published_at": "2026-12-11T20:34:51+00:00",
+      "content_excerpt": "Is South Korea being pushed into Trump’s war on Iran? Seoul insists its warships are just chasing pirates – right up to the edge of the Strait of Hormuz. Under pressure from Washington, Seoul is looking to move the South Korean Navy’s Cheonghae Unit from anti-piracy patrols off Somalia to waters off Oman, with even more troops on board. The government says it’s about freedom of navigation; anti-war activists are calling it a backdoor deployment into the US-Israeli war on Iran. And while a filibuster delayed this week’s National Assembly vote, the fight is far from over. Ju-Hyun Park of Nodutdol for Korean Community Development joins Zoe Alexandra to explain how pressure from Trump forced the issue, and why sending troops would violate South Korea’s own constitutional ban on wars of aggress",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/03af8cea4e5aa3ea202f2870.json"
+      "article_path": "articles/1ba21e3f7f3bdc8d28e651ce.json"
     },
     {
-      "id": "7aafe888ed1de14c8a7fd4a1",
-      "title": "The Shift: U.S.-Israel integration section to be removed from NDAA",
-      "url": "https://mondoweiss.net/2026/12/the-shift-u-s-israel-integration-section-to-be-removed-from-ndaa",
+      "id": "b8a3375118bc51a5887ebfc2",
+      "title": "Netanyahu is gone, but for how long?",
+      "url": "https://mondoweiss.net/2026/12/netanyahu-is-gone-but-for-how-long",
+      "author": "Mitchell Plitnick",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-11T19:21:48+00:00",
+      "content_excerpt": "Benjamin Netanyahu’s days as Prime Minister may be over for now, but as incoming leader Gadi Eisenkot struggles to get his disjointed coalition off the ground, Israel's far right is already plotting its return to power.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b8a3375118bc51a5887ebfc2.json"
+    },
+    {
+      "id": "ace4654180f134e7f5e8a94d",
+      "title": "The Cuban leadership’s refusal to surrender exposes the limits of Washington’s coercive playbook",
+      "url": "https://breakthroughnews.org/2026/12/11/the-cuban-leaderships-refusal-to-surrender-exposes-the-limits-of-washingtons-coercive-playbook",
+      "author": "Manolo De los Santos",
+      "source": "BT News",
+      "published_at": "2026-12-11T18:38:44+00:00",
+      "content_excerpt": "The New York Times reported this week that the Trump administration has escalated its campaign to change the Cuban government by offering its top leaders exile in Turkey, backed by the implicit threat of a military operation modeled on the one wherein Venezuelan President Nicolás Maduro was kidnapped earlier this year. This latest threat, presented as a generous offer, extended to figures including President Miguel Díaz-Canel and historic leader of the Cuban Revolution Raúl Castro , has run into a basic obstacle: the Cuban leadership has refused to surrender, in spite of Trump’s threats of war and invasion. The ultimatum is the latest phase of a pressure campaign that has been accumulating since January with the objective of engineering a total collapse of Cuba’s economy as a lever to forc",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/ace4654180f134e7f5e8a94d.json"
+    },
+    {
+      "id": "3d686ae34c5563d10df9db58",
+      "title": "New report shows how the ADL, members of Congress, and pro-Israel billionaires are trying to manipulate Wikipedia",
+      "url": "https://mondoweiss.net/2026/12/new-report-shows-how-the-adl-members-of-congress-and-pro-israel-billionaires-are-trying-to-manipulate-wikipedia",
       "author": "Michael Arria",
       "source": "Mondoweiss",
-      "published_at": "2026-12-10T20:14:44+00:00",
-      "content_excerpt": "Amid mounting grassroots pressure, Congress has reportedly removed sections from the NDAA that would have integrated the U.S. and Israeli militaries",
+      "published_at": "2026-12-11T16:06:06+00:00",
+      "content_excerpt": "A new report from Tech for Palestine details how pro-Israel organizations, elected officials, and billionaires are targeting Wikipedia for its Palestine-related content.",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/7aafe888ed1de14c8a7fd4a1.json"
+      "article_path": "articles/3d686ae34c5563d10df9db58.json"
     },
     {
-      "id": "efbaaa61e7ada65dc051389c",
-      "title": "What does Trump mean when he says, “I want to get Cuba done”?",
-      "url": "https://mronline.org/2026/12/10/what-does-trump-mean-when-he-says-i-want-to-get-cuba-done",
-      "author": "John Perry",
-      "source": "MR Online",
-      "published_at": "2026-12-10T18:36:44+00:00",
-      "content_excerpt": "President Trump said in November that he is “considering using military force to take over Cuba.” The post What does Trump mean when he says, “I want to get Cuba done”? appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/efbaaa61e7ada65dc051389c.json"
-    },
-    {
-      "id": "74be065908e7c38f1f2daa4c",
-      "title": "Marco Rubio and the spectre of Marx",
-      "url": "https://mronline.org/2026/12/10/marco-rubio-and-the-spectre-of-marx",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-10T17:31:33+00:00",
-      "content_excerpt": "U.S. Secretary of State Marco Rubio has remarked in a speech that although the Soviet Union has collapsed, Marx’s ideas and thought remain alive to this day.U.S. Secretary of State Marco Rubio has remarked in a speech that although the Soviet Union has collapsed, Marx’s ideas and thought remain alive to this day. The post Marco Rubio and the spectre of Marx appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/74be065908e7c38f1f2daa4c.json"
-    },
-    {
-      "id": "2aacad92f8bed5f4e3dca0f0",
-      "title": "Studies show immigrants commit fewer crimes than citizens",
-      "url": "https://mronline.org/2026/12/10/studies-show-immigrants-commit-fewer-crimes-than-citizens",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-10T17:31:33+00:00",
-      "content_excerpt": "Republicans are calling for stricter immigration enforcement following a recent Minneapolis shooting The post Studies show immigrants commit fewer crimes than citizens appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/2aacad92f8bed5f4e3dca0f0.json"
-    },
-    {
-      "id": "587f4b3a8e3d17fac77b53df",
-      "title": "Two genocides and their accomplices",
-      "url": "https://mronline.org/2026/12/10/two-genocides-and-their-accomplices",
-      "author": "Atilio Borón",
-      "source": "MR Online",
-      "published_at": "2026-12-10T16:29:11+00:00",
-      "content_excerpt": "Today we live in a world teetering on the brink of an abyss. The post Two genocides and their accomplices appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/587f4b3a8e3d17fac77b53df.json"
-    },
-    {
-      "id": "151c481706ae59fe9d8dd08c",
-      "title": "2026 Nobel Peace Prize: Navi Pillay Accepts Award, Defends Int’l Law & Blasts Attacks on ICC",
-      "url": "https://www.democracynow.org/2026/12/10/nobel_peace_prize_navi_pillay",
+      "id": "1b71594bf57ea56682fcacf4",
+      "title": "“Faces May Be Changing, But the Policies Have Not”: Diana Buttu & Gideon Levy on New Israeli Gov’t",
+      "url": "https://www.democracynow.org/2026/12/11/eisenkot_new_israeli_prime_minister",
       "author": "",
       "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-10T16:19:16+00:00",
-      "content_excerpt": "South African human rights lawyer and international jurist Navi Pillay accepted the 2026 Nobel Peace Prize for her lifelong defense of international law on Thursday. Pillay has served as the United Nations high commissioner for human rights and as a judge at the International Criminal Court and on the international tribunal investigating the 1994 Rwanda genocide. Most recently, she led the independent international U.N. commission of inquiry that concluded Israel committed genocide in Gaza. She has also been outspoken against attacks on institutions of international law, including U.S. sanctions against the ICC . Pillay was born into an Indian Tamil family in apartheid South Africa. “Today, I am reminded how improbable this journey of mine has been, from the dirt roads of Clairwood in Durb",
+      "published_at": "2026-12-11T15:17:44+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : We begin today’s show with news from Israel, where former Israeli military chief Gadi Eisenkot has been sworn in as Israel’s new prime minister, unseating Israel’s longest-serving prime minister, Benjamin Netanyahu. On Thursday, the Knesset voted 58 to 50 in favor of Eisenkot’s coalition. Eleven lawmakers abstained, including members of the Arab-led Joint List, which helped Eisenkot oust Netanyahu. Eisenkot addressed lawmakers ahead of the vote. GADI EISENKOT : [translated] The overarching goal of the next government, which will be put to a vote here today, is to change the direction in which this country is hurtling, to calm tensions and to begin the work of healing the rifts. AMY GOODMAN : Speaking shortly afterw",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/151c481706ae59fe9d8dd08c.json"
+      "article_path": "articles/1b71594bf57ea56682fcacf4.json"
     },
     {
-      "id": "a6cbbd468ad5bcadde689b73",
-      "title": "Deportees Sent to “Third Countries” Often Face Abuse. The Trump Admin Wants to Expand the Program",
-      "url": "https://www.democracynow.org/2026/12/10/third_country_deportations_scotus",
+      "id": "aaa2915a5784aa5f59f4761a",
+      "title": "Report from Gaza: As Winter Storms Bring Death & Displacement, Israel Continues to Block Crucial Aid",
+      "url": "https://www.democracynow.org/2026/12/11/gaza_rains",
       "author": "",
       "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-10T16:19:16+00:00",
-      "content_excerpt": "The Supreme Court on Wednesday heard oral arguments on third-country deportations, a bedrock policy of the Trump administration’s deportation agenda. Under Trump’s second term, nearly 30,000 immigrants the U.S. is barred from deporting to their home countries have instead been sent to dozens of nations they have no ties to. Lower courts declared it unlawful for deportees to be sent to third countries without a chance to show harms they could face there. The Trump administration appealed, and now the Supreme Court will decide. A Senate report released this week reveals that the State Department admitted to Congress that it does not monitor whether deported immigrants are languishing in prolonged imprisonment, facing torture or being returned to their countries of origin. “My reporting this ",
+      "published_at": "2026-12-11T15:17:44+00:00",
+      "content_excerpt": "Torrential winter rains and strong winds in Gaza continue to devastate tent encampments sheltering displaced families. Severe weather has killed at least 18 Palestinians this month, including an 11-day-old infant who died of hypothermia and a 14-year-old who died when a wall collapsed on a tent housing his family. Over 1,000 displacement sites have been declared disaster areas. The United Nations says nearly 1.4 million Palestinians, or 65% of Gaza’s population, are living in tents or makeshift shelters. Meanwhile, Israeli restrictions continue to prevent the entry into Gaza of badly needed shelter materials, with nearly 150,000 tents awaiting entry at the border with Egypt. “The Palestinians are not allowed to rebuild their lives,” says Palestinian journalist Akram al-Satarri, reporting f",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/a6cbbd468ad5bcadde689b73.json"
+      "article_path": "articles/aaa2915a5784aa5f59f4761a.json"
     },
     {
-      "id": "721b7edb224c2b79c2764acd",
-      "title": "Conflict in DRC deepens as FRN fighters advance towards Uvira",
-      "url": "https://breakthroughnews.org/2026/12/10/conflict-in-drc-deepens-as-frn-fighters-advance-towards-uvira",
-      "author": "Nicholas Mwangi",
-      "source": "BT News",
-      "published_at": "2026-12-10T15:09:41+00:00",
-      "content_excerpt": "Conflict in eastern Democratic Republic of Congo (DRC) is intensifying as fighters from the newly established Front for the Refoundation of the Nation (FRN), led by former president Joseph Kabila, advance towards Uvira in South Kivu. The offensive has raised fears of further territorial losses for government forces and renewed displacement of civilians. The latest escalation comes as the country continues to battle the outbreak of Ebola . The renewed fighting is also unfolding despite several diplomatic initiatives, including the Doha peace process and the Washington-brokered agreement between the DRC and Rwanda. FRN fighters reportedly captured Luvungi, north of Uvira, following clashes with Congolese government forces. The advance has heightened concerns over the security of Uvira, a str",
+      "id": "755aba8cb88a450709fb612d",
+      "title": "German Far-Right Runs a State for First Time Since WWII, Eyes 2029 Federal Elections",
+      "url": "https://www.democracynow.org/2026/12/11/afd_wins_in_saxony_anhalt",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-11T15:17:44+00:00",
+      "content_excerpt": "Ulrich Siegmund from the Alternative for Germany (AfD) was sworn in as the premier of Saxony-Anhalt on Tuesday, marking the first time a far-right party will govern a German state since World War II. Germany’s domestic intelligence agency has labeled the AfD’s Saxony-Anhalt branch a right-wing extremist organization, citing a threat to democratic norms. Party members have downplayed the Holocaust, disparaged immigrants and used Nazi slogans. Siegmund ran on a platform of abolishing the right to asylum and creating a “deportation task force,” among other measures. “We really cannot underestimate the significance of this turning point,” says Heike Kleffner, a Berlin-based journalist and expert on right-wing extremism. “It’s clear for the far-right AfD [that] Saxony-Anhalt is only a stepping ",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/721b7edb224c2b79c2764acd.json"
+      "article_path": "articles/755aba8cb88a450709fb612d.json"
     },
     {
-      "id": "c6e3efb003c40d54ab8b39b3",
-      "title": "Israel’s re-arrest and interrogation of Khalida Jarrar marks dangerous escalation",
-      "url": "https://breakthroughnews.org/2026/12/10/israels-re-arrest-and-interrogation-of-khalida-jarrar-marks-dangerous-escalation",
-      "author": "Aseel Saleh",
-      "source": "BT News",
-      "published_at": "2026-12-10T14:13:07+00:00",
-      "content_excerpt": "Less than two years following her release as part of a Gaza ceasefire and prisoners-for-captives swap deal, veteran Palestinian left leader Khalida Jarrar was briefly re-arrested by Israeli forces at her home in the central West Bank city of Al-Bireh in the early hours of Wednesday, December 9. Jarrar was released that afternoon after undergoing an interrogation. According to media reports , the Israeli military arrested 40 other Palestinian, including a 14-year-old child and many ex-Palestinian detainees during the sweeping raid. Jarrar’s arrest came two days before the founding anniversary of the Popular Front for the Liberation of Palestine (PFLP), a move that many believe aims to prevent any mass gatherings or celebrations commemorating the occasion. Khalida Jarrar’s arrest and detenti",
+      "id": "ad6821ffdead9f2eae20a070",
+      "title": "Sowing bright hope in Ethiopia: The Fiftieth Newsletter (2026)",
+      "url": "https://mronline.org/2026/12/11/sowing-bright-hope-in-ethiopia-the-fiftieth-newsletter-2026",
+      "author": "Vijay Prashad",
+      "source": "MR Online",
+      "published_at": "2026-12-11T14:28:34+00:00",
+      "content_excerpt": "Beneath the language of national unity, Ethiopia’s ruling bloc sustains its privileges through land dispossession and cheap labour; the unfinished task is to unite national rights with popular power against exploitation. The post Sowing bright hope in Ethiopia: The Fiftieth Newsletter (2026) appeared first on MR Online .",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/c6e3efb003c40d54ab8b39b3.json"
+      "article_path": "articles/ad6821ffdead9f2eae20a070.json"
     },
     {
-      "id": "bd9e9031b10dd6279e67378b",
-      "title": "Book Review: If you will it, it is no dream — but a nightmare",
-      "url": "https://mondoweiss.net/2026/12/book-review-if-you-will-it-it-is-no-dream-but-a-nightmare",
-      "author": "William Noah Glucroft",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-10T14:08:23+00:00",
-      "content_excerpt": "Benjamin Moser’s 'Anti-Zionism: A Jewish History' is the latest intervention in the urgent intergenerational effort to decolonize Jewish minds and to liberate Palestinian bodies from the violent grip of Zionism.",
+      "id": "1ce0dcc61642f5aefa6a6581",
+      "title": "The Communications System We Ought to Build",
+      "url": "https://convergencemag.com/articles/the-communications-system-we-ought-to-build",
+      "author": "Pete Altman",
+      "source": "Convergence",
+      "published_at": "2026-12-11T13:47:00+00:00",
+      "content_excerpt": "Let me ask you this: if you wanted to build public support for something—a local park, a political candidate, health care for all—would you try to reach people by spending a fortune on flyers with perfect messaging, then dumping them by the bagful out of an airplane and hoping each one reaches the right mailbox? Of course not. It would take a miracle for those flyers to land where they are… Source",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/bd9e9031b10dd6279e67378b.json"
+      "article_path": "articles/1ce0dcc61642f5aefa6a6581.json"
+    },
+    {
+      "id": "86452a21c8e04b4a085fb7fc",
+      "title": "We Can’t Write Dads Off: A Conversation with Anna Castro of the Transgender Law Center",
+      "url": "https://convergencemag.com/articles/we-cant-write-dads-off-a-conversation-with-anna-castro-of-the-transgender-law-center",
+      "author": "Jess St. Louis",
+      "source": "Convergence",
+      "published_at": "2026-12-11T13:47:00+00:00",
+      "content_excerpt": "It might not surprise you that research has found that dads in the US have been polled as the least supportive of trans youth. According to recent research done by Lake Research Partners, organized by the Transgender Law Center (TLC), the dads they talked to weren’t surprised either. However, that doesn’t mean that we write dads off, especially if we are trying to build a multi-racial pro… Source",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/86452a21c8e04b4a085fb7fc.json"
+    },
+    {
+      "id": "eef605c6a62c831c5138bbb5",
+      "title": "How Movements Can Help Transform People with Wealth",
+      "url": "https://convergencemag.com/articles/how-movements-can-help-transform-people-with-wealth",
+      "author": "Isaac Lev Szmonko",
+      "source": "Convergence",
+      "published_at": "2026-12-11T13:47:00+00:00",
+      "content_excerpt": "True transformation happens when wealthy individuals with progressive and left politics move from the sidelines of funding into collective action. In this piece, we share historical and current-day examples of what it means for the wealthy to be engaged as more than just well-meaning donors. We end by sharing suggestions on ways organizations and leaders can bring wealthy donors more fully… Source",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/eef605c6a62c831c5138bbb5.json"
+    },
+    {
+      "id": "475e0067e24beb93ff572cb2",
+      "title": "Internationalist 360° website deleted from WordPress.com",
+      "url": "https://mronline.org/2026/12/11/internationalist-360-website-deleted-from-wordpress-com",
+      "author": "Orinoco Tribune",
+      "source": "MR Online",
+      "published_at": "2026-12-11T13:33:35+00:00",
+      "content_excerpt": "The Internationalist 360° website has been deleted from WordPress.com. The post Internationalist 360° website deleted from WordPress.com appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/475e0067e24beb93ff572cb2.json"
+    },
+    {
+      "id": "c41026d4b8c491b239aa4d38",
+      "title": "After Saudis resume their brutal war on Yemen, media paint them as victims",
+      "url": "https://mronline.org/2026/12/11/after-saudis-resume-their-brutal-war-on-yemen-media-paint-them-as-victims",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-11T12:29:57+00:00",
+      "content_excerpt": "For the corporate media, it seems, small matters like the lives of millions of impoverished Muslims are of little consequence compared to maintaining U.S. regional and global primacy. The post After Saudis resume their brutal war on Yemen, media paint them as victims appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c41026d4b8c491b239aa4d38.json"
+    },
+    {
+      "id": "0bcfaf11dee20712f4ec472a",
+      "title": "Liberte? Egalite?",
+      "url": "https://mronline.org/2026/12/11/liberte-egalite",
+      "author": "Tariq Ali",
+      "source": "MR Online",
+      "published_at": "2026-12-11T10:35:07+00:00",
+      "content_excerpt": "Tariq Ali on Europe’s authoritarian descent. The post Liberte? Egalite? appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/0bcfaf11dee20712f4ec472a.json"
     }
   ]
 }
