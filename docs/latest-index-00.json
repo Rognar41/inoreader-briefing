@@ -1,12 +1,177 @@
 {
-  "generated_at": "2026-12-12T10:14:06.569154+00:00",
-  "generated_at_jst": "2026-12-12T19:14:06.569154+09:00",
-  "period_start": "2026-12-11T04:14:06.569154+00:00",
+  "generated_at": "2026-12-13T08:06:00.120198+00:00",
+  "generated_at_jst": "2026-12-13T17:06:00.120198+09:00",
+  "period_start": "2026-12-12T02:06:00.120198+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 20,
+  "article_count": 17,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "7be0d542926cf1d700791e43",
+      "title": "Milwaukee DSA condemns extremist attack at the Islamic Dawah Center",
+      "url": "https://milwaukee.dsawi.org/milwaukee-dsa-condemns-extremist-attack-at-the-islamic-dawah-center",
+      "author": "Milwaukee DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-13T00:45:55+00:00",
+      "content_excerpt": "The Milwaukee chapter of the Democratic Socialists of America [DSA] condemns the shooting that occurred today at the Islamic Dawah Center in Milwaukee. Livestream footage and pictures of the shooter show him wearing a vest with a swastika on his chest. As democratic socialists, we reject any form of hatred, bigotry, or violence and call on all Americans to reject white supremacy, Islamophobia, and any source endorsing these violent actions or platforming extremists. Right now, we join the Greater Milwaukee community in standing shoulder to shoulder with our Muslim neighbors as they process today’s traumatic event. Everyone deserves to feel safe in their place of worship and when gathering with their community. Now more than ever, Muslim Americans need and deserve solidarity from working cl",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/7be0d542926cf1d700791e43.json"
+    },
+    {
+      "id": "035aa637e3f8e7b98190664b",
+      "title": "Marxist Tactics in Principle and Practice",
+      "url": "https://reformandrevolution.org/2026/12/12/marxist-tactics-in-principle-and-practice",
+      "author": "",
+      "source": "Reform & Revolution",
+      "published_at": "2026-12-12T20:57:43+00:00",
+      "content_excerpt": "Michael L, co-editor of Reform & Revolution magazine, lays out a materialist conception of principles through an engagement with the notion of “critical support” and Marxist tactical flexibility. Many in DSA hold a mistaken view of what socialist principles mean because they, often unknowingly, treat them as moral imperatives rather than truths derived from the material world. In doing so, they also confuse strategy or tactics with principles, unnecessarily constricting our freedom of action, freedom which we desperately need to win support of the working class to our leadership, to defeat the enemies of the working class, and to take political power. This mistake plays out in many of the major disagreements within DSA, including the ongoing question of how to intervene in the 2028 preside",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/035aa637e3f8e7b98190664b.json"
+    },
+    {
+      "id": "44b5e1d22f391ed1a617b36f",
+      "title": "I am a Member of a Socialist Subculture",
+      "url": "https://reformandrevolution.org/2026/12/12/i-am-a-member-of-a-socialist-subculture",
+      "author": "",
+      "source": "Reform & Revolution",
+      "published_at": "2026-12-12T19:55:41+00:00",
+      "content_excerpt": "Lavender Ciao of Marxist Unity Group responds to E. Day of Geese magazine on how socialists relate to cultural practices. What is subculture? Well, according to E. Day, author of the recent Geese magazine piece “ Death To Subculture ,” it is this: …the ritualistic fetishization of communist/socialist/trade-union political thought, culture, or tradition from centuries past that no longer reflects (or historically has never reflected) the modernity of political subjects from which we seek the emergence of the proletariat. A good critique, if it intends to convince and not just to preach to the already converted, should define its terms of argument as clearly as possible to establish a common framework for dialogue. Unfortunately, Day’s definition is clear as mud. But what specifically is wro",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/44b5e1d22f391ed1a617b36f.json"
+    },
+    {
+      "id": "bd21edb82db8abac300401cf",
+      "title": "Government Workers on Food Stamps",
+      "url": "https://www.laprogressive.com/economic-equality/imperial-county-workers-wage-crisis",
+      "author": "Jeremy Lindenfeld",
+      "source": "LA Progressive",
+      "published_at": "2026-12-12T17:23:01+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Maria Solano initially sought out a government job because she thought it would pay enough to support her and her three children. Instead, Solano – who earns $27 per hour as a program compliance coordinator for the Workforce and Economic Development Office in Imperial County, California — said she has been living paycheck to paycheck for the past quarter-century. “Everybody thinks if you’re working for the government that you must be making good money, that you don’t struggle,” said Solano, who is 54. “We do struggle … I know what it’s like to only have $50 for the rest of the week and you still have to put gas in and you still have to eat.” Solano’s youngest daughter, 24-y",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/bd21edb82db8abac300401cf.json"
+    },
+    {
+      "id": "b786007e1815ff5cf39bb133",
+      "title": "Fascism and the Fight for Democracy",
+      "url": "https://www.laprogressive.com/education-reform/fascism-and-the-fight-for-democracy",
+      "author": "Henry A. Giroux",
+      "source": "LA Progressive",
+      "published_at": "2026-12-12T17:23:01+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. “Perhaps my best years are gone … but I wouldn’t want them back. Not with the fire in me now.” — Samuel Beckett, Krapp’s Last Tape (1958) We have entered a historical moment of extraordinary danger in which democracy is being dismantled by forces that regard its promises of equality, freedom, and collective self-determination as obstacles to their power. Across the globe, the institutions that sustain democratic life are under siege, the social state is being eviscerated, the language of racial cleansing has become normalized , and higher education is increasingly being enlisted into the service of authoritarian power. Nowhere is this more evident than in the United States,",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/b786007e1815ff5cf39bb133.json"
+    },
+    {
+      "id": "92f177dffb709d2c306ffa6e",
+      "title": "Trump impeachment 2027",
+      "url": "https://www.laprogressive.com/law-and-justice/trump-impeachment-2027",
+      "author": "Bill Blum",
+      "source": "LA Progressive",
+      "published_at": "2026-12-12T17:23:01+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The key challenge facing Democrats in the 120th Congress isn’t whether to pursue impeachment, but whom to start with. Will it be President Donald Trump , Attorney General Todd Blanche, FCC Chairman Brendan Carr, a Cabinet secretary or even, as a well-deserved long shot, White House Chief of Staff Stephen Miller? As you handicap the race at home, it’s important to understand the basics. The Founding Fathers created a two-step political process that begins with the adoption of at least one article of impeachment on a simple majority vote by the full House, which has “ the sole Power of Impeachment .” With the adoption of an article, accused officials are officially “impeached",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/92f177dffb709d2c306ffa6e.json"
+    },
+    {
+      "id": "27f51e26f38e97eb97bc78d6",
+      "title": "When the New York Daily News Was the People’s Paper",
+      "url": "https://jacobin.com/2026/12/ny-daily-news-populism-press",
+      "author": "Abe Silberstein",
+      "source": "Jacobin",
+      "published_at": "2026-12-12T16:34:13+00:00",
+      "content_excerpt": "Growing up in outer-borough Brooklyn in an era when high-speed internet was not yet ubiquitous, the daily newspaper was a part of my regular habit. In my younger years, mainly interested in sports, I would hunt around the house for an errant quarter to purchase the New York Post at the local bodega. With its light, often funny prose and vivid color photography, reading the back pages of the tabloid remains a joyous childhood memory despite what I know now about the Post . Occasionally, I would flip to the raunchy news, gossip, and entertainment sections, which rubbed against the class sensibilities of my parents. It must have been a relief to them when my budding political and cultural interests led me to The New York Times as a teenager. But there was a third paper that I would frequently",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/27f51e26f38e97eb97bc78d6.json"
+    },
+    {
+      "id": "6d3d15f7134d001cbbb14d19",
+      "title": "Lana Nusseibeh Would Be a Disastrous UN Secretary-General",
+      "url": "https://jacobin.com/2026/12/nusseibeh-un-secretary-general-war-crimes",
+      "author": "Husam Mahjoub",
+      "source": "Jacobin",
+      "published_at": "2026-12-12T15:43:03+00:00",
+      "content_excerpt": "On November 19, the International Court of Justice (ICJ) ruled that Myanmar committed genocide against the Rohingya in 2017 and ordered it to make reparations to the victims. It is the first time the world’s highest court has found a state responsible for committing the crime itself. On the same day in Shenzhen, the leaders of the United States, Russia, and China issued a joint declaration stating that the “principle of state consent and respect for immunities of State officials are of paramount importance,” and that “the International Criminal Court and other similar bodies must not abuse their jurisdiction.” The declaration also called for reform of the United Nations. “Reform,” in this context, can only mean the hollowing out of any semblance of democracy in the structures of the UN. If",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/6d3d15f7134d001cbbb14d19.json"
+    },
+    {
+      "id": "da4a0ca16fed3161a6dda36a",
+      "title": "A Socialist Agenda for the New Congress",
+      "url": "https://jacobin.com/2026/12/congress-dsa-squad-legislative-agenda",
+      "author": "Branko Marcetic",
+      "source": "Jacobin",
+      "published_at": "2026-12-12T15:02:25+00:00",
+      "content_excerpt": "The upcoming Congress is set to have eight members of the Democratic Socialists of America (DSA) and as many as twenty left-wing members in the mold of the Squad. Despite a large Democratic House majority that has diluted progressive leverage, the next two years offer an unprecedented opportunity for socialists to influence and actually enact federal policy on a variety of matters. Some of this has an actual possibility of passing, even with Donald Trump wielding his veto. Much of it does not. In either case, there will be near- to long-term political value to the socialist project for socialists in Congress to make the case and fight for, if not enact, a host of progressive policies — policies that few, possibly no, other members of Congress will be bold enough to champion, let alone even",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/da4a0ca16fed3161a6dda36a.json"
+    },
+    {
+      "id": "487d2b02180dd425bbb50a2e",
+      "title": "Jean-Luc Mélenchon Needs a Bigger Coalition",
+      "url": "https://jacobin.com/2026/12/melenchon-france-insoumise-greens-left-coalition",
+      "author": "Harrison Stetler",
+      "source": "Jacobin",
+      "published_at": "2026-12-12T13:53:34+00:00",
+      "content_excerpt": "The electoral pact sealed in early December between the radical-left France Insoumise (LFI) and the more moderate Greens was recognition of a fait accompli. In the lead-up to the spring 2027 presidential elections, it’s clear that France Insoumise’s candidate Jean-Luc Mélenchon towers over his closest ideological competitors. Enjoying the backing of around 20 percent of the electorate, according to polling for the April 18 first round, Mélenchon appears to have secured the baseline of support won in his previous campaigns, already five months before voters go to the polls. “My aim is not to unite the Left,” the four-time candidate told reporters on the sidelines of an early November rally near Paris. Instead he appears to have pulled off his real goal: outright domination of this political",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/487d2b02180dd425bbb50a2e.json"
+    },
+    {
+      "id": "ca01ebfca8e288d79ed14aa3",
+      "title": "The Health Insurance Experience",
+      "url": "https://democraticleft.dsausa.org/2026/12/12/the-health-insurance-experience",
+      "author": "tfrasca@yahoo.com",
+      "source": "Democratic Left",
+      "published_at": "2026-12-12T12:07:23+00:00",
+      "content_excerpt": "I fought with my insurance company for two years to get coverage for medically necessary equipment. Single-payer healthcare, as proposed in the New York Health Act, would eliminate this chronic obstacle to care. The post The Health Insurance Experience appeared first on Democratic Left .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/ca01ebfca8e288d79ed14aa3.json"
+    },
     {
       "id": "c9c7ba32895c3fb4a6b7e8f4",
       "title": "Trump Still Gets to Select the UN Chief? For the Next 10 Years??",
@@ -96,216 +261,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/ca5996d2d1e10594eef1c6e9.json"
-    },
-    {
-      "id": "4807e60d2bc08faf3dc6d337",
-      "title": "Harvard Faces Largest Labor War in University History as Third Union Takes Action In One Semester",
-      "url": "https://working-mass.com/2026/12/10/harvard-faces-largest-labor-war-in-its-history-as-third-union-on-campus-strikes-in-one-semester",
-      "author": "Working Mass: The Massachusetts DSA Labor Outlet",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-12T01:24:22+00:00",
-      "content_excerpt": "HGSU and UNITE HERE 26 dining workers both march on Harvard Yard on December 7 (Working Mass) By: Vanessa Bartlett, Frederick Reiber, Adrian Aliano CAMBRIDGE – After neutralizing the ranks of its largest union, Harvard University has now faced three unions on campus all organizing strike action in the space of one semester. With no end in sight to their struggles with thousands of organized staff alienated from their employer, Harvard University executives face a crisis of labor relations unseen in its history as they descend further into a labor war with three campus unions. In the words of one Reddit user: “HLS 2L here. Why is the richest university in the world unable to strike a deal with any of its unions?” UNITE HERE 26 dining workers walk ou t on December 7 (Working Mass) Harvard Ac",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/4807e60d2bc08faf3dc6d337.json"
-    },
-    {
-      "id": "853f263b0bb8de8885ce8fd0",
-      "title": "Four More Massachusetts Cities Pass Resolutions Divesting from Israel in Two Months",
-      "url": "https://working-mass.com/2026/12/10/as-one-stalls-four-more-massachusetts-cities-pass-resolutions-divesting-from-israel-in-two-months",
-      "author": "Working Mass: The Massachusetts DSA Labor Outlet",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-12T01:24:22+00:00",
-      "content_excerpt": "By: Kieran N, Andrew S, Travis Wayne NORTHAMPTON – In Fall 2026, four cities in Massachusetts passed resolutions aiming to divest from the State of Israel and all companies supporting its occupation of Palestine. They followed on the heels of Medford, which passed a divestment ordinance in 2025 to then be stalled by the city’s mayor. While the will of the people has been undeniable, multiple courts have taken up divestment since this historic wave of votes. Easthampton and Northampton were first, organized by the same coalition, informing each other closely in mass mobilizations. Those cities’ resolutions are contingent on mayoral implementation, with different results — but neither mayor as intransigent as that of Medford. While Northampton’s mayor is enthusiastic, Easthampton’s is not. C",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/853f263b0bb8de8885ce8fd0.json"
-    },
-    {
-      "id": "35cb780f873263db0fb7643b",
-      "title": "Protects Transgender Rights",
-      "url": "https://www.laprogressive.com/sponsored/protects-transgender-rights",
-      "author": "Sejal Desai",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T00:36:12+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Proper medical support protects transgender rights by providing safe, continuous, and legally compliant healthcare that actively shields patients from legislative bans and systemic discrimination. Exploring the 5 Crucial Ways Proper Medical Support Actually Protects Transgender Rights reveals how doctors are on the front lines of this human rights issue. Today, many patients feel valid anxiety regarding shifting healthcare policies and clinical bottlenecks, but finding a dedicated provider can secure your access to life-saving care. Way 1: Safeguarding Bodily Autonomy Through Individualized Care Individualized hormone therapy protects your fundamental right to bodily autono",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/35cb780f873263db0fb7643b.json"
-    },
-    {
-      "id": "0d50bdec8282db18eaeb422b",
-      "title": "Late-Stage Oversight",
-      "url": "https://www.laprogressive.com/sponsored/late-stage-oversight",
-      "author": "Sejal Desai",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T00:36:12+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Placing a senior relative into a late-stage support facility is one of the most high-stakes logistical and financial decisions a family will execute. The transition requires transferring daily oversight of a highly vulnerable dependent to a third-party corporate entity. Families execute these contracts under the assumption that the institution maintains strict operational standards, sufficient staffing ratios, and rigid safety protocols. However, the modern long-term care industry frequently operates under immense margin pressure. When corporate facilities prioritize cost-cutting over baseline safety, the resulting infrastructure failures do not simply cause minor inconveni",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/0d50bdec8282db18eaeb422b.json"
-    },
-    {
-      "id": "22a7a7e2226c109f608a31ce",
-      "title": "Raspberry Hills",
-      "url": "https://www.laprogressive.com/sponsored/raspberry-hills-again",
-      "author": "Britta Hedlund",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T00:36:12+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. American streetwear has become more than a way of dressing. It is a style that brings together comfort, creativity and personal expression. From oversized hoodies and relaxed sweatpants to graphic T-shirts and everyday jackets, streetwear gives people the freedom to create outfits that match their own taste. In 2026, many streetwear looks focus on balanced oversized fits, simple colour combinations and clothing that can be worn in different situations. Raspberry Hills Clothing and Valley Clothing offer different options for people exploring this style. Their collections include casual pieces that can be combined for everyday outfits, relaxed weekends and seasonal looks. Whe",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/22a7a7e2226c109f608a31ce.json"
-    },
-    {
-      "id": "5eb28f8ee20362cdbcaf4bc7",
-      "title": "Breast Lift in Sydney",
-      "url": "https://www.laprogressive.com/sponsored/breast-lift-in-sydney",
-      "author": "Britta Hedlund",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T00:36:12+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Deciding whether to undergo breast surgery involves more than choosing a procedure. It requires an understanding of personal goals, physical changes, possible outcomes and the responsibilities that come with recovery. For women who have noticed changes in breast position or shape, a breast lift may be worth exploring. A Breast Lift Sydney consultation can help patients understand whether the procedure is appropriate for their needs. Before making a decision, it is useful to learn how breast lifting works, what influences the surgical plan and which questions should be discussed with a qualified surgeon. Why Do Breasts Change Shape Over Time? Breast shape is influenced by se",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/5eb28f8ee20362cdbcaf4bc7.json"
-    },
-    {
-      "id": "09ecea58d2355fc033daf120",
-      "title": "What Digital Tracking Really Means",
-      "url": "https://www.laprogressive.com/sponsored/what-digital-tracking-really-means",
-      "author": "Tiqua Jackson",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T00:36:12+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Ask anyone who has worked a warehouse shift what wears them down, and the answer is rarely the lifting alone. It's the searching: walking aisle after aisle for an item that's supposed to be in bay 14 but isn't, recounting stock that never matches the paperwork, and taking the blame when a shipment goes out wrong. For years, much of that frustration came from systems that simply didn't know where things were. That's changing as more warehouses adopt warehouse management software, often a modern warehouse management system that tracks every item from the loading dock to the shelf to the outgoing truck. The shift is reshaping daily work on the floor, mostly for the better, tho",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/09ecea58d2355fc033daf120.json"
-    },
-    {
-      "id": "715aea6516dfe9e3838e16f2",
-      "title": "Late-Stage Oversight",
-      "url": "https://www.laprogressive.com/sponsored/facilities-accountable-for-late-stage-oversight",
-      "author": "Britta Hedlund",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T00:36:12+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Placing a senior relative into a late-stage support facility is one of the most high-stakes logistical and financial decisions a family will execute. The transition requires transferring daily oversight of a highly vulnerable dependent to a third-party corporate entity. Families execute these contracts under the assumption that the institution maintains strict operational standards, sufficient staffing ratios, and rigid safety protocols. However, the modern long-term care industry frequently operates under immense margin pressure. When corporate facilities prioritize cost-cutting over baseline safety, the resulting infrastructure failures do not simply cause minor inconveni",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/715aea6516dfe9e3838e16f2.json"
-    },
-    {
-      "id": "fc95eb54bf921f8d1fbd040d",
-      "title": "Chrome Hearts",
-      "url": "https://www.laprogressive.com/sponsored/chrome-hearts",
-      "author": "Tiqua Jackson",
-      "source": "LA Progressive",
-      "published_at": "2026-12-11T23:31:46+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Streetwear has become an important part of everyday fashion in the UK. From London and Manchester to Birmingham and other cities, people are finding new ways to combine comfort with personal style. Hoodies, graphic T-shirts, relaxed jeans, matching tracksuits and statement jackets are now common parts of modern casual wardrobes. Two names that represent different sides of this fashion movement are Chrome Hearts and Essentials Clothing. Chrome Hearts is recognised for its bold graphics, gothic-inspired details and distinctive designs. Essentials takes a simpler approach with relaxed fits, neutral colours and clothing that works well for everyday wear. Both styles have their ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/fc95eb54bf921f8d1fbd040d.json"
-    },
-    {
-      "id": "ef30773d8c8685f701ee14fc",
-      "title": "Trapstar Jacket vs Syna World",
-      "url": "https://www.laprogressive.com/sponsored/trapstar-jacket-vs-syna-world",
-      "author": "Sejal Desai",
-      "source": "LA Progressive",
-      "published_at": "2026-12-11T23:27:11+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. UK streetwear has become an important part of modern fashion. It brings together music, personal style, comfort and everyday clothing. Two names that often appear in streetwear conversations are Trapstar and Syna World. Both have their own identity, designs and loyal audiences, but they offer different ways to dress. A Trapstar Jacket is a popular choice for people who enjoy bold designs, noticeable graphics and a strong urban look. Syna World Clothing, on the other hand, brings together modern casual styles, matching outfits and recognisable branding. Both brands reflect different sides of British street fashion. Whether you prefer a statement jacket or a relaxed everyday ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ef30773d8c8685f701ee14fc.json"
-    },
-    {
-      "id": "fe641649f06e362dab1766fc",
-      "title": "Deck Staining Preparation",
-      "url": "https://www.laprogressive.com/sponsored/deck-staining-preparation",
-      "author": "Britta Hedlund",
-      "source": "LA Progressive",
-      "published_at": "2026-12-11T23:14:38+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Preparation is the job Most disappointing deck stains are not caused by a bad product. They are caused by preparation that was rushed, skipped, or done in the wrong order. A deck stain can only bond to the surface it is given, and if that surface is dirty, damp, glossy with old finish, or furrowed by aggressive washing, even a good stain will peel, flake, or wear unevenly. Homeowners often spend more time choosing a colour than preparing the wood, and then wonder why the colour does not last. In practice, preparation is at least half the job, and getting it right is what separates a finish that lasts two or three years from one that fails in months. The first mistake is sta",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/fe641649f06e362dab1766fc.json"
-    },
-    {
-      "id": "e1a3f9ff0d161bfe476053ae",
-      "title": "Deadly Gamble on I-15",
-      "url": "https://www.laprogressive.com/sponsored/deadly-gamble-on-i-15",
-      "author": "Tiqua Jackson",
-      "source": "LA Progressive",
-      "published_at": "2026-12-11T23:03:46+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Every weekend, thousands of people leave Los Angeles for Las Vegas. Some go for work. Some go because a weekend car trip costs far less than a flight. The route they take, Interstate 15, cuts through some of the Southwest's most dangerous rural stretches of highway. This isn't just a traffic story. It's a story about who gets exposed to risk and why. A Corridor Built for Speed, Not Safety I-15 runs through long stretches of open desert with few barriers between opposing lanes. Speeds often climb above 70 miles per hour. NHTSA research on rural and urban crash patterns shows head-on collisions are far more common on rural highways than in cities, largely because undivided ro",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e1a3f9ff0d161bfe476053ae.json"
-    },
-    {
-      "id": "74da3519c3a59258d44fae67",
-      "title": "NYC Is Poised to Pass a Major Win for Amazon Workers",
-      "url": "https://jacobin.com/2026/12/new-york-dpa-amazon-teamsters",
-      "author": "Alex N. Press",
-      "source": "Jacobin",
-      "published_at": "2026-12-11T21:14:42+00:00",
-      "content_excerpt": "After months of negotiations and a multimillion-dollar lobbying campaign by Amazon, New York City Council Speaker Julie Menin announced Thursday that the council will vote on the Delivery Protection Act (DPA) on December 17. The legislation, a priority for Mayor Zohran Mamdani and the International Brotherhood of Teamsters, would require last-mile delivery companies to obtain a city license and restrict their use of subcontracted labor. The agreement comes after Amazon threatened to move its delivery operations outside city limits and warned New Yorkers, via messages on its app and stickers affixed to their packages, that the legislation could increase the cost of their orders by $5 apiece. “For too long, the last-mile industry has operated like the Wild West in our city, putting workers a",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/74da3519c3a59258d44fae67.json"
-    },
-    {
-      "id": "0e9c45c096216b394ac3ae1a",
-      "title": "Economics News for Workers, December 2026",
-      "url": "https://www.ueunion.org/ue-news/2026/economics-news-for-workers-december-2026",
-      "author": "",
-      "source": "UE NEWS Updates | UE",
-      "published_at": "2026-12-11T19:39:11+00:00",
-      "content_excerpt": "A recent survey on Americans’ experience with healthcare found that almost half of all Americans made financial sacrifices like cutting back on food and other essential items to afford healthcare this year. Over a third reported avoiding treatment over worries about the cost. While Americans were more likely to struggle over healthcare costs if they were uninsured, close to half of insured Americans are also struggling. People of color and those with chronic healthcare conditions were found to be more likely to either sacrifice other needs or forgo needed care. A related Gallup study also found a strong geographic polarization on healthcare, with states in the South, most of which have not accepted expanded Medicaid, having consumers who reported the worst healthcare affordability crises, ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/0e9c45c096216b394ac3ae1a.json"
     }
   ]
 }
