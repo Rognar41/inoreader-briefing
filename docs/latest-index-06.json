@@ -1,131 +1,161 @@
 {
-  "generated_at": "2026-12-13T08:06:00.120198+00:00",
-  "generated_at_jst": "2026-12-13T17:06:00.120198+09:00",
-  "period_start": "2026-12-12T02:06:00.120198+00:00",
+  "generated_at": "2026-12-14T08:40:44.596370+00:00",
+  "generated_at_jst": "2026-12-14T17:40:44.596370+09:00",
+  "period_start": "2026-12-13T02:40:44.596370+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 8,
+  "article_count": 10,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "d6503132e86c1080a809f0c7",
-      "title": "Teamster Rank and File: Catalysts and Barriers to Rebellion",
-      "url": "https://tempestmag.org/2026/12/teamster-rank-and-file-catalysts-and-barriers-to-rebellion",
-      "author": "Tim Goulet",
-      "source": "Tempest",
-      "published_at": "2026-12-12T15:03:44+00:00",
-      "content_excerpt": "A new edition of Sam Friedman’s 1982 book Teamster Rank and File: Power, Bureaucracy, and Rebellion at Work , (TRAF) is being re-released over 40 years since its original publication. The new edition is undoubtedly timely as people are once again paying attention to the International Brotherhood of Teamsters (IBT or Teamsters) for reasons both good and bad: general president Sean O’Brien’s fetid dalliance with Trump and MAGA; ;the reform group Teamsters for a Democratic Union’ s (TDUs) shameless pact with O’Brien; and the emergence of upstart rank-and-file groups like T eamsters Mobilize . Prior to its re-release, TRAF had not been readily available. Based on a recommendation from a fellow Teamster about five years ago, I was able to find an old hardcover on Amazon, and it immediately beca",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/d6503132e86c1080a809f0c7.json"
-    },
-    {
-      "id": "e8f7daa89bc3d8cf574513c1",
-      "title": "Book Review: Abdelrahman ElGendy’s stunning memoir just won the National Book Award. So why is it getting ignored?",
-      "url": "https://mondoweiss.net/2026/12/book-review-abdelrahman-elgendys-stunning-memoir-just-won-the-national-book-award-so-why-is-it-getting-ignored",
-      "author": "James North",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-12T14:40:13+00:00",
-      "content_excerpt": "Abdelrahman ElGendy's stunning account of his six years as a political prisoner in Egypt just won the National Book Award for Nonfiction, yet it is not receiving the attention it deserves due to the media's subservience to U.S. foreign policy toward Israel.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/e8f7daa89bc3d8cf574513c1.json"
-    },
-    {
-      "id": "74f419f06df690f28bec0d58",
-      "title": "Catching up?",
-      "url": "https://mronline.org/2026/12/12/catching-up",
-      "author": "Michael Roberts",
-      "source": "MR Online",
-      "published_at": "2026-12-12T14:28:00+00:00",
-      "content_excerpt": "Labour power is the main and often only asset of the poor, but their work yields less income per household member than the work of the non-poor. The post Catching up? appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/74f419f06df690f28bec0d58.json"
-    },
-    {
-      "id": "29b7344b8e68507ce81120c3",
-      "title": "Dialectical Humanism: Hegel’s Dialectic in the Science of Logic for Radicals",
-      "url": "https://mronline.org/2026/12/12/dialectical-humanism-hegels-dialectic-in-the-science-of-logic-for-radicals",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-12T13:25:54+00:00",
-      "content_excerpt": "Summary: Report back from Dialectical Humanist Club’s student-faculty reading group on Hegel’s Science of Logic at UC-Santa Barbara. – Editors The post Dialectical Humanism: Hegel’s Dialectic in the Science of Logic for Radicals appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/29b7344b8e68507ce81120c3.json"
-    },
-    {
-      "id": "e1d8139dd544f78abe89a089",
-      "title": "Rising seas could cause a mass exodus from New Jersey’s coast",
-      "url": "https://mronline.org/2026/12/12/rising-seas-could-cause-a-mass-exodus-from-new-jerseys-coast",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-12T12:27:57+00:00",
-      "content_excerpt": "Two coastal counties could lose a third of their population by 2055 as flooding, insurance costs, and declining property values take their toll. The post Rising seas could cause a mass exodus from New Jersey’s coast appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/e1d8139dd544f78abe89a089.json"
-    },
-    {
-      "id": "70c98aa5e56982ccebac5122",
-      "title": "The terrorizing of Palestinian solidarity in Canada",
-      "url": "https://mronline.org/2026/12/12/the-terrorizing-of-palestinian-solidarity-in-canada",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-12T11:33:54+00:00",
-      "content_excerpt": "There is a clear double standard in how terrorism labels are applied in Canada. The post The terrorizing of Palestinian solidarity in Canada appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/70c98aa5e56982ccebac5122.json"
-    },
-    {
-      "id": "00201ec27f48cc5f09cde4da",
-      "title": "Engels’ eternal youth",
-      "url": "https://mronline.org/2026/12/12/engels-eternal-youth",
-      "author": "Atilio Borón",
-      "source": "MR Online",
-      "published_at": "2026-12-12T10:36:17+00:00",
-      "content_excerpt": "This is not the occasion to recount the biography of that young man, the son of a well-to-do German bourgeois family that owned a major spinning mill in Manchester. The post Engels’ eternal youth appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/00201ec27f48cc5f09cde4da.json"
-    },
-    {
-      "id": "5660421288771701fba6d941",
-      "title": "In the News: Trump and Rubio Threaten Cuba, Netanyahu Is Out",
-      "url": "https://breakthroughnews.org/2026/12/12/in-the-news-trump-and-rubio-threaten-cuba-netanyahu-is-out",
-      "author": "Brian Becker",
+      "id": "3c3b3f240bbce787861afddb",
+      "title": "Iran bans all ships calling at Israeli ports from crossing the Strait of Hormuz",
+      "url": "https://breakthroughnews.org/2026/12/14/iran-bans-all-ships-calling-at-israeli-ports-from-crossing-the-strait-of-hormuz",
+      "author": "Abdul Rahman",
       "source": "BT News",
-      "published_at": "2026-12-12T08:36:46+00:00",
-      "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
+      "published_at": "2026-12-14T02:12:28+00:00",
+      "content_excerpt": "On Thursday, December 10, Iran announced that for the next 24 months it will not allow any ships that call at Israeli ports to pass through the Strait of Hormuz starting from January 1. The move extended Iran’s existing ban on ships to Israel from the Persian Gulf. The announcement was made by the newly formed Persian Gulf Strait Authority (PGSA) on its official X handle . Iran has been restricting the movements of ships through the Strait of Hormuz in response to the US-Israeli war against it (launched on February 28) and the continued naval blockade imposed by the US. The PGSA was formed by Iran in May to manage and authorize passage through the Strait of Hormuz in collaboration with its navy. The navigation through the Strait of Hormuz is crucial for global energy trade as almost a quar",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/5660421288771701fba6d941.json"
+      "article_path": "articles/3c3b3f240bbce787861afddb.json"
+    },
+    {
+      "id": "e3f711dc741e9a6f278f2085",
+      "title": "German communists face persecution as anti-war resistance grows",
+      "url": "https://breakthroughnews.org/2026/12/14/german-communists-face-persecution-as-anti-war-resistance-grows",
+      "author": "Leon Wystrychowski",
+      "source": "BT News",
+      "published_at": "2026-12-14T02:12:28+00:00",
+      "content_excerpt": "In recent years, German state repression agencies have increasingly resorted to banning entire organizations. The primary targets have been groups within the Palestine solidarity movement. In November 2023, Social Democratic Interior Minister Nancy Faeser not only banned Hamas from operating in Germany but also outlawed the German branch of “Samidoun,” the Palestinian prisoners’ solidarity network. This was followed by bans on “Palestine Solidarity Duisburg“ (PSDU) , the “Islamic Center Hamburg“ (IZH) , which was portrayed as a “puppet” of Iran, and the organization “Palästina e.V.” in Frankfurt am Main , which had already dissolved itself by the time the ban was imposed. Meanwhile, a sweeping smear campaign has long been underway against “Jewish Voice for a Just Peace in the Middle East.”",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/e3f711dc741e9a6f278f2085.json"
+    },
+    {
+      "id": "fc175979b4a138719582dde8",
+      "title": "Far-right AfD to lead Eastern German state for first time since WWII",
+      "url": "https://breakthroughnews.org/2026/12/14/far-right-afd-to-lead-eastern-german-state-for-first-time-since-wwii",
+      "author": "Ana Vračar",
+      "source": "BT News",
+      "published_at": "2026-12-14T02:12:28+00:00",
+      "content_excerpt": "Ulrich Siegmund of the far-right Alternative for Germany (AfD) was confirmed as state Premier of Saxony-Anhalt on Tuesday, December 8, following the party’s success in September’s elections. Siegmund won 44 votes in a secret ballot in the 83-seat state parliament. Considering the AfD holds only 39 seats, at least five lawmakers from other groups backed him in a clear breach of the “firewall” that mainstream parties had long declared against the far right. Read more: Far-right victory in German state elections shocks the center The final vote count was 44 for Siegmund, 25 for the Christian Democratic Union (CDU) candidate Tamara Zieschang, backed also by the Social Democrats (SPD) and Greens, nine for Die Linke’s Eva von Angern, and five abstentions. The Sahra Wagenknecht Alliance (BSW), wh",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/fc175979b4a138719582dde8.json"
+    },
+    {
+      "id": "479cb361e7d30c4b3c53a9d2",
+      "title": "Scotland’s data center boom draws concern of public health experts",
+      "url": "https://breakthroughnews.org/2026/12/14/scotlands-data-center-boom-draws-concern-of-public-health-experts",
+      "author": "Ana Vračar",
+      "source": "BT News",
+      "published_at": "2026-12-14T01:15:08+00:00",
+      "content_excerpt": "Scotland’s proposed hyper-scale data center boom is drawing scrutiny from public health experts and organizations. While the Scottish government recently announced a stricter environmental evaluation of data center expansions, critics argue it must also conduct a thorough Health Impact Assessment. Read more: ‘Monster data centers’ being built in Scotland for US tech companies met with protests Earlier this month, the People’s Health Movement (PHM) Scotland and Action to Protect Rural Scotland (APRS) circulated an open letter calling for a national Health Impact Assessment , which had gathered over 340 signatures from health experts and activists by December 10. Public Health Scotland (PHS) has also tabled the demand, stating in its response to a parliamentary call for evidence that a healt",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/479cb361e7d30c4b3c53a9d2.json"
+    },
+    {
+      "id": "2ed258c83c19328eb7745572",
+      "title": "Fresh unrest in Bangladesh ahead of deposed and exiled Prime Minister Sheikh Hasina’s return to the country",
+      "url": "https://breakthroughnews.org/2026/12/14/fresh-unrest-in-bangladesh-ahead-of-deposed-and-exiled-prime-minister-sheikh-hasinas-return-to-the-country",
+      "author": "Abdul Rahman",
+      "source": "BT News",
+      "published_at": "2026-12-14T01:15:08+00:00",
+      "content_excerpt": "Following the announcement that the former Prime Minister Sheikh Hasina will return from her self-imposed exile in India, Bangladesh is witnessing fresh popular unrest and rising reports of clashes between the pro-government activists, security forces, and her supporters. Hasina (79) had earlier announced she would return to the country by December 16. However, on Tuesday, December 3, she accused the Bangladesh Nationalist Party (BNP)-led government of blocking her return and claimed she will be there in the country regardless by the end of the month. At least two activists of the Awami League, Hasina’s party, were killed after supporters of the BNP allegedly attacked them during a call for a two-day national lockdown on Sunday. Another of its youth front leaders was found dead on Thursday",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/2ed258c83c19328eb7745572.json"
+    },
+    {
+      "id": "7cff090df8660c2a6260fe37",
+      "title": "Israel must be expelled from the United Nations",
+      "url": "https://breakthroughnews.org/2026/12/14/israel-must-be-expelled-from-the-united-nations",
+      "author": "Vijay Prashad",
+      "source": "BT News",
+      "published_at": "2026-12-14T01:15:08+00:00",
+      "content_excerpt": "On November 27, 2026, an Israeli drone strike killed Moath Yousef Ali Sobeh (age thirty-four) and Ahmed Sofyan Mohammed Abu Hassira (age twenty-five), two men working as unarmed guards at a Doctors Without Borders (MSF) clinic in Gaza City. MSF said the clinic was clearly marked, and its coordinates had been given to the Israeli military. This is not the first time that civilians who work in the humanitarian sector have been killed. Since October 2023 to the date of this attack, Israel has killed 17 MSF staff members in Gaza. Hala Abou Hassira, the Palestinian ambassador to France, said on X that Abu Hassira, her cousin, was “the kindest of us all.” Israel accuses these two men of being involved with Hamas, which MSF says is unproven and ludicrous. In its statement , MSF notes that its “re",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/7cff090df8660c2a6260fe37.json"
+    },
+    {
+      "id": "526a8da35f3b4cbbae84ae04",
+      "title": "India’s farmers oppose trade deal with the US ahead of Miami G20 Summit",
+      "url": "https://breakthroughnews.org/2026/12/14/indias-farmers-oppose-trade-deal-with-the-us-ahead-of-miami-g20-summit",
+      "author": "Abdul Rahman",
+      "source": "BT News",
+      "published_at": "2026-12-14T01:15:08+00:00",
+      "content_excerpt": "On Tuesday, December 8, the Samyukta Kisan Morcha (SKM) or the Farmers’ United Front, a collective of millions of farmers in India, asked Prime Minister Narendra Modi to not proceed with a proposed trade deal with the US, claiming it would surrender India’s food sovereignty. The SKM wrote a letter to the Indian Prime Minister who is expected to visit the US later this week to attend the G20 Summit in Miami on December 14-15. India’s foreign ministry, in a press conference on Tuesday, claimed that the talks for the deal, going on now for almost two years, are in an advanced stage. The SKM’s letter lists its objections to the proposal deal and urges Modi to “not sign away” Indian agriculture at Miami. The SKM reminded the prime minister that people do not want this deal, as reflected in scor",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/526a8da35f3b4cbbae84ae04.json"
+    },
+    {
+      "id": "bc45e13269e98028d751f5fd",
+      "title": "Tensions between Lula and Milei deepen with clash at Mercosur summit",
+      "url": "https://breakthroughnews.org/2026/12/14/tensions-between-lula-and-milei-deepen-with-clash-at-mercosur-summit",
+      "author": "Pablo Meriguet",
+      "source": "BT News",
+      "published_at": "2026-12-14T00:15:16+00:00",
+      "content_excerpt": "Coming face to face for the first time since a diplomatic rift escalated this year between the two heads of state, Brazilian President Lula da Silva and Argentine President Javier Milei openly clashed at the 69th Summit of Heads of State of Mercosur (Southern Common Market). Lula accused Milei of crossing a “red line” and undermining the trade bloc, at one point banging his fist on the table. The Argentine president was pushing to lower the Common External Tariff (a uniform import tariff that the bloc charges on products coming from outside the member countries). He is also pursuing individual trade deals with the US and EU without consulting the bloc, in violation of union rules. In response, Lula warned that Brazil would also be forced to pursue its own individual trade deals. The South ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/bc45e13269e98028d751f5fd.json"
+    },
+    {
+      "id": "a300a373b82b32a4efa7eaae",
+      "title": "Gadi Eisenkot officially nominated as Israel’s new prime minister",
+      "url": "https://breakthroughnews.org/2026/12/13/gadi-eisenkot-officially-nominated-as-israels-new-prime-minister",
+      "author": "Aseel Saleh",
+      "source": "BT News",
+      "published_at": "2026-12-14T00:15:16+00:00",
+      "content_excerpt": "About one month after being tasked with forming the next Israeli government, the leader of the anti-Netanyahu bloc, Gadi Eisenkot, was sworn in as Israel’s 15th prime minister on December 11. Eisenkot became the incoming premier after securing approval of a minority government in the 120-seat Knesset with 58 votes in favor and 50 against, with 11 abstentions and one absence. The new Israeli head of government managed to pass the Knesset confidence vote after reaching a deal with the United Torah Judaism party and receiving external support from Arab-led parties. Eisenkot promises to break away from Netanyahu’s approach Before being confirmed as Israel’s prime minister, Eisenkot delivered a 26-minute address on Thursday, December 10, during which he vowed to end the era of division triggere",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/a300a373b82b32a4efa7eaae.json"
+    },
+    {
+      "id": "29f49d684553906866cdfc6f",
+      "title": "Toronto “terrorism” raid demonstrates Palestine Exception for Canadian freedoms",
+      "url": "https://mondoweiss.net/2026/12/toronto-terrorism-raid-demonstrates-palestine-exception-for-canadian-freedoms",
+      "author": "Nathan Kalman-Lamb",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-13T14:17:10+00:00",
+      "content_excerpt": "Shutting down the Resist and Return conference is part of a disturbing long-term trend of increased criminalization of speech and assembly in Canada.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/29f49d684553906866cdfc6f.json"
     }
   ]
 }

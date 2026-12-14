@@ -1,266 +1,86 @@
 {
-  "generated_at": "2026-12-13T08:06:00.120198+00:00",
-  "generated_at_jst": "2026-12-13T17:06:00.120198+09:00",
-  "period_start": "2026-12-12T02:06:00.120198+00:00",
+  "generated_at": "2026-12-14T08:40:44.596370+00:00",
+  "generated_at_jst": "2026-12-14T17:40:44.596370+09:00",
+  "period_start": "2026-12-13T02:40:44.596370+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 17,
+  "article_count": 5,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "7be0d542926cf1d700791e43",
-      "title": "Milwaukee DSA condemns extremist attack at the Islamic Dawah Center",
-      "url": "https://milwaukee.dsawi.org/milwaukee-dsa-condemns-extremist-attack-at-the-islamic-dawah-center",
-      "author": "Milwaukee DSA",
+      "id": "0eb6f9cbcf94e57694241d45",
+      "title": "Dispatches From The New Whipple: They Will Hang You With Red Tape",
+      "url": "https://twincitiesdsa.org/2026/12/dispatches-from-the-new-whipple-they-will-hang-you-with-red-tape",
+      "author": "Twin Cities DSA",
       "source": "DSA Feed - Global",
-      "published_at": "2026-12-13T00:45:55+00:00",
-      "content_excerpt": "The Milwaukee chapter of the Democratic Socialists of America [DSA] condemns the shooting that occurred today at the Islamic Dawah Center in Milwaukee. Livestream footage and pictures of the shooter show him wearing a vest with a swastika on his chest. As democratic socialists, we reject any form of hatred, bigotry, or violence and call on all Americans to reject white supremacy, Islamophobia, and any source endorsing these violent actions or platforming extremists. Right now, we join the Greater Milwaukee community in standing shoulder to shoulder with our Muslim neighbors as they process today’s traumatic event. Everyone deserves to feel safe in their place of worship and when gathering with their community. Now more than ever, Muslim Americans need and deserve solidarity from working cl",
+      "published_at": "2026-12-14T00:22:46+00:00",
+      "content_excerpt": "By Jack October If you look to the left in the court lobby, you’ll see the “Kids’ Zone,” with a faded-out play mat showing cartoonish roads and hills. A battered cardboard box labeled “books for kids” in Spanish, filled with battered children’s books, sits under it. Hard blue chairs hang off the wall. Hung on […]",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/7be0d542926cf1d700791e43.json"
+      "article_path": "articles/0eb6f9cbcf94e57694241d45.json"
     },
     {
-      "id": "035aa637e3f8e7b98190664b",
-      "title": "Marxist Tactics in Principle and Practice",
-      "url": "https://reformandrevolution.org/2026/12/12/marxist-tactics-in-principle-and-practice",
-      "author": "",
-      "source": "Reform & Revolution",
-      "published_at": "2026-12-12T20:57:43+00:00",
-      "content_excerpt": "Michael L, co-editor of Reform & Revolution magazine, lays out a materialist conception of principles through an engagement with the notion of “critical support” and Marxist tactical flexibility. Many in DSA hold a mistaken view of what socialist principles mean because they, often unknowingly, treat them as moral imperatives rather than truths derived from the material world. In doing so, they also confuse strategy or tactics with principles, unnecessarily constricting our freedom of action, freedom which we desperately need to win support of the working class to our leadership, to defeat the enemies of the working class, and to take political power. This mistake plays out in many of the major disagreements within DSA, including the ongoing question of how to intervene in the 2028 preside",
+      "id": "47fb886f73f9f11fb5befcfc",
+      "title": "Hegseth in Caracas",
+      "url": "https://newpol.org/hegseth-in-caracas",
+      "author": "Simón Rodríguez",
+      "source": "New Politics",
+      "published_at": "2026-12-13T20:12:00+00:00",
+      "content_excerpt": "Hegseth’s visit underscores the total capitulation of the Chavista regime to U.S. imperialism and the country’s subjugation. The post Hegseth in Caracas appeared first on New Politics .",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/035aa637e3f8e7b98190664b.json"
+      "article_path": "articles/47fb886f73f9f11fb5befcfc.json"
     },
     {
-      "id": "44b5e1d22f391ed1a617b36f",
-      "title": "I am a Member of a Socialist Subculture",
-      "url": "https://reformandrevolution.org/2026/12/12/i-am-a-member-of-a-socialist-subculture",
-      "author": "",
-      "source": "Reform & Revolution",
-      "published_at": "2026-12-12T19:55:41+00:00",
-      "content_excerpt": "Lavender Ciao of Marxist Unity Group responds to E. Day of Geese magazine on how socialists relate to cultural practices. What is subculture? Well, according to E. Day, author of the recent Geese magazine piece “ Death To Subculture ,” it is this: …the ritualistic fetishization of communist/socialist/trade-union political thought, culture, or tradition from centuries past that no longer reflects (or historically has never reflected) the modernity of political subjects from which we seek the emergence of the proletariat. A good critique, if it intends to convince and not just to preach to the already converted, should define its terms of argument as clearly as possible to establish a common framework for dialogue. Unfortunately, Day’s definition is clear as mud. But what specifically is wro",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/44b5e1d22f391ed1a617b36f.json"
-    },
-    {
-      "id": "bd21edb82db8abac300401cf",
-      "title": "Government Workers on Food Stamps",
-      "url": "https://www.laprogressive.com/economic-equality/imperial-county-workers-wage-crisis",
-      "author": "Jeremy Lindenfeld",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T17:23:01+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Maria Solano initially sought out a government job because she thought it would pay enough to support her and her three children. Instead, Solano – who earns $27 per hour as a program compliance coordinator for the Workforce and Economic Development Office in Imperial County, California — said she has been living paycheck to paycheck for the past quarter-century. “Everybody thinks if you’re working for the government that you must be making good money, that you don’t struggle,” said Solano, who is 54. “We do struggle … I know what it’s like to only have $50 for the rest of the week and you still have to put gas in and you still have to eat.” Solano’s youngest daughter, 24-y",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/bd21edb82db8abac300401cf.json"
-    },
-    {
-      "id": "b786007e1815ff5cf39bb133",
-      "title": "Fascism and the Fight for Democracy",
-      "url": "https://www.laprogressive.com/education-reform/fascism-and-the-fight-for-democracy",
-      "author": "Henry A. Giroux",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T17:23:01+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. “Perhaps my best years are gone … but I wouldn’t want them back. Not with the fire in me now.” — Samuel Beckett, Krapp’s Last Tape (1958) We have entered a historical moment of extraordinary danger in which democracy is being dismantled by forces that regard its promises of equality, freedom, and collective self-determination as obstacles to their power. Across the globe, the institutions that sustain democratic life are under siege, the social state is being eviscerated, the language of racial cleansing has become normalized , and higher education is increasingly being enlisted into the service of authoritarian power. Nowhere is this more evident than in the United States,",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/b786007e1815ff5cf39bb133.json"
-    },
-    {
-      "id": "92f177dffb709d2c306ffa6e",
-      "title": "Trump impeachment 2027",
-      "url": "https://www.laprogressive.com/law-and-justice/trump-impeachment-2027",
-      "author": "Bill Blum",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T17:23:01+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The key challenge facing Democrats in the 120th Congress isn’t whether to pursue impeachment, but whom to start with. Will it be President Donald Trump , Attorney General Todd Blanche, FCC Chairman Brendan Carr, a Cabinet secretary or even, as a well-deserved long shot, White House Chief of Staff Stephen Miller? As you handicap the race at home, it’s important to understand the basics. The Founding Fathers created a two-step political process that begins with the adoption of at least one article of impeachment on a simple majority vote by the full House, which has “ the sole Power of Impeachment .” With the adoption of an article, accused officials are officially “impeached",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/92f177dffb709d2c306ffa6e.json"
-    },
-    {
-      "id": "27f51e26f38e97eb97bc78d6",
-      "title": "When the New York Daily News Was the People’s Paper",
-      "url": "https://jacobin.com/2026/12/ny-daily-news-populism-press",
-      "author": "Abe Silberstein",
+      "id": "cc84b6880bfbfa72dfc478b1",
+      "title": "An Illiberal Europe Would Test the US Left",
+      "url": "https://jacobin.com/2026/12/us-left-eu-right-transnationalism",
+      "author": "Michael C. Williams",
       "source": "Jacobin",
-      "published_at": "2026-12-12T16:34:13+00:00",
-      "content_excerpt": "Growing up in outer-borough Brooklyn in an era when high-speed internet was not yet ubiquitous, the daily newspaper was a part of my regular habit. In my younger years, mainly interested in sports, I would hunt around the house for an errant quarter to purchase the New York Post at the local bodega. With its light, often funny prose and vivid color photography, reading the back pages of the tabloid remains a joyous childhood memory despite what I know now about the Post . Occasionally, I would flip to the raunchy news, gossip, and entertainment sections, which rubbed against the class sensibilities of my parents. It must have been a relief to them when my budding political and cultural interests led me to The New York Times as a teenager. But there was a third paper that I would frequently",
+      "published_at": "2026-12-13T14:12:26+00:00",
+      "content_excerpt": "For much of Donald Trump’s time in office, US foreign policy has been marked by tensions between the American right and what it casts as the decadent governments of Western Europe. France, Germany, and Spain have been particular targets of continual assaults from Washington. The president, vice president, and secretary of state, as well as a platoon of greater and lesser figures (including Elon Musk), have portrayed them as rife with liberal weakness and dangerous to the survival of Western civilization. European governments have reacted with a mixture of dismay, displeasure, denial, and resignation. The idea that the West is split between a liberal Europe and a conservative — even radically conservative — America has become standard fare. Two recent elections mark potentially significant ",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/27f51e26f38e97eb97bc78d6.json"
+      "article_path": "articles/cc84b6880bfbfa72dfc478b1.json"
     },
     {
-      "id": "6d3d15f7134d001cbbb14d19",
-      "title": "Lana Nusseibeh Would Be a Disastrous UN Secretary-General",
-      "url": "https://jacobin.com/2026/12/nusseibeh-un-secretary-general-war-crimes",
-      "author": "Husam Mahjoub",
+      "id": "9f38667984a4d3524b6674ae",
+      "title": "Tatsuya Nakadai Was the Conscience of Japan’s Postwar Cinema",
+      "url": "https://jacobin.com/2026/12/nakadai-japan-film-antiwar-nationalism",
+      "author": "Hamza Shehryar",
       "source": "Jacobin",
-      "published_at": "2026-12-12T15:43:03+00:00",
-      "content_excerpt": "On November 19, the International Court of Justice (ICJ) ruled that Myanmar committed genocide against the Rohingya in 2017 and ordered it to make reparations to the victims. It is the first time the world’s highest court has found a state responsible for committing the crime itself. On the same day in Shenzhen, the leaders of the United States, Russia, and China issued a joint declaration stating that the “principle of state consent and respect for immunities of State officials are of paramount importance,” and that “the International Criminal Court and other similar bodies must not abuse their jurisdiction.” The declaration also called for reform of the United Nations. “Reform,” in this context, can only mean the hollowing out of any semblance of democracy in the structures of the UN. If",
+      "published_at": "2026-12-13T14:12:26+00:00",
+      "content_excerpt": "The acclaimed director Masaki Kobayashi believed that Tatsuya Nakadai possessed eyes unlike any other in Japanese cinema: unusually large, piercing, and, in the most important moments, haunting. It was this gaze that impelled Kobayashi to cast Nakadai in The Human Condition trilogy, one of the great achievements in film history and the defining performance of Nakadai’s seven-decade career. That biting gaze echoed the confrontational tension at the very core of his craft. Nakadai was the Japanese actor who most forcefully compelled his society to look directly into its imperial mirror. Where much of post–World War II Japanese cinema processed the trauma of defeat through narratives of national victimhood, historical amnesia, or nostalgic romanticism, Nakadai’s work forced his compatriots to",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/6d3d15f7134d001cbbb14d19.json"
+      "article_path": "articles/9f38667984a4d3524b6674ae.json"
     },
     {
-      "id": "da4a0ca16fed3161a6dda36a",
-      "title": "A Socialist Agenda for the New Congress",
-      "url": "https://jacobin.com/2026/12/congress-dsa-squad-legislative-agenda",
-      "author": "Branko Marcetic",
+      "id": "954c2657e3d4828818f61fd4",
+      "title": "Can Jean-Luc Mélenchon Turn a Revolt Into a Majority?",
+      "url": "https://jacobin.com/2026/12/france-insoumise-melenchon-election-protests",
+      "author": "Sebastian Budgen",
       "source": "Jacobin",
-      "published_at": "2026-12-12T15:02:25+00:00",
-      "content_excerpt": "The upcoming Congress is set to have eight members of the Democratic Socialists of America (DSA) and as many as twenty left-wing members in the mold of the Squad. Despite a large Democratic House majority that has diluted progressive leverage, the next two years offer an unprecedented opportunity for socialists to influence and actually enact federal policy on a variety of matters. Some of this has an actual possibility of passing, even with Donald Trump wielding his veto. Much of it does not. In either case, there will be near- to long-term political value to the socialist project for socialists in Congress to make the case and fight for, if not enact, a host of progressive policies — policies that few, possibly no, other members of Congress will be bold enough to champion, let alone even",
+      "published_at": "2026-12-13T14:12:26+00:00",
+      "content_excerpt": "The latest polls in the 2027 French presidential election have Marine Le Pen far in the lead, with Jean-Luc Mélenchon reaching the second round in every scenario. In the streets, a revolt started by high school students widened on October 17 and fed into the November 5 general strike, during the budget fight over Sébastien Lecornu’s government. Sebastian Budgen, an editorial director at Verso Books and a member of the editorial board of Historical Materialism , calls the moment unprecedented. A generation of high school students not marked by defeat has taken to the streets in an election year. And, as he sees it, the parties of the center, center left, and center right can’t agree on a candidate or a program. That instability, Budgen argues, is for now helping La France Insoumise (LFI), M",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/da4a0ca16fed3161a6dda36a.json"
-    },
-    {
-      "id": "487d2b02180dd425bbb50a2e",
-      "title": "Jean-Luc Mélenchon Needs a Bigger Coalition",
-      "url": "https://jacobin.com/2026/12/melenchon-france-insoumise-greens-left-coalition",
-      "author": "Harrison Stetler",
-      "source": "Jacobin",
-      "published_at": "2026-12-12T13:53:34+00:00",
-      "content_excerpt": "The electoral pact sealed in early December between the radical-left France Insoumise (LFI) and the more moderate Greens was recognition of a fait accompli. In the lead-up to the spring 2027 presidential elections, it’s clear that France Insoumise’s candidate Jean-Luc Mélenchon towers over his closest ideological competitors. Enjoying the backing of around 20 percent of the electorate, according to polling for the April 18 first round, Mélenchon appears to have secured the baseline of support won in his previous campaigns, already five months before voters go to the polls. “My aim is not to unite the Left,” the four-time candidate told reporters on the sidelines of an early November rally near Paris. Instead he appears to have pulled off his real goal: outright domination of this political",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/487d2b02180dd425bbb50a2e.json"
-    },
-    {
-      "id": "ca01ebfca8e288d79ed14aa3",
-      "title": "The Health Insurance Experience",
-      "url": "https://democraticleft.dsausa.org/2026/12/12/the-health-insurance-experience",
-      "author": "tfrasca@yahoo.com",
-      "source": "Democratic Left",
-      "published_at": "2026-12-12T12:07:23+00:00",
-      "content_excerpt": "I fought with my insurance company for two years to get coverage for medically necessary equipment. Single-payer healthcare, as proposed in the New York Health Act, would eliminate this chronic obstacle to care. The post The Health Insurance Experience appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ca01ebfca8e288d79ed14aa3.json"
-    },
-    {
-      "id": "c9c7ba32895c3fb4a6b7e8f4",
-      "title": "Trump Still Gets to Select the UN Chief? For the Next 10 Years??",
-      "url": "https://www.laprogressive.com/foreign-policy/trump-still-gets-to-select-the-un-chief-for-the-next-10-years",
-      "author": "Tad Daley",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T08:15:50+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. November 2026 saw not only the ballot box trouncing of the uniquely disruptive historical figure currently occupying the White House in the United States , but also the ouster of a great many of the fawning sycophants in the US Congress who have enabled him for so long. A surprisingly strong majority of the American people demonstrated that they are apparently not about to let the man who somehow won 2 of the last 3 US presidential elections ruin their republic, seize their country, and destroy our one world civilization. But can this epochal political development help restore strength and credibility to the imperiled United Nations ? Can strong Democratic Party control of ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/c9c7ba32895c3fb4a6b7e8f4.json"
-    },
-    {
-      "id": "37c2fd88466b590a794001cc",
-      "title": "Robinson’s Pax Silica Offers Organizers Direction",
-      "url": "https://www.laprogressive.com/democracy/robinsons-pax-silica-offers-organizers-direction",
-      "author": "Alexandria Shaner",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T03:31:52+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. When the U.S. State Department announced Pax Silica, it presented a coalition of friendly countries securing the supply chains for microchips and artificial intelligence. William I. Robinson’s new book takes that name and asks what it is covering for. His answer is that it names the political face of a new ruling bloc, and that seeing the bloc clearly changes how we read the news about wars, layoffs, deportations, and data centers. Robinson’s analysis helps organizers see who they are up against and when they may be most vulnerable. Getting ready for that moment is work we can start now. This review sticks to one question: what can organizers do with a theory this large? Ro",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/37c2fd88466b590a794001cc.json"
-    },
-    {
-      "id": "da5b180d267ad521a53d1124",
-      "title": "Increasing the Houseless Population in the Los Angeles Area",
-      "url": "https://www.laprogressive.com/housing-and-homlessness/increasing-the-houseless-population-in-the-los-angeles-area",
-      "author": "Dick Platkin",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T03:31:52+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. LA ‘s new mayor, Nithya Raman, will be sworn in at a public ceremony at City Hall on Sunday, and her four year term begins on Monday. To attend the Sunday swearing-in ceremony, you will need to obtain a hard copy ticket from Eventbrite or an electronic copy posted on your cell phone. If that is not to your liking, you have the option of paying between $25,000 to $100,000 to attend an alternate private swearing-in ceremony. What Will the New Mayor’s 4 Year Term be Like? First there are her promises, and they are dealt with this comment from upisdown in the LA Times article about Mayor-elect Nythia Raman’s inauguration schedule: “But for someone that puts on a private event w",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/da5b180d267ad521a53d1124.json"
-    },
-    {
-      "id": "972985a34a2052be66323c7c",
-      "title": "Time to Shift the Political Landscape",
-      "url": "https://www.laprogressive.com/political-issues/time-to-shift-the-political-landscape",
-      "author": "William J. Astore",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T03:31:52+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. I’m a Republican because I believe in a republic. I’m a Democrat because I believe in democracy. I’m a Libertarian because I believe in liberty. I’m a Progressive because I believe in progress. I’m a Liberal because I believe in liberal values. I’m a Green because I believe in a healthy vibrant Earth. I’m a Conservative because I believe in conservation. I don’t believe any political party has a monopoly on truth. No political party holds my loyalty. I’m not interested in tribal loyalties. I don’t identify as blue or red or green or any other color. Related: How LA Progressive Started Almost from birth in America, we’re taught there are two main parties, and that those two ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/972985a34a2052be66323c7c.json"
-    },
-    {
-      "id": "8d6002b92f514fac33890399",
-      "title": "The 232s Protect America’s Backbone",
-      "url": "https://www.laprogressive.com/foreign-policy/the-232s-protect-americas-backbone",
-      "author": "Roxanne D. Brown",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T03:13:01+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. An influx of cheap imports from China and other countries sent America’s steel industry reeling in the years leading up to the pandemic. Mills and plants closed. Thousands of skilled workers lost their jobs. Communities saw their tax bases eviscerated, and the nation let critical manufacturing capacity ebb away. Dan Nimtz watched all of this with alarm. He observed the drop-off in work at his own plant—a steel finishing complex in New Carlisle, Indiana, now owned by Cleveland-Cliffs—and wondered how much longer it would be before layoffs hit his 430 coworkers. “You know there’s a ripple effect that’s coming,” he recalled. Related: Trump’s Canada Tariffs Put American Steel J",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/8d6002b92f514fac33890399.json"
-    },
-    {
-      "id": "ca5996d2d1e10594eef1c6e9",
-      "title": "Chief AI Officer",
-      "url": "https://www.laprogressive.com/sponsored/chief-ai-officer",
-      "author": "Tiqua Jackson",
-      "source": "LA Progressive",
-      "published_at": "2026-12-12T02:33:11+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The Chief AI Officer role sits at the intersection of technology, business strategy, governance, and organizational change. A CAIO may not personally build machine learning models, but they need enough technical judgment to challenge vendor claims, assess AI investments, understand architecture choices, and decide which experiments deserve enterprise funding. The role also carries responsibilities that traditional technology leadership programs may not cover in depth. These include AI governance, data readiness, model risk, oversight of agentic AI, ROI measurement, responsible deployment, and explaining AI decisions to boards and other senior stakeholders. For executives al",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ca5996d2d1e10594eef1c6e9.json"
+      "article_path": "articles/954c2657e3d4828818f61fd4.json"
     }
   ]
 }
