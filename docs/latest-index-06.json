@@ -1,161 +1,296 @@
 {
-  "generated_at": "2026-12-14T08:40:44.596370+00:00",
-  "generated_at_jst": "2026-12-14T17:40:44.596370+09:00",
-  "period_start": "2026-12-13T02:40:44.596370+00:00",
+  "generated_at": "2026-12-15T14:45:30.045979+00:00",
+  "generated_at_jst": "2026-12-15T23:45:30.045979+09:00",
+  "period_start": "2026-12-14T08:45:30.045979+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 10,
+  "article_count": 19,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "3c3b3f240bbce787861afddb",
-      "title": "Iran bans all ships calling at Israeli ports from crossing the Strait of Hormuz",
-      "url": "https://breakthroughnews.org/2026/12/14/iran-bans-all-ships-calling-at-israeli-ports-from-crossing-the-strait-of-hormuz",
-      "author": "Abdul Rahman",
-      "source": "BT News",
-      "published_at": "2026-12-14T02:12:28+00:00",
-      "content_excerpt": "On Thursday, December 10, Iran announced that for the next 24 months it will not allow any ships that call at Israeli ports to pass through the Strait of Hormuz starting from January 1. The move extended Iran’s existing ban on ships to Israel from the Persian Gulf. The announcement was made by the newly formed Persian Gulf Strait Authority (PGSA) on its official X handle . Iran has been restricting the movements of ships through the Strait of Hormuz in response to the US-Israeli war against it (launched on February 28) and the continued naval blockade imposed by the US. The PGSA was formed by Iran in May to manage and authorize passage through the Strait of Hormuz in collaboration with its navy. The navigation through the Strait of Hormuz is crucial for global energy trade as almost a quar",
+      "id": "7395776054237d911772533e",
+      "title": "The Democrats’s recent silence on climate change is shameful",
+      "url": "https://mronline.org/2026/12/15/the-democratss-recent-silence-on-climate-change-is-shameful",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-15T13:43:28+00:00",
+      "content_excerpt": "The existential threat is being treated as just another divisive social issue it’s better to not bring up. The post The Democrats’s recent silence on climate change is shameful appeared first on MR Online .",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/3c3b3f240bbce787861afddb.json"
+      "article_path": "articles/7395776054237d911772533e.json"
     },
     {
-      "id": "e3f711dc741e9a6f278f2085",
-      "title": "German communists face persecution as anti-war resistance grows",
-      "url": "https://breakthroughnews.org/2026/12/14/german-communists-face-persecution-as-anti-war-resistance-grows",
-      "author": "Leon Wystrychowski",
-      "source": "BT News",
-      "published_at": "2026-12-14T02:12:28+00:00",
-      "content_excerpt": "In recent years, German state repression agencies have increasingly resorted to banning entire organizations. The primary targets have been groups within the Palestine solidarity movement. In November 2023, Social Democratic Interior Minister Nancy Faeser not only banned Hamas from operating in Germany but also outlawed the German branch of “Samidoun,” the Palestinian prisoners’ solidarity network. This was followed by bans on “Palestine Solidarity Duisburg“ (PSDU) , the “Islamic Center Hamburg“ (IZH) , which was portrayed as a “puppet” of Iran, and the organization “Palästina e.V.” in Frankfurt am Main , which had already dissolved itself by the time the ban was imposed. Meanwhile, a sweeping smear campaign has long been underway against “Jewish Voice for a Just Peace in the Middle East.”",
+      "id": "507c41febba620734faaded7",
+      "title": "Anthropic’s Claude AI confesses it’s been trained to protect Israel",
+      "url": "https://mronline.org/2026/12/15/anthropics-claude-ai-confesses-its-been-trained-to-protect-israel",
+      "author": "Jonathan Cook",
+      "source": "MR Online",
+      "published_at": "2026-12-15T12:47:55+00:00",
+      "content_excerpt": "It’s easy to think that AI chatbots are ‘learning’ or ‘being honest’ when they critique themselves. It’s an illusion. Better coding is simply making them gaslight us more persuasively The post Anthropic’s Claude AI confesses it’s been trained to protect Israel appeared first on MR Online .",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/e3f711dc741e9a6f278f2085.json"
+      "article_path": "articles/507c41febba620734faaded7.json"
     },
     {
-      "id": "fc175979b4a138719582dde8",
-      "title": "Far-right AfD to lead Eastern German state for first time since WWII",
-      "url": "https://breakthroughnews.org/2026/12/14/far-right-afd-to-lead-eastern-german-state-for-first-time-since-wwii",
-      "author": "Ana Vračar",
-      "source": "BT News",
-      "published_at": "2026-12-14T02:12:28+00:00",
-      "content_excerpt": "Ulrich Siegmund of the far-right Alternative for Germany (AfD) was confirmed as state Premier of Saxony-Anhalt on Tuesday, December 8, following the party’s success in September’s elections. Siegmund won 44 votes in a secret ballot in the 83-seat state parliament. Considering the AfD holds only 39 seats, at least five lawmakers from other groups backed him in a clear breach of the “firewall” that mainstream parties had long declared against the far right. Read more: Far-right victory in German state elections shocks the center The final vote count was 44 for Siegmund, 25 for the Christian Democratic Union (CDU) candidate Tamara Zieschang, backed also by the Social Democrats (SPD) and Greens, nine for Die Linke’s Eva von Angern, and five abstentions. The Sahra Wagenknecht Alliance (BSW), wh",
+      "id": "00c830fae102eca8f4da06a9",
+      "title": "Remembering Henry Winston: They robbed him of his sight, but not his revolutionary vision",
+      "url": "https://mronline.org/2026/12/15/remembering-henry-winston-they-robbed-him-of-his-sight-but-not-his-revolutionary-vision",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-15T11:50:16+00:00",
+      "content_excerpt": "On December 13, 1986, Henry Winston, national chairman of the Communist Party USA (CPUSA), died in Moscow at the age of 75. The post Remembering Henry Winston: They robbed him of his sight, but not his revolutionary vision appeared first on MR Online .",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/fc175979b4a138719582dde8.json"
+      "article_path": "articles/00c830fae102eca8f4da06a9.json"
     },
     {
-      "id": "479cb361e7d30c4b3c53a9d2",
-      "title": "Scotland’s data center boom draws concern of public health experts",
-      "url": "https://breakthroughnews.org/2026/12/14/scotlands-data-center-boom-draws-concern-of-public-health-experts",
-      "author": "Ana Vračar",
-      "source": "BT News",
-      "published_at": "2026-12-14T01:15:08+00:00",
-      "content_excerpt": "Scotland’s proposed hyper-scale data center boom is drawing scrutiny from public health experts and organizations. While the Scottish government recently announced a stricter environmental evaluation of data center expansions, critics argue it must also conduct a thorough Health Impact Assessment. Read more: ‘Monster data centers’ being built in Scotland for US tech companies met with protests Earlier this month, the People’s Health Movement (PHM) Scotland and Action to Protect Rural Scotland (APRS) circulated an open letter calling for a national Health Impact Assessment , which had gathered over 340 signatures from health experts and activists by December 10. Public Health Scotland (PHS) has also tabled the demand, stating in its response to a parliamentary call for evidence that a healt",
+      "id": "f900ab9ff2f3aa082bed3c46",
+      "title": "20,221 children killed, 98% of schools damaged: Israel’s genocide wipes out Gaza’s education",
+      "url": "https://mronline.org/2026/12/15/20221-children-killed-98-of-schools-damaged-israels-genocide-wipes-out-gazas-education",
+      "author": "Quds News Network",
+      "source": "MR Online",
+      "published_at": "2026-12-15T10:50:40+00:00",
+      "content_excerpt": "The Palestinian Ministry of Education and Higher Education said Thursday that Israel’s genocidal war on the Gaza Strip has devastated children’s fundamental rights to life and education, with more than 20,000 school-age children killed and over 98% of school buildings damaged. The post 20,221 children killed, 98% of schools damaged: Israel’s genocide wipes out Gaza’s education appeared first on MR Online .",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/479cb361e7d30c4b3c53a9d2.json"
+      "article_path": "articles/f900ab9ff2f3aa082bed3c46.json"
     },
     {
-      "id": "2ed258c83c19328eb7745572",
-      "title": "Fresh unrest in Bangladesh ahead of deposed and exiled Prime Minister Sheikh Hasina’s return to the country",
-      "url": "https://breakthroughnews.org/2026/12/14/fresh-unrest-in-bangladesh-ahead-of-deposed-and-exiled-prime-minister-sheikh-hasinas-return-to-the-country",
-      "author": "Abdul Rahman",
+      "id": "68220469cdc5aaed856d71b5",
+      "title": "Iran and Sahel Confederation move to strengthen strategic cooperation",
+      "url": "https://breakthroughnews.org/2026/12/15/iran-and-sahel-confederation-move-to-strengthen-strategic-cooperation",
+      "author": "Nicholas Mwangi",
       "source": "BT News",
-      "published_at": "2026-12-14T01:15:08+00:00",
-      "content_excerpt": "Following the announcement that the former Prime Minister Sheikh Hasina will return from her self-imposed exile in India, Bangladesh is witnessing fresh popular unrest and rising reports of clashes between the pro-government activists, security forces, and her supporters. Hasina (79) had earlier announced she would return to the country by December 16. However, on Tuesday, December 3, she accused the Bangladesh Nationalist Party (BNP)-led government of blocking her return and claimed she will be there in the country regardless by the end of the month. At least two activists of the Awami League, Hasina’s party, were killed after supporters of the BNP allegedly attacked them during a call for a two-day national lockdown on Sunday. Another of its youth front leaders was found dead on Thursday",
+      "published_at": "2026-12-15T06:11:46+00:00",
+      "content_excerpt": "Niger hosted the first meeting between Iran and the Alliance of Sahel States (AES),during Iranian Foreign Minister Abbas Araghchi’s visit to Niamey to strengthen Tehran’s diplomatic, security, and economic relations with Burkina Faso, Mali, and Niger. Araghchi arrived in Niamey on December 14, 2026, where he held discussions with Nigerien officials before joining his counterparts from Burkina Faso and Mali for the inaugural meeting of diplomatic consultations between Iran and the AES. The meeting was co-chaired by Araghchi and Burkina Faso’s foreign minister, Karamoko Jean Marie Traoré, whose country currently holds the confederation’s rotating presidency. The visit forms part of Iran’s wider diplomatic engagement with Africa, which has also included a stop in Libya. Security and defense c",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/2ed258c83c19328eb7745572.json"
+      "article_path": "articles/68220469cdc5aaed856d71b5.json"
     },
     {
-      "id": "7cff090df8660c2a6260fe37",
-      "title": "Israel must be expelled from the United Nations",
-      "url": "https://breakthroughnews.org/2026/12/14/israel-must-be-expelled-from-the-united-nations",
-      "author": "Vijay Prashad",
-      "source": "BT News",
-      "published_at": "2026-12-14T01:15:08+00:00",
-      "content_excerpt": "On November 27, 2026, an Israeli drone strike killed Moath Yousef Ali Sobeh (age thirty-four) and Ahmed Sofyan Mohammed Abu Hassira (age twenty-five), two men working as unarmed guards at a Doctors Without Borders (MSF) clinic in Gaza City. MSF said the clinic was clearly marked, and its coordinates had been given to the Israeli military. This is not the first time that civilians who work in the humanitarian sector have been killed. Since October 2023 to the date of this attack, Israel has killed 17 MSF staff members in Gaza. Hala Abou Hassira, the Palestinian ambassador to France, said on X that Abu Hassira, her cousin, was “the kindest of us all.” Israel accuses these two men of being involved with Hamas, which MSF says is unproven and ludicrous. In its statement , MSF notes that its “re",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/7cff090df8660c2a6260fe37.json"
-    },
-    {
-      "id": "526a8da35f3b4cbbae84ae04",
-      "title": "India’s farmers oppose trade deal with the US ahead of Miami G20 Summit",
-      "url": "https://breakthroughnews.org/2026/12/14/indias-farmers-oppose-trade-deal-with-the-us-ahead-of-miami-g20-summit",
-      "author": "Abdul Rahman",
-      "source": "BT News",
-      "published_at": "2026-12-14T01:15:08+00:00",
-      "content_excerpt": "On Tuesday, December 8, the Samyukta Kisan Morcha (SKM) or the Farmers’ United Front, a collective of millions of farmers in India, asked Prime Minister Narendra Modi to not proceed with a proposed trade deal with the US, claiming it would surrender India’s food sovereignty. The SKM wrote a letter to the Indian Prime Minister who is expected to visit the US later this week to attend the G20 Summit in Miami on December 14-15. India’s foreign ministry, in a press conference on Tuesday, claimed that the talks for the deal, going on now for almost two years, are in an advanced stage. The SKM’s letter lists its objections to the proposal deal and urges Modi to “not sign away” Indian agriculture at Miami. The SKM reminded the prime minister that people do not want this deal, as reflected in scor",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/526a8da35f3b4cbbae84ae04.json"
-    },
-    {
-      "id": "bc45e13269e98028d751f5fd",
-      "title": "Tensions between Lula and Milei deepen with clash at Mercosur summit",
-      "url": "https://breakthroughnews.org/2026/12/14/tensions-between-lula-and-milei-deepen-with-clash-at-mercosur-summit",
+      "id": "50eed6e21ff4ab0bfdb80732",
+      "title": "Three years of Milei: hardship for workers and the quest for reelection",
+      "url": "https://breakthroughnews.org/2026/12/15/three-years-of-milei-hardship-for-workers-and-the-quest-for-reelection",
       "author": "Pablo Meriguet",
       "source": "BT News",
-      "published_at": "2026-12-14T00:15:16+00:00",
-      "content_excerpt": "Coming face to face for the first time since a diplomatic rift escalated this year between the two heads of state, Brazilian President Lula da Silva and Argentine President Javier Milei openly clashed at the 69th Summit of Heads of State of Mercosur (Southern Common Market). Lula accused Milei of crossing a “red line” and undermining the trade bloc, at one point banging his fist on the table. The Argentine president was pushing to lower the Common External Tariff (a uniform import tariff that the bloc charges on products coming from outside the member countries). He is also pursuing individual trade deals with the US and EU without consulting the bloc, in violation of union rules. In response, Lula warned that Brazil would also be forced to pursue its own individual trade deals. The South ",
+      "published_at": "2026-12-15T06:11:46+00:00",
+      "content_excerpt": "Three years ago, something that at times seemed like a fantasy straight out of social media became a reality. Javier Milei, the most recognizable economist of Argentina’s neoliberal orthodoxy, was proclaimed president of the South American giant. Milei burst onto the social media scene thanks to his controversial appearances (such as dressing up as General Ancap (a pastiche of an anarcho-capitalist hero) at a comic book convention) his bombastic statements, and a barrage of insults he hurled left and right against what he calls “the political caste.” The Argentine media, usually fixated on ratings and the live debates that drive them, gave him so much airtime that, little by little, his followers grew into the millions, and he managed to convince them that he was the only hope for turning ",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/bc45e13269e98028d751f5fd.json"
+      "article_path": "articles/50eed6e21ff4ab0bfdb80732.json"
     },
     {
-      "id": "a300a373b82b32a4efa7eaae",
-      "title": "Gadi Eisenkot officially nominated as Israel’s new prime minister",
-      "url": "https://breakthroughnews.org/2026/12/13/gadi-eisenkot-officially-nominated-as-israels-new-prime-minister",
-      "author": "Aseel Saleh",
+      "id": "2e7ddf6160025827a5e87821",
+      "title": "Shaping the Third Reconstruction",
+      "url": "https://convergencemag.com/podcast/shaping-the-third-reconstruction",
+      "author": "Cayden Mak",
+      "source": "Convergence",
+      "published_at": "2026-12-15T00:51:35+00:00",
+      "content_excerpt": "For our final show of 2026 we are featuring a live panel we co-hosted last week with our friends at Liberation Road, entitled Shaping the Third Reconstruction. This election, millions of people used their votes to push back against rising costs, ICE raids, racist gerrymanders, threats to democracy, corruption, and war. This event gathered a panel of movement leaders and organizers including… Source",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/2e7ddf6160025827a5e87821.json"
+    },
+    {
+      "id": "e3add16087c1e2b2f0bee22e",
+      "title": "China condemns US threats to invade Cuba",
+      "url": "https://breakthroughnews.org/2026/12/14/china-condemns-us-threats-to-invade-cuba",
+      "author": "Abdul Rahman",
       "source": "BT News",
-      "published_at": "2026-12-14T00:15:16+00:00",
-      "content_excerpt": "About one month after being tasked with forming the next Israeli government, the leader of the anti-Netanyahu bloc, Gadi Eisenkot, was sworn in as Israel’s 15th prime minister on December 11. Eisenkot became the incoming premier after securing approval of a minority government in the 120-seat Knesset with 58 votes in favor and 50 against, with 11 abstentions and one absence. The new Israeli head of government managed to pass the Knesset confidence vote after reaching a deal with the United Torah Judaism party and receiving external support from Arab-led parties. Eisenkot promises to break away from Netanyahu’s approach Before being confirmed as Israel’s prime minister, Eisenkot delivered a 26-minute address on Thursday, December 10, during which he vowed to end the era of division triggere",
+      "published_at": "2026-12-14T23:16:59+00:00",
+      "content_excerpt": "China reiterated its support for Cuba, condemning the repeated threats of aggression against it, days after reports in the media suggested the US may launch an invasion against the Caribbean country before the year ends. “China opposes the threats of force, sanctions and blockade against Cuba,” Guo Jiakun, official spokesperson of the Chinese Ministry of Foreign Affairs, said during a regular press conference on Monday, December 14. He was reacting to a question about the statement made by Cuban President Miguel Díaz-Canel over the weekend, where he had admitted the threats against the country were real. Guo Jiakun assured that China “will continue to firmly support Cuba in safeguarding its national sovereignty and opposing external interference.” A report in the New York Times on Friday h",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/a300a373b82b32a4efa7eaae.json"
+      "article_path": "articles/e3add16087c1e2b2f0bee22e.json"
     },
     {
-      "id": "29f49d684553906866cdfc6f",
-      "title": "Toronto “terrorism” raid demonstrates Palestine Exception for Canadian freedoms",
-      "url": "https://mondoweiss.net/2026/12/toronto-terrorism-raid-demonstrates-palestine-exception-for-canadian-freedoms",
-      "author": "Nathan Kalman-Lamb",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-13T14:17:10+00:00",
-      "content_excerpt": "Shutting down the Resist and Return conference is part of a disturbing long-term trend of increased criminalization of speech and assembly in Canada.",
+      "id": "bcb313a50a3f914cf1a7814e",
+      "title": "Belgian PM De Wever resigns after budget talks fail",
+      "url": "https://breakthroughnews.org/2026/12/14/belgian-pm-de-wever-resigns-after-budget-talks-fail",
+      "author": "Ana Vračar",
+      "source": "BT News",
+      "published_at": "2026-12-14T23:16:59+00:00",
+      "content_excerpt": "Belgian Prime Minister Bart De Wever resigned on Saturday, December 12, after weeks of failed negotiations over the 2027 budget and almost two years of mobilization over his administration’s austerity policies. The so-called Arizona government is expected to continue acting in a caretaker role for the time being. De Wever had already offered his resignation in November, but Belgian King Philippe refused it and instructed the coalition to keep negotiating. This renewed attempt failed as coalition partner Vooruit insisted on a slightly less severe austerity package than the others – yet generally agreed with a course denounced by hundreds of thousands on the streets. Read more: Belgium: 70,000-strong anti-austerity demonstration rounds up weekend of mobilization “Instead of listening, instea",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/29f49d684553906866cdfc6f.json"
+      "article_path": "articles/bcb313a50a3f914cf1a7814e.json"
+    },
+    {
+      "id": "32a063677509b6e594c18065",
+      "title": "BT LIVE: Cuba Defies Trump Threats | Israel’s New Government | G20 Meets",
+      "url": "https://breakthroughnews.org/2026/12/14/dec-14-26",
+      "author": "BreakThrough News",
+      "source": "BT News",
+      "published_at": "2026-12-14T23:16:59+00:00",
+      "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/32a063677509b6e594c18065.json"
+    },
+    {
+      "id": "b1f1b917b25dd87c371bdb5e",
+      "title": "Salah Sarsour on Milwaukee Mosque Attack, Politicians “Spreading Hate” & ICE Threats to Deport Him",
+      "url": "https://www.democracynow.org/2026/12/14/milwaukee_mosque_shooting_islamophobia",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-14T16:04:58+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : In Wisconsin, worshipers, relatives and faith leaders gathered over the weekend to mourn 21-year-old volunteer security guard David “Dawud” Alston, who was fatally shot on Friday outside the Milwaukee Islamic Dawah Center as he confronted a 19-year-old gunman carrying multiple weapons and wearing ballistic armor with a swastika on it. The gunman was also wearing a body camera and live-streamed the attack on social media. Community members credited Alston’s quick response with averting a mass shooting at the mosque, where congregants had gathered for Friday afternoon prayers. It was Dawud’s first day volunteering as a security guard. A second volunteer guard fatally shot the gunman before he could enter the building",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b1f1b917b25dd87c371bdb5e.json"
+    },
+    {
+      "id": "9af82066cc41bac443065dd6",
+      "title": "Who Will Be Next U.N. Secretary-General? UAE’s Lana Nusseibeh Accused of Whitewashing Sudan Genocide",
+      "url": "https://www.democracynow.org/2026/12/14/un_secretary_general_lana_nusseibeh_controversy",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-14T16:04:58+00:00",
+      "content_excerpt": "There is a deadlock at the United Nations over who will replace outgoing Secretary-General António Guterres. His second and final five-year term concludes at the end of the month, but members of the U.N. Security Council have failed to agree so far on his replacement. Costa Rican economist and diplomat Rebeca Grynspan has led informal straw poll votes, but the United States and Russia oppose her candidacy. Both countries have backed Lana Nusseibeh of the United Arab Emirates, whom the United Kingdom opposes. Human Rights Watch has accused Nusseibeh of denying and whitewashing the UAE’s activity in both Sudan and Yemen. Nusseibeh has denied reports that the UAE is arming the Rapid Support Forces, which has been accused by the U.N. of committing genocide in Sudan. “Somebody like this, who is",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/9af82066cc41bac443065dd6.json"
+    },
+    {
+      "id": "4b594b19d9f780d9591fbdef",
+      "title": "Palestinian Activist Mohsen Mahdawi Appeals Deportation Ruling in Major Free Speech Battle",
+      "url": "https://www.democracynow.org/2026/12/14/mohsen_mahdawi_deportation_case_free_speech",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-14T16:04:58+00:00",
+      "content_excerpt": "Palestinian activist and Columbia University graduate student Mohsen Mahdawi is facing deportation by the Trump administration over his campus advocacy for Palestinian rights and against Israel’s war on Gaza. “The critical issue here is whether the millions of noncitizens who live among us have First Amendment rights,” says David Cole, a member of Mahdawi’s legal team. Mahdawi is a permanent resident of the United States who lives in Vermont. He was on his way to his naturalization interview to become a citizen in April 2025 when he was arrested by masked ICE agents. The Trump administration alleged Mahdawi’s participation in student protests was a threat to U.S. foreign policy. Earlier this month, the Board of Immigration Appeals overruled its own decadeslong precedent that it lacks autho",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/4b594b19d9f780d9591fbdef.json"
+    },
+    {
+      "id": "0f5150c3c412411ab2908336",
+      "title": "Beyond the data center in your backyard: Moral courage & class struggle",
+      "url": "https://mronline.org/2026/12/14/beyond-the-data-center-in-your-backyard-moral-courage-class-struggle",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-14T14:30:57+00:00",
+      "content_excerpt": "The movement against hyperscale data centers must move beyond local moratoriums toward a united struggle against corporate extraction and political cowardice. The post Beyond the data center in your backyard: Moral courage & class struggle appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/0f5150c3c412411ab2908336.json"
+    },
+    {
+      "id": "724be9b83c71df08dabae1c0",
+      "title": "Canadian unions cut ties with Israeli labor federation. American labor should follow.",
+      "url": "https://mondoweiss.net/2026/12/canadian-unions-cut-ties-with-israeli-labor-federation-american-labor-should-follow",
+      "author": "Chris Mills Rodrigo",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-14T14:10:41+00:00",
+      "content_excerpt": "From its role in undermining Palestinian workers during the British Mandate to its support for Israel’s genocide in Gaza, the Histadrut has long been part of the Zionist project.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/724be9b83c71df08dabae1c0.json"
+    },
+    {
+      "id": "da4744c28c89e577495130e7",
+      "title": "Who cares if housing is a human right?",
+      "url": "https://mronline.org/2026/12/14/who-cares-if-housing-is-a-human-right",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-14T13:32:04+00:00",
+      "content_excerpt": "Canada recognized housing as a human right seven years ago. Why are 800,000 more people now in core housing need? The post Who cares if housing is a human right? appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/da4744c28c89e577495130e7.json"
+    },
+    {
+      "id": "bb6b4a31a1cb347c5c43a69f",
+      "title": "Earth just set a ‘gobsmacking’ new heat record",
+      "url": "https://mronline.org/2026/12/14/earth-just-set-a-gobsmacking-new-heat-record",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-14T12:28:07+00:00",
+      "content_excerpt": "November 2026 is the first month to exceed 2°C above pre-industrial levels. The post Earth just set a ‘gobsmacking’ new heat record appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/bb6b4a31a1cb347c5c43a69f.json"
+    },
+    {
+      "id": "c751b595f65403c594facdcc",
+      "title": "Cuba denounces U.S. media campaign to justify aggression",
+      "url": "https://mronline.org/2026/12/14/cuba-denounces-u-s-media-campaign-to-justify-aggression",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-14T11:29:15+00:00",
+      "content_excerpt": "According to the diplomat, the goal is to intimidate the Cuban people and portray the use of force against the island as acceptable. The post Cuba denounces U.S. media campaign to justify aggression appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c751b595f65403c594facdcc.json"
+    },
+    {
+      "id": "fcc67cac10a09094618b109b",
+      "title": "Growing inequality is inherent to capitalism",
+      "url": "https://mronline.org/2026/12/14/growing-inequality-is-inherent-to-capitalism",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-14T10:31:56+00:00",
+      "content_excerpt": "Within the space of a few days last month, the Irish coalition government inflicted further economic pain on the least well-off in society. The post Growing inequality is inherent to capitalism appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/fcc67cac10a09094618b109b.json"
     }
   ]
 }
