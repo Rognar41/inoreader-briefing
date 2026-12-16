@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T14:45:30.045979+00:00",
-  "generated_at_jst": "2026-12-15T23:45:30.045979+09:00",
-  "period_start": "2026-12-14T08:45:30.045979+00:00",
+  "generated_at": "2026-12-16T08:58:14.257411+00:00",
+  "generated_at_jst": "2026-12-16T17:58:14.257411+09:00",
+  "period_start": "2026-12-15T02:58:14.257411+00:00",
   "lookback_hours": 30,
   "raw_item_count": 40,
   "recent_item_count_before_dedup": 39,

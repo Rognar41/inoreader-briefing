@@ -1,12 +1,252 @@
 {
-  "generated_at": "2026-12-15T14:45:30.045979+00:00",
-  "generated_at_jst": "2026-12-15T23:45:30.045979+09:00",
-  "period_start": "2026-12-14T08:45:30.045979+00:00",
+  "generated_at": "2026-12-16T08:58:14.257411+00:00",
+  "generated_at_jst": "2026-12-16T17:58:14.257411+09:00",
+  "period_start": "2026-12-15T02:58:14.257411+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
   "article_count": 20,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "f5db5381984f21e19542b469",
+      "title": "Talk World Radio: Margaret Kimberley on the State of U.S. Politics",
+      "url": "https://blackagendareport.com/talk-world-radio-margaret-kimberley-state-us-politics",
+      "author": "bareditors",
+      "source": "Black Agenda Report",
+      "published_at": "2026-12-16T05:23:59+00:00",
+      "content_excerpt": "Talk World Radio: Margaret Kimberley on the State of U.S. Politics bareditors Wed, 12/16/2026 - 05:51 David Swanson Margaret Kimberley, BAR Executive Editor and Senior Columnist",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/f5db5381984f21e19542b469.json"
+    },
+    {
+      "id": "3a40cfc74ca7cd5882e6040a",
+      "title": "DSA After AOC 2028",
+      "url": "https://democraticleft.dsausa.org/2026/12/15/dsa-after-aoc-2028",
+      "author": "maureen_m",
+      "source": "Democratic Left",
+      "published_at": "2026-12-16T03:49:35+00:00",
+      "content_excerpt": "Alexandria Ocasio-Cortez will not be running for the presidency in 2028. It was an intriguing opportunity, but DSA’s political project has never been less reliant on the vagaries of presidential politics. The post DSA After AOC 2028 appeared first on Democratic Left .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/3a40cfc74ca7cd5882e6040a.json"
+    },
+    {
+      "id": "fda434f6603f9b34d8cd4af9",
+      "title": "DSA Welcomes Movement on Working-Class Issues, Demands End to Attacks on Gaza, Lebanon, and Iran",
+      "url": "https://www.dsausa.org/statements/dsa-welcomes-movement-on-working-class-issues-demands-end-to-attacks-on-gaza-lebanon-and-iran",
+      "author": "DSA National Statements",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-16T03:48:08+00:00",
+      "content_excerpt": "House Speaker-designate Hakeem Jeffries has agreed to back steps towards Medicare for All, raise the federal minimum wage, roll back Trump’s ICE slush fund, pursue major investments in public housing, overturn Citizens United, and commit to hold a floor vote on the PRO Act within the first 100 days. In response, the Democratic Socialists of America’s national leadership issued the following statement: “Establishment Democrats can no longer ignore working-class Americans demanding a humane healthcare system, an end to poverty wages, and racist brutality in our name both at home and abroad. We are proud of the role DSA members, including Reps-elect Claire Valdez (NY-07), Darializa Avila Chevalier (NY-13), Melat Kiros (CO-01), Donavan McKinney (MI-13), and Chris Rabb (PA-03), have played in a",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/fda434f6603f9b34d8cd4af9.json"
+    },
+    {
+      "id": "698444ae555fe4043f3bc4f1",
+      "title": "Weekly Roundup: December 15, 2026",
+      "url": "https://dsasf.org/weekly-roundup-december-15-2026",
+      "author": "San Francisco DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-16T03:48:08+00:00",
+      "content_excerpt": "Events & Actions Tuesday, December 15 (6:00 PM – 7:00 PM) Support Mosser Tenants! (The Mosser Hotel, 54 4th St) Tuesday, December 15 (6:30 PM – 8:00 PM) Ecosocialist Bi-Weekly Meeting (zoom and in person at 1916 McAllister) Wednesday, December 16 (7:00 PM – 8:30 PM) Tenant Organizing Working Group Meeting (zoom and in person at 1916 McAllister) Thursday, December 17 (6:00 PM – 7:00 PM) Education Board Open Meeting (zoom – register to get a link!) Thursday, December 17 (6:00 PM – 7:00 PM) Immigrant Justice regular meeting (zoom and in person at 1916 McAllister) Friday, December 18 (7:00 PM – 10:00 PM) DSA SF Holiday Party + Karaoke! (in person at The Roar Shack, 34 7th St) Saturday, December 19 (10:00 AM – 2:00 PM) No Appetite for Apartheid Training and Outreach – Store Canvass (in person a",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/698444ae555fe4043f3bc4f1.json"
+    },
+    {
+      "id": "76cb5b0f97722075d4f6a44f",
+      "title": "Statement Regarding ICE Violence Towards an SVDSA Member At Elmwood on 11/10/26",
+      "url": "https://siliconvalleydsa.org/2026/12/13/statement-regarding-ice-violence",
+      "author": "Silicon Valley DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-16T03:48:08+00:00",
+      "content_excerpt": "Silicon Valley DSA unequivocally condemns the violent assault of ICE agents against our homes, communities, and families in the South Bay. While local county and city politicians do little more than offer vague platitudes of support and shallow gestures, community members (including but certainly not limited to DSA members) have stepped up to protect each other from state violence and terror by participating in ICE watches, and other protective measures. We absolutely support these efforts to keep our community safe from a murderous, thuggish, fascist regime which is clearly using ICE to terrorize people into submission to an ever-more ruthless and exploitative capitalist elite. On November 10th, 2026, community members were conducting an ICE watch near Elmwood County Jail to observe and d",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/76cb5b0f97722075d4f6a44f.json"
+    },
+    {
+      "id": "adeef98f2d9108aa29aced4e",
+      "title": "Super Clone Watches",
+      "url": "https://www.laprogressive.com/sponsored/super-clone-watches",
+      "author": "Sejal Desai",
+      "source": "LA Progressive",
+      "published_at": "2026-12-16T02:51:54+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Imagine spending over $1,000 on a watch you have never held, from a company you have never dealt with, based entirely on what you see on a screen. For many first-time buyers researching super clone watches, that is exactly what makes the decision so difficult. You already know which watch you like. Perhaps it is the classic Rolex Submariner, the unmistakable Daytona Panda, the elegant Datejust or the sporty Patek Philippe Nautilus. But knowing which watch you want and knowing which company deserves your money are two very different things. The internet is filled with websites advertising premium 1:1 replica watches. Many display impressive photographs, promise exceptional q",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/adeef98f2d9108aa29aced4e.json"
+    },
+    {
+      "id": "00f4a349b513e52e5d2b4872",
+      "title": "Essentials Hoodie Guide",
+      "url": "https://www.laprogressive.com/sponsored/essentials-hoodie-guide",
+      "author": "Britta Hedlund",
+      "source": "LA Progressive",
+      "published_at": "2026-12-16T01:53:30+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. For a lot of guys, the hoodie is the most-worn item in the closet. That is exactly why upgrading it makes such a difference. The men's Essentials hoodie has become a go-to for anyone who wants to look relaxed without looking lazy. Here is how to choose one and wear it well. How the Men's Essentials Hoodie Fits Essentials hoodies are cut oversized, with dropped shoulders and a wide body. That is the point, but it means sizing takes a moment of thought. ● Slim or average build: Size down once for a cleaner look that still has the signature drape. ● Athletic or broad shoulders: Stay true to size so the chest and arms have room. ● Tall guys: True to size, or even size up, so th",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/00f4a349b513e52e5d2b4872.json"
+    },
+    {
+      "id": "ed5560ac26a962d07b98674b",
+      "title": "Holding Support Facilities Accountable",
+      "url": "https://www.laprogressive.com/sponsored/holding-support-facilities-accountable",
+      "author": "Tiqua Jackson",
+      "source": "LA Progressive",
+      "published_at": "2026-12-16T01:53:30+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Placing a senior relative into a late-stage support facility is one of the most high-stakes logistical and financial decisions a family will execute. The transition requires transferring daily oversight of a highly vulnerable dependent to a third-party corporate entity. Families execute these contracts under the assumption that the institution maintains strict operational standards, sufficient staffing ratios, and rigid safety protocols. However, the modern long-term care industry frequently operates under immense margin pressure. When corporate facilities prioritize cost-cutting over baseline safety, the resulting infrastructure failures do not simply cause minor inconveni",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/ed5560ac26a962d07b98674b.json"
+    },
+    {
+      "id": "8816fa35d34aaeb4ca0000e0",
+      "title": "How Democrats Killed Their Own Anti–Iran War Push",
+      "url": "https://jacobin.com/2026/12/jeffries-schumer-iran-funding-shutdown",
+      "author": "Branko Marcetic",
+      "source": "Jacobin",
+      "published_at": "2026-12-15T18:51:34+00:00",
+      "content_excerpt": "By the time you read this, the government shutdown fight will have been over for nearly a week, and you probably won’t have to think about it for another three months. But it’s important to understand what happened before the weekend, both to be able to identify the maneuvers centrist Democrats used to keep Donald Trump’s disastrous war on Iran going while fooling their own voters, and because it gives us a good idea of how the Democrats’ conservative leadership will work to thwart its own caucus’s progressive impulses for the next two years. The idea from antiwar forces going into this past Friday was simple. Because the government needed what’s known as a continuing resolution (CR) to be passed by Congress to keep it funded past midnight on that day, antiwar lawmakers could slip language",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/8816fa35d34aaeb4ca0000e0.json"
+    },
+    {
+      "id": "5bd4a60215189ea0f28c02c9",
+      "title": "History’s Cultural Turn Came at the Worst Possible Time",
+      "url": "https://jacobin.com/2026/12/marxism-determinism-cultural-history-neoliberalism",
+      "author": "Anna Krylova",
+      "source": "Jacobin",
+      "published_at": "2026-12-15T17:02:12+00:00",
+      "content_excerpt": "Any genealogy of the contemporary historical discipline now dutifully opens with the turn-of-the-century heyday of intellectual “-isms” — postmodernism, poststructuralism, post-Marxism — accompanied by the familiar tale of professional and personal crisis in history departments. Poststructuralist injunctions to treat culture, discourse, and text as autonomous historical forces and to install them as the primary mediating and organizing agencies of social life gave pause to even some of the most committed proponents of cultural analysis. Gabrielle Spiegel, a formative figure in the shaping of contemporary cultural history, offers a case in point. An ardent advocate of poststructuralist theory for historians, she nevertheless argued that an overextended notion of cultural construction threat",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/5bd4a60215189ea0f28c02c9.json"
+    },
+    {
+      "id": "84a87b7095a28627a6083fb8",
+      "title": "Age of Existential Stupidity",
+      "url": "https://www.laprogressive.com/techie-tips/age-of-existential-stupidity",
+      "author": "Tom Engelhardt",
+      "source": "LA Progressive",
+      "published_at": "2026-12-15T15:47:16+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Hey, be of good cheer, at least if you live in New York City. Yes, it’s now December and yet when I began writing this piece I was still walking around (as I did all fall) in a light sweater and light jacket, often not even zipped up. (Why did I ever buy that heavy leather jacket years ago, when it’s so useless now?) No cold, no snow, no winter, not even a trace of it (yet). In fact, as I was writing this paragraph, the temperature hit 68 degrees and, when I was out this afternoon (sweaterless), I saw people walking around in short-sleeved shirts and shorts. When I checked Weather.com, it showed my city scheduled to remain in the high 40s and 50s in the days to come. And, o",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/84a87b7095a28627a6083fb8.json"
+    },
+    {
+      "id": "8d8ef8362968cd4ef6ec1638",
+      "title": "h2a worker wages",
+      "url": "https://www.laprogressive.com/labor-social-justice/trump-farm-labor-crisis-h2a-worker-wages",
+      "author": "Elizabeth Henderson",
+      "source": "LA Progressive",
+      "published_at": "2026-12-15T15:47:16+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. SAWA’s Answer to the Farm Labor Crisis If you were planning to make your farm the “employer of choice” to attract increasingly scarce skilled farmworkers, would you start by reducing hourly wages and charging for previously free housing? These changes are among those in Republican House Agriculture Committee Chair G.T. Thompson’s Securing Agriculture’s Workforce Act (SAWA), a proposal intended to address agricultural employers’ concerns about labor availability as immigration enforcement puts additional pressure on the farm workforce . The bill would expand and restructure the H-2A temporary agricultural worker program . It would also codify changes to wages and housing cos",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/8d8ef8362968cd4ef6ec1638.json"
+    },
+    {
+      "id": "68bbd228691e2a06d041846c",
+      "title": "Trump's USAID cuts",
+      "url": "https://www.laprogressive.com/foreign-policy/trump-usaid-cuts-global-death-toll",
+      "author": "Walter G. Moss",
+      "source": "LA Progressive",
+      "published_at": "2026-12-15T15:47:16+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In early December 2026 the PBS Newshour ran a segment entitled “ Cuts and Consequences .” It focused on the consequences of cuts, primarily from the USA, in aid to fight HIV in the country of South Africa, where a global-leading almost eight million people are living with the disease. The U.S. cuts came partly from the suspension in 2025 of a $46 million USAID-funded research that was being done on an HIV vaccine. By July 1, 2025, 94% of USAID's staff had been laid off. In the spring of 2025, I had commented on USA cuts and contrasted it with President Kennedy’s establishment of the Peace Corps in 1961. As the Britannica website stated it. the Corps “was established to assi",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/68bbd228691e2a06d041846c.json"
+    },
+    {
+      "id": "48a2700bdc994597f6a0cbda",
+      "title": "MAGA’s Failures",
+      "url": "https://www.laprogressive.com/election-and-campaigns/what-progressives-must-learn-from-maga",
+      "author": "Tom Hall",
+      "source": "LA Progressive",
+      "published_at": "2026-12-15T15:47:16+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. We’re at war with those evil Iranian, savage Muzzies. Incompetent camel jockeys, totally outclassed in warfare by our world beating high-tech war machine. We have the best equipment. And now that Pete Kegsbreath has had two years to weed out non-White, non-male, and multilingual warriors nothing can go wrong. Why then did “friendly fire” destroy one of our high-tech fighter jets? One obvious answer might be that one of our now testosterone infused flyboys overcame silly silicon machinery and on his own initiative blew a fellow pilot out of the sky. But why? Were they competitors for the same woman? Warriors throughout history have competed for desirable women (think Helen o",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/48a2700bdc994597f6a0cbda.json"
+    },
+    {
+      "id": "ad752e9e5c109e6544a385b5",
+      "title": "Statement on Stellantis Plan to Idle Workers at Nine Plants from UAW President Shawn Fain and UAW Vice President Kevin Gotinsky",
+      "url": "https://uaw.org/statement-on-stellantis-plan-to-idle-workers-at-nine-plants-from-uaw-president-shawn-fain-and-uaw-vice-president-kevin-gotinsky",
+      "author": "Justin Mayhugh",
+      "source": "UAW",
+      "published_at": "2026-12-15T15:20:21+00:00",
+      "content_excerpt": "Yesterday, Stellantis announced plans to idle workers at nine plants, resulting in a total of 18 weeks of lost production during the first quarter of 2027. For decades, we’ve watched workers at Chrysler, DaimlerChrysler, Cerberus, FCA, and now Stellantis pay the price for incompetent management and failed decisions at the top. For years, our union has called on this company to stop jacking up prices and cutting corners and instead invest in the products, plants, and workers who make Stellantis run. Yet, corporate executives continue to prioritize short-term cost-cutting over long-term investment, leaving the company, its workers, its dealers, and consumers to suffer the consequences. Once again, Stellantis is making excuses. Its current course of action is the epitome of everything that’s ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/ad752e9e5c109e6544a385b5.json"
+    },
+    {
+      "id": "b08d61a69e9b8aedacd7a5f7",
+      "title": "Against Markets: How Socialism Can Work in the Real World",
+      "url": "https://jacobin.com/2026/12/blueprint-dissent-rebuttal-markets-socialism",
+      "author": "Mike Beggs",
+      "source": "Jacobin",
+      "published_at": "2026-12-15T15:10:49+00:00",
+      "content_excerpt": "J. W. Mason opens his Dissent review of our book , The Blueprint: How Socialism Can Work in the Real World , with Leonardo Sciascia’s story of the Sicilian peasants who pay for passage to America and are put back ashore in a different part of Sicily after a long journey. The suggestion is that we’ve played much the same trick on socialists. The Dissent review surprised us in not simply being uncharitable, but in misrepresenting what the book says in ways that would be immediately apparent to anyone who went on to read it or even to read the passages Mason extracts fragments from. So, what would passengers find when they came ashore in The Blueprint ’s vision of socialism? They would find a society in which all wealth is publicly owned, except for modest personal savings in the bank; there ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/b08d61a69e9b8aedacd7a5f7.json"
+    },
     {
       "id": "b9a57aba5652e24e9974937e",
       "title": "The Meaning of Mélenchonomics",
@@ -66,246 +306,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/e30e72953b8666e02efa2cb7.json"
-    },
-    {
-      "id": "c71877856db0425b5acadc7d",
-      "title": "Statement on the Status of the Community Bus Stop Benches",
-      "url": "https://www.wilmingtondsa.org/2026/12/14/statement-on-our-bus-stop-bench-project-3",
-      "author": "Wilmington DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-15T05:33:42+00:00",
-      "content_excerpt": "In light of the recent WHQR investigation by Benjamin Schachtman into our attempted negotiations with the City of Wilmington regarding the bus stop bench project, we are issuing this statement to paint a clearer picture of what happened with the benches, where things stand at the moment, and where we hope to go. Starting in the spring of 2025 and continuing for over a year, Wilmington DSA repurposed the waste of Capitalism by collecting discarded lumber and paint and inviting neighbors to improve our community by making bus stop benches. These benches, painted in bright colors with uplifting messages, provided a place to rest to the many working class people of Wilmington who rely on public transportation. Following a complaint by a few citizens who disagreed with the political messaging o",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/c71877856db0425b5acadc7d.json"
-    },
-    {
-      "id": "5fefe4a377bf836b1f98bb4c",
-      "title": "Justice for Olivia Kim Quinn!",
-      "url": "https://dsasf.org/justice-for-olivia-kim-quinn",
-      "author": "San Francisco DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-15T05:33:42+00:00",
-      "content_excerpt": "This past Friday evening, an off-duty Customs and Border Protection agent shot and killed Olivia Kim Quinn, a local educator, mother, and beloved member of the San Francisco community, near the intersection of 19th Avenue and Quintara Street. As of this writing, SFPD has yet to arrest nor name the CBP officer. While Olivia’s family, friends, and community gathered in grief for a candlelight vigil the following evening, they were still waiting for answers, including the identity of the shooter and access to footage from her vehicle’s dashcam. Meanwhile, CBP was quick to issue a statement framing Olivia as the aggressor through unverified claims of threats and objects thrown at the agent’s personal vehicle. While the agent in question was off duty, that does not excuse CBP for its role in th",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/5fefe4a377bf836b1f98bb4c.json"
-    },
-    {
-      "id": "e19d4df7d51d1bcc4c18e8f0",
-      "title": "DSA National Labor Commission: Honoring the Life of Ken Paff",
-      "url": "https://www.dsausa.org/statements/dsa-national-labor-commission-honoring-the-life-of-ken-paff",
-      "author": "DSA National Statements",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-15T05:33:42+00:00",
-      "content_excerpt": "DSA’s National Labor Commission is saddened by the passing of Ken Paff, a comrade who dedicated his life to building worker militancy and union democracy. Ken was a founder and longtime leader of Teamsters for a Democratic Union (TDU). His leadership was key to winning direct election of Teamsters top officers, the historic 1997 UPS strike, and the creation and sustaining, through thick and thin, of the largest and most vibrant rank and file union caucus in the country. Through his organizing, mentorship, and example, Ken has been vital to every meaningful movement for union democracy and reform in the last half century. Ken Paff was hired on as a Teamster truck driver in 1973 in Cleveland, Ohio, joining Local 407. Ken was already committed to the project of building worker power, and in 1",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e19d4df7d51d1bcc4c18e8f0.json"
-    },
-    {
-      "id": "2729892691a52397e19983f6",
-      "title": "Why We Took Solidarity on the Road",
-      "url": "https://democraticleft.dsausa.org/2026/12/14/why-i-took-solidarity-on-the-road",
-      "author": "Democratic Left",
-      "source": "Democratic Left",
-      "published_at": "2026-12-15T03:16:30+00:00",
-      "content_excerpt": "A canvassing trip from Philadelphia to Wisconsin proved to be a valuable experience in solidarity. As DSA embarks on historic campaigns around the country, consider hitting the road for socialism. The post Why We Took Solidarity on the Road appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/2729892691a52397e19983f6.json"
-    },
-    {
-      "id": "9685edb3d550ea8f57685d10",
-      "title": "La Bola Negra Is Oscar Bait You’ll Actually Enjoy",
-      "url": "https://jacobin.com/2026/12/la-bola-negra-spain-gay-film",
-      "author": "Eileen Jones",
-      "source": "Jacobin",
-      "published_at": "2026-12-14T21:00:07+00:00",
-      "content_excerpt": "Now streaming on Netflix, La Bola Negra ( The Black Ball ) is a colossal hit in Spain and the country’s entry for Best International Film at the upcoming Academy Awards. Perhaps because its awards-season chances are so good, Netflix gave it an unusually long theatrical window of forty-seven days before it started streaming. It was a good decision on their part: the film is a gorgeous epic centered on an unfinished work by the gay socialist poet, playwright, and theater director Federico García Lorca. He began the play in 1936, the year he was assassinated by Nationalist forces at the start of the Spanish Civil War. La Bola Negra moves between narratives in the years 1932, 1937, and 2017, exploring the connections between three gay men and the fragment of Lorca’s play. The fragment is legen",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/9685edb3d550ea8f57685d10.json"
-    },
-    {
-      "id": "6cf5b626400a3ad58b91dc4a",
-      "title": "The Hakeem Jeffries’ Political Protection Racket",
-      "url": "https://mltoday.com/the-hakeem-jeffries-political-protection-racket",
-      "author": "MLToday",
-      "source": "MLToday",
-      "published_at": "2026-12-14T19:07:23+00:00",
-      "content_excerpt": "By Margaret Kimberley, BAR Exec. Editor & Senior Columnist November 29, 2026 Black Agenda Report The Democratic Party establishment and its minions in the Black misleadership class know that Hakeem Jeffries’ elevation to Speaker of the House will do nothing to meet the needs of the masses of Black people. They build support for him by evoking the lure of Black faces in high places and orchestrating attacks against the left. On November 18, 2026, members of the House of Representatives voted 251 to 11 in favor of Congressional Black Caucus member Hakeem Jeffries becoming the next Speaker of the House. The vote was carried out via a secret ballot, but seven of the eleven who voted no publicly declared their opposition and made clear the reasoning behind their decision in a joint statement. “",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/6cf5b626400a3ad58b91dc4a.json"
-    },
-    {
-      "id": "8aba17512299ed06ed7281c8",
-      "title": "Trouble Is Only Beginning in Europe",
-      "url": "https://mltoday.com/trouble-is-only-beginning-in-europe",
-      "author": "MLToday",
-      "source": "MLToday",
-      "published_at": "2026-12-14T19:07:23+00:00",
-      "content_excerpt": "By Kemal Okuyan November 18, 2026 International Communist Press An article written by the General Secretary of the Communist Party of Turkey (TKP) Kemal Okuyan and entitled “Europe: The Trouble is Just Beginning”, was published in the November 2026 issue of Ortaklaşa , a monthly publication of TKP. For decades, European imperialists have been trampling on hard-won rights at will through the sham “democracy” known as the European Union and its carefully polished institutions, using deception and window dressing to make even the most anti-people policies palatable. This time, however, they have come up against a formidable obstacle. And they are only at the beginning of this latest wave of defiance. “Don’t you dare,” warned Devlet Bahçeli. [Turkish Prime Minister] Tayyip Erdoğan subsequently",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/8aba17512299ed06ed7281c8.json"
-    },
-    {
-      "id": "e37e1ef6755eadc20586c8c6",
-      "title": "The Dangers of AI and the Responsibility of Communists, and Not Only Communists",
-      "url": "https://mltoday.com/the-dangers-of-ai-and-the-responsibility-of-communists-and-not-only-communists",
-      "author": "MLToday",
-      "source": "MLToday",
-      "published_at": "2026-12-14T19:07:23+00:00",
-      "content_excerpt": "November 2026 This interview appeared in the impressive first issue of Communist Review Online , a new publication of the Communist Party of Britain. It is a special issue largely devoted to AI. Communist Review is the theoretical publication of the CP Britain. In this article, Hannes A. Fellner is interviewed by Thomas Hagenhofer. Thomas Hagenhofer lives in Saarbrücken, is an information scientist, Saarland district chair of the German Communist Party (DKP), and a member of the Artificial Intelligence Working Group of the Marxistische Blätter editorial team. Hannes A. Fellner is an associate professor in the Institute of Linguistics at the University of Vienna, chair of the Gesellschaft für dialektische Philosophie (Society for Dialectical Philosophy), and co-editor of Marxistische Blätte",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e37e1ef6755eadc20586c8c6.json"
-    },
-    {
-      "id": "534e571f5096b4377090e7c4",
-      "title": "Against Imperialist War, for Socialism!: Joint Statement by 16 European Communist Youth Organisations",
-      "url": "https://mltoday.com/against-imperialist-war-for-socialism-joint-statement-by-16-european-communist-youth-organisations",
-      "author": "MLToday",
-      "source": "MLToday",
-      "published_at": "2026-12-14T18:04:40+00:00",
-      "content_excerpt": "Pictured above, the delegates at the KKE’s headquarters in Athens. November 26, 2026 At the 20th Meeting of European Communist Youth Organisations (MECYO), held in Athens on 15–16 November 2026 and hosted by the Communist Youth of Greece(KNE), 16 Communist Youth organisations issued a joint statement addressing the escalation of imperialist wars, the militarisation of Europe, the intensification of anti-communism and the necessity of strengthening the common struggle for socialism. Although ideological and political differences prevented the adoption of a common declaration by all participating organisations, the joint statement was signed by 15 organisations that attended the meeting and one from Finland that was unable to participate. The statement, published on November 25, also express",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/534e571f5096b4377090e7c4.json"
-    },
-    {
-      "id": "26752e6c679daf7a8670ef87",
-      "title": "Why the SACP Is Building an Independent Working-Class Political Alternative",
-      "url": "https://mltoday.com/why-the-sacp-is-building-an-independent-working-class-political-alternative",
-      "author": "MLToday",
-      "source": "MLToday",
-      "published_at": "2026-12-14T18:04:40+00:00",
-      "content_excerpt": "By Mazibuko Kanyiso Jara November 24, 2026 Morning Star (UK) South Africa’s 2026 municipal elections, held on November 4, mark an important moment in the country’s political history. For the first time since the 1994 democratic transition, the South African Communist Party (SACP) contested elections independently of the African National Congress (ANC), its long-standing strategic ally in the liberation movement. The decision represents more than an electoral experiment. It is part of a strategic response to the deepening crisis of South Africa’s democratic revolution and the need to rebuild working-class political power. The preliminary results offer both encouragement and warning. The SACP secured approximately 709,283 votes, translating into 273 councillor seats in 115 municipalities (ou",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/26752e6c679daf7a8670ef87.json"
-    },
-    {
-      "id": "ddb2ad2f44cb0ebaea4e7e2a",
-      "title": "New York Times Urges Dems to Ignore Voters’ Demands on Data Centers, Iran War, and Schumer",
-      "url": "https://mltoday.com/new-york-times-urges-dems-to-ignore-voters-demands-on-data-centers-iran-war-and-schumer",
-      "author": "MLToday",
-      "source": "MLToday",
-      "published_at": "2026-12-14T18:04:40+00:00",
-      "content_excerpt": "By Pete Tucker November 27, 2026 FAIR.org The New York Times is pushing the Democratic Party back into the ditch it just crawled out of, and threatening to drive us all into the open arms of the next Trumpian strongman waiting in the wings. The “blue-nami” that just swept the country was in no small part caused by Americans’ disgust with AI data centers (and their overlords), the Iran War (and its accompanying high gas prices) and ICE kidnappings . On the campaign trail, Democrats claimed to care about these issues. Now that they’re in the majority, the Times is urging Dems to ignore what their voters demanded—and pick a leader, New York Sen. Chuck Schumer, whose positions are opposed by the rank and file. ‘Democrats, take the deal’ The New York Times ( 11/12/26 ) urges Democrats to suppor",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ddb2ad2f44cb0ebaea4e7e2a.json"
-    },
-    {
-      "id": "f8ca84559fdcb7bef2685e23",
-      "title": "In Split over China Policy, Wall Street Rehires Nvidia’s Huang",
-      "url": "https://mltoday.com/in-split-over-china-policy-wall-street-rehires-nvidias-huang",
-      "author": "MLToday",
-      "source": "MLToday",
-      "published_at": "2026-12-14T18:04:40+00:00",
-      "content_excerpt": "By Gary Wilson November 24, 2026 Struggle/La Lucha Secretary of State Marco Rubio and the United States spy agencies took Jensen Huang out of Nvidia. Wall Street put him back. On Nov. 12, Nvidia announced that Huang was out. On Nov. 17, its board said he would not return. Six days later, he was back. The spy story had not changed. Tech stocks had collapsed, and the most powerful people in the United States ruling class decided they could not afford to lose the man whose deals keep the artificial intelligence boom going. On Nov. 23, Nvidia announced that Huang was once again its president, chief executive and a member of its board. The board voted unanimously. It said it had “received input from senior levels of the United States government” and was now confident that Huang’s return “poses ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/f8ca84559fdcb7bef2685e23.json"
-    },
-    {
-      "id": "f25dce67120162ac68ba5e6b",
-      "title": "Ecuadorian Fishermen Sue US after Surviving Drone Strike at Sea",
-      "url": "https://mltoday.com/ecuadorian-fishermen-sue-us-after-surviving-drone-strike-at-sea",
-      "author": "MLToday",
-      "source": "MLToday",
-      "published_at": "2026-12-14T18:04:40+00:00",
-      "content_excerpt": "By BreakThrough News November 24, 2026 ‘They laughed at what they had done’ The lawsuit demands compensation for physical and psychological damages, as well as a halt to US government operations in international waters targeting fishermen. Several weeks have passed since Ecuadorian fishermen reported an attack on the high seas by US armed forces. According to the fishermen, US military personnel forcibly removed them from some of their fishing boats and then destroyed the vessels. Several even claimed that they were taken against their will to El Salvador, which later deported the Ecuadorians back to their home country. In Ecuador, the government of right-wing President Daniel Noboa (a staunch ally of Washington’s foreign policy) backed the attacks against its own citizens, claiming they b",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/f25dce67120162ac68ba5e6b.json"
-    },
-    {
-      "id": "eba54b64e07bd801ea284747",
-      "title": "Support for War, Genocide and Austerity: The Democratic Party’s Fake Opposition!",
-      "url": "https://mltoday.com/support-for-war-genocide-and-austerity-the-democratic-partys-fake-opposition",
-      "author": "MLToday",
-      "source": "MLToday",
-      "published_at": "2026-12-14T18:04:40+00:00",
-      "content_excerpt": "By Margaret Kimberley, BAR Exec. Editor & Senior Columnist December 3, 2026 Black Agenda Report Medicare for All has morphed into medicare for more, a far cry from voters’ demands. The Blue Wave may as well be red. There is no indication that the core demands of voters will be met when Democrats’ opposition to Republican policies is phony. “A draft proposal obtained by POLITICO would cut off funding for offensive operations against Iran without congressional sign-off, including a naval blockade.” The operative words in this Politico article are “without congressional sign-off.” A quick glance and wishful thinking might give the impression that serious consideration is being given to cutting off funding for war against Iran while the opposite is true. If Trump asked Congress for approval to",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/eba54b64e07bd801ea284747.json"
-    },
-    {
-      "id": "7bdb731655324693fcf63882",
-      "title": "Communist Party of Venezuela Condemns Rodríguez Government’s Military Agreement with the United States",
-      "url": "https://mltoday.com/communist-party-of-venezuela-condemns-rodriguez-governments-military-agreement-with-the-united-states",
-      "author": "MLToday",
-      "source": "MLToday",
-      "published_at": "2026-12-14T18:04:40+00:00",
-      "content_excerpt": "By In Defense of Communism November 24, 2026 The General Secretary of the Central Committee of the Communist Party of Venezuela (PCV), Oscar Figuera, condemned the presence in the country of US Secretary of War Pete Hegseth and the signing of a technical-military cooperation agreement between the two governments, describing it as another episode of political subordination and surrender of national sovereignty. During a press conference at which he presented the statements of the Party’s Political Bureau, Figuera questioned why the agreement had been kept secret from the population and had not been debated by state institutions. He pointed out that the document had been signed by the Venezuelan Minister of Defence under the government headed by Delcy Rodríguez. “The Communist Party of Venez",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/7bdb731655324693fcf63882.json"
-    },
-    {
-      "id": "5e4e18d04d8da28dffb8881d",
-      "title": "Laos Celebrates National Day with Major Progress in Development",
-      "url": "https://mltoday.com/laos-celebrates-national-day-with-major-progress-in-development",
-      "author": "MLToday",
-      "source": "MLToday",
-      "published_at": "2026-12-14T18:04:40+00:00",
-      "content_excerpt": "By Carlos Martinez December 2, 2026 Morning Star (UK) Carlos Martinez outlines the substantial achievements of the Lao People’s Democratic Republic in a little over half a century, as the country has had to rebuild from the ruins of US bombing. On December 2, the Lao People’s Democratic Republic celebrates its national day – the 51st anniversary of its founding. This year it has an extra reason to celebrate: a week ago, on November 24, Laos formally graduated from the United Nations’ list of Least Developed Countries. It is the first country in south-east Asia, and only the ninth in the world, to have achieved this feat. Laos’s poverty rate has fallen from 46 per cent in 1993 to 15 per cent today. Access to electricity has risen from 42.6 per cent of the population in 2000 to near-universa",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/5e4e18d04d8da28dffb8881d.json"
     }
   ]
 }
