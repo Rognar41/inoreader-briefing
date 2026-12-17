@@ -1,12 +1,207 @@
 {
-  "generated_at": "2026-12-17T00:59:31.349847+00:00",
-  "generated_at_jst": "2026-12-17T09:59:31.349847+09:00",
-  "period_start": "2026-12-15T18:59:31.349847+00:00",
+  "generated_at": "2026-12-17T22:57:44.881990+00:00",
+  "generated_at_jst": "2026-12-18T07:57:44.881990+09:00",
+  "period_start": "2026-12-16T16:57:44.881990+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 20,
+  "article_count": 17,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "0113bb49e5af27abc44a16e0",
+      "title": "2026 BT Live Year-End Special",
+      "url": "https://breakthroughnews.org/2026/12/17/2026-year-end-special",
+      "author": "BreakThrough News",
+      "source": "BT News",
+      "published_at": "2026-12-17T22:11:24+00:00",
+      "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/0113bb49e5af27abc44a16e0.json"
+    },
+    {
+      "id": "c465e933aea8127a335a3443",
+      "title": "The new face of Israeli violence",
+      "url": "https://mondoweiss.net/2026/12/the-new-face-of-israeli-violence",
+      "author": "Abdaljawad Omar",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-17T21:52:56+00:00",
+      "content_excerpt": "Israel's new government promises a break with the past, but its real ambition is to restore international legitimacy to the machinery of occupation, apartheid, and genocide.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c465e933aea8127a335a3443.json"
+    },
+    {
+      "id": "60ed6e5784592ffd068423c6",
+      "title": "Alex Pretti Was Shot in the Heart & Back: Minnesota Prosecutor Details Killing by Border Agent",
+      "url": "https://www.democracynow.org/2026/12/17/alex_pretti_killer_charged",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-17T15:39:28+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. NERMEEN SHAIKH : Minnesota prosecutors announced charges in the killing of Alex Pretti on Tuesday, almost a year after the Veterans Affairs nurse was fatally shot during Operation Metro Surge, the federal immigration crackdown that flooded Minneapolis with 3,000 federal agents last winter. Hennepin County Attorney Mary Moriarty led the investigation and announced the charges against Border Patrol agent Jesus Ochoa. MARY MORIARTY : On the morning of January 24th, 2026, Alex Jeffrey Pretti, a member of our community, was shot and killed by federal agents. Alex was a 37-year-old intensive care nurse for the United States Department of Veteran Affairs. He was a beloved son and brother. It’s no surprise to anyone who loved him, knew ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/60ed6e5784592ffd068423c6.json"
+    },
+    {
+      "id": "9448756f3da16658e1f40550",
+      "title": "“They’re Here”: Filmmakers Laura Poitras & Rachel Mueller on State Terror & Minnesota ICE Crackdown",
+      "url": "https://www.democracynow.org/2026/12/17/theyre_here_laura_poitras_minneapolis",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-17T15:39:28+00:00",
+      "content_excerpt": "The new documentary short They’re Here , directed by Laura Poitras and Rachel Lauren Mueller, is set during the three-month period known as Operation Metro Surge, when the Trump administration deployed thousands of federal agents to Minnesota’s Twin Cities to carry out its anti-immigrant agenda. During what Mueller calls the “paramilitary occupation” of Minneapolis, “there were tanks that were rolling down my small residential street” and “tear gas that was floating above the roofs of the houses,” inspiring the “horror” documentary framing of They’re Here . “ ICE is everywhere. Their resources are unlimited. I mean, we say in the film that they have 70 billion [dollars], and we think that’s a conservative number. So, people need to be prepared, because it’s coming to communities across thi",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/9448756f3da16658e1f40550.json"
+    },
+    {
+      "id": "2315b345186219a3c887b347",
+      "title": "“Trump Just Turned Your 401k Into His Donors’ Bailout”: David Sirota on Private Equity’s Dream",
+      "url": "https://www.democracynow.org/2026/12/17/401k_wall_street_bailout",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-17T15:39:28+00:00",
+      "content_excerpt": "In what The Lever 's David Sirota calls a “bailout” for the private equity industry, President Donald Trump's Labor Department has finalized a rule to allow 401(k) retirement plans to include private equity and cryptocurrency investments. “The Labor Department’s rules were designed to make sure [that] this kind of opaque investment, high-fee risky investments, could not be put into your 401(k),” explains Sirota. But the new, more permissive regulation opens U.S. retirement accounts up to more dangerous, unproven investment sources. If Congress allows the rule to proceed uncontested, warns Sirota, the financial industry may set its sights on privatizing Social Security accounts next. “Wall Street wants more capital, and Social Security is the biggest pot of all.”",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/2315b345186219a3c887b347.json"
+    },
+    {
+      "id": "1b92a1f5340df3dc13879925",
+      "title": "Where is France going?",
+      "url": "https://mronline.org/2026/12/17/where-is-france-going",
+      "author": "John Mullen",
+      "source": "MR Online",
+      "published_at": "2026-12-17T14:35:41+00:00",
+      "content_excerpt": "The crucial 2027 Presidential campaign intensifies against a back drop of increased repression and continuing protests. Paris resident John Mullen assesses the current situation. The post Where is France going? appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/1b92a1f5340df3dc13879925.json"
+    },
+    {
+      "id": "6048fd2f9ef4770c43bee9b7",
+      "title": "Why climate models underestimate the risk of extreme weather",
+      "url": "https://mronline.org/2026/12/17/why-climate-models-underestimate-the-risk-of-extreme-weather",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-17T13:36:37+00:00",
+      "content_excerpt": "Dangerous heatwaves, flooding and droughts will be more intense and more frequent than expected in the coming years, new research suggests. The post Why climate models underestimate the risk of extreme weather appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/6048fd2f9ef4770c43bee9b7.json"
+    },
+    {
+      "id": "ed9a9685d10ae972c51d736b",
+      "title": "‘I’m done’: US Air Force pilot is first to receive honorable discharge as conscientious objector over Iran war",
+      "url": "https://breakthroughnews.org/2026/12/17/im-done-us-air-force-pilot-is-first-to-receive-honorable-discharge-as-conscientious-objector-over-iran-war",
+      "author": "Devin B. Martinez",
+      "source": "BT News",
+      "published_at": "2026-12-17T13:31:58+00:00",
+      "content_excerpt": "On December 15, the first honorable discharge in the wake of the US-Israeli war on Iran was granted by the United States Armed Forces. The US service member who filed as a conscientious objector is 2nd Lt. Alejandro Muniz. Airstrikes on the opening day of the war led him to confront his own eventual participation in war as a pilot-in-training. According to US federal law, a conscientious objector is anyone with a moral, ethical, or religious opposition to participating in war. If someone develops these views after they join the military, they may be eligible for an honorable discharge. “It feels good to live in accordance with your beliefs, it’s very affirming,” said Muniz in a video statement . “You have one life, so you probably want to spend it doing what you believe.” The Center for Co",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/ed9a9685d10ae972c51d736b.json"
+    },
+    {
+      "id": "9d8f3d968a7e071053c854d7",
+      "title": "Serbia explosives factory blast kills 14, injures over 1,700",
+      "url": "https://breakthroughnews.org/2026/12/17/serbia-explosives-factory-blast-kills-14-injures-over-1700",
+      "author": "Ana Vračar",
+      "source": "BT News",
+      "published_at": "2026-12-17T13:31:58+00:00",
+      "content_excerpt": "A large blast at the Prva Iskra explosives factory near Belgrade on December 12, 2026, killed 14 people and injured over 1,700. Several theories have surfaced regarding the background of the event, with some alleging interference from abroad, including from Israel and the Russian Federation. The trigger of the explosion, however, remains unconfirmed. On the other hand, a strong link has been established to the over-amassing of the company’s products in inadequate conditions. Reports by Balkan Insight show that warnings about the amount of explosives regularly sitting on Prva Iskra’s premises while awaiting export have been known for at least a year, with no significant intervention by the authorities. Read more: Croatians demand their government stop importing toxic waste Prva Iskra’s lead",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/9d8f3d968a7e071053c854d7.json"
+    },
+    {
+      "id": "9d102f09f8b88db244f48818",
+      "title": "NAZA, West Bank settler violence documentary shortlisted for Oscar",
+      "url": "https://mronline.org/2026/12/17/naza-west-bank-settler-violence-documentary-shortlisted-for-oscar",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-17T12:42:30+00:00",
+      "content_excerpt": "The Oscar-shortlisted documentary features Israeli soldiers' testimonies detailing the use of artificial intelligence in the mass killing of Palestinians in Gaza. The post NAZA, West Bank settler violence documentary shortlisted for Oscar appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/9d102f09f8b88db244f48818.json"
+    },
+    {
+      "id": "15d80ebcde4a85be97f7bf60",
+      "title": "The Cross, the custody, and the constitution: NIA, UAPA, and the judicial murder of dissent in India",
+      "url": "https://mronline.org/2026/12/17/the-cross-the-custody-and-the-constitution-nia-uapa-and-the-judicial-murder-of-dissent-in-india",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-17T11:40:40+00:00",
+      "content_excerpt": "On 7 December 2026 Vishal Singh, a 35-year-old documentary filmmaker from Mathura, died in Lucknow District Jail. He was an undertrial in the Lucknow Conspiracy Case, arrested by the NIA in late June 2025 under UAPA. He had kidney failure. The post The Cross, the custody, and the constitution: NIA, UAPA, and the judicial murder of dissent in India appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/15d80ebcde4a85be97f7bf60.json"
+    },
+    {
+      "id": "c4b9e08bc07a0bce671ba9d0",
+      "title": "Israeli soldiers admit using Palestinian teenager as bait before killing him",
+      "url": "https://mronline.org/2026/12/17/israeli-soldiers-admit-using-palestinian-teenager-as-bait-before-killing-him",
+      "author": "Quds News Network",
+      "source": "MR Online",
+      "published_at": "2026-12-17T10:39:19+00:00",
+      "content_excerpt": "Israeli soldiers used a Palestinian teenager as bait in Jabalia until one shot him dead, an Israeli outlet reveals. The post Israeli soldiers admit using Palestinian teenager as bait before killing him appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c4b9e08bc07a0bce671ba9d0.json"
+    },
+    {
+      "id": "05edd825fc7ca21d62812fb7",
+      "title": "Colombia cuts ties with Cuba and Nicaragua in alignment with US foreign policy",
+      "url": "https://breakthroughnews.org/2026/12/17/colombia-cuts-ties-with-cuba-and-nicaragua-in-alignment-with-us-foreign-policy",
+      "author": "BreakThrough News",
+      "source": "BT News",
+      "published_at": "2026-12-17T03:25:58+00:00",
+      "content_excerpt": "A few hours ago, Colombia’s far-right president, Abelardo de la Espriella, announced that he would sever diplomatic relations with Cuba and Nicaragua, making good on a promise he had made during his election campaign. In a video, De la Espriella announced that the measure is due to his government’s refusal to maintain diplomatic relations “with authoritarian regimes”: “This decision stems from my democratic convictions and the obligation to remain consistent with the principles that guide our foreign policy. Colombia will have no relations whatsoever with authoritarian regimes.” The Cuban ambassador to Colombia, Carlos de Céspedes, said of the Colombian government’s decision: “I am grateful to all Colombians. Continue to trust in Cuba. Cuba will always hold you in its heart.” When asked fo",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/05edd825fc7ca21d62812fb7.json"
+    },
     {
       "id": "e49d0916c63d05c9e0f7f3a9",
       "title": "G20 adopts declaration amid divisions over wars, trade, and US coercion",
@@ -66,246 +261,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/836e804ef6d4f65106b94bad.json"
-    },
-    {
-      "id": "abe532ac9ffe99fd78f9ad53",
-      "title": "G20 Summit, Ukraine War & the “Long-Overdue Shift” Needed in U.S. Foreign Policy: Matt Duss",
-      "url": "https://www.democracynow.org/2026/12/16/matt_duss_on_g20_summit",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-16T16:04:43+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. ANJALI KAMAT : The G20 summit has wrapped up in Miami, Florida. President Trump hosted the gathering at his Doral golf club. On Tuesday, Trump accused Ukrainian President Volodymyr Zelensky of not wanting to make a deal to end the war with Russia, but Trump said he felt Russian President Vladimir Putin did want to make a deal. PRESIDENT DONALD TRUMP : I believe that he wants to make a deal. That’s just my feeling. My god, I speak to him. I believe does. And I think Zelensky less wants to make a deal, because he’s given so much money by Europe, that probably doesn’t have to. It takes two to tango, and I believe that he should be — they should make a deal. I believe that Putin wants to make a deal. I don’t believe that Zelensky wa",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/abe532ac9ffe99fd78f9ad53.json"
-    },
-    {
-      "id": "9d2921435683825ad2e18287",
-      "title": "“There’s Nothing in It for India”: Economist Jayati Ghosh on Trump’s $500B Trade Deal with Modi",
-      "url": "https://www.democracynow.org/2026/12/16/trumps_trade_deal_with_india",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-16T16:04:43+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : This is Democracy Now! , democracynow.org. I’m Amy Goodman, with Anjali Kamat. ANJALI KAMAT : During the G20 summit at President Trump’s golf course near Miami, the U.S. also reached several trade agreements, including one with India that Trump described as “one of the biggest trade deals ever.” Trump put the value of the deal at $500 billion. PRESIDENT DONALD TRUMP : This is one of the biggest trade deals. This is more than $500 million. That’s a lot. Not $500 million, $500 billion. So, that gets to be really up there. It’s a very big deal. And it involves airplanes. They’re purchasing Boeings and lots of other things. But it’s over $500 billion. AMY GOODMAN : The United States is New Delhi’s largest trading partn",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/9d2921435683825ad2e18287.json"
-    },
-    {
-      "id": "41ba5fc642170a69dc8bf241",
-      "title": "“American Peril”: Author & Activist Scott Kurashige on Jacky Liang and History of Anti-Asian Racism",
-      "url": "https://www.democracynow.org/2026/12/16/american_peril_scott_kurashige",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-16T16:04:43+00:00",
-      "content_excerpt": "A funeral for Jie Cai “Jacky” Liang, the Chinese immigrant chef who was fatally beaten on a Brooklyn subway platform in November, is being held on Friday. Members of his family have arrived from China to attend the funeral. “Liang’s family made a very important statement recently: They said the message to the people going to the rallies is one of love. We have to come together and not let a hateful act further divide us,” says author and activist Scott Kurashige, who worked with renowned anti-Black and anti-Asian racism activist Grace Lee Boggs. Please check back later for full transcript.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/41ba5fc642170a69dc8bf241.json"
-    },
-    {
-      "id": "5fdb29ca23af2a8534c810e8",
-      "title": "Lakes across the Globe face an ‘unprecedented’ rate of warming",
-      "url": "https://mronline.org/2026/12/16/lakes-across-the-globe-face-an-unprecedented-rate-of-warming",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-16T14:31:14+00:00",
-      "content_excerpt": "The speed of rising temperatures poses an added climate threat for freshwater ecosystems, new research finds. The post Lakes across the Globe face an ‘unprecedented’ rate of warming appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/5fdb29ca23af2a8534c810e8.json"
-    },
-    {
-      "id": "87242c60f6bacada5fd408a6",
-      "title": "Is Europe on the brink of World War Three?",
-      "url": "https://mronline.org/2026/12/16/is-europe-on-the-brink-of-world-war-three",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-16T13:36:44+00:00",
-      "content_excerpt": "Amid rearmament drives and budget clashes, tensions are rising across the continent. The post Is Europe on the brink of World War Three? appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/87242c60f6bacada5fd408a6.json"
-    },
-    {
-      "id": "42fe9da804210f3fdae1a393",
-      "title": "Meta doesn’t pay the writers, and Washington calls China the thief",
-      "url": "https://mronline.org/2026/12/16/meta-doesnt-pay-the-writers-and-washington-calls-china-the-thief",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-16T12:31:14+00:00",
-      "content_excerpt": "The AI monopolies and the government that serves them have two sets of rules for artificial intelligence. The post Meta doesn’t pay the writers, and Washington calls China the thief appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/42fe9da804210f3fdae1a393.json"
-    },
-    {
-      "id": "00669c80ee08fd8b86ddd7f8",
-      "title": "China shock!",
-      "url": "https://mronline.org/2026/12/16/china-shock",
-      "author": "Michael Roberts",
-      "source": "MR Online",
-      "published_at": "2026-12-16T11:34:00+00:00",
-      "content_excerpt": "There is massive hypocrisy in economists demanding that China’s export economy be hobbled as it overtakes the Western industrial lead in all sectors, argues Michael Roberts. The post China shock! appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/00669c80ee08fd8b86ddd7f8.json"
-    },
-    {
-      "id": "4e1027590d76c3e85ab9006a",
-      "title": "A new mass grave at Al-Shifa Hospital reopens the wounds of Gaza’s missing",
-      "url": "https://mondoweiss.net/2026/12/a-new-mass-grave-at-al-shifa-hospital-reopens-the-wounds-of-gazas-missing",
-      "author": "Tareq S. Hajjaj",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-16T10:55:47+00:00",
-      "content_excerpt": "With no access to DNA testing, families in Gaza are left examining human remains in the hope of identifying their loved ones who disappeared during Israel's attacks on Al-Shifa Hospital.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/4e1027590d76c3e85ab9006a.json"
-    },
-    {
-      "id": "11c4e3d5bc9e4869664ba5f9",
-      "title": "How far does ‘post-modernism’ help us understand (let alone change) the world?",
-      "url": "https://mronline.org/2026/12/16/how-far-does-post-modernism-help-us-understand-let-alone-change-the-world",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-16T10:29:06+00:00",
-      "content_excerpt": "Post-modernism is the cultural expression of neoliberalism – a retreat from reason and a rejection of struggle to build a better world, writes the Marx Memorial Library and Workers’ School. The post How far does ‘post-modernism’ help us understand (let alone change) the world? appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/11c4e3d5bc9e4869664ba5f9.json"
-    },
-    {
-      "id": "b1afbf279f88e21cef27c955",
-      "title": "‘No foreign power will ever govern, dominate, or control this country,’ says Cuban president",
-      "url": "https://breakthroughnews.org/2026/12/16/no-foreign-power-will-ever-govern-dominate-or-control-this-country-says-cuban-president",
-      "author": "Pablo Meriguet",
-      "source": "BT News",
-      "published_at": "2026-12-16T01:26:35+00:00",
-      "content_excerpt": "Last weekend, the 12th Plenary Session of the Central Committee of the Communist Party of Cuba was held in Cuba, during which the top representatives of the ruling party discussed a series of urgent and long-term measures for the island’s future. “We are now at the 12th Plenary Session of the Central Committee of the Communist Party of Cuba, a forum to discuss the challenges facing the country’s economic and social life amid the genocidal blockade, as well as the vanguard role of our organization,” wrote the country’s president, Miguel Díaz-Canel, on X . The meeting addressed urgent issues such as a possible escalation of hostilities by the United States against the Cuban people, including at the military level, which led to a significant debate on the country’s defense capabilities. They ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/b1afbf279f88e21cef27c955.json"
-    },
-    {
-      "id": "e813d4d8c2089aa08d26966b",
-      "title": "100,000 march against war, austerity, and Meloni government",
-      "url": "https://breakthroughnews.org/2026/12/16/100000-march-against-war-austerity-and-meloni-government",
-      "author": "Ana Vračar",
-      "source": "BT News",
-      "published_at": "2026-12-16T01:26:35+00:00",
-      "content_excerpt": "Approximately 100,000 people took to the streets of Rome on Saturday, December 12, to protest against the cost-of-living crisis and war. The march was organized by the left party Potere al Popolo, the grassroots trade union Unione Sindacale di Base (USB), and student collectives including Cambiare Rotta, OSA, and CAU, among others, who denounced the policies of Giorgia Meloni’s government. “More than 100,000 people with the same grievances,” stated Potere al Popolo . “In a world of abundance, we are poorer and poorer: wages stagnant for 40 years, while fuel, groceries, rent and utility bills skyrocket.” Read more: Militarization in Italy: from the war economy to the battle of ideas The party’s spokespeople, Giuliano Granato and Marta Collot, said the people in Rome had said enough to rearm",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/e813d4d8c2089aa08d26966b.json"
-    },
-    {
-      "id": "4d8ff6e6431acc315004c3ef",
-      "title": "South Sudan Communist Party announces boycott of 2027 elections",
-      "url": "https://breakthroughnews.org/2026/12/16/south-sudan-communist-party-announces-boycott-of-2027-elections",
-      "author": "Nicholas Mwangi",
-      "source": "BT News",
-      "published_at": "2026-12-16T01:26:35+00:00",
-      "content_excerpt": "The Communist Party of South Sudan (CPSS) has announced it will boycott the country’s planned February 2027 general elections. In a statement issued on December 13, following a meeting of its Central Secretariat, the party said it would neither field candidates nor endorse any participants or recognize the outcome of the elections. It described the current electoral process as one that “cannot deliver a free, fair, or credible outcome.” The decision comes as political tensions surround the electoral process and repeated postponements of South Sudan’s first general elections since independence in 2011. The elections, initially scheduled for December 22, 2026, have been moved to February 11, 2027, by the National Elections Commission (NEC). Dispute over the transitional government The boycot",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/4d8ff6e6431acc315004c3ef.json"
-    },
-    {
-      "id": "0a66962c8256bc31d0d336ea",
-      "title": "The war that cannot finish: Washington’s strategic bind in West Asia",
-      "url": "https://breakthroughnews.org/2026/12/16/the-war-that-cannot-finish-washingtons-strategic-bind-in-west-asia",
-      "author": "Vijay Prashad",
-      "source": "BT News",
-      "published_at": "2026-12-16T01:26:35+00:00",
-      "content_excerpt": "The US-Israeli war with Iran has entered a phoney-war phase. The phrase “phoney war” comes from the Western Front in 1939-40, when Britain and France declared war on Germany, but the front remained quiet until Germany’s May 1940 offensive. The United States and Israel struck Iran on February 28, 2026. Their murderous strikes, which included the killing of 120 schoolchildren at an elementary school in Minab, failed to make headway. On April 21, 2026, the US declared an indefinite ceasefire. The US Congressional Research Service, which works for US legislators, called this period a “war of attrition.” An illegal US naval blockade remains in force off the Strait of Hormuz, while the United States continues to strike Iranian ships and Iranian oil facilities. Tactical victory The United States ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/0a66962c8256bc31d0d336ea.json"
-    },
-    {
-      "id": "9c70e3039769d04a22a7c76d",
-      "title": "Israel debe ser expulsado de las Naciones Unidas",
-      "url": "https://breakthroughnews.org/2026/12/15/israel-debe-ser-expulsado-de-las-naciones-unidas",
-      "author": "Vijay Prashad",
-      "source": "BT News",
-      "published_at": "2026-12-15T23:31:02+00:00",
-      "content_excerpt": "Read in English here El 27 de noviembre de 2026, un ataque con un dron israelí mató a Moath Yousef Ali Sobeh (de treinta y cuatro años) y a Ahmed Sofyan Mohammed Abu Hassira (de veinticinco años), dos hombres que trabajaban como guardias desarmados en una clínica de Médicos Sin Fronteras (MSF) en la ciudad de Gaza. MSF señaló que la clínica estaba claramente señalizada y que sus coordenadas se habían proporcionado al ejército israelí. Esta no es la primera vez que se ha producido la muerte de civiles que trabajan en el sector humanitario. Desde octubre de 2023 hasta la fecha de este ataque, Israel ha matado a diecisiete miembros del personal de MSF en Gaza. Hala Abou Hassira, la embajadora palestina en Francia, dijo el día X que Abu Hassira, su primo, era “el más bondadoso de todos nosotro",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/9c70e3039769d04a22a7c76d.json"
-    },
-    {
-      "id": "57ff409a677eaadf7024bcf2",
-      "title": "Why did Trump kick South Africa out of the G20? | w/ Vijay Prashad",
-      "url": "https://breakthroughnews.org/2026/12/15/why-did-trump-kick-south-africa-out-of-the-g20-w-vijay-prashad",
-      "author": "Rania Khalek",
-      "source": "BT News",
-      "published_at": "2026-12-15T23:31:02+00:00",
-      "content_excerpt": "Trump may have hosted G20 world leaders at his Florida golf club but Xi Jinping ran the room, says Vijay Prashad, executive director of the Tricontinental: Institute for Social Research. He joins Zoe Alexandra and Rania Khalek to break down what really happened this week at Trump’s Doral resort in Miami – the first G20 summit on US soil since 2009 – from Trump’s push for critical minerals and a trade pact that could open India’s farms to US agribusiness, to why South Africa was shut out, Putin’s video appearance, and the leaked British memo embarrassing Andy Burnham on Ukraine. Prashad explains why the G20, without treaty or legal standing, is all about the deals, as Brazil and China pushed back on Washington’s attempts to rewrite global trade rules. Meanwhile, Trump locked in a new pact w",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/57ff409a677eaadf7024bcf2.json"
-    },
-    {
-      "id": "953d2dbfab3c978e74b08bef",
-      "title": "Kenya’s High Court nullifies US health partnership over privacy concerns",
-      "url": "https://breakthroughnews.org/2026/12/15/kenyas-high-court-nullifies-us-health-partnership-over-privacy-concerns",
-      "author": "Nicholas Mwangi",
-      "source": "BT News",
-      "published_at": "2026-12-15T23:31:02+00:00",
-      "content_excerpt": "Kenya’s High Court has nullified the country’s $1.6 billion health cooperation agreement with the United States, ruling that the government violated constitutional requirements on public participation, transparency, and accountability when it entered into the partnership. In a judgment delivered on December 8, 2026, the Court declared the Kenya–United States Health Cooperation Framework and its accompanying Health Data Sharing Agreement unconstitutional, null and void, with immediate effect. The court found that the process leading to the signing of the agreements on December 4, 2025, violated Article 10 of Kenya’s Constitution, which establishes public participation, transparency, and accountability as national principles of governance. The judge rejected the government’s argument that th",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/953d2dbfab3c978e74b08bef.json"
     }
   ]
 }
