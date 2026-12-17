@@ -1,12 +1,177 @@
 {
-  "generated_at": "2026-12-16T08:58:14.257411+00:00",
-  "generated_at_jst": "2026-12-16T17:58:14.257411+09:00",
-  "period_start": "2026-12-15T02:58:14.257411+00:00",
+  "generated_at": "2026-12-17T00:59:31.349847+00:00",
+  "generated_at_jst": "2026-12-17T09:59:31.349847+09:00",
+  "period_start": "2026-12-15T18:59:31.349847+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 20,
+  "article_count": 19,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "c914852ec33eed7b72bb4f14",
+      "title": "Why Boston DSA Lost in Cambridge and How We Win Going Forward",
+      "url": "https://www.groundworkdsa.com/building-up/why-boston-dsa-lost-in-cambridge-and-how-we-win-going-forward",
+      "author": "Groundwork Towards a Socialist Future",
+      "source": "Building Up: The Groundwork DSA Blog - Groundwork: Towards a Socialist Future",
+      "published_at": "2026-12-16T23:53:44+00:00",
+      "content_excerpt": "By Chris D., Boston DSA Electoral Working Group Co-Chair Introduction In 2024, Boston DSA came incredibly close to electing a member to the Massachusetts State House in what would have been a massive upset of the Massachusetts political establishment. Unfortunately, Evan MacKay lost to incumbent Marjorie Decker by just 41 votes. That race showed what was possible. In 2026, Evan ran again, receiving the unanimous endorsement of Boston DSA. In the intervening 2 years, Boston DSA had grown stronger, having more than doubled our 2024 membership to over 3,000. Unfortunately Evan lost again, this time by 561 votes. This cycle, Rep. Decker took us seriously, knocking doors, raising money, and consistently putting out disciplined, highly negative communications about the race and our candidate. He",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/c914852ec33eed7b72bb4f14.json"
+    },
+    {
+      "id": "f27c684c70a65a3c05132239",
+      "title": "Will the Blue Wave Change Washington—or Just the Face of Who Runs It?",
+      "url": "https://www.laprogressive.com/election-and-campaigns/will-the-blue-wave-change-washington",
+      "author": "Sharon Kyle",
+      "source": "LA Progressive",
+      "published_at": "2026-12-16T22:49:09+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The November 2026 midterm elections delivered a resounding victory for Democrats. With a net gain of 45 House seats, Democrats will enter the 120th Congress with a 260–175 majority in the House of Representatives. They also reclaimed control of the Senate. But winning political power and fundamentally changing how political power is exercised are two different things. Just seven days after the election, an incident on Capitol Hill offered an uncomfortable preview of the challenges that lie ahead. On November 10, House Republicans effectively blocked an effort by Kentucky Republican Congressman Thomas Massie to impeach Defense Secretary Pete Hegseth. The resolution contained",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/f27c684c70a65a3c05132239.json"
+    },
+    {
+      "id": "93166ca0ae6e5a4f07f7e586",
+      "title": "Rebuilding American Democracy",
+      "url": "https://www.laprogressive.com/election-and-campaigns/rebuilding-american-democracy",
+      "author": "Cynthia McDermott",
+      "source": "LA Progressive",
+      "published_at": "2026-12-16T19:47:58+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The midterm elections are behind us, but the constitutional crisis is not. In a December 14 conversation with Simon Rosenberg on Hopium Chronicles, election attorney and founder of Democracy Docket Marc Elias identified three pressing concerns: recognizing that the constitutional crisis continues, sustaining our willingness to speak out, and developing a substantive plan for what comes next. One particularly striking metaphor from his discussion deserves reflection: there is no middle ground between a firefighter and an arsonist. It raises an important question about the limits of political compromise. When the integrity of democratic institutions is at stake, what distingu",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/93166ca0ae6e5a4f07f7e586.json"
+    },
+    {
+      "id": "4af61eb38b60f72095c4acd0",
+      "title": "Power to the People, Literally.",
+      "url": "https://rocdsa.org/blog/power-to-the-people-literally",
+      "author": "Rochester Red Star: News from Rochester DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-16T19:33:25+00:00",
+      "content_excerpt": "by Daniel Moore Rochester Gas and Electric (RG&E) has shut off power from our neighbors more than they ever have before. Estimated bills are still wildly inaccurate. New York State recently banned utilities from using ratepayer funds for lobbying, but not through shareholder profits. RG&E made well over $114 million in 2025, and our politicians are still bought and paid for. Imagine all the things we could have if that $114 million stayed here. Unlike what our so-called representatives say, we can and deserve nice things. We deserve access to reliable, clean, and affordable energy without paying so others can profit. At the same time, a threat to our electrical grid and environment is encroaching, creeping onto not just our community, but communities across the country (and world). Artific",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/4af61eb38b60f72095c4acd0.json"
+    },
+    {
+      "id": "e12b609fb701236a3f396c94",
+      "title": "ICE Arrests of Children",
+      "url": "https://www.laprogressive.com/immigration-reform/ice-arrests-of-children",
+      "author": "Reia Li",
+      "source": "LA Progressive",
+      "published_at": "2026-12-16T18:44:30+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In early November, Lifeng Guo brought her two sons, ages 12 and 5, to what she thought was a routine check in for her family’s pending asylum case at a U.S. Citizenship and Immigration Services office in City of Industry, California. Instead, they were arrested. Within 24 hours, ICE moved the family to a Texas detention center, despite a court order barring their transfer out of state. A video of at least five masked ICE agents taking Guo’s younger son into custody drew outrage online in the days following the family’s detention. Filmed by a legal observer with the rapid response group La Puente Defensa, the video shows an agent walking Guo’s son across the parking lot outs",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/e12b609fb701236a3f396c94.json"
+    },
+    {
+      "id": "84ec1aa4b8f78e04a794561f",
+      "title": "Ken Paff: “Organizing Is Magic”",
+      "url": "https://jacobin.com/2026/12/paff-teamsters-democratic-union-history",
+      "author": "Ken Paff",
+      "source": "Jacobin",
+      "published_at": "2026-12-16T17:58:04+00:00",
+      "content_excerpt": "Ken Paff, who died this week, leaves behind one of the most remarkable legacies of any American labor organizer of the past half century. A veteran of the civil rights movement, a longtime socialist, and a Cleveland truck driver, Paff helped found Teamsters for a Democratic Union (TDU) in 1976 and became its national organizer in 1979. He reflected on the current state of TDU and the broader union reform movement for Jacobin in 2024. Facing physical violence, red-baiting, and seemingly insurmountable odds in the early years, Paff and his fellow reformers built a movement that challenged the entrenched Teamsters bureaucracy, won the right of members to elect their international officers, helped propel Ron Carey to the union’s presidency in 1991, and laid the groundwork for the historic 1997",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/84ec1aa4b8f78e04a794561f.json"
+    },
+    {
+      "id": "eddcd3a367a8d73672fbebbb",
+      "title": "Anwar Shaikh and the New School’s Economics Tradition",
+      "url": "https://jacobin.com/2026/12/shaikh-economics-law-politics-capitalism",
+      "author": "Jamee K. Moudud",
+      "source": "Jacobin",
+      "published_at": "2026-12-16T17:06:24+00:00",
+      "content_excerpt": "This essay is both personal and intellectual. I was a student of Anwar Shaikh, and I had the privilege of working closely with him; he chaired my dissertation committee. Like many others, I am deeply aware of the legacy he has left behind. I saw him about a week before he died. It was a heartbreaking moment, especially when he raised his eyes, looked at me, and said, “Jamee, we need to keep the tradition alive.” Those words have stayed with me, and they inspired me to write this article. This article does not summarize Anwar’s work. Rather, it situates his pathbreaking contributions within the tradition of the New School’s economics department. By extension, it is also an intellectual history of heterodox economics, from its roots in the 1920s to its equally important leap forward in the 1",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/eddcd3a367a8d73672fbebbb.json"
+    },
+    {
+      "id": "1c3c9a738403946a0d1328b3",
+      "title": "Can California Prosecute Trump",
+      "url": "https://www.laprogressive.com/california-political-issues/can-california-prosecute-trump",
+      "author": "Joe Mathews",
+      "source": "LA Progressive",
+      "published_at": "2026-12-16T16:47:06+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. If California is truly a nation-state, as our governors like to say , then it’s time we started investigating and prosecuting our foes like a nation-state. Xavier Becerra has correctly identified the most dangerous of our foes as the federal government in Washington, D.C. The governor-elect has been asking those seeking jobs in his new administration to detail their experiences of, and offer ideas for, fighting Trump. This has reinvigorated a behind-the-scenes discussion among state government insiders, legal and political, about how to curb the president’s rampant corruption. But such battle faces a structural challenge: The state of California’s extensive law enforcement ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/1c3c9a738403946a0d1328b3.json"
+    },
+    {
+      "id": "f0bf357a22b72481bae4416a",
+      "title": "Civic Responders",
+      "url": "https://www.laprogressive.com/progressive-issues/civic-responders-rebuilding-neighborhoods",
+      "author": "Emily May",
+      "source": "LA Progressive",
+      "published_at": "2026-12-16T16:47:06+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. This time of year, most of us get a little better at being neighbors. We shovel the walk next door. We drop off a plate of cookies. In a lot of places, that spirit lasts all year. In a lot of others, January comes, and we all go back inside. Looking after each other runs deep in this country, and for a long time we had a setup for it. Farm families raised a barn in a day. For more than 50 years, until 1998, Welcome Wagon hostesses knocked on new families’ doors with a basket of gifts and the rundown on who’s who. During World War II, New York City counted nearly 432,000 civil defense volunteers , about 1 in every 11 adults. Across the country, on just about every block, som",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/f0bf357a22b72481bae4416a.json"
+    },
+    {
+      "id": "2f5514e16bdd6d9512a5b80e",
+      "title": "The Union Organizers Go to Washington",
+      "url": "https://jacobin.com/2026/12/congress-union-members-pro-act",
+      "author": "Liza Featherstone",
+      "source": "Jacobin",
+      "published_at": "2026-12-16T16:06:18+00:00",
+      "content_excerpt": "When a young artist named Claire Valdez moved to New York City, she wanted to be able to make art. But, she tells Jacobin , “it’s impossible to do that unless you have a weekend. Time off. That’s what I was really hoping to find in a job. You come to New York, and you just work every single day.” When she got a union job as an administrative assistant in the visual arts program at Columbia University, she got that weekend, along with better wages and more job security. All that was thrilling. But the union gave Valdez something else, she says: “it gave me tremendous solidarity and power with five hundred of my coworkers.” The first time she went to a union meeting, members discussed their contract and deliberated together on what they should be asking for in the coming negotiations. “It wa",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/2f5514e16bdd6d9512a5b80e.json"
+    },
+    {
+      "id": "5b4b390979b3772fabfb68a3",
+      "title": "The Birth of France’s Identity Politics",
+      "url": "https://jacobin.com/2026/12/france-mitterrand-culture-national-identity",
+      "author": "Jeff Fuller",
+      "source": "Jacobin",
+      "published_at": "2026-12-16T14:26:36+00:00",
+      "content_excerpt": "Many would prefer that we be admired for the power of our industry or the number of our guns. But we are in such need of esteem that they make do in a pinch with an admiration of our literature. — Jean-Paul Sartre, “The Nationalization of Literature,” 1945 The beloved French poet and screenwriter Jacques Prévert once recounted thusly the moment of his disillusionment with the 1930s Popular Front: I myself gave up at the time of the Laval Agreements, when, in working-class circles, it became good form to replace the “Internationale” with the “Marseillaise.” I didn’t like this, because I had known the “Marseillaise” since I had been a small child, I had seen it in all its guises, and I really liked the “Internationale,” so that’s where it ended. The reference to the Laval Agreements — conces",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/5b4b390979b3772fabfb68a3.json"
+    },
     {
       "id": "f5db5381984f21e19542b469",
       "title": "Talk World Radio: Margaret Kimberley on the State of U.S. Politics",
@@ -126,186 +291,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/ed5560ac26a962d07b98674b.json"
-    },
-    {
-      "id": "8816fa35d34aaeb4ca0000e0",
-      "title": "How Democrats Killed Their Own Anti–Iran War Push",
-      "url": "https://jacobin.com/2026/12/jeffries-schumer-iran-funding-shutdown",
-      "author": "Branko Marcetic",
-      "source": "Jacobin",
-      "published_at": "2026-12-15T18:51:34+00:00",
-      "content_excerpt": "By the time you read this, the government shutdown fight will have been over for nearly a week, and you probably won’t have to think about it for another three months. But it’s important to understand what happened before the weekend, both to be able to identify the maneuvers centrist Democrats used to keep Donald Trump’s disastrous war on Iran going while fooling their own voters, and because it gives us a good idea of how the Democrats’ conservative leadership will work to thwart its own caucus’s progressive impulses for the next two years. The idea from antiwar forces going into this past Friday was simple. Because the government needed what’s known as a continuing resolution (CR) to be passed by Congress to keep it funded past midnight on that day, antiwar lawmakers could slip language",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/8816fa35d34aaeb4ca0000e0.json"
-    },
-    {
-      "id": "5bd4a60215189ea0f28c02c9",
-      "title": "History’s Cultural Turn Came at the Worst Possible Time",
-      "url": "https://jacobin.com/2026/12/marxism-determinism-cultural-history-neoliberalism",
-      "author": "Anna Krylova",
-      "source": "Jacobin",
-      "published_at": "2026-12-15T17:02:12+00:00",
-      "content_excerpt": "Any genealogy of the contemporary historical discipline now dutifully opens with the turn-of-the-century heyday of intellectual “-isms” — postmodernism, poststructuralism, post-Marxism — accompanied by the familiar tale of professional and personal crisis in history departments. Poststructuralist injunctions to treat culture, discourse, and text as autonomous historical forces and to install them as the primary mediating and organizing agencies of social life gave pause to even some of the most committed proponents of cultural analysis. Gabrielle Spiegel, a formative figure in the shaping of contemporary cultural history, offers a case in point. An ardent advocate of poststructuralist theory for historians, she nevertheless argued that an overextended notion of cultural construction threat",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/5bd4a60215189ea0f28c02c9.json"
-    },
-    {
-      "id": "84a87b7095a28627a6083fb8",
-      "title": "Age of Existential Stupidity",
-      "url": "https://www.laprogressive.com/techie-tips/age-of-existential-stupidity",
-      "author": "Tom Engelhardt",
-      "source": "LA Progressive",
-      "published_at": "2026-12-15T15:47:16+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Hey, be of good cheer, at least if you live in New York City. Yes, it’s now December and yet when I began writing this piece I was still walking around (as I did all fall) in a light sweater and light jacket, often not even zipped up. (Why did I ever buy that heavy leather jacket years ago, when it’s so useless now?) No cold, no snow, no winter, not even a trace of it (yet). In fact, as I was writing this paragraph, the temperature hit 68 degrees and, when I was out this afternoon (sweaterless), I saw people walking around in short-sleeved shirts and shorts. When I checked Weather.com, it showed my city scheduled to remain in the high 40s and 50s in the days to come. And, o",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/84a87b7095a28627a6083fb8.json"
-    },
-    {
-      "id": "8d8ef8362968cd4ef6ec1638",
-      "title": "h2a worker wages",
-      "url": "https://www.laprogressive.com/labor-social-justice/trump-farm-labor-crisis-h2a-worker-wages",
-      "author": "Elizabeth Henderson",
-      "source": "LA Progressive",
-      "published_at": "2026-12-15T15:47:16+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. SAWA’s Answer to the Farm Labor Crisis If you were planning to make your farm the “employer of choice” to attract increasingly scarce skilled farmworkers, would you start by reducing hourly wages and charging for previously free housing? These changes are among those in Republican House Agriculture Committee Chair G.T. Thompson’s Securing Agriculture’s Workforce Act (SAWA), a proposal intended to address agricultural employers’ concerns about labor availability as immigration enforcement puts additional pressure on the farm workforce . The bill would expand and restructure the H-2A temporary agricultural worker program . It would also codify changes to wages and housing cos",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/8d8ef8362968cd4ef6ec1638.json"
-    },
-    {
-      "id": "68bbd228691e2a06d041846c",
-      "title": "Trump's USAID cuts",
-      "url": "https://www.laprogressive.com/foreign-policy/trump-usaid-cuts-global-death-toll",
-      "author": "Walter G. Moss",
-      "source": "LA Progressive",
-      "published_at": "2026-12-15T15:47:16+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. In early December 2026 the PBS Newshour ran a segment entitled “ Cuts and Consequences .” It focused on the consequences of cuts, primarily from the USA, in aid to fight HIV in the country of South Africa, where a global-leading almost eight million people are living with the disease. The U.S. cuts came partly from the suspension in 2025 of a $46 million USAID-funded research that was being done on an HIV vaccine. By July 1, 2025, 94% of USAID's staff had been laid off. In the spring of 2025, I had commented on USA cuts and contrasted it with President Kennedy’s establishment of the Peace Corps in 1961. As the Britannica website stated it. the Corps “was established to assi",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/68bbd228691e2a06d041846c.json"
-    },
-    {
-      "id": "48a2700bdc994597f6a0cbda",
-      "title": "MAGA’s Failures",
-      "url": "https://www.laprogressive.com/election-and-campaigns/what-progressives-must-learn-from-maga",
-      "author": "Tom Hall",
-      "source": "LA Progressive",
-      "published_at": "2026-12-15T15:47:16+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. We’re at war with those evil Iranian, savage Muzzies. Incompetent camel jockeys, totally outclassed in warfare by our world beating high-tech war machine. We have the best equipment. And now that Pete Kegsbreath has had two years to weed out non-White, non-male, and multilingual warriors nothing can go wrong. Why then did “friendly fire” destroy one of our high-tech fighter jets? One obvious answer might be that one of our now testosterone infused flyboys overcame silly silicon machinery and on his own initiative blew a fellow pilot out of the sky. But why? Were they competitors for the same woman? Warriors throughout history have competed for desirable women (think Helen o",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/48a2700bdc994597f6a0cbda.json"
-    },
-    {
-      "id": "ad752e9e5c109e6544a385b5",
-      "title": "Statement on Stellantis Plan to Idle Workers at Nine Plants from UAW President Shawn Fain and UAW Vice President Kevin Gotinsky",
-      "url": "https://uaw.org/statement-on-stellantis-plan-to-idle-workers-at-nine-plants-from-uaw-president-shawn-fain-and-uaw-vice-president-kevin-gotinsky",
-      "author": "Justin Mayhugh",
-      "source": "UAW",
-      "published_at": "2026-12-15T15:20:21+00:00",
-      "content_excerpt": "Yesterday, Stellantis announced plans to idle workers at nine plants, resulting in a total of 18 weeks of lost production during the first quarter of 2027. For decades, we’ve watched workers at Chrysler, DaimlerChrysler, Cerberus, FCA, and now Stellantis pay the price for incompetent management and failed decisions at the top. For years, our union has called on this company to stop jacking up prices and cutting corners and instead invest in the products, plants, and workers who make Stellantis run. Yet, corporate executives continue to prioritize short-term cost-cutting over long-term investment, leaving the company, its workers, its dealers, and consumers to suffer the consequences. Once again, Stellantis is making excuses. Its current course of action is the epitome of everything that’s ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ad752e9e5c109e6544a385b5.json"
-    },
-    {
-      "id": "b08d61a69e9b8aedacd7a5f7",
-      "title": "Against Markets: How Socialism Can Work in the Real World",
-      "url": "https://jacobin.com/2026/12/blueprint-dissent-rebuttal-markets-socialism",
-      "author": "Mike Beggs",
-      "source": "Jacobin",
-      "published_at": "2026-12-15T15:10:49+00:00",
-      "content_excerpt": "J. W. Mason opens his Dissent review of our book , The Blueprint: How Socialism Can Work in the Real World , with Leonardo Sciascia’s story of the Sicilian peasants who pay for passage to America and are put back ashore in a different part of Sicily after a long journey. The suggestion is that we’ve played much the same trick on socialists. The Dissent review surprised us in not simply being uncharitable, but in misrepresenting what the book says in ways that would be immediately apparent to anyone who went on to read it or even to read the passages Mason extracts fragments from. So, what would passengers find when they came ashore in The Blueprint ’s vision of socialism? They would find a society in which all wealth is publicly owned, except for modest personal savings in the bank; there ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/b08d61a69e9b8aedacd7a5f7.json"
-    },
-    {
-      "id": "b9a57aba5652e24e9974937e",
-      "title": "The Meaning of Mélenchonomics",
-      "url": "https://jacobin.com/2026/12/france-melenchon-macron-election-reaganomics",
-      "author": "Marlon Ettinger",
-      "source": "Jacobin",
-      "published_at": "2026-12-15T13:58:49+00:00",
-      "content_excerpt": "After François Mitterrand was elected France’s president in 1981, his prime minister, Pierre Mauroy, and junior cabinet colleague, Jean Le Garrec, started work on extending public control over the economy. Parti Socialiste, their team was convinced that the state needed to take the reins of the country’s credit in order to kick-start an economy suffering from sluggish growth and mounting inflation driven by soaring fuel prices. Part of Mauroy and Le Garrec’s plan for accomplishing this was based on a massive nationalization of the country’s banking sector. Not everybody in France was convinced that this was the right path to take. Despite some resilience in France’s system against the blustery winds of free-market doctrine blowing across the Atlantic, Mitterrand’s predecessor Valéry Giscar",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/b9a57aba5652e24e9974937e.json"
-    },
-    {
-      "id": "6c99cbd2aa2b34e0af09b6d0",
-      "title": "Report on the activities of Genesee County DSA in 2026",
-      "url": "https://rocdsa.org/blog/report-on-the-activities-of-genesee-county-dsa-in-2026",
-      "author": "Rochester Red Star: News from Rochester DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-15T05:33:42+00:00",
-      "content_excerpt": "In 2026, Genesee County DSA made efforts to support workers’ rights, oppose the genocide in Gaza, stop the STAMP data center project, and against Immigration Customs Enforcement’s (ICE) activities in the area. We also continued collaborating with local organizations, which helped to build a local network of organizers, as well as organizations throughout the state. These collaborative efforts have become more necessary and more urgent because Genesee County has become a focal point for the greater struggles against both ICE and artificial intelligence (AI) data centers. Early in the year, Genesee County DSA co-hosted a “Workers Over Billionaires” rally with GLOW Community Alliance (GLOWCA), a local progressive community group. Attendees supported many causes that were united by support of ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/6c99cbd2aa2b34e0af09b6d0.json"
-    },
-    {
-      "id": "3f78533fb66b3afbc9f8dee5",
-      "title": "The Highest Assembly of the Chapter: Statement on the Convention",
-      "url": "https://rocdsa.org/blog/the-highest-assembly-of-the-chapter-statement-on-the-convention",
-      "author": "Rochester Red Star: News from Rochester DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-15T05:33:42+00:00",
-      "content_excerpt": "DSA continues to grow at a rapid pace, both nationally and at home. The organization has numerically outgrown the Socialist Party of America of the last century, and now boasts more than 130,000 members. Our Rochester chapter expanded by one-third in 2026 to over 600 members. This growth is not only numeric, but a maturing of the organization’s capacity. Going into the new year eight members will sit in Congress, DSA mayors will govern America’s first- and second-largest cities, and socialists are headed to state legislatures across the country including Assemblymember Adam Bojak, whose campaign coordinated support from chapters across New York State. In Rochester, DSA has developed its strategic approach toward running campaigns and engaging members, becoming an increasingly effective pol",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/3f78533fb66b3afbc9f8dee5.json"
-    },
-    {
-      "id": "e30e72953b8666e02efa2cb7",
-      "title": "Greg Phillinganes: Reality Maker",
-      "url": "https://rocdsa.org/blog/greg-phillinganes-reality-maker",
-      "author": "Rochester Red Star: News from Rochester DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-15T05:33:42+00:00",
-      "content_excerpt": "by DJ Reggie Many readers will not know Greg Phillinganes’ name- despite his 50 year career as one of the most successful and prolific keyboardists in the business. Greg is a studio musician, touring pianist, music arranger, songwriter, vocalist, and more. If you do know his name, it’s because he was Michael Jackson’s keyboardist and arranger during Jackson’s rise to solo fame. And that is where the disenfranchisement begins. As a studio musician. Greg Phillinganes was paid studio rates to play on Jackson’s album Thriller instead of royalties. In the music industry, studio rates are flat stipends or hourly pay from the studio that stop once the session is complete. Much like working an hourly job, once a musician leaves the studio, the dividends of what they helped create stop. The result ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e30e72953b8666e02efa2cb7.json"
     }
   ]
 }

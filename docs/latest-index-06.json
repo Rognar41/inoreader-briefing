@@ -1,12 +1,207 @@
 {
-  "generated_at": "2026-12-16T08:58:14.257411+00:00",
-  "generated_at_jst": "2026-12-16T17:58:14.257411+09:00",
-  "period_start": "2026-12-15T02:58:14.257411+00:00",
+  "generated_at": "2026-12-17T00:59:31.349847+00:00",
+  "generated_at_jst": "2026-12-17T09:59:31.349847+09:00",
+  "period_start": "2026-12-15T18:59:31.349847+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 19,
+  "article_count": 20,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "e49d0916c63d05c9e0f7f3a9",
+      "title": "G20 adopts declaration amid divisions over wars, trade, and US coercion",
+      "url": "https://breakthroughnews.org/2026/12/16/g20-adopts-declaration-amid-divisions-over-wars-trade-and-us-coercion",
+      "author": "Abdul Rahman",
+      "source": "BT News",
+      "published_at": "2026-12-16T23:39:33+00:00",
+      "content_excerpt": "The two-day summit of the world’s top 20 economies concluded in Miami, United States, on Tuesday, December 15, with the adoption of a joint “ Doral Declaration ” emphasizing the need to end “ongoing wars and conflicts” and “unnecessary restrictions” on global trade. Several member countries, however, raised their dissent to the joint declaration for its failure to mention the impact of the wars on people, climate change, and the coercive use of energy. Brazil refused to sign the declaration, accusing the US of using energy resources as a tool for coercion particularly against Cuba and failing to mention climate change. The G20 summit, hosted by the US, also invited criticism from some of the participants over the absence of one of the founding members, South Africa. Donald Trump’s administ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/e49d0916c63d05c9e0f7f3a9.json"
+    },
+    {
+      "id": "a37f19deeb46cc88c2e42dd0",
+      "title": "Nvidia vs. Anthropic: Who’s really winning the chip war?",
+      "url": "https://breakthroughnews.org/2026/12/16/nvidia-vs-anthropic-whos-really-winning-the-chip-war",
+      "author": "Amanda Yee",
+      "source": "BT News",
+      "published_at": "2026-12-16T22:37:38+00:00",
+      "content_excerpt": "What’s really behind the Nvidia “Chinese spy” scandal? Geopolitical analyst Arnaud Bertrand joins Amanda Yee this week to break down the real power struggle behind Jensen Huang’s brief ouster as Nvidia CEO, his Senate Banking Committee grilling, and the battle over US chip export controls on China. While mainstream headlines focused on tabloid drama involving Alice Huang and Megaspeed, Bertrand explains how Anthropic CEO Dario Amodei has been a major force behind Washington’s tech war on China, from helping to architect Biden’s export controls to funneling millions of dollars of dark money toward lobbying efforts in his favor. While Anthropic may have won in the short term, Bertrand explains how Washington’s chip restrictions to slow down China’s tech development is yet another policy that",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/a37f19deeb46cc88c2e42dd0.json"
+    },
+    {
+      "id": "bc618d9107bd8f947f10eefe",
+      "title": "Netanyahu’s out: why Gadi Eisenkot is no ‘reset’ for Israel",
+      "url": "https://breakthroughnews.org/2026/12/16/netanyahus-out-why-gadi-eisenkot-is-no-reset-for-israel",
+      "author": "Zoe Alexandra",
+      "source": "BT News",
+      "published_at": "2026-12-16T20:48:36+00:00",
+      "content_excerpt": "Israel just swapped Benjamin Netanyahu for the general behind the Dahiya doctrine, and European leaders and liberal Zionists are calling it a fresh start. Prime Minister Gadi Eisenkot’s cabinet has West Bank settler champion Avigdor Lieberman heading the army and Yair Lapid, who just called charges of genocide in Gaza “blood libel,” in charge of foreign policy. Israeli strikes haven’t stopped killing Palestinians in Gaza, and Netanyahu’s supporters are in the streets chanting “Death to Arabs” in protest. Layan Fuleihan, education director at The People’s Forum and co-host of The Socialist Program, joins Rania Khalek and Zoe Alexandra to unpack the makeover in Tel Aviv. She explains why relief is only the vibe for Israel’s supporters, not Palestinians, and why the real new chapter is the gl",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/bc618d9107bd8f947f10eefe.json"
+    },
+    {
+      "id": "836e804ef6d4f65106b94bad",
+      "title": "A new Israeli government takes its role in the genocide in Gaza",
+      "url": "https://mondoweiss.net/2026/12/a-new-israeli-government-takes-its-role-in-the-genocide-in-gaza",
+      "author": "Tareq S. Hajjaj",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-16T20:28:08+00:00",
+      "content_excerpt": "A newborn delivered from his dead mother in Gaza reflects the relentless violence Palestinians continue to endure under every Israeli government, past and present.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/836e804ef6d4f65106b94bad.json"
+    },
+    {
+      "id": "abe532ac9ffe99fd78f9ad53",
+      "title": "G20 Summit, Ukraine War & the “Long-Overdue Shift” Needed in U.S. Foreign Policy: Matt Duss",
+      "url": "https://www.democracynow.org/2026/12/16/matt_duss_on_g20_summit",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-16T16:04:43+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. ANJALI KAMAT : The G20 summit has wrapped up in Miami, Florida. President Trump hosted the gathering at his Doral golf club. On Tuesday, Trump accused Ukrainian President Volodymyr Zelensky of not wanting to make a deal to end the war with Russia, but Trump said he felt Russian President Vladimir Putin did want to make a deal. PRESIDENT DONALD TRUMP : I believe that he wants to make a deal. That’s just my feeling. My god, I speak to him. I believe does. And I think Zelensky less wants to make a deal, because he’s given so much money by Europe, that probably doesn’t have to. It takes two to tango, and I believe that he should be — they should make a deal. I believe that Putin wants to make a deal. I don’t believe that Zelensky wa",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/abe532ac9ffe99fd78f9ad53.json"
+    },
+    {
+      "id": "9d2921435683825ad2e18287",
+      "title": "“There’s Nothing in It for India”: Economist Jayati Ghosh on Trump’s $500B Trade Deal with Modi",
+      "url": "https://www.democracynow.org/2026/12/16/trumps_trade_deal_with_india",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-16T16:04:43+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : This is Democracy Now! , democracynow.org. I’m Amy Goodman, with Anjali Kamat. ANJALI KAMAT : During the G20 summit at President Trump’s golf course near Miami, the U.S. also reached several trade agreements, including one with India that Trump described as “one of the biggest trade deals ever.” Trump put the value of the deal at $500 billion. PRESIDENT DONALD TRUMP : This is one of the biggest trade deals. This is more than $500 million. That’s a lot. Not $500 million, $500 billion. So, that gets to be really up there. It’s a very big deal. And it involves airplanes. They’re purchasing Boeings and lots of other things. But it’s over $500 billion. AMY GOODMAN : The United States is New Delhi’s largest trading partn",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/9d2921435683825ad2e18287.json"
+    },
+    {
+      "id": "41ba5fc642170a69dc8bf241",
+      "title": "“American Peril”: Author & Activist Scott Kurashige on Jacky Liang and History of Anti-Asian Racism",
+      "url": "https://www.democracynow.org/2026/12/16/american_peril_scott_kurashige",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-16T16:04:43+00:00",
+      "content_excerpt": "A funeral for Jie Cai “Jacky” Liang, the Chinese immigrant chef who was fatally beaten on a Brooklyn subway platform in November, is being held on Friday. Members of his family have arrived from China to attend the funeral. “Liang’s family made a very important statement recently: They said the message to the people going to the rallies is one of love. We have to come together and not let a hateful act further divide us,” says author and activist Scott Kurashige, who worked with renowned anti-Black and anti-Asian racism activist Grace Lee Boggs. Please check back later for full transcript.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/41ba5fc642170a69dc8bf241.json"
+    },
+    {
+      "id": "5fdb29ca23af2a8534c810e8",
+      "title": "Lakes across the Globe face an ‘unprecedented’ rate of warming",
+      "url": "https://mronline.org/2026/12/16/lakes-across-the-globe-face-an-unprecedented-rate-of-warming",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-16T14:31:14+00:00",
+      "content_excerpt": "The speed of rising temperatures poses an added climate threat for freshwater ecosystems, new research finds. The post Lakes across the Globe face an ‘unprecedented’ rate of warming appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/5fdb29ca23af2a8534c810e8.json"
+    },
+    {
+      "id": "87242c60f6bacada5fd408a6",
+      "title": "Is Europe on the brink of World War Three?",
+      "url": "https://mronline.org/2026/12/16/is-europe-on-the-brink-of-world-war-three",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-16T13:36:44+00:00",
+      "content_excerpt": "Amid rearmament drives and budget clashes, tensions are rising across the continent. The post Is Europe on the brink of World War Three? appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/87242c60f6bacada5fd408a6.json"
+    },
+    {
+      "id": "42fe9da804210f3fdae1a393",
+      "title": "Meta doesn’t pay the writers, and Washington calls China the thief",
+      "url": "https://mronline.org/2026/12/16/meta-doesnt-pay-the-writers-and-washington-calls-china-the-thief",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-16T12:31:14+00:00",
+      "content_excerpt": "The AI monopolies and the government that serves them have two sets of rules for artificial intelligence. The post Meta doesn’t pay the writers, and Washington calls China the thief appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/42fe9da804210f3fdae1a393.json"
+    },
+    {
+      "id": "00669c80ee08fd8b86ddd7f8",
+      "title": "China shock!",
+      "url": "https://mronline.org/2026/12/16/china-shock",
+      "author": "Michael Roberts",
+      "source": "MR Online",
+      "published_at": "2026-12-16T11:34:00+00:00",
+      "content_excerpt": "There is massive hypocrisy in economists demanding that China’s export economy be hobbled as it overtakes the Western industrial lead in all sectors, argues Michael Roberts. The post China shock! appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/00669c80ee08fd8b86ddd7f8.json"
+    },
+    {
+      "id": "4e1027590d76c3e85ab9006a",
+      "title": "A new mass grave at Al-Shifa Hospital reopens the wounds of Gaza’s missing",
+      "url": "https://mondoweiss.net/2026/12/a-new-mass-grave-at-al-shifa-hospital-reopens-the-wounds-of-gazas-missing",
+      "author": "Tareq S. Hajjaj",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-16T10:55:47+00:00",
+      "content_excerpt": "With no access to DNA testing, families in Gaza are left examining human remains in the hope of identifying their loved ones who disappeared during Israel's attacks on Al-Shifa Hospital.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/4e1027590d76c3e85ab9006a.json"
+    },
+    {
+      "id": "11c4e3d5bc9e4869664ba5f9",
+      "title": "How far does ‘post-modernism’ help us understand (let alone change) the world?",
+      "url": "https://mronline.org/2026/12/16/how-far-does-post-modernism-help-us-understand-let-alone-change-the-world",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-16T10:29:06+00:00",
+      "content_excerpt": "Post-modernism is the cultural expression of neoliberalism – a retreat from reason and a rejection of struggle to build a better world, writes the Marx Memorial Library and Workers’ School. The post How far does ‘post-modernism’ help us understand (let alone change) the world? appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/11c4e3d5bc9e4869664ba5f9.json"
+    },
     {
       "id": "b1afbf279f88e21cef27c955",
       "title": "‘No foreign power will ever govern, dominate, or control this country,’ says Cuban president",
@@ -111,186 +306,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/953d2dbfab3c978e74b08bef.json"
-    },
-    {
-      "id": "307b08c0979b07751bd5b71f",
-      "title": "Will Trump invade Cuba?",
-      "url": "https://breakthroughnews.org/2026/12/15/will-trump-invade-cuba",
-      "author": "Rania Khalek",
-      "source": "BT News",
-      "published_at": "2026-12-15T22:32:57+00:00",
-      "content_excerpt": "Marco Rubio bet that starving Cuba would force its government to surrender. A year into the US fuel blockade, Havana hasn’t blinked. The Trump administration is mulling a Venezuela-style military operation like the one that seized Maduro, and reportedly offering Cuba’s leaders exile in Turkey. Manolo De Los Santos, executive director of The People’s Forum and a researcher at the Tricontinental: Institute for Social Research, joins Zoe Alexandra and Rania Khalek to explain why Washington’s pressure campaign is backfiring. As Rubio and Pentagon planners are left “scratching their heads” about next moves, he says, more than 60% of people in the US oppose military intervention. Cuban farmers now project a 40% drop in food output; De Los Santos says that’s a famine in the making by Washington’s",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/307b08c0979b07751bd5b71f.json"
-    },
-    {
-      "id": "8bab1378d8d2b14e390a1e3f",
-      "title": "Washington’s Faltering Pushback Against China’s Latin American Inroads",
-      "url": "https://mronline.org/2026/12/15/washingtons-faltering-pushback-against-chinas-latin-american-inroads",
-      "author": "Steve Ellner",
-      "source": "MR Online",
-      "published_at": "2026-12-15T20:36:24+00:00",
-      "content_excerpt": "If the United States is in a state of war, absolute control over its borders becomes an imperative. That translates into keeping China out of the Americas. The post Washington’s Faltering Pushback Against China’s Latin American Inroads appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/8bab1378d8d2b14e390a1e3f.json"
-    },
-    {
-      "id": "4ab03732c53e49a92c9aef54",
-      "title": "“Silicon Empires”: U.S.-China AI Race, Tech Billionaires & the G20 Summit at Trump’s Miami Resort",
-      "url": "https://www.democracynow.org/2026/12/15/g20_summit",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-15T15:57:19+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : President Trump hosted world leaders and billionaire CEOs of powerful technology companies for a lavish dinner at his Mar-a-Lago resort in Palm Beach, Florida, Monday, capping a day of high-stakes talks at the annual G20 summit, which is being held 70 miles away at another Trump property, the Trump National Doral Golf Club in Miami. Attendees at Monday’s banquet included OpenAI’s Sam Altman, Tesla and SpaceX CEO Elon Musk, Palantir’s Alex Karp, Sundar Pichai of Alphabet and Google, and Apple’s Tim Cook. Jensen Huang of Nvidia was scheduled to attend but withdrew at the last minute. Speaking this morning, British Prime Minister Andy Burnham called for global cooperation on guardrails on AI. PRIME MINISTER ANDY BURNH",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/4ab03732c53e49a92c9aef54.json"
-    },
-    {
-      "id": "30706f3db7ce59dfec72e0f7",
-      "title": "The “Comfort Class,” Rising Wealth Inequality and Mamdani’s “Tax the Rich” Plan: Xochitl Gonzalez",
-      "url": "https://www.democracynow.org/2026/12/15/wealth_inequality",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-15T15:57:19+00:00",
-      "content_excerpt": "Amid growing calls to raise taxes on the ultra-wealthy, we speak with writer Xochitl Gonzalez, who says wealth inequality has created a “comfort class” that is totally detached from the economic struggles of average people. “We increasingly live separate from one another,” she says. Gonzalez discusses her experience growing up working-class in New York City, how wealth inequality has changed the city, why she writes about how “wealth affects us, how poverty affects us, how precarity affects us,” and why she supports the tax proposals of Mayor Zohran Mamdani. Gonzalez is a Pulitzer Prize finalist for commentary and author of Need Blind: A Memoir of Class and Climbing in America , coming out in early 2027.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/30706f3db7ce59dfec72e0f7.json"
-    },
-    {
-      "id": "d3c3e7ba359384e7295c5596",
-      "title": "“Massive ICE Expansion”: New ICE Powers Smuggled into Defense Budget via “Retail Theft” Provision",
-      "url": "https://www.democracynow.org/2026/12/15/combating_organized_retail_crime_act",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-15T15:57:19+00:00",
-      "content_excerpt": "As Congress races to pass its annual defense spending bill, civil rights groups have raised alarm about a provision they say would greatly expand the surveillance powers of ICE , Immigration and Customs Enforcement. Buried in the House draft of the National Defense Authorization Act are provisions from a bill known as the Combating Organized Retail Crime Act, or CORCA , which is being sold as a measure against looting and cargo theft. It would create an intelligence hub within ICE’s Homeland Security Investigations division focused on investigating large-scale theft by organized groups, headed by a director chosen by ICE . The House approved CORCA in May by a 348-60 vote, and it was later attached to the NDAA by Iowa Republican Senator Chuck Grassley and Illinois Democratic Senator Dick Du",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/d3c3e7ba359384e7295c5596.json"
-    },
-    {
-      "id": "d84f1fa5a7a10d6ab8df48f9",
-      "title": "U.S. and ‘Israel’ vote against the world 30 times in 28 minutes at UN, openly backing colonialism",
-      "url": "https://mronline.org/2026/12/15/u-s-and-israel-vote-against-the-world-30-times-in-28-minutes-at-un-openly-backing-colonialism",
-      "author": "Ben Norton",
-      "source": "MR Online",
-      "published_at": "2026-12-15T14:46:54+00:00",
-      "content_excerpt": "A peer-reviewed study published in leading medical journal The Lancet in 2025 found that the West’s unilateral sanctions have caused roughly 560,000 deaths worldwide every year on average for decades, which is similar to the death toll of conventional wars. The post U.S. and ‘Israel’ vote against the world 30 times in 28 minutes at UN, openly backing colonialism appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/d84f1fa5a7a10d6ab8df48f9.json"
-    },
-    {
-      "id": "7395776054237d911772533e",
-      "title": "The Democrats’s recent silence on climate change is shameful",
-      "url": "https://mronline.org/2026/12/15/the-democratss-recent-silence-on-climate-change-is-shameful",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-15T13:43:28+00:00",
-      "content_excerpt": "The existential threat is being treated as just another divisive social issue it’s better to not bring up. The post The Democrats’s recent silence on climate change is shameful appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/7395776054237d911772533e.json"
-    },
-    {
-      "id": "507c41febba620734faaded7",
-      "title": "Anthropic’s Claude AI confesses it’s been trained to protect Israel",
-      "url": "https://mronline.org/2026/12/15/anthropics-claude-ai-confesses-its-been-trained-to-protect-israel",
-      "author": "Jonathan Cook",
-      "source": "MR Online",
-      "published_at": "2026-12-15T12:47:55+00:00",
-      "content_excerpt": "It’s easy to think that AI chatbots are ‘learning’ or ‘being honest’ when they critique themselves. It’s an illusion. Better coding is simply making them gaslight us more persuasively The post Anthropic’s Claude AI confesses it’s been trained to protect Israel appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/507c41febba620734faaded7.json"
-    },
-    {
-      "id": "00c830fae102eca8f4da06a9",
-      "title": "Remembering Henry Winston: They robbed him of his sight, but not his revolutionary vision",
-      "url": "https://mronline.org/2026/12/15/remembering-henry-winston-they-robbed-him-of-his-sight-but-not-his-revolutionary-vision",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-15T11:50:16+00:00",
-      "content_excerpt": "On December 13, 1986, Henry Winston, national chairman of the Communist Party USA (CPUSA), died in Moscow at the age of 75. The post Remembering Henry Winston: They robbed him of his sight, but not his revolutionary vision appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/00c830fae102eca8f4da06a9.json"
-    },
-    {
-      "id": "f900ab9ff2f3aa082bed3c46",
-      "title": "20,221 children killed, 98% of schools damaged: Israel’s genocide wipes out Gaza’s education",
-      "url": "https://mronline.org/2026/12/15/20221-children-killed-98-of-schools-damaged-israels-genocide-wipes-out-gazas-education",
-      "author": "Quds News Network",
-      "source": "MR Online",
-      "published_at": "2026-12-15T10:50:40+00:00",
-      "content_excerpt": "The Palestinian Ministry of Education and Higher Education said Thursday that Israel’s genocidal war on the Gaza Strip has devastated children’s fundamental rights to life and education, with more than 20,000 school-age children killed and over 98% of school buildings damaged. The post 20,221 children killed, 98% of schools damaged: Israel’s genocide wipes out Gaza’s education appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/f900ab9ff2f3aa082bed3c46.json"
-    },
-    {
-      "id": "68220469cdc5aaed856d71b5",
-      "title": "Iran and Sahel Confederation move to strengthen strategic cooperation",
-      "url": "https://breakthroughnews.org/2026/12/15/iran-and-sahel-confederation-move-to-strengthen-strategic-cooperation",
-      "author": "Nicholas Mwangi",
-      "source": "BT News",
-      "published_at": "2026-12-15T06:11:46+00:00",
-      "content_excerpt": "Niger hosted the first meeting between Iran and the Alliance of Sahel States (AES), during Iranian Foreign Minister Abbas Araghchi’s visit to Niamey to strengthen Tehran’s diplomatic, security, and economic relations with Burkina Faso, Mali, and Niger. Araghchi arrived in Niamey on December 14, 2026, where he held discussions with Nigerien officials before joining his counterparts from Burkina Faso and Mali for the inaugural meeting of diplomatic consultations between Iran and the AES. The meeting was co-chaired by Araghchi and Burkina Faso’s foreign minister, Karamoko Jean Marie Traoré, whose country currently holds the confederation’s rotating presidency. The visit forms part of Iran’s wider diplomatic engagement with Africa, which has also included a stop in Libya. Security and defense ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/68220469cdc5aaed856d71b5.json"
-    },
-    {
-      "id": "50eed6e21ff4ab0bfdb80732",
-      "title": "Three years of Milei: hardship for workers and the quest for reelection",
-      "url": "https://breakthroughnews.org/2026/12/15/three-years-of-milei-hardship-for-workers-and-the-quest-for-reelection",
-      "author": "Pablo Meriguet",
-      "source": "BT News",
-      "published_at": "2026-12-15T06:11:46+00:00",
-      "content_excerpt": "Three years ago, something that at times seemed like a fantasy straight out of social media became a reality. Javier Milei, the most recognizable economist of Argentina’s neoliberal orthodoxy, was proclaimed president of the South American giant. Milei burst onto the social media scene thanks to his controversial appearances (such as dressing up as General Ancap (a pastiche of an anarcho-capitalist hero) at a comic book convention) his bombastic statements, and a barrage of insults he hurled left and right against what he calls “the political caste.” The Argentine media, usually fixated on ratings and the live debates that drive them, gave him so much airtime that, little by little, his followers grew into the millions, and he managed to convince them that he was the only hope for turning ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/50eed6e21ff4ab0bfdb80732.json"
     }
   ]
 }
