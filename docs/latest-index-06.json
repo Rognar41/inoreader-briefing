@@ -1,12 +1,297 @@
 {
-  "generated_at": "2026-12-17T22:57:44.881990+00:00",
-  "generated_at_jst": "2026-12-18T07:57:44.881990+09:00",
-  "period_start": "2026-12-16T16:57:44.881990+00:00",
+  "generated_at": "2026-12-18T22:59:08.841054+00:00",
+  "generated_at_jst": "2026-12-19T07:59:08.841054+09:00",
+  "period_start": "2026-12-17T16:59:08.841054+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 17,
+  "article_count": 20,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "c5c757caf8286c3ae99aa8fa",
+      "title": "Israel kills four Nepalese UN peacekeepers in southern Syria",
+      "url": "https://breakthroughnews.org/2026/12/18/israel-kills-four-nepalese-un-peacekeepers-in-southern-syria",
+      "author": "Aseel Saleh",
+      "source": "BT News",
+      "published_at": "2026-12-18T22:28:48+00:00",
+      "content_excerpt": "At least four Nepalese peacekeepers of the United Nations Disengagement Observer Force (UNDOF) were killed, and several others were wounded, in an Israeli artillery shelling that struck their position in the Golan Heights in southern Syria on Wednesday, December 16. UN Secretary-General António Guterres denounced the attack during his year-end press conference at the UN Headquarters in New York, mourning the slain peacekeepers and expressing solidarity with those injured. UNDOF joined Guterres in denouncing the death of its personnel in a post on X. “We mourn the loss of our colleagues & extend our deepest condolences to their families & to the Government of Nepal.” Meanwhile, the Nepalese minister for foreign affairs, Shisir Khanal, strongly condemned the attack, considering it as “unacce",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c5c757caf8286c3ae99aa8fa.json"
+    },
+    {
+      "id": "2628d6db69cdf7abf051a980",
+      "title": "Iran demands an immediate end to the US naval blockade, calls it a form of military aggression",
+      "url": "https://breakthroughnews.org/2026/12/18/iran-demands-an-immediate-end-to-the-us-naval-blockade-calls-it-a-form-of-military-aggression",
+      "author": "Abdul Rahman",
+      "source": "BT News",
+      "published_at": "2026-12-18T22:28:48+00:00",
+      "content_excerpt": "Iran has warned the US that it must lift its naval blockade on the country or be ready to face retaliatory action from its armed forces, after calling the blockade an illegal act amounting to military aggression. The Iranian position was articulated by the head of the country’s Supreme National Security Council (SNSC) Mohsen Razaei on Tuesday and has been reiterated since then by its delegation at the 112th session of the Maritime Safety Committee of the International Maritime Organization (IMO) in London on Wednesday, December 16. Similar statements were made by Esmail Baghaei, official spokesperson of Iran’s Ministry of Foreign Affairs, in a TV interview on Wednesday. Rezaei asserted that the Iranian armed forces have been given explicit orders to take every possible measure to break the",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/2628d6db69cdf7abf051a980.json"
+    },
+    {
+      "id": "b82f56704dc3ec8cb1bc1c9b",
+      "title": "‘In Charge Together’: Communal Organization in the Orinoco Delta (Part III)",
+      "url": "https://mronline.org/2026/12/18/in-charge-together-communal-organization-in-the-orinoco-delta-part-iii",
+      "author": "Cira Pascual Marquina",
+      "source": "MR Online",
+      "published_at": "2026-12-18T21:53:08+00:00",
+      "content_excerpt": "\"Solidarity is not external to the communal project. Quite the opposite: it is what holds it together.\" The post ‘In Charge Together’: Communal Organization in the Orinoco Delta (Part III) appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b82f56704dc3ec8cb1bc1c9b.json"
+    },
+    {
+      "id": "73b07cca19564b5224c7a60e",
+      "title": "“I have never bled this much:” women in France report tear gas health effects",
+      "url": "https://breakthroughnews.org/2026/12/18/i-have-never-bled-this-much-women-in-france-report-tear-gas-health-effects",
+      "author": "Ana Vračar",
+      "source": "BT News",
+      "published_at": "2026-12-18T19:31:33+00:00",
+      "content_excerpt": "Thousands of women across France have reported reproductive health issues after being exposed to tear gas during the wave of protests that began in September. Reported problems include menstrual cycle disruptions, pain, and miscarriages among protest participants and passers-by. The collective Lacrymos de Sang collected over 10,000 testimonies from women who took part in protests in mainland France and so-called overseas territories throughout October. The month saw some of the largest deployments of tear gas grenades in recent mobilizations: roughly 22,000 grenades were fired by police on October 17 alone, according to statements by Minister of the Interior Laurent Nuñez. Read more: Childbirth under capitalism Tear gas is commonly used by French police, to a point where it has become norm",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/73b07cca19564b5224c7a60e.json"
+    },
+    {
+      "id": "92e5431d456f507ef6dc40b5",
+      "title": "Netanyahu’s fall was made in America",
+      "url": "https://mondoweiss.net/2026/12/netanyahus-fall-was-made-in-america",
+      "author": "Philip Weiss",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-18T16:57:37+00:00",
+      "content_excerpt": "Netanyahu's ouster followed a collapse in American support for Israel, spanning public opinion, Trump, Vance, and even Jared Kushner. The anti-Zionist left drove that shift and must now keep up the pressure through BDS as Schumer and AIPAC fade.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/92e5431d456f507ef6dc40b5.json"
+    },
+    {
+      "id": "b75612dd1c86e8ea71d1e832",
+      "title": "Israel’s right-wing fight over Jewish democracy",
+      "url": "https://mondoweiss.net/2026/12/israels-right-wing-fight-over-jewish-democracy",
+      "author": "Jonathan Ofir",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-18T16:25:47+00:00",
+      "content_excerpt": "Despite the animosity directed at the new Eisenkot government, the protests currently rocking Israel reveal that Zionism's core value is Jewish supremacy and that Palestinians are the real target.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b75612dd1c86e8ea71d1e832.json"
+    },
+    {
+      "id": "665756eae71665aae9bbe610",
+      "title": "How Teachers & Students at Olney High School Fought The Cuts",
+      "url": "https://convergencemag.com/articles/how-teachers-students-at-olney-high-school-fought-the-cuts",
+      "author": "Hanako Franz",
+      "source": "Convergence",
+      "published_at": "2026-12-18T15:48:46+00:00",
+      "content_excerpt": "On April 23rd, 2026, 30 teachers, counselors, students, and parents stood together at the back of Philadelphia’s school board meeting wearing blue and holding signs. A few weeks into our fight to stop the district from cutting 17 positions at our school, we had the largest group in the crowd. As the board president said that public comment was closed, Elianny, a senior at our school… Source",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/665756eae71665aae9bbe610.json"
+    },
+    {
+      "id": "ebe6471451658117d43ab5c2",
+      "title": "Advancing Dissent: The Fight for Palestine and Civil Society in the face of Trump Authoritarianism",
+      "url": "https://convergencemag.com/articles/advancing-dissent-the-fight-for-palestine-and-civil-society-in-the-face-of-trump-authoritarianism",
+      "author": "Lina Assi",
+      "source": "Convergence",
+      "published_at": "2026-12-18T15:48:46+00:00",
+      "content_excerpt": "The movement for Palestinian rights was an early target of the Trump administration’s efforts to curtail civil liberties, aided by the previous administration’s contempt for anti-genocide protesters and universities’ capitulation to punish their students. At Palestine Legal, we have been supporting the organizations and individuals at the center of these attacks, and we have been documenting the… Source",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/ebe6471451658117d43ab5c2.json"
+    },
+    {
+      "id": "1d403581e89280d3fcaf23b3",
+      "title": "Epstein Files: In Major Rebuke, Congress Overturns Trump Veto, Forcing Release of Millions of Pages",
+      "url": "https://www.democracynow.org/2026/12/18/epstein_files_transparency_act",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-18T15:44:16+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : The House and the Senate have overwhelmingly voted to overturn President Trump’s veto of a new Epstein Files Transparency Act — the House vote 415 to 5, the Senate 98 to 1. It marked just the second time Congress overrode a Trump veto. The legislation compels the Justice Department to release more files from the investigation. We’re talking millions of pages on the late convicted sex offender Jeffrey Epstein. Lawmakers say more than 2 million pages of records have still not been released. The bill would also allow Epstein survivors, state attorneys general and members of Congress to sue the Justice Department for failing to meet the first Epstein Files Transparency Act’s requirements. Democratic Congresswoman Teres",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/1d403581e89280d3fcaf23b3.json"
+    },
+    {
+      "id": "e881dde52637f094eee00d9c",
+      "title": "Lutnick Grilled over Nvidia, Chip Export Policy & Cantor Fitzgerald Conflict of Interest",
+      "url": "https://www.democracynow.org/2026/12/18/lutnick_grilled",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-18T15:44:16+00:00",
+      "content_excerpt": "Lawmakers in Congress are calling for Commerce Secretary Howard Lutnick to resign over his handling of export controls on advanced AI chips. Lutnick was grilled for hours Thursday when he testified before the Senate Banking Committee. At the center of the controversy is how restricted chips made by Nvidia may have ended up in China, part of a larger scandal over Nvidia CEO Jensen Huang’s extramarital affair with the former head of the Singapore-based company Megaspeed who is accused of spying for Beijing. Douglas Pasternak, the research director of Public Citizen’s Trump Accountability Project, says the Senate hearing exposed Lutnick as unqualified for his job. “He seemed to not understand the difference between U.S. government policy and corporate policy,” says Pasternak. “What Howard Lut",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/e881dde52637f094eee00d9c.json"
+    },
+    {
+      "id": "587514f13985cfd01753f4f6",
+      "title": "Why I Became a Conscientious Objector: Air Force 2nd Lt. Alejandro Muniz on Iran War & Minab Bombing",
+      "url": "https://www.democracynow.org/2026/12/18/alejandro_muniz",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-18T15:44:16+00:00",
+      "content_excerpt": "“Anyone can be antiwar,” says Alejandro Muniz, the first known conscientious objector of the U.S. war on Iran, who was honorably discharged this week from the U.S. Air Force. “It’s OK for your views to develop and evolve over time, as they did for me.” Muniz, who is from Texas, says he had already changed his mind about training to become a pilot due to the Trump administration’s immigration crackdown. After moving into an intelligence role, he says the U.S. bombing of an elementary school in Minab, Iran, on the first day of the war convinced him that he did not want to continue in the military. “That really, really forced me to reflect on what it is I thought we were doing, and for who, right? I mean, it didn’t feel like we were doing it for anyone here back home. It didn’t feel like we w",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/587514f13985cfd01753f4f6.json"
+    },
+    {
+      "id": "042b4ef8cd2900b44ed89b02",
+      "title": "Tricontinental needs you: The Fifty-First Newsletter (2026)",
+      "url": "https://mronline.org/2026/12/18/tricontinental-needs-you-the-fifty-first-newsletter-2026",
+      "author": "Vijay Prashad",
+      "source": "MR Online",
+      "published_at": "2026-12-18T14:53:04+00:00",
+      "content_excerpt": "Capitalism would lead us to believe that only markets, algorithms, and experts can decide our future. Yet the anti-colonial generation transformed literacy, health, and industry in remarkably short periods: proof that ordinary people can consciously make history. The post Tricontinental needs you: The Fifty-First Newsletter (2026) appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/042b4ef8cd2900b44ed89b02.json"
+    },
+    {
+      "id": "3d021d01ab9990e33a3a98e3",
+      "title": "Against Carceral Socialism",
+      "url": "https://tempestmag.org/2026/12/against-carceral-socialism",
+      "author": "brian bean and Andy M.",
+      "source": "Tempest",
+      "published_at": "2026-12-18T13:33:51+00:00",
+      "content_excerpt": "“The ideas of the ruling class are in every epoch the ruling ideas.” –Karl Marx C urrently, some leftists are arguing that the police keep us safe. People in the socialist movement who should know better are campaigning prominently for “carceral minimalism” in publications like Jacobin , while echoing reactionary talking points. At the core, they are projecting a vision of socialism that includes cops and cages: a carceral socialism. With that goal in mind, they see police and prison abolitionists as opponents to purge from the movement. Motivating the attack is an assumption that the politics of police abolition are bad for their primary political strategy of pursuing elected office in the Democratic party. This campaign is being carried out just years after the massive 2020 rebellion aga",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/3d021d01ab9990e33a3a98e3.json"
+    },
+    {
+      "id": "aefd85629092b1b3eea03fe1",
+      "title": "Collective Noun Marxism: Preliminary notes on the new edition of the Journal Das Argument",
+      "url": "https://mronline.org/2026/12/18/collective-noun-marxism-preliminary-notes-on-the-new-edition-of-the-journal-das-argument",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-18T13:02:56+00:00",
+      "content_excerpt": "In an irrational society, argument as a work of judgement beyond a mere ‘difference of opinion’ necessarily becomes critique. The post Collective Noun Marxism: Preliminary notes on the new edition of the Journal Das Argument appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/aefd85629092b1b3eea03fe1.json"
+    },
+    {
+      "id": "d1d0095e5dfe775e3425cc66",
+      "title": "The Trump administration smeared Alex Pretti. Now they’re defending his killer.",
+      "url": "https://mronline.org/2026/12/18/the-trump-administration-smeared-alex-pretti-now-theyre-defending-his-killer",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-18T12:02:16+00:00",
+      "content_excerpt": "After Alex Pretti was killed by federal agents, who shot him 10 times after he’d been disarmed, current White House Chief of Staff Stephen Miller called him “a would-be assassin.” The post The Trump administration smeared Alex Pretti. Now they’re defending his killer. appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/d1d0095e5dfe775e3425cc66.json"
+    },
+    {
+      "id": "5d7fefd6bb4db04179a906a0",
+      "title": "Nepali rights activists demand accountability for four peacekeepers killed in Syria by IDF",
+      "url": "https://mronline.org/2026/12/18/nepali-rights-activists-demand-accountability-for-four-peacekeepers-killed-in-syria-by-idf",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-18T12:02:16+00:00",
+      "content_excerpt": "The statement condemns Israel's Foreign Minister's remark on the December 16 attack and urges Nepal and the UN Secretary-General to take strict action against those responsible. The post Nepali rights activists demand accountability for four peacekeepers killed in Syria by IDF appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/5d7fefd6bb4db04179a906a0.json"
+    },
+    {
+      "id": "68f1147827eebed4e1e7c443",
+      "title": "Unequal exchange in Françafrique: the CFA franc, European imperialism, and the China question",
+      "url": "https://mronline.org/2026/12/18/unequal-exchange-in-francafrique-the-cfa-franc-european-imperialism-and-the-china-question",
+      "author": "Jason Hickel",
+      "source": "MR Online",
+      "published_at": "2026-12-18T10:56:56+00:00",
+      "content_excerpt": "‘The CFA franc, linked to the French monetary system, is a weapon of French domination. The French economy and, therefore, the French market capitalist bourgeoisie, builds its fortune on the backs of our people through this link, this monetary monopoly.’ — Thomas Sankara (Interview in Peuples noirs, peuples africains, 1985) The post Unequal exchange in Françafrique: the CFA franc, European imperialism, and the China question appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/68f1147827eebed4e1e7c443.json"
+    },
+    {
+      "id": "8e52baf561cfeb8cd4088a44",
+      "title": "How News on China Organises an Automated Newsroom",
+      "url": "https://thetricontinental.org/how-news-on-china-organises-an-automated-newsroom",
+      "author": "Authors and Editor",
+      "source": "[:en]THE TRICONTINENTAL[:es]TRICONTINENTAL[:]",
+      "published_at": "2026-12-18T09:15:00+00:00",
+      "content_excerpt": "Between 2020 and 2024, News on China (NoC), a newsletter published by the Dongsheng Collective, built an international readership for its coverage of developments in China from a Global South perspective. The newsletter covered topics often ignored by Western corporate media, with each issue bringing together short news items with headlines, brief summaries, and one or two links for further reading. By August 2024, however, the project was on hiatus. Its archive and accumulated editorial experience provided a foundation for revival, but the production workload that had made the newsletter difficult to sustain remained an obstacle. When the project was revived in December 2025, AI played a key role in reducing the human workload, according to a February 2026 account by Xiong Jie, secretary-",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/8e52baf561cfeb8cd4088a44.json"
+    },
+    {
+      "id": "93bca789fa538a2952d16c94",
+      "title": "Johanna Fernández",
+      "url": "https://tempestmag.org/2026/12/johanna-fernandez",
+      "author": "Kouros Esmaeli",
+      "source": "Tempest",
+      "published_at": "2026-12-18T07:44:23+00:00",
+      "content_excerpt": "J ohanna Fernández’s death in July 2026 was a shock and loss to many readers, admirers, and comrades of the historian, activist, and revolutionary—and to me personally as a friend of decades. In her final days, much like most of her adult life, Johanna was fighting the forces that had tried to silence her voice. Many tried to silence Johanna—none succeeded. And no one could ignore her. Johanna was at once acclaimed and awarded by leading public bodies and academic institutions while fighting to overcome the myriad ways that she was being silenced by them. Johanna showed the world how to be a historian and a revolutionary at the same time, never compromising one for the exigencies of the other. She did this on her own grounds, with her own perspective, and without compromising her principle",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/93bca789fa538a2952d16c94.json"
+    },
     {
       "id": "0113bb49e5af27abc44a16e0",
       "title": "2026 BT Live Year-End Special",
@@ -21,246 +306,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/0113bb49e5af27abc44a16e0.json"
-    },
-    {
-      "id": "c465e933aea8127a335a3443",
-      "title": "The new face of Israeli violence",
-      "url": "https://mondoweiss.net/2026/12/the-new-face-of-israeli-violence",
-      "author": "Abdaljawad Omar",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-17T21:52:56+00:00",
-      "content_excerpt": "Israel's new government promises a break with the past, but its real ambition is to restore international legitimacy to the machinery of occupation, apartheid, and genocide.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/c465e933aea8127a335a3443.json"
-    },
-    {
-      "id": "60ed6e5784592ffd068423c6",
-      "title": "Alex Pretti Was Shot in the Heart & Back: Minnesota Prosecutor Details Killing by Border Agent",
-      "url": "https://www.democracynow.org/2026/12/17/alex_pretti_killer_charged",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-17T15:39:28+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. NERMEEN SHAIKH : Minnesota prosecutors announced charges in the killing of Alex Pretti on Tuesday, almost a year after the Veterans Affairs nurse was fatally shot during Operation Metro Surge, the federal immigration crackdown that flooded Minneapolis with 3,000 federal agents last winter. Hennepin County Attorney Mary Moriarty led the investigation and announced the charges against Border Patrol agent Jesus Ochoa. MARY MORIARTY : On the morning of January 24th, 2026, Alex Jeffrey Pretti, a member of our community, was shot and killed by federal agents. Alex was a 37-year-old intensive care nurse for the United States Department of Veteran Affairs. He was a beloved son and brother. It’s no surprise to anyone who loved him, knew ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/60ed6e5784592ffd068423c6.json"
-    },
-    {
-      "id": "9448756f3da16658e1f40550",
-      "title": "“They’re Here”: Filmmakers Laura Poitras & Rachel Mueller on State Terror & Minnesota ICE Crackdown",
-      "url": "https://www.democracynow.org/2026/12/17/theyre_here_laura_poitras_minneapolis",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-17T15:39:28+00:00",
-      "content_excerpt": "The new documentary short They’re Here , directed by Laura Poitras and Rachel Lauren Mueller, is set during the three-month period known as Operation Metro Surge, when the Trump administration deployed thousands of federal agents to Minnesota’s Twin Cities to carry out its anti-immigrant agenda. During what Mueller calls the “paramilitary occupation” of Minneapolis, “there were tanks that were rolling down my small residential street” and “tear gas that was floating above the roofs of the houses,” inspiring the “horror” documentary framing of They’re Here . “ ICE is everywhere. Their resources are unlimited. I mean, we say in the film that they have 70 billion [dollars], and we think that’s a conservative number. So, people need to be prepared, because it’s coming to communities across thi",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/9448756f3da16658e1f40550.json"
-    },
-    {
-      "id": "2315b345186219a3c887b347",
-      "title": "“Trump Just Turned Your 401k Into His Donors’ Bailout”: David Sirota on Private Equity’s Dream",
-      "url": "https://www.democracynow.org/2026/12/17/401k_wall_street_bailout",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-17T15:39:28+00:00",
-      "content_excerpt": "In what The Lever 's David Sirota calls a “bailout” for the private equity industry, President Donald Trump's Labor Department has finalized a rule to allow 401(k) retirement plans to include private equity and cryptocurrency investments. “The Labor Department’s rules were designed to make sure [that] this kind of opaque investment, high-fee risky investments, could not be put into your 401(k),” explains Sirota. But the new, more permissive regulation opens U.S. retirement accounts up to more dangerous, unproven investment sources. If Congress allows the rule to proceed uncontested, warns Sirota, the financial industry may set its sights on privatizing Social Security accounts next. “Wall Street wants more capital, and Social Security is the biggest pot of all.”",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/2315b345186219a3c887b347.json"
-    },
-    {
-      "id": "1b92a1f5340df3dc13879925",
-      "title": "Where is France going?",
-      "url": "https://mronline.org/2026/12/17/where-is-france-going",
-      "author": "John Mullen",
-      "source": "MR Online",
-      "published_at": "2026-12-17T14:35:41+00:00",
-      "content_excerpt": "The crucial 2027 Presidential campaign intensifies against a back drop of increased repression and continuing protests. Paris resident John Mullen assesses the current situation. The post Where is France going? appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/1b92a1f5340df3dc13879925.json"
-    },
-    {
-      "id": "6048fd2f9ef4770c43bee9b7",
-      "title": "Why climate models underestimate the risk of extreme weather",
-      "url": "https://mronline.org/2026/12/17/why-climate-models-underestimate-the-risk-of-extreme-weather",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-17T13:36:37+00:00",
-      "content_excerpt": "Dangerous heatwaves, flooding and droughts will be more intense and more frequent than expected in the coming years, new research suggests. The post Why climate models underestimate the risk of extreme weather appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/6048fd2f9ef4770c43bee9b7.json"
-    },
-    {
-      "id": "ed9a9685d10ae972c51d736b",
-      "title": "‘I’m done’: US Air Force pilot is first to receive honorable discharge as conscientious objector over Iran war",
-      "url": "https://breakthroughnews.org/2026/12/17/im-done-us-air-force-pilot-is-first-to-receive-honorable-discharge-as-conscientious-objector-over-iran-war",
-      "author": "Devin B. Martinez",
-      "source": "BT News",
-      "published_at": "2026-12-17T13:31:58+00:00",
-      "content_excerpt": "On December 15, the first honorable discharge in the wake of the US-Israeli war on Iran was granted by the United States Armed Forces. The US service member who filed as a conscientious objector is 2nd Lt. Alejandro Muniz. Airstrikes on the opening day of the war led him to confront his own eventual participation in war as a pilot-in-training. According to US federal law, a conscientious objector is anyone with a moral, ethical, or religious opposition to participating in war. If someone develops these views after they join the military, they may be eligible for an honorable discharge. “It feels good to live in accordance with your beliefs, it’s very affirming,” said Muniz in a video statement . “You have one life, so you probably want to spend it doing what you believe.” The Center for Co",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/ed9a9685d10ae972c51d736b.json"
-    },
-    {
-      "id": "9d8f3d968a7e071053c854d7",
-      "title": "Serbia explosives factory blast kills 14, injures over 1,700",
-      "url": "https://breakthroughnews.org/2026/12/17/serbia-explosives-factory-blast-kills-14-injures-over-1700",
-      "author": "Ana Vračar",
-      "source": "BT News",
-      "published_at": "2026-12-17T13:31:58+00:00",
-      "content_excerpt": "A large blast at the Prva Iskra explosives factory near Belgrade on December 12, 2026, killed 14 people and injured over 1,700. Several theories have surfaced regarding the background of the event, with some alleging interference from abroad, including from Israel and the Russian Federation. The trigger of the explosion, however, remains unconfirmed. On the other hand, a strong link has been established to the over-amassing of the company’s products in inadequate conditions. Reports by Balkan Insight show that warnings about the amount of explosives regularly sitting on Prva Iskra’s premises while awaiting export have been known for at least a year, with no significant intervention by the authorities. Read more: Croatians demand their government stop importing toxic waste Prva Iskra’s lead",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/9d8f3d968a7e071053c854d7.json"
-    },
-    {
-      "id": "9d102f09f8b88db244f48818",
-      "title": "NAZA, West Bank settler violence documentary shortlisted for Oscar",
-      "url": "https://mronline.org/2026/12/17/naza-west-bank-settler-violence-documentary-shortlisted-for-oscar",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-17T12:42:30+00:00",
-      "content_excerpt": "The Oscar-shortlisted documentary features Israeli soldiers' testimonies detailing the use of artificial intelligence in the mass killing of Palestinians in Gaza. The post NAZA, West Bank settler violence documentary shortlisted for Oscar appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/9d102f09f8b88db244f48818.json"
-    },
-    {
-      "id": "15d80ebcde4a85be97f7bf60",
-      "title": "The Cross, the custody, and the constitution: NIA, UAPA, and the judicial murder of dissent in India",
-      "url": "https://mronline.org/2026/12/17/the-cross-the-custody-and-the-constitution-nia-uapa-and-the-judicial-murder-of-dissent-in-india",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-17T11:40:40+00:00",
-      "content_excerpt": "On 7 December 2026 Vishal Singh, a 35-year-old documentary filmmaker from Mathura, died in Lucknow District Jail. He was an undertrial in the Lucknow Conspiracy Case, arrested by the NIA in late June 2025 under UAPA. He had kidney failure. The post The Cross, the custody, and the constitution: NIA, UAPA, and the judicial murder of dissent in India appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/15d80ebcde4a85be97f7bf60.json"
-    },
-    {
-      "id": "c4b9e08bc07a0bce671ba9d0",
-      "title": "Israeli soldiers admit using Palestinian teenager as bait before killing him",
-      "url": "https://mronline.org/2026/12/17/israeli-soldiers-admit-using-palestinian-teenager-as-bait-before-killing-him",
-      "author": "Quds News Network",
-      "source": "MR Online",
-      "published_at": "2026-12-17T10:39:19+00:00",
-      "content_excerpt": "Israeli soldiers used a Palestinian teenager as bait in Jabalia until one shot him dead, an Israeli outlet reveals. The post Israeli soldiers admit using Palestinian teenager as bait before killing him appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/c4b9e08bc07a0bce671ba9d0.json"
-    },
-    {
-      "id": "05edd825fc7ca21d62812fb7",
-      "title": "Colombia cuts ties with Cuba and Nicaragua in alignment with US foreign policy",
-      "url": "https://breakthroughnews.org/2026/12/17/colombia-cuts-ties-with-cuba-and-nicaragua-in-alignment-with-us-foreign-policy",
-      "author": "BreakThrough News",
-      "source": "BT News",
-      "published_at": "2026-12-17T03:25:58+00:00",
-      "content_excerpt": "A few hours ago, Colombia’s far-right president, Abelardo de la Espriella, announced that he would sever diplomatic relations with Cuba and Nicaragua, making good on a promise he had made during his election campaign. In a video, De la Espriella announced that the measure is due to his government’s refusal to maintain diplomatic relations “with authoritarian regimes”: “This decision stems from my democratic convictions and the obligation to remain consistent with the principles that guide our foreign policy. Colombia will have no relations whatsoever with authoritarian regimes.” The Cuban ambassador to Colombia, Carlos de Céspedes, said of the Colombian government’s decision: “I am grateful to all Colombians. Continue to trust in Cuba. Cuba will always hold you in its heart.” When asked fo",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/05edd825fc7ca21d62812fb7.json"
-    },
-    {
-      "id": "e49d0916c63d05c9e0f7f3a9",
-      "title": "G20 adopts declaration amid divisions over wars, trade, and US coercion",
-      "url": "https://breakthroughnews.org/2026/12/16/g20-adopts-declaration-amid-divisions-over-wars-trade-and-us-coercion",
-      "author": "Abdul Rahman",
-      "source": "BT News",
-      "published_at": "2026-12-16T23:39:33+00:00",
-      "content_excerpt": "The two-day summit of the world’s top 20 economies concluded in Miami, United States, on Tuesday, December 15, with the adoption of a joint “ Doral Declaration ” emphasizing the need to end “ongoing wars and conflicts” and “unnecessary restrictions” on global trade. Several member countries, however, raised their dissent to the joint declaration for its failure to mention the impact of the wars on people, climate change, and the coercive use of energy. Brazil refused to sign the declaration, accusing the US of using energy resources as a tool for coercion particularly against Cuba and failing to mention climate change. The G20 summit, hosted by the US, also invited criticism from some of the participants over the absence of one of the founding members, South Africa. Donald Trump’s administ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/e49d0916c63d05c9e0f7f3a9.json"
-    },
-    {
-      "id": "a37f19deeb46cc88c2e42dd0",
-      "title": "Nvidia vs. Anthropic: Who’s really winning the chip war?",
-      "url": "https://breakthroughnews.org/2026/12/16/nvidia-vs-anthropic-whos-really-winning-the-chip-war",
-      "author": "Amanda Yee",
-      "source": "BT News",
-      "published_at": "2026-12-16T22:37:38+00:00",
-      "content_excerpt": "What’s really behind the Nvidia “Chinese spy” scandal? Geopolitical analyst Arnaud Bertrand joins Amanda Yee this week to break down the real power struggle behind Jensen Huang’s brief ouster as Nvidia CEO, his Senate Banking Committee grilling, and the battle over US chip export controls on China. While mainstream headlines focused on tabloid drama involving Alice Huang and Megaspeed, Bertrand explains how Anthropic CEO Dario Amodei has been a major force behind Washington’s tech war on China, from helping to architect Biden’s export controls to funneling millions of dollars of dark money toward lobbying efforts in his favor. While Anthropic may have won in the short term, Bertrand explains how Washington’s chip restrictions to slow down China’s tech development is yet another policy that",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/a37f19deeb46cc88c2e42dd0.json"
-    },
-    {
-      "id": "bc618d9107bd8f947f10eefe",
-      "title": "Netanyahu’s out: why Gadi Eisenkot is no ‘reset’ for Israel",
-      "url": "https://breakthroughnews.org/2026/12/16/netanyahus-out-why-gadi-eisenkot-is-no-reset-for-israel",
-      "author": "Zoe Alexandra",
-      "source": "BT News",
-      "published_at": "2026-12-16T20:48:36+00:00",
-      "content_excerpt": "Israel just swapped Benjamin Netanyahu for the general behind the Dahiya doctrine, and European leaders and liberal Zionists are calling it a fresh start. Prime Minister Gadi Eisenkot’s cabinet has West Bank settler champion Avigdor Lieberman heading the army and Yair Lapid, who just called charges of genocide in Gaza “blood libel,” in charge of foreign policy. Israeli strikes haven’t stopped killing Palestinians in Gaza, and Netanyahu’s supporters are in the streets chanting “Death to Arabs” in protest. Layan Fuleihan, education director at The People’s Forum and co-host of The Socialist Program, joins Rania Khalek and Zoe Alexandra to unpack the makeover in Tel Aviv. She explains why relief is only the vibe for Israel’s supporters, not Palestinians, and why the real new chapter is the gl",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/bc618d9107bd8f947f10eefe.json"
-    },
-    {
-      "id": "836e804ef6d4f65106b94bad",
-      "title": "A new Israeli government takes its role in the genocide in Gaza",
-      "url": "https://mondoweiss.net/2026/12/a-new-israeli-government-takes-its-role-in-the-genocide-in-gaza",
-      "author": "Tareq S. Hajjaj",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-16T20:28:08+00:00",
-      "content_excerpt": "A newborn delivered from his dead mother in Gaza reflects the relentless violence Palestinians continue to endure under every Israeli government, past and present.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/836e804ef6d4f65106b94bad.json"
     }
   ]
 }
