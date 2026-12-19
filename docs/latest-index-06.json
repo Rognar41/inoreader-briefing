@@ -1,12 +1,147 @@
 {
-  "generated_at": "2026-12-18T22:59:08.841054+00:00",
-  "generated_at_jst": "2026-12-19T07:59:08.841054+09:00",
-  "period_start": "2026-12-17T16:59:08.841054+00:00",
+  "generated_at": "2026-12-19T22:26:55.983027+00:00",
+  "generated_at_jst": "2026-12-20T07:26:55.983027+09:00",
+  "period_start": "2026-12-18T16:26:55.983027+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 20,
+  "article_count": 14,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "a20a55fa937014edb6a5f478",
+      "title": "Students fight to protect public education in India amid push for privatization",
+      "url": "https://breakthroughnews.org/2026/12/19/students-fight-to-protect-public-education-in-india-amid-push-for-privatization",
+      "author": "Abdul Rahman",
+      "source": "BT News",
+      "published_at": "2026-12-19T19:38:16+00:00",
+      "content_excerpt": "Thousands of students and youth in India, under the banner of the left-oriented Students Federation of India (SFI), have launched a national movement to save public education in the country and to press for the recognition of the fundamental right to education for all. Mass gatherings such as public conventions, meetings and rallies are being taken out in different parts of the country to build a general public awareness about the rising number of public schools being shut by the successive governments at a time when millions of children are still out of school. The SFI has already carried out public meetings and organized conventions in dozens of states and plans to intensify the struggle in the coming days by marching to education ministries across the states, Aishe Ghosh, one of the lea",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/a20a55fa937014edb6a5f478.json"
+    },
+    {
+      "id": "1e815fa23ea77cafd265d980",
+      "title": "Book Review: How Jewish thinkers came to reject Israel’s colonial project",
+      "url": "https://mondoweiss.net/2026/12/book-review-how-jewish-thinkers-came-to-reject-israels-colonial-project",
+      "author": "Ramona Wadi",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-19T15:48:11+00:00",
+      "content_excerpt": "In 'Anti-Zionism: A Jewish History,' Benjamin Moser traces the stories of Jewish thinkers and activists who came to reject Zionism and oppose the state of Israel.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/1e815fa23ea77cafd265d980.json"
+    },
+    {
+      "id": "41b8e93000a8d3456fc12298",
+      "title": "Egypt in the Imperialist Strait: From the decline of Arab hegemony to the reproduction of dependency in Global capitalism",
+      "url": "https://mronline.org/2026/12/19/egypt-in-the-imperialist-strait-from-the-decline-of-arab-hegemony-to-the-reproduction-of-dependency-in-global-capitalism",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-19T14:18:02+00:00",
+      "content_excerpt": "The future of the Egyptian people depends on the capacity of social forces—workers, peasants, women and intellectuals—to build a democratic, egalitarian and anti-colonial alternative. The experience of 2011 demonstrated that this potential exists. The post Egypt in the Imperialist Strait: From the decline of Arab hegemony to the reproduction of dependency in Global capitalism appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/41b8e93000a8d3456fc12298.json"
+    },
+    {
+      "id": "aeb386f3d3707416b7119c53",
+      "title": "Corporate democrats and media want to ‘train’ ICE, not abolish it",
+      "url": "https://mronline.org/2026/12/19/corporate-democrats-and-media-want-to-train-ice-not-abolish-it",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-19T13:15:53+00:00",
+      "content_excerpt": "Of the 12 federal agencies and departments respondents were asked about in a recent Pew Research Center survey, ICE was liked the least—it’s now less popular with Americans than the Internal Revenue Service. The post Corporate democrats and media want to ‘train’ ICE, not abolish it appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/aeb386f3d3707416b7119c53.json"
+    },
+    {
+      "id": "c24165497f334f4e77d8fbc6",
+      "title": "International coalition of lawyers groups urges U.S. court to dismiss case against Nicolás Maduro and Cilia Flores",
+      "url": "https://mronline.org/2026/12/19/international-coalition-of-lawyers-groups-urges-u-s-court-to-dismiss-case-against-nicolas-maduro-and-cilia-flores",
+      "author": "Struggle-La Lucha",
+      "source": "MR Online",
+      "published_at": "2026-12-19T12:17:33+00:00",
+      "content_excerpt": "Amicus ‘friend of the court’ brief argues U.S. in violation of sovereign equality of states and prohibition on use of force under the UN Charter. The post International coalition of lawyers groups urges U.S. court to dismiss case against Nicolás Maduro and Cilia Flores appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c24165497f334f4e77d8fbc6.json"
+    },
+    {
+      "id": "68ccd06b09b176beccad203c",
+      "title": "Kremlin warns Canada not to provide Zelensky with enriched Uranium for nuclear weapons (and Prime Minister Carney not to enrich himself)",
+      "url": "https://mronline.org/2026/12/19/kremlin-warns-canada-not-to-provide-zelensky-with-enriched-uranium-for-nuclear-weapons-and-prime-minister-carney-not-to-enrich-himself",
+      "author": "John Helmer",
+      "source": "MR Online",
+      "published_at": "2026-12-19T11:11:50+00:00",
+      "content_excerpt": "“I think that if Russia sees any movement towards Kiev acquiring nuclear weapons, this will become a reason for a military response from Moscow,” the interlocutor believes. “Neither the United States nor Europe needs Ukraine as a country possessing nuclear weapons.” The post Kremlin warns Canada not to provide Zelensky with enriched Uranium for nuclear weapons (and Prime Minister Carney not to enrich himself) appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/68ccd06b09b176beccad203c.json"
+    },
+    {
+      "id": "ddd947f7ea5b831da62e97e1",
+      "title": "Israel’s ‘government of change’ is a grand illusion. Its job is to rebrand genocide",
+      "url": "https://mronline.org/2026/12/19/israels-government-of-change-is-a-grand-illusion-its-job-is-to-rebrand-genocide",
+      "author": "Jonathan Cook",
+      "source": "MR Online",
+      "published_at": "2026-12-19T10:07:35+00:00",
+      "content_excerpt": "The idea that Eisenkot is ushering in any kind of meaningful change-or that the Israeli Jewish public has seen the error of its genocidal ways-is utterly delusional. The post Israel’s ‘government of change’ is a grand illusion. Its job is to rebrand genocide appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/ddd947f7ea5b831da62e97e1.json"
+    },
+    {
+      "id": "d4b6466dbd268ec395061871",
+      "title": "Iran, Hezbollah, Yemen: how Washington’s 2026 gamble backfired",
+      "url": "https://breakthroughnews.org/2026/12/18/iran-hezbollah-yemen-how-washingtons-2026-gamble-backfired",
+      "author": "Rania Khalek",
+      "source": "BT News",
+      "published_at": "2026-12-19T00:35:53+00:00",
+      "content_excerpt": "Ten months after the US and Israel went to war on Iran, Tehran announced its forces have orders to strike US warships enforcing the naval blockade. The Islamic Republic hasn’t broken; Séamus Malekafzali joins Rania Khalek and Zoe Alexandra for BT Live’s final show of 2026 to unpack why Washington’s plan to force a Venezuela-style capitulation in Iran never came to be. Malekafzali breaks down the internal fight in Tehran between diplomacy and an IRGC eager to escalate, why past plans to break the blockade were scrapped, and whether this time may be different. In Lebanon, he unpacks Washington’s push to use a “completely weak” government to do what Israel couldn’t: disarm Hezbollah – and how close it brings the country to civil war. On Saudi Arabia’s escalating war on Yemen, Malekafzali says",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/d4b6466dbd268ec395061871.json"
+    },
+    {
+      "id": "f97a78caa7c45c7325c17ccd",
+      "title": "Thousands protest against Saied marking 16 years since Tunisian revolution",
+      "url": "https://breakthroughnews.org/2026/12/18/thousands-protest-against-saied-marking-16-years-since-tunisian-revolution",
+      "author": "Nicholas Mwangi",
+      "source": "BT News",
+      "published_at": "2026-12-18T23:32:07+00:00",
+      "content_excerpt": "On Thursday, December 17, thousands of Tunisians marched through central Tunis against President Kais Saied’s government, marking 16 years since the 2010 revolution. Protesters called for greater political freedom, social justice, and better living conditions. The demonstration brought together trade unions, civil society organizations, and political parties. It was organized under the Joint Civil Society Coordination Framework, bringing together national organizations and associations, including the Tunisian General Labour Union (UGTT). The march began outside the UGTT headquarters at Mohamed Ali Square before proceeding towards Habib Bourguiba Avenue, the historic center of political demonstrations in Tunis. The mobilization follows a growing opposition to Saied, who has faced mounting c",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/f97a78caa7c45c7325c17ccd.json"
+    },
     {
       "id": "c5c757caf8286c3ae99aa8fa",
       "title": "Israel kills four Nepalese UN peacekeepers in southern Syria",
@@ -81,231 +216,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/92e5431d456f507ef6dc40b5.json"
-    },
-    {
-      "id": "b75612dd1c86e8ea71d1e832",
-      "title": "Israel’s right-wing fight over Jewish democracy",
-      "url": "https://mondoweiss.net/2026/12/israels-right-wing-fight-over-jewish-democracy",
-      "author": "Jonathan Ofir",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-18T16:25:47+00:00",
-      "content_excerpt": "Despite the animosity directed at the new Eisenkot government, the protests currently rocking Israel reveal that Zionism's core value is Jewish supremacy and that Palestinians are the real target.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/b75612dd1c86e8ea71d1e832.json"
-    },
-    {
-      "id": "665756eae71665aae9bbe610",
-      "title": "How Teachers & Students at Olney High School Fought The Cuts",
-      "url": "https://convergencemag.com/articles/how-teachers-students-at-olney-high-school-fought-the-cuts",
-      "author": "Hanako Franz",
-      "source": "Convergence",
-      "published_at": "2026-12-18T15:48:46+00:00",
-      "content_excerpt": "On April 23rd, 2026, 30 teachers, counselors, students, and parents stood together at the back of Philadelphia’s school board meeting wearing blue and holding signs. A few weeks into our fight to stop the district from cutting 17 positions at our school, we had the largest group in the crowd. As the board president said that public comment was closed, Elianny, a senior at our school… Source",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/665756eae71665aae9bbe610.json"
-    },
-    {
-      "id": "ebe6471451658117d43ab5c2",
-      "title": "Advancing Dissent: The Fight for Palestine and Civil Society in the face of Trump Authoritarianism",
-      "url": "https://convergencemag.com/articles/advancing-dissent-the-fight-for-palestine-and-civil-society-in-the-face-of-trump-authoritarianism",
-      "author": "Lina Assi",
-      "source": "Convergence",
-      "published_at": "2026-12-18T15:48:46+00:00",
-      "content_excerpt": "The movement for Palestinian rights was an early target of the Trump administration’s efforts to curtail civil liberties, aided by the previous administration’s contempt for anti-genocide protesters and universities’ capitulation to punish their students. At Palestine Legal, we have been supporting the organizations and individuals at the center of these attacks, and we have been documenting the… Source",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/ebe6471451658117d43ab5c2.json"
-    },
-    {
-      "id": "1d403581e89280d3fcaf23b3",
-      "title": "Epstein Files: In Major Rebuke, Congress Overturns Trump Veto, Forcing Release of Millions of Pages",
-      "url": "https://www.democracynow.org/2026/12/18/epstein_files_transparency_act",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-18T15:44:16+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : The House and the Senate have overwhelmingly voted to overturn President Trump’s veto of a new Epstein Files Transparency Act — the House vote 415 to 5, the Senate 98 to 1. It marked just the second time Congress overrode a Trump veto. The legislation compels the Justice Department to release more files from the investigation. We’re talking millions of pages on the late convicted sex offender Jeffrey Epstein. Lawmakers say more than 2 million pages of records have still not been released. The bill would also allow Epstein survivors, state attorneys general and members of Congress to sue the Justice Department for failing to meet the first Epstein Files Transparency Act’s requirements. Democratic Congresswoman Teres",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/1d403581e89280d3fcaf23b3.json"
-    },
-    {
-      "id": "e881dde52637f094eee00d9c",
-      "title": "Lutnick Grilled over Nvidia, Chip Export Policy & Cantor Fitzgerald Conflict of Interest",
-      "url": "https://www.democracynow.org/2026/12/18/lutnick_grilled",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-18T15:44:16+00:00",
-      "content_excerpt": "Lawmakers in Congress are calling for Commerce Secretary Howard Lutnick to resign over his handling of export controls on advanced AI chips. Lutnick was grilled for hours Thursday when he testified before the Senate Banking Committee. At the center of the controversy is how restricted chips made by Nvidia may have ended up in China, part of a larger scandal over Nvidia CEO Jensen Huang’s extramarital affair with the former head of the Singapore-based company Megaspeed who is accused of spying for Beijing. Douglas Pasternak, the research director of Public Citizen’s Trump Accountability Project, says the Senate hearing exposed Lutnick as unqualified for his job. “He seemed to not understand the difference between U.S. government policy and corporate policy,” says Pasternak. “What Howard Lut",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/e881dde52637f094eee00d9c.json"
-    },
-    {
-      "id": "587514f13985cfd01753f4f6",
-      "title": "Why I Became a Conscientious Objector: Air Force 2nd Lt. Alejandro Muniz on Iran War & Minab Bombing",
-      "url": "https://www.democracynow.org/2026/12/18/alejandro_muniz",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-18T15:44:16+00:00",
-      "content_excerpt": "“Anyone can be antiwar,” says Alejandro Muniz, the first known conscientious objector of the U.S. war on Iran, who was honorably discharged this week from the U.S. Air Force. “It’s OK for your views to develop and evolve over time, as they did for me.” Muniz, who is from Texas, says he had already changed his mind about training to become a pilot due to the Trump administration’s immigration crackdown. After moving into an intelligence role, he says the U.S. bombing of an elementary school in Minab, Iran, on the first day of the war convinced him that he did not want to continue in the military. “That really, really forced me to reflect on what it is I thought we were doing, and for who, right? I mean, it didn’t feel like we were doing it for anyone here back home. It didn’t feel like we w",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/587514f13985cfd01753f4f6.json"
-    },
-    {
-      "id": "042b4ef8cd2900b44ed89b02",
-      "title": "Tricontinental needs you: The Fifty-First Newsletter (2026)",
-      "url": "https://mronline.org/2026/12/18/tricontinental-needs-you-the-fifty-first-newsletter-2026",
-      "author": "Vijay Prashad",
-      "source": "MR Online",
-      "published_at": "2026-12-18T14:53:04+00:00",
-      "content_excerpt": "Capitalism would lead us to believe that only markets, algorithms, and experts can decide our future. Yet the anti-colonial generation transformed literacy, health, and industry in remarkably short periods: proof that ordinary people can consciously make history. The post Tricontinental needs you: The Fifty-First Newsletter (2026) appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/042b4ef8cd2900b44ed89b02.json"
-    },
-    {
-      "id": "3d021d01ab9990e33a3a98e3",
-      "title": "Against Carceral Socialism",
-      "url": "https://tempestmag.org/2026/12/against-carceral-socialism",
-      "author": "brian bean and Andy M.",
-      "source": "Tempest",
-      "published_at": "2026-12-18T13:33:51+00:00",
-      "content_excerpt": "“The ideas of the ruling class are in every epoch the ruling ideas.” –Karl Marx C urrently, some leftists are arguing that the police keep us safe. People in the socialist movement who should know better are campaigning prominently for “carceral minimalism” in publications like Jacobin , while echoing reactionary talking points. At the core, they are projecting a vision of socialism that includes cops and cages: a carceral socialism. With that goal in mind, they see police and prison abolitionists as opponents to purge from the movement. Motivating the attack is an assumption that the politics of police abolition are bad for their primary political strategy of pursuing elected office in the Democratic party. This campaign is being carried out just years after the massive 2020 rebellion aga",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/3d021d01ab9990e33a3a98e3.json"
-    },
-    {
-      "id": "aefd85629092b1b3eea03fe1",
-      "title": "Collective Noun Marxism: Preliminary notes on the new edition of the Journal Das Argument",
-      "url": "https://mronline.org/2026/12/18/collective-noun-marxism-preliminary-notes-on-the-new-edition-of-the-journal-das-argument",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-18T13:02:56+00:00",
-      "content_excerpt": "In an irrational society, argument as a work of judgement beyond a mere ‘difference of opinion’ necessarily becomes critique. The post Collective Noun Marxism: Preliminary notes on the new edition of the Journal Das Argument appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/aefd85629092b1b3eea03fe1.json"
-    },
-    {
-      "id": "d1d0095e5dfe775e3425cc66",
-      "title": "The Trump administration smeared Alex Pretti. Now they’re defending his killer.",
-      "url": "https://mronline.org/2026/12/18/the-trump-administration-smeared-alex-pretti-now-theyre-defending-his-killer",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-18T12:02:16+00:00",
-      "content_excerpt": "After Alex Pretti was killed by federal agents, who shot him 10 times after he’d been disarmed, current White House Chief of Staff Stephen Miller called him “a would-be assassin.” The post The Trump administration smeared Alex Pretti. Now they’re defending his killer. appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/d1d0095e5dfe775e3425cc66.json"
-    },
-    {
-      "id": "5d7fefd6bb4db04179a906a0",
-      "title": "Nepali rights activists demand accountability for four peacekeepers killed in Syria by IDF",
-      "url": "https://mronline.org/2026/12/18/nepali-rights-activists-demand-accountability-for-four-peacekeepers-killed-in-syria-by-idf",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-18T12:02:16+00:00",
-      "content_excerpt": "The statement condemns Israel's Foreign Minister's remark on the December 16 attack and urges Nepal and the UN Secretary-General to take strict action against those responsible. The post Nepali rights activists demand accountability for four peacekeepers killed in Syria by IDF appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/5d7fefd6bb4db04179a906a0.json"
-    },
-    {
-      "id": "68f1147827eebed4e1e7c443",
-      "title": "Unequal exchange in Françafrique: the CFA franc, European imperialism, and the China question",
-      "url": "https://mronline.org/2026/12/18/unequal-exchange-in-francafrique-the-cfa-franc-european-imperialism-and-the-china-question",
-      "author": "Jason Hickel",
-      "source": "MR Online",
-      "published_at": "2026-12-18T10:56:56+00:00",
-      "content_excerpt": "‘The CFA franc, linked to the French monetary system, is a weapon of French domination. The French economy and, therefore, the French market capitalist bourgeoisie, builds its fortune on the backs of our people through this link, this monetary monopoly.’ — Thomas Sankara (Interview in Peuples noirs, peuples africains, 1985) The post Unequal exchange in Françafrique: the CFA franc, European imperialism, and the China question appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/68f1147827eebed4e1e7c443.json"
-    },
-    {
-      "id": "8e52baf561cfeb8cd4088a44",
-      "title": "How News on China Organises an Automated Newsroom",
-      "url": "https://thetricontinental.org/how-news-on-china-organises-an-automated-newsroom",
-      "author": "Authors and Editor",
-      "source": "[:en]THE TRICONTINENTAL[:es]TRICONTINENTAL[:]",
-      "published_at": "2026-12-18T09:15:00+00:00",
-      "content_excerpt": "Between 2020 and 2024, News on China (NoC), a newsletter published by the Dongsheng Collective, built an international readership for its coverage of developments in China from a Global South perspective. The newsletter covered topics often ignored by Western corporate media, with each issue bringing together short news items with headlines, brief summaries, and one or two links for further reading. By August 2024, however, the project was on hiatus. Its archive and accumulated editorial experience provided a foundation for revival, but the production workload that had made the newsletter difficult to sustain remained an obstacle. When the project was revived in December 2025, AI played a key role in reducing the human workload, according to a February 2026 account by Xiong Jie, secretary-",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/8e52baf561cfeb8cd4088a44.json"
-    },
-    {
-      "id": "93bca789fa538a2952d16c94",
-      "title": "Johanna Fernández",
-      "url": "https://tempestmag.org/2026/12/johanna-fernandez",
-      "author": "Kouros Esmaeli",
-      "source": "Tempest",
-      "published_at": "2026-12-18T07:44:23+00:00",
-      "content_excerpt": "J ohanna Fernández’s death in July 2026 was a shock and loss to many readers, admirers, and comrades of the historian, activist, and revolutionary—and to me personally as a friend of decades. In her final days, much like most of her adult life, Johanna was fighting the forces that had tried to silence her voice. Many tried to silence Johanna—none succeeded. And no one could ignore her. Johanna was at once acclaimed and awarded by leading public bodies and academic institutions while fighting to overcome the myriad ways that she was being silenced by them. Johanna showed the world how to be a historian and a revolutionary at the same time, never compromising one for the exigencies of the other. She did this on her own grounds, with her own perspective, and without compromising her principle",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/93bca789fa538a2952d16c94.json"
-    },
-    {
-      "id": "0113bb49e5af27abc44a16e0",
-      "title": "2026 BT Live Year-End Special",
-      "url": "https://breakthroughnews.org/2026/12/17/2026-year-end-special",
-      "author": "BreakThrough News",
-      "source": "BT News",
-      "published_at": "2026-12-17T22:11:24+00:00",
-      "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/0113bb49e5af27abc44a16e0.json"
     }
   ]
 }

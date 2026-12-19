@@ -1,12 +1,147 @@
 {
-  "generated_at": "2026-12-18T22:59:08.841054+00:00",
-  "generated_at_jst": "2026-12-19T07:59:08.841054+09:00",
-  "period_start": "2026-12-17T16:59:08.841054+00:00",
+  "generated_at": "2026-12-19T22:26:55.983027+00:00",
+  "generated_at_jst": "2026-12-20T07:26:55.983027+09:00",
+  "period_start": "2026-12-18T16:26:55.983027+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 20,
+  "article_count": 15,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "d4b76ec733aed9efa7ef178e",
+      "title": "How Ben Passmore's 'Black Arms to Hold You Up' reconstructs history",
+      "url": "https://scalawagmagazine.org/2026/12/how-ben-passmores-black-arms-to-hold-you-up-reconstructs-history",
+      "author": "Will North",
+      "source": "Scalawag",
+      "published_at": "2026-12-19T21:12:07+00:00",
+      "content_excerpt": "Histories can be tricky things. In his storytelling and comic depictions, Passmore anticipates many of the inevitable criticisms that will be leveled at this project. And, in keeping with his manner of carrying the story with equal measures of humor and tragedy, he addresses each one. Read more via Scalawag : How Ben Passmore's 'Black Arms to Hold You Up' reconstructs history .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/d4b76ec733aed9efa7ef178e.json"
+    },
+    {
+      "id": "9237eee555ee7d69648c871e",
+      "title": "The Mine That Became Folkston — and the Mine That Wasn't",
+      "url": "https://scalawagmagazine.org/2026/12/the-mine-that-became-folkston-and-the-mine-that-wasnt",
+      "author": "Alexandra Edwards",
+      "source": "Scalawag",
+      "published_at": "2026-12-19T20:14:05+00:00",
+      "content_excerpt": "If you had driven out from Folkston, Georgia, in 1970, north on the road to nearby Burnt Fort with the fresh-cut timber on either side, you would have heard the mine before you saw it: a dredge and its mill floating on twenty-odd acres of brown water, running around the clock. Read more via Scalawag : The Mine That Became Folkston — and the Mine That Wasn't .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/9237eee555ee7d69648c871e.json"
+    },
+    {
+      "id": "c45b694da3077d383aa716f5",
+      "title": "DSA Denounces Escalating Imperialist Aggression Against Cuba’s Sovereignty / DSA denuncia la creciente agresión imperialista contra la soberanía de Cuba",
+      "url": "https://www.dsausa.org/statements/dsa-denounces-escalating-imperialist-aggression-against-cubas-sovereignty-dsa-denuncia-la-creciente-agresion-imperialista-contra-la-soberania-de-cuba",
+      "author": "DSA National Statements",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-19T19:39:43+00:00",
+      "content_excerpt": "The Democratic Socialists of America unequivocally condemns the Trump administration’s escalating threats to invade the Republic of Cuba . Led by Marco Rubio, this “Maximum Pressure” campaign has so far failed to crush Cuban self-determination and sovereignty, and so the US military is, once again, preparing to invade another country. DSA stands in unwavering solidarity with the Cuban people in the face of renewed threats to their sovereignty and territorial integrity. We must emphasize that the current illegal US fuel blockade of Cuba is already an act of war. The US military’s interception of fuel destined for Cuba is a form of collective punishment against the Cuban people, a cruel and illegal act aimed at strangling Cuban civil society. Medically vulnerable Cubans are dying daily due t",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/c45b694da3077d383aa716f5.json"
+    },
+    {
+      "id": "ce57f1931e1219b442fef256",
+      "title": "DSA’s Battle for an Affordable, Equitable San Francisco Continues",
+      "url": "https://democraticleft.dsausa.org/2026/12/19/dsas-battle-for-an-affordable-equitable-san-francisco-continues",
+      "author": "Democratic Left",
+      "source": "Democratic Left",
+      "published_at": "2026-12-19T18:21:43+00:00",
+      "content_excerpt": "San Francisco voters authorized a public bank in November — but results on ballot initiatives on affordable housing and increasing the power of San Francisco’s billionaire mayor were disappointing. The only path forward is organizing. The post DSA’s Battle for an Affordable, Equitable San Francisco Continues appeared first on Democratic Left .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/ce57f1931e1219b442fef256.json"
+    },
+    {
+      "id": "0d5fbc409d729f997df6c17a",
+      "title": "Israel’s New Government Is Based on an Illusory Agenda",
+      "url": "https://jacobin.com/2026/12/israel-eisenkot-government-gaza-lebanon",
+      "author": "Asaf Yakir",
+      "source": "Jacobin",
+      "published_at": "2026-12-19T16:52:18+00:00",
+      "content_excerpt": "In the first days after the formation of a new Israeli government under Gadi Eisenkot, the Israeli military launched multiple strikes inside Gaza that killed fifteen people. The victims included a pregnant woman, Rawya Abu Musa, who was killed alongside her husband, Tawfiq. Doctors at Nasser Hospital, which has also been repeatedly bombed by Israel, managed to save the life of Rawya’s baby, delivering him with an emergency C-section. The child was born with a piece of shrapnel in his back. When the Israeli president, Isaac Herzog, was interviewed on the BBC, he brushed aside criticism of the latest attacks, insisting that the victims were legitimate military targets: “They’re all terrorists.” Asked to comment on the killing of a pregnant woman, Herzog said that he had “no idea to that effe",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/0d5fbc409d729f997df6c17a.json"
+    },
+    {
+      "id": "eb721d4bcd8c3bca90533941",
+      "title": "The FBI Closely Watched Phil Ochs",
+      "url": "https://jacobin.com/2026/12/ochs-folk-leftism-fbi-surveillance",
+      "author": "Aaron J. Leonard",
+      "source": "Jacobin",
+      "published_at": "2026-12-19T14:37:52+00:00",
+      "content_excerpt": "The artist is first and foremost the reflection of his times, and his ability to stay a few steps ahead . . . is his contribution. — Phil Ochs Of all the iconic artists to emerge in the 1960s, Phil Ochs is singular in his embodiment of radical political activism and as an uncompromising adversary to injustice. It is no surprise, then, that he was a prime focus of J. Edgar Hoover and his Federal Bureau of Investigation (FBI), which kept a running file on him — previously releasing 213 heavily redacted pages. That release, however, was only a fraction of the file the Bureau had. Now, after a six-year wait, the National Archives, in response to this writer’s Freedom of Information Act filing, has released the complete 540 pages of Ochs’s file. (Their records show that some portions were destr",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/eb721d4bcd8c3bca90533941.json"
+    },
+    {
+      "id": "45ad533380a52a6cc3edff01",
+      "title": "Alex Pretti Murder Charges",
+      "url": "https://www.laprogressive.com/immigration-reform/alex-pretti-murder-charges",
+      "author": "Na Eng",
+      "source": "LA Progressive",
+      "published_at": "2026-12-19T14:30:46+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. A year after Operation Metro Surge, the largest immigration enforcement crackdown ever carried out, Minnesota prosecutors have brought murder charges against the federal agent who killed Alex Pretti, a nurse and ICE protester. The case brings fresh attention to the long campaign of cruelty by the Trump administration that continues unabated — and requires a serious public reckoning. With the incoming Democratic majority in Congress, and the oversight authority they will soon hold, it’s time to rein in ICE and the Department of Homeland Security and hold them all accountable. It was December 2025 when masked ICE officers in unmarked cars began roving the neighborhoods in my ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/45ad533380a52a6cc3edff01.json"
+    },
+    {
+      "id": "e31b631cc8f89aaa8669bb64",
+      "title": "France Is Sacrificing Free Speech to Shield Israel",
+      "url": "https://jacobin.com/2026/12/malm-hassan-palestine-speech-repression",
+      "author": "Christophe Domec",
+      "source": "Jacobin",
+      "published_at": "2026-12-19T13:56:59+00:00",
+      "content_excerpt": "On December 7, the town hall of Roubaix, northern France, was bathed in the colors of Palestine. The flag was projected onto the building in honor of Palestine errante , Rima Hassan’s new book telling her political and personal story of displacement. A child of the Nakba, Hassan is a member of the EU Parliament (MEP) and easily one of the most recognizable voices of the Palestine solidarity movement in Europe. A large crowd of supporters came out for her talk about her memoir. The event took place just a week after Hassan was convicted of “glorifying terrorism” for a post she made on X in March in which she relayed a quote by Kōzō Okamoto, a member of the Japanese Red Army who took part in the 1972 attacks on Tel Aviv airport, killing twenty-six people. Roubaix Mayor David Guiraud, who lik",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/e31b631cc8f89aaa8669bb64.json"
+    },
+    {
+      "id": "a7261baf822230bc812b0568",
+      "title": "Does God Still Matte",
+      "url": "https://www.laprogressive.com/science-and-religion/does-god-still-matter",
+      "author": "Peter McLaren",
+      "source": "LA Progressive",
+      "published_at": "2026-12-19T04:30:47+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Stephen C. Meyer, the Limits of Scientific Materialism, and the Possibility of Hope in an Age of Despair There are moments in human history when the question of God becomes more than a theological preoccupation or an intellectual diversion. I believe we are living through such a moment. The specter of a third world war hangs over humanity. Russia's war against Ukraine, the devastation of Gaza, the military confrontation involving Iran, Israel and the United States, and the widening geopolitical fractures across the globe have brought humanity perilously close to the abyss. The slaughter of civilians, the displacement of entire communities, the normalization of cruelty and t",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/a7261baf822230bc812b0568.json"
+    },
     {
       "id": "d18c34c579a9348097a5ff28",
       "title": "We Want Peace, but U.S. War on Cuba Requires an Americas-Wide Front Against U.S. Imperialism! — The Black Alliance for Peace",
@@ -96,216 +231,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/f7c26b47628ceb7177948bdc.json"
-    },
-    {
-      "id": "3ebc990d03daaefb78c30ac8",
-      "title": "Fascism Is Growing Inside of Neoliberalism",
-      "url": "https://jacobin.com/2026/12/review-said-filho-fascism-neoliberalism",
-      "author": "Catarina Príncipe",
-      "source": "Jacobin",
-      "published_at": "2026-12-18T16:01:04+00:00",
-      "content_excerpt": "Why, after half a century in which liberal democracy declared victory, is the far right advancing almost everywhere at once? And why now, when no transformative, organized left frightens capital, no mass strike wave shakes it, and no world war looms? Alfredo Saad-Filho’s Neoliberal Fascism refuses to dodge the question. His answer is clear: the far right is growing out of neoliberal capitalism itself. And what it breeds has a name the Left has often hesitated to use: fascism. This is not the 1920s and ’30s replayed, but a new variety adapted to financialized, globalized capitalism. Saad-Filho calls it neoliberal fascism. The book moves past merely describing experiences of authoritarianism or debating parallels with the interwar years. Its major contribution is to locate the authoritarian ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/3ebc990d03daaefb78c30ac8.json"
-    },
-    {
-      "id": "b1946cc6a5908f200cdc3900",
-      "title": "Should Nonprofit Workers Join a General Strike?",
-      "url": "https://convergencemag.com/articles/should-nonprofit-workers-join-a-general-strike",
-      "author": "",
-      "source": "Tag: Labor",
-      "published_at": "2026-12-18T15:45:18+00:00",
-      "content_excerpt": "Disclosure: This post contains affiliate links to Convergence’s Bookshop. 10% of purchases made through our bookshop support our movement media work. Featured images by Elizabet Wendt I went to a speed dating event recently and the topic of my job came up in several of the 6-minute mini-dates I had that night. Once I said I worked for a nonprofit, the man across from me would inevitably mention that I was “noble” or “compassionate.” Those exact perceptions of nonprofit workers leave many of us vulnerable to exploitation. We face long hours, brutal treatment, and minimal pay all because our work is in service to a mission instead of shareholders. Like decades of American workers have before them, nonprofit staff have turned to unions to improve their working conditions. Between 2022 and 202",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/b1946cc6a5908f200cdc3900.json"
-    },
-    {
-      "id": "15401dbcfc1b255e70c80978",
-      "title": "Lighting the Way — Your National Political Committee Newsletter",
-      "url": "https://www.dsausa.org/news/dec2026_npc_newsletter",
-      "author": "DSA National: NPC Dispatch and Newsletter",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-18T15:10:01+00:00",
-      "content_excerpt": "Enjoy your December National Political Committee (NPC) newsletter! This month, check out chapter wins across the country, sign up for trainings, get involved in the New Year, and more! Our NPC is an elected 27-person body (including both YDSA Co-Chairs) which functions as the board of directors of DSA. And to make sure you get our newsletters in your inbox, sign up here! Each one features action alerts, upcoming events, political education, and more. From the National Political Committee — Lighting the Way Fall Drive Extended to January 31st! Get Your Exclusive T-Shirt — and Join Us for 🎅Seasonal Phonebanks🦌 RSVP for Thursday 1/14/27 Talking to Non-Socialists Training Join the Socialist Forum Editorial Team! Applications due by Sunday 1/17/27 Sign Up to Contribute to DSA’s Member Magazine,",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/15401dbcfc1b255e70c80978.json"
-    },
-    {
-      "id": "19c51008a0377f918b123163",
-      "title": "The English Peasants’ Revolt Was a Very Modern Struggle",
-      "url": "https://jacobin.com/2026/12/english-peasant-revolt-greengrass-blakemore",
-      "author": "Martin Empson",
-      "source": "Jacobin",
-      "published_at": "2026-12-18T13:42:10+00:00",
-      "content_excerpt": "Two recent cultural events have renewed interest in the Great Peasants’ Revolt that took place in England in 1381. The first is the release of The Uprising , a movie directed by Paul Greengrass, which offers an entertaining and (in places) relatively accurate depiction of the rebellion. The second is the publication of A. K. Blakemore’s novel Doom Painting , which retells the story of the rebellion that shook England’s feudal ruling class to its very core, and saw a few of them lose their heads. The rebellion was extraordinary in its scale and scope. Today it is often remembered through the names of several of its leading participants: Jack Straw, Wat Tyler, and the radical preacher John Ball. Ball’s famous couplet, “When Adam delved and Eve span, Who was then the gentleman?” has echoed th",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/19c51008a0377f918b123163.json"
-    },
-    {
-      "id": "cfb6061ab072fd94a59ede90",
-      "title": "Trump’s Epstein Veto Overridden, AOC Says He’s ‘All Over’ the Files",
-      "url": "https://democraticleft.dsausa.org/2026/12/18/trumps-epstein-veto-overridden-aoc-says-hes-all-over-the-files",
-      "author": "tfrasca@yahoo.com",
-      "source": "Democratic Left",
-      "published_at": "2026-12-18T12:40:15+00:00",
-      "content_excerpt": "Alexandria Ocasio-Cortez wants to nudge the 2028 field left, JD Vance warns CEOs to share the wealth or get socialism, and Nithya Raman becomes a third DSA-aligned big-city mayor. All this and more in “Red All Over,” Democratic Left’s weekly news roundup. The post Trump’s Epstein Veto Overridden, AOC Says He’s ‘All Over’ the Files appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/cfb6061ab072fd94a59ede90.json"
-    },
-    {
-      "id": "7faf4fa71068130203c1800f",
-      "title": "The People Said No",
-      "url": "https://hammerandhope.org/article/2026-midterm-black-voters-ice",
-      "author": "",
-      "source": "Hammer & Hope",
-      "published_at": "2026-12-18T04:46:38+00:00",
-      "content_excerpt": "",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/7faf4fa71068130203c1800f.json"
-    },
-    {
-      "id": "fee8d003e068c831c70d5a75",
-      "title": "Showing Love to Donny Hathaway’s “This Christmas”",
-      "url": "https://hammerandhope.org/article/donny-hathaway-this-christmas",
-      "author": "",
-      "source": "Hammer & Hope",
-      "published_at": "2026-12-18T04:46:38+00:00",
-      "content_excerpt": "",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/fee8d003e068c831c70d5a75.json"
-    },
-    {
-      "id": "3b18de280fd52e701cd47f07",
-      "title": "What’s Behind the Woke Wars?",
-      "url": "https://hammerandhope.org/article/woke-wars-midterm-elections",
-      "author": "",
-      "source": "Hammer & Hope",
-      "published_at": "2026-12-18T04:46:38+00:00",
-      "content_excerpt": "",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/3b18de280fd52e701cd47f07.json"
-    },
-    {
-      "id": "e375095b8a2b78ca0ad140ff",
-      "title": "Kiese Laymon and His Mother Reckon With Political Mythology and Scott Colom’s Victory in Mississippi",
-      "url": "https://hammerandhope.org/article/scott-colom-mississippi-kiese-laymon",
-      "author": "",
-      "source": "Hammer & Hope",
-      "published_at": "2026-12-18T04:46:38+00:00",
-      "content_excerpt": "",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e375095b8a2b78ca0ad140ff.json"
-    },
-    {
-      "id": "e834e897f0238c2f4bc3e690",
-      "title": "Damon Young on the Deification of 2Pac and the Atlantafication of Bar Food",
-      "url": "https://hammerandhope.org/article/damon-young-2pac-gilded-age",
-      "author": "",
-      "source": "Hammer & Hope",
-      "published_at": "2026-12-18T04:46:38+00:00",
-      "content_excerpt": "",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e834e897f0238c2f4bc3e690.json"
-    },
-    {
-      "id": "ab67432458efff0d18539e94",
-      "title": "It’s Kara Young’s World — We’re Just Living in It",
-      "url": "https://hammerandhope.org/article/kara-young-jazmine-hughes",
-      "author": "",
-      "source": "Hammer & Hope",
-      "published_at": "2026-12-18T04:46:38+00:00",
-      "content_excerpt": "",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ab67432458efff0d18539e94.json"
-    },
-    {
-      "id": "2217703a66847e2862cd7459",
-      "title": "The Path of Much Resistance in Memphis",
-      "url": "https://hammerandhope.org/article/memphis-organizing-data-centers",
-      "author": "",
-      "source": "Hammer & Hope",
-      "published_at": "2026-12-18T04:46:38+00:00",
-      "content_excerpt": "",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/2217703a66847e2862cd7459.json"
-    },
-    {
-      "id": "f2dca69de3c27bbd25feba7e",
-      "title": "Gabriel Bump and Danzy Senna on Grief, Coming-of-Age Stories, and Experimental Black Fiction",
-      "url": "https://hammerandhope.org/article/gabriel-bump-danzy-senna-black-fiction",
-      "author": "",
-      "source": "Hammer & Hope",
-      "published_at": "2026-12-18T04:46:38+00:00",
-      "content_excerpt": "",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/f2dca69de3c27bbd25feba7e.json"
-    },
-    {
-      "id": "12e6abc1f69ac417250194b8",
-      "title": "Angie Nixon Broke the Mold for Florida Candidates. Expect to See More Like Her.",
-      "url": "https://hammerandhope.org/article/angie-nixon-florida-candidates",
-      "author": "",
-      "source": "Hammer & Hope",
-      "published_at": "2026-12-18T04:46:38+00:00",
-      "content_excerpt": "",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/12e6abc1f69ac417250194b8.json"
     }
   ]
 }
