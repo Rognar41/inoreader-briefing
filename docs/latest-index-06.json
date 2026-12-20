@@ -1,12 +1,42 @@
 {
-  "generated_at": "2026-12-19T22:26:55.983027+00:00",
-  "generated_at_jst": "2026-12-20T07:26:55.983027+09:00",
-  "period_start": "2026-12-18T16:26:55.983027+00:00",
+  "generated_at": "2026-12-20T22:39:53.508161+00:00",
+  "generated_at_jst": "2026-12-21T07:39:53.508161+09:00",
+  "period_start": "2026-12-19T16:39:53.508161+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 14,
+  "article_count": 3,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "b04dd56d6126d8cd061f6248",
+      "title": "Lebanon is paying for the sins of others, again",
+      "url": "https://mondoweiss.net/2026/12/lebanon-is-paying-for-the-sins-of-others-again",
+      "author": "Mitchell Plitnick",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-20T16:19:47+00:00",
+      "content_excerpt": "The Lebanese government and Hezbollah are working hard to resolve a conflict that could rip the country apart. Unfortunately, neither the United States, Israel, nor their allies in Europe and the Arab world seem very concerned about that possibility.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b04dd56d6126d8cd061f6248.json"
+    },
+    {
+      "id": "4d4fb7d980d2631167f7eb45",
+      "title": "This Christmas, Christians in the U.S. must reject Christian Zionism",
+      "url": "https://mondoweiss.net/2026/12/this-christmas-christians-in-the-u-s-must-reject-christian-zionism",
+      "author": "Grace Nasr",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-20T14:09:57+00:00",
+      "content_excerpt": "Christianity was born in Palestine. Christian Zionism was not. As Christians celebrate the birth of Jesus, we must challenge the atrocities being committed in His land.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/4d4fb7d980d2631167f7eb45.json"
+    },
     {
       "id": "a20a55fa937014edb6a5f478",
       "title": "Students fight to protect public education in India amid push for privatization",
@@ -21,201 +51,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/a20a55fa937014edb6a5f478.json"
-    },
-    {
-      "id": "1e815fa23ea77cafd265d980",
-      "title": "Book Review: How Jewish thinkers came to reject Israel’s colonial project",
-      "url": "https://mondoweiss.net/2026/12/book-review-how-jewish-thinkers-came-to-reject-israels-colonial-project",
-      "author": "Ramona Wadi",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-19T15:48:11+00:00",
-      "content_excerpt": "In 'Anti-Zionism: A Jewish History,' Benjamin Moser traces the stories of Jewish thinkers and activists who came to reject Zionism and oppose the state of Israel.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/1e815fa23ea77cafd265d980.json"
-    },
-    {
-      "id": "41b8e93000a8d3456fc12298",
-      "title": "Egypt in the Imperialist Strait: From the decline of Arab hegemony to the reproduction of dependency in Global capitalism",
-      "url": "https://mronline.org/2026/12/19/egypt-in-the-imperialist-strait-from-the-decline-of-arab-hegemony-to-the-reproduction-of-dependency-in-global-capitalism",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-19T14:18:02+00:00",
-      "content_excerpt": "The future of the Egyptian people depends on the capacity of social forces—workers, peasants, women and intellectuals—to build a democratic, egalitarian and anti-colonial alternative. The experience of 2011 demonstrated that this potential exists. The post Egypt in the Imperialist Strait: From the decline of Arab hegemony to the reproduction of dependency in Global capitalism appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/41b8e93000a8d3456fc12298.json"
-    },
-    {
-      "id": "aeb386f3d3707416b7119c53",
-      "title": "Corporate democrats and media want to ‘train’ ICE, not abolish it",
-      "url": "https://mronline.org/2026/12/19/corporate-democrats-and-media-want-to-train-ice-not-abolish-it",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-19T13:15:53+00:00",
-      "content_excerpt": "Of the 12 federal agencies and departments respondents were asked about in a recent Pew Research Center survey, ICE was liked the least—it’s now less popular with Americans than the Internal Revenue Service. The post Corporate democrats and media want to ‘train’ ICE, not abolish it appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/aeb386f3d3707416b7119c53.json"
-    },
-    {
-      "id": "c24165497f334f4e77d8fbc6",
-      "title": "International coalition of lawyers groups urges U.S. court to dismiss case against Nicolás Maduro and Cilia Flores",
-      "url": "https://mronline.org/2026/12/19/international-coalition-of-lawyers-groups-urges-u-s-court-to-dismiss-case-against-nicolas-maduro-and-cilia-flores",
-      "author": "Struggle-La Lucha",
-      "source": "MR Online",
-      "published_at": "2026-12-19T12:17:33+00:00",
-      "content_excerpt": "Amicus ‘friend of the court’ brief argues U.S. in violation of sovereign equality of states and prohibition on use of force under the UN Charter. The post International coalition of lawyers groups urges U.S. court to dismiss case against Nicolás Maduro and Cilia Flores appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/c24165497f334f4e77d8fbc6.json"
-    },
-    {
-      "id": "68ccd06b09b176beccad203c",
-      "title": "Kremlin warns Canada not to provide Zelensky with enriched Uranium for nuclear weapons (and Prime Minister Carney not to enrich himself)",
-      "url": "https://mronline.org/2026/12/19/kremlin-warns-canada-not-to-provide-zelensky-with-enriched-uranium-for-nuclear-weapons-and-prime-minister-carney-not-to-enrich-himself",
-      "author": "John Helmer",
-      "source": "MR Online",
-      "published_at": "2026-12-19T11:11:50+00:00",
-      "content_excerpt": "“I think that if Russia sees any movement towards Kiev acquiring nuclear weapons, this will become a reason for a military response from Moscow,” the interlocutor believes. “Neither the United States nor Europe needs Ukraine as a country possessing nuclear weapons.” The post Kremlin warns Canada not to provide Zelensky with enriched Uranium for nuclear weapons (and Prime Minister Carney not to enrich himself) appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/68ccd06b09b176beccad203c.json"
-    },
-    {
-      "id": "ddd947f7ea5b831da62e97e1",
-      "title": "Israel’s ‘government of change’ is a grand illusion. Its job is to rebrand genocide",
-      "url": "https://mronline.org/2026/12/19/israels-government-of-change-is-a-grand-illusion-its-job-is-to-rebrand-genocide",
-      "author": "Jonathan Cook",
-      "source": "MR Online",
-      "published_at": "2026-12-19T10:07:35+00:00",
-      "content_excerpt": "The idea that Eisenkot is ushering in any kind of meaningful change-or that the Israeli Jewish public has seen the error of its genocidal ways-is utterly delusional. The post Israel’s ‘government of change’ is a grand illusion. Its job is to rebrand genocide appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/ddd947f7ea5b831da62e97e1.json"
-    },
-    {
-      "id": "d4b6466dbd268ec395061871",
-      "title": "Iran, Hezbollah, Yemen: how Washington’s 2026 gamble backfired",
-      "url": "https://breakthroughnews.org/2026/12/18/iran-hezbollah-yemen-how-washingtons-2026-gamble-backfired",
-      "author": "Rania Khalek",
-      "source": "BT News",
-      "published_at": "2026-12-19T00:35:53+00:00",
-      "content_excerpt": "Ten months after the US and Israel went to war on Iran, Tehran announced its forces have orders to strike US warships enforcing the naval blockade. The Islamic Republic hasn’t broken; Séamus Malekafzali joins Rania Khalek and Zoe Alexandra for BT Live’s final show of 2026 to unpack why Washington’s plan to force a Venezuela-style capitulation in Iran never came to be. Malekafzali breaks down the internal fight in Tehran between diplomacy and an IRGC eager to escalate, why past plans to break the blockade were scrapped, and whether this time may be different. In Lebanon, he unpacks Washington’s push to use a “completely weak” government to do what Israel couldn’t: disarm Hezbollah – and how close it brings the country to civil war. On Saudi Arabia’s escalating war on Yemen, Malekafzali says",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/d4b6466dbd268ec395061871.json"
-    },
-    {
-      "id": "f97a78caa7c45c7325c17ccd",
-      "title": "Thousands protest against Saied marking 16 years since Tunisian revolution",
-      "url": "https://breakthroughnews.org/2026/12/18/thousands-protest-against-saied-marking-16-years-since-tunisian-revolution",
-      "author": "Nicholas Mwangi",
-      "source": "BT News",
-      "published_at": "2026-12-18T23:32:07+00:00",
-      "content_excerpt": "On Thursday, December 17, thousands of Tunisians marched through central Tunis against President Kais Saied’s government, marking 16 years since the 2010 revolution. Protesters called for greater political freedom, social justice, and better living conditions. The demonstration brought together trade unions, civil society organizations, and political parties. It was organized under the Joint Civil Society Coordination Framework, bringing together national organizations and associations, including the Tunisian General Labour Union (UGTT). The march began outside the UGTT headquarters at Mohamed Ali Square before proceeding towards Habib Bourguiba Avenue, the historic center of political demonstrations in Tunis. The mobilization follows a growing opposition to Saied, who has faced mounting c",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/f97a78caa7c45c7325c17ccd.json"
-    },
-    {
-      "id": "c5c757caf8286c3ae99aa8fa",
-      "title": "Israel kills four Nepalese UN peacekeepers in southern Syria",
-      "url": "https://breakthroughnews.org/2026/12/18/israel-kills-four-nepalese-un-peacekeepers-in-southern-syria",
-      "author": "Aseel Saleh",
-      "source": "BT News",
-      "published_at": "2026-12-18T22:28:48+00:00",
-      "content_excerpt": "At least four Nepalese peacekeepers of the United Nations Disengagement Observer Force (UNDOF) were killed, and several others were wounded, in an Israeli artillery shelling that struck their position in the Golan Heights in southern Syria on Wednesday, December 16. UN Secretary-General António Guterres denounced the attack during his year-end press conference at the UN Headquarters in New York, mourning the slain peacekeepers and expressing solidarity with those injured. UNDOF joined Guterres in denouncing the death of its personnel in a post on X. “We mourn the loss of our colleagues & extend our deepest condolences to their families & to the Government of Nepal.” Meanwhile, the Nepalese minister for foreign affairs, Shisir Khanal, strongly condemned the attack, considering it as “unacce",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/c5c757caf8286c3ae99aa8fa.json"
-    },
-    {
-      "id": "2628d6db69cdf7abf051a980",
-      "title": "Iran demands an immediate end to the US naval blockade, calls it a form of military aggression",
-      "url": "https://breakthroughnews.org/2026/12/18/iran-demands-an-immediate-end-to-the-us-naval-blockade-calls-it-a-form-of-military-aggression",
-      "author": "Abdul Rahman",
-      "source": "BT News",
-      "published_at": "2026-12-18T22:28:48+00:00",
-      "content_excerpt": "Iran has warned the US that it must lift its naval blockade on the country or be ready to face retaliatory action from its armed forces, after calling the blockade an illegal act amounting to military aggression. The Iranian position was articulated by the head of the country’s Supreme National Security Council (SNSC) Mohsen Razaei on Tuesday and has been reiterated since then by its delegation at the 112th session of the Maritime Safety Committee of the International Maritime Organization (IMO) in London on Wednesday, December 16. Similar statements were made by Esmail Baghaei, official spokesperson of Iran’s Ministry of Foreign Affairs, in a TV interview on Wednesday. Rezaei asserted that the Iranian armed forces have been given explicit orders to take every possible measure to break the",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/2628d6db69cdf7abf051a980.json"
-    },
-    {
-      "id": "b82f56704dc3ec8cb1bc1c9b",
-      "title": "‘In Charge Together’: Communal Organization in the Orinoco Delta (Part III)",
-      "url": "https://mronline.org/2026/12/18/in-charge-together-communal-organization-in-the-orinoco-delta-part-iii",
-      "author": "Cira Pascual Marquina",
-      "source": "MR Online",
-      "published_at": "2026-12-18T21:53:08+00:00",
-      "content_excerpt": "\"Solidarity is not external to the communal project. Quite the opposite: it is what holds it together.\" The post ‘In Charge Together’: Communal Organization in the Orinoco Delta (Part III) appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/b82f56704dc3ec8cb1bc1c9b.json"
-    },
-    {
-      "id": "73b07cca19564b5224c7a60e",
-      "title": "“I have never bled this much:” women in France report tear gas health effects",
-      "url": "https://breakthroughnews.org/2026/12/18/i-have-never-bled-this-much-women-in-france-report-tear-gas-health-effects",
-      "author": "Ana Vračar",
-      "source": "BT News",
-      "published_at": "2026-12-18T19:31:33+00:00",
-      "content_excerpt": "Thousands of women across France have reported reproductive health issues after being exposed to tear gas during the wave of protests that began in September. Reported problems include menstrual cycle disruptions, pain, and miscarriages among protest participants and passers-by. The collective Lacrymos de Sang collected over 10,000 testimonies from women who took part in protests in mainland France and so-called overseas territories throughout October. The month saw some of the largest deployments of tear gas grenades in recent mobilizations: roughly 22,000 grenades were fired by police on October 17 alone, according to statements by Minister of the Interior Laurent Nuñez. Read more: Childbirth under capitalism Tear gas is commonly used by French police, to a point where it has become norm",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/73b07cca19564b5224c7a60e.json"
-    },
-    {
-      "id": "92e5431d456f507ef6dc40b5",
-      "title": "Netanyahu’s fall was made in America",
-      "url": "https://mondoweiss.net/2026/12/netanyahus-fall-was-made-in-america",
-      "author": "Philip Weiss",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-18T16:57:37+00:00",
-      "content_excerpt": "Netanyahu's ouster followed a collapse in American support for Israel, spanning public opinion, Trump, Vance, and even Jared Kushner. The anti-Zionist left drove that shift and must now keep up the pressure through BDS as Schumer and AIPAC fade.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/92e5431d456f507ef6dc40b5.json"
     }
   ]
 }

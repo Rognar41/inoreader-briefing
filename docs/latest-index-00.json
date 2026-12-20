@@ -1,12 +1,132 @@
 {
-  "generated_at": "2026-12-19T22:26:55.983027+00:00",
-  "generated_at_jst": "2026-12-20T07:26:55.983027+09:00",
-  "period_start": "2026-12-18T16:26:55.983027+00:00",
+  "generated_at": "2026-12-20T22:39:53.508161+00:00",
+  "generated_at_jst": "2026-12-21T07:39:53.508161+09:00",
+  "period_start": "2026-12-19T16:39:53.508161+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 15,
+  "article_count": 13,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "f5c6f098cb8bf47bcdc1c2e8",
+      "title": "War Fuels Authoritarianism",
+      "url": "https://www.laprogressive.com/war-and-peace/war-fuels-authoritarianism",
+      "author": "Lawrence S. Wittner",
+      "source": "LA Progressive",
+      "published_at": "2026-12-20T17:00:44+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. During World War I, Randolph Bourne , a leftwing American intellectual, argued that war was “the health of the State.” He was referring to the fact that the U.S. government was then imprisoning dissenters, shutting down their newspapers, deporting masses of immigrants, and compiling a shocking record of political repression―so shocking that, in response, defenders of civil liberties organized the American Civil Liberties Union (ACLU). Bourne’s observation rings true today as the Russian government of Vladimir Putin in the context of its invasion, occupation, and annexation of Ukraine―proceeds with its campaign of repressing Russians’ fast-dwindling civil liberties. During 2",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/f5c6f098cb8bf47bcdc1c2e8.json"
+    },
+    {
+      "id": "6333c28d3a8ab11957981abb",
+      "title": "We Spend Trillions on War",
+      "url": "https://www.laprogressive.com/war-and-peace/we-spend-trillions-on-war",
+      "author": "Kimberly Best",
+      "source": "LA Progressive",
+      "published_at": "2026-12-20T16:20:35+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The need for dispute resolution has never felt so critical to me as it does right now. This month’s numbers show why. The International Rescue Committee’s 2027 Emergency Watchlist describes an era of “forever wars.” It counts 65 armed conflicts in 35 countries, more than twice as many as in 2010. The wars that ended this decade had lasted 27 years on average, and no civil war has ended in a peace agreement since 2020. As David Miliband, the IRC’s president, put it, “The world has become better at sustaining wars than ending them.” I read those numbers as a mother. When I started in mediation, one of my sons was a cadet at West Point, another was a police officer, and my you",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/6333c28d3a8ab11957981abb.json"
+    },
+    {
+      "id": "6102a2761b8a9ca526afaa6a",
+      "title": "Getting Grounded: the Ever Receding Farm Bill of 2023",
+      "url": "https://rocdsa.org/blog/getting-grounded-the-ever-receding-farm-bill-of-2023",
+      "author": "Rochester Red Star: News from Rochester DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-20T14:29:58+00:00",
+      "content_excerpt": "by Elizabeth Henderson Welcome to the world of agricultural “uncertainty.” Will Congress pass a Farm Bill during the lame-duck session? Your guess is as good as mine. As a member of the NOFA farm bill committee, I read updates daily from DC insiders. It’s a seesaw ride that could go either way. It seems likely that the more conservative Democrats are making deals to finish a bill while they are still in office. The Farm Bill Why is this important? And what is the Farm Bill anyway? Every five years (or so), a coalition of rural and urban legislators negotiate a huge package containing hundreds of pieces of legislation (called marker bills) that governs food and farm policy. The package includes nutrition (SNAP/EBT, school food, nutrition for seniors) as well as the programs that provide cro",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/6102a2761b8a9ca526afaa6a.json"
+    },
+    {
+      "id": "26adcfc1afd631aaa4e50176",
+      "title": "Claudia Sheinbaum Is Getting Things Done",
+      "url": "https://jacobin.com/2026/12/sheinbaum-shenzhen-china-visit",
+      "author": "Kurt Hackbarth",
+      "source": "Jacobin",
+      "published_at": "2026-12-20T14:05:34+00:00",
+      "content_excerpt": "On November 15, Mexican President Claudia Sheinbaum traveled to China to attend the APEC Economic Leaders’ Meeting in the city of Shenzhen. Well before any official events began, what drew the attention of internauts, influencers, and the international press alike was how she arrived: on a commercial China Southern Airlines flight, seat 33B, economy class — a journey of twenty-one hours counting a refueling stop in Tijuana. In addition to write-ups in the South China Morning Post , Asia Today , Hong Kong’s HK01 , and Singapore’s Lianhe Zaobao , a hashtag regarding her arrival racked up some ten million views on the social media platform Weibo, set off after a user confirmed her presence on the aircraft. “Frugality is commendable when using taxpayers’ money and spending it where it is most ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/26adcfc1afd631aaa4e50176.json"
+    },
+    {
+      "id": "5d53cf4d8d94b7f5e09d3688",
+      "title": "Trump’s War on Iran Has Been a Predictable Fiasco",
+      "url": "https://jacobin.com/2026/12/trump-israel-iran-war-imperialism",
+      "author": "Eskandar Sadeghi-Boroujerdi",
+      "source": "Jacobin",
+      "published_at": "2026-12-20T14:05:34+00:00",
+      "content_excerpt": "It’s now almost eleven months since the United States and Israel began their attack on Iran. US firepower may have proved capable of inflicting massive damage, but it hasn’t delivered the victory Donald Trump was hoping for. As the year comes to an end, there’s still no formal resolution to the war in sight, for all the bluster of the Trump administration. Eskandar Sadeghi-Boroujerdi is a lecturer on the international politics of the Middle East at the University of St Andrews and the author of Revolution and Its Discontents: Political Thought and Reform in Iran . This is an edited transcript from Jacobin’s Long Reads podcast. You can listen to the interview here . Daniel Finn Going back to the opening phase of the US-Israeli attack on Iran, what do you think the motivations were? Were the",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/5d53cf4d8d94b7f5e09d3688.json"
+    },
+    {
+      "id": "84578bbdef683a36a8b45392",
+      "title": "Sahra Wagenknecht’s Party Gives Up Fighting the Far Right",
+      "url": "https://jacobin.com/2026/12/bsw-wagenknecht-conference-right-populism-afd",
+      "author": "Ralf Krämer",
+      "source": "Jacobin",
+      "published_at": "2026-12-20T14:05:34+00:00",
+      "content_excerpt": "At its federal conference in November, the party founded by Sahra Wagenknecht, the Bündnis Sahra Wagenknecht (BSW), rejected by a two-thirds majority an amendment that would have clearly designated the Alternative für Deutschland (AfD) a political enemy. Recently re-badged the “Alliance for Social Justice and Economic Reason,” the BSW formerly named after Wagenknecht rejected a move that would have ruled out supporting or even passively tolerating a government led by the far-right AfD. The main policy motion, drafted primarily by BSW cochair Fabio De Masi, did include clear criticism of the AfD, but explicit opposition to the far-right party was absent or, rather, intentionally left out. The adopted motion only rules out an official coalition or formal agreement to tolerate an AfD-led gove",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/84578bbdef683a36a8b45392.json"
+    },
+    {
+      "id": "02818dc5ee52054731064578",
+      "title": "Europe Offers Israel",
+      "url": "https://www.laprogressive.com/foreign-policy/europe-offers-israel",
+      "author": "Ramzy Baroud",
+      "source": "LA Progressive",
+      "published_at": "2026-12-20T04:25:44+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The genocide in Gaza has not ended, yet Europe is already talking about a fresh start with Israel. European Commission President Ursula von der Leyen is eager to “seize this opportunity to reset relations between Europe and Israel.” Von der Leyen, who was among the first Western officials to offer Israel unequivocal support at the start of the genocide, is now, unsurprisingly, among the first to welcome another Israeli leader with a long record of warmongering. Of course, she is not alone in the diplomatic euphoria that has followed last week’s swearing-in of Gadi Eisenkot as Israel’s new prime minister. Andy Burnham, the UK’s prime minister, also seized the moment, calling",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/02818dc5ee52054731064578.json"
+    },
+    {
+      "id": "b84b25c62ba28c6182ef1e5c",
+      "title": "The ABC’s of Trump",
+      "url": "https://www.laprogressive.com/progressive-issues/trumps-destructive-presidency",
+      "author": "Mark Bird",
+      "source": "LA Progressive",
+      "published_at": "2026-12-20T00:22:56+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Part One: An appalling and bleak chronicle follows. It is a tale of an aberrant and bigoted charlatan. His actions, boasts, and corruption indicate President Trump is a/an: Adulterer, Braggart, Cheater, Demagogue, Evildoer, Fraud, Gasbag, Huckster, Incurious, Juvenile, Knucklehead, Liar, Misogynist, Nepotist, Obnoxious, Profane, Quack, Racist, Soulless, Treacherous, Un-American, Vulgar, Woeful, Xenophobic, Yahoo, Zero. Part Two: Parents and others instruct us not to engage in name-calling. An exception can be made for a person who has harmed tens of millions of Americans and tens of millions of non-Americans. Additionally, children want parents to be honest and science requ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/b84b25c62ba28c6182ef1e5c.json"
+    },
     {
       "id": "d4b76ec733aed9efa7ef178e",
       "title": "How Ben Passmore's 'Black Arms to Hold You Up' reconstructs history",
@@ -81,156 +201,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/0d5fbc409d729f997df6c17a.json"
-    },
-    {
-      "id": "eb721d4bcd8c3bca90533941",
-      "title": "The FBI Closely Watched Phil Ochs",
-      "url": "https://jacobin.com/2026/12/ochs-folk-leftism-fbi-surveillance",
-      "author": "Aaron J. Leonard",
-      "source": "Jacobin",
-      "published_at": "2026-12-19T14:37:52+00:00",
-      "content_excerpt": "The artist is first and foremost the reflection of his times, and his ability to stay a few steps ahead . . . is his contribution. — Phil Ochs Of all the iconic artists to emerge in the 1960s, Phil Ochs is singular in his embodiment of radical political activism and as an uncompromising adversary to injustice. It is no surprise, then, that he was a prime focus of J. Edgar Hoover and his Federal Bureau of Investigation (FBI), which kept a running file on him — previously releasing 213 heavily redacted pages. That release, however, was only a fraction of the file the Bureau had. Now, after a six-year wait, the National Archives, in response to this writer’s Freedom of Information Act filing, has released the complete 540 pages of Ochs’s file. (Their records show that some portions were destr",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/eb721d4bcd8c3bca90533941.json"
-    },
-    {
-      "id": "45ad533380a52a6cc3edff01",
-      "title": "Alex Pretti Murder Charges",
-      "url": "https://www.laprogressive.com/immigration-reform/alex-pretti-murder-charges",
-      "author": "Na Eng",
-      "source": "LA Progressive",
-      "published_at": "2026-12-19T14:30:46+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. A year after Operation Metro Surge, the largest immigration enforcement crackdown ever carried out, Minnesota prosecutors have brought murder charges against the federal agent who killed Alex Pretti, a nurse and ICE protester. The case brings fresh attention to the long campaign of cruelty by the Trump administration that continues unabated — and requires a serious public reckoning. With the incoming Democratic majority in Congress, and the oversight authority they will soon hold, it’s time to rein in ICE and the Department of Homeland Security and hold them all accountable. It was December 2025 when masked ICE officers in unmarked cars began roving the neighborhoods in my ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/45ad533380a52a6cc3edff01.json"
-    },
-    {
-      "id": "e31b631cc8f89aaa8669bb64",
-      "title": "France Is Sacrificing Free Speech to Shield Israel",
-      "url": "https://jacobin.com/2026/12/malm-hassan-palestine-speech-repression",
-      "author": "Christophe Domec",
-      "source": "Jacobin",
-      "published_at": "2026-12-19T13:56:59+00:00",
-      "content_excerpt": "On December 7, the town hall of Roubaix, northern France, was bathed in the colors of Palestine. The flag was projected onto the building in honor of Palestine errante , Rima Hassan’s new book telling her political and personal story of displacement. A child of the Nakba, Hassan is a member of the EU Parliament (MEP) and easily one of the most recognizable voices of the Palestine solidarity movement in Europe. A large crowd of supporters came out for her talk about her memoir. The event took place just a week after Hassan was convicted of “glorifying terrorism” for a post she made on X in March in which she relayed a quote by Kōzō Okamoto, a member of the Japanese Red Army who took part in the 1972 attacks on Tel Aviv airport, killing twenty-six people. Roubaix Mayor David Guiraud, who lik",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e31b631cc8f89aaa8669bb64.json"
-    },
-    {
-      "id": "a7261baf822230bc812b0568",
-      "title": "Does God Still Matte",
-      "url": "https://www.laprogressive.com/science-and-religion/does-god-still-matter",
-      "author": "Peter McLaren",
-      "source": "LA Progressive",
-      "published_at": "2026-12-19T04:30:47+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Stephen C. Meyer, the Limits of Scientific Materialism, and the Possibility of Hope in an Age of Despair There are moments in human history when the question of God becomes more than a theological preoccupation or an intellectual diversion. I believe we are living through such a moment. The specter of a third world war hangs over humanity. Russia's war against Ukraine, the devastation of Gaza, the military confrontation involving Iran, Israel and the United States, and the widening geopolitical fractures across the globe have brought humanity perilously close to the abyss. The slaughter of civilians, the displacement of entire communities, the normalization of cruelty and t",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/a7261baf822230bc812b0568.json"
-    },
-    {
-      "id": "d18c34c579a9348097a5ff28",
-      "title": "We Want Peace, but U.S. War on Cuba Requires an Americas-Wide Front Against U.S. Imperialism! — The Black Alliance for Peace",
-      "url": "https://blackallianceforpeace.com/bapstatements/2026/12/18/we-want-peace-but-us-war-on-cuba-requires-an-americas-wide-front-against-us-imperialism",
-      "author": "",
-      "source": "The Black Alliance for Peace",
-      "published_at": "2026-12-18T21:59:38+00:00",
-      "content_excerpt": "Dec 18, 2026 – The ongoing siege and blockade of Cuba continue the declaration of war being executed by the U.S. rogue state with full support of the Western European colonial states. However, with the movement of military forces by the U.S. off the coast of Cuba and reports of military personnel being stationed in the illegally held U.S. base at Guantanamo, it is clear that the U.S. intends to escalate its criminal assault on Cuba to another level. This latest military escalation comes on the heels of reported attempts by Washington to extort the Cuban government into surrendering control of strategic state assets, including its ports and nationalized properties for privatization under U.S. supervision in exchange for relief from the economic strangulation imposed by U.S. imperialism. Thi",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/d18c34c579a9348097a5ff28.json"
-    },
-    {
-      "id": "ed0a56f95829e6b12bfdc434",
-      "title": "The Farce Against Nicolás Maduro Has Entered the Courtroom",
-      "url": "https://jacobin.com/2026/12/maduro-flores-trial-trump-imperialism",
-      "author": "Chip Gibbons",
-      "source": "Jacobin",
-      "published_at": "2026-12-18T20:32:57+00:00",
-      "content_excerpt": "Shortly after 11 a.m. on December 17, US District Judge Analisa Torres entered her courtroom on the fifteenth floor of the Daniel Patrick Moynihan United States Courthouse in Lower Manhattan. As is the customary decorum, the assembled attorneys, press, and public all rose. Judge Torres looked over the courtroom and asked, “Where are the defendants?” The courtroom remained standing for several minutes before federal marshals ushered in Cilia Flores, wearing a jail uniform, through a side door. Shortly after, her husband, Nicolás Maduro, followed. Like his wife, he was flanked by marshals and wearing a jailhouse uniform. He also was wearing shackles around his legs. Maduro’s and Flores’s presence in a Manhattan courtroom is the result of the January 3, 2026, US military attack on Venezuela. ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ed0a56f95829e6b12bfdc434.json"
-    },
-    {
-      "id": "c59441ba9bd6782ece7a70ed",
-      "title": "Ken Paff, 1946-2026: Long-Distance Runner of the Teamsters Reform Movement",
-      "url": "https://labornotes.org/2026/12/ken-paff-1946-2026-long-distance-runner-teamsters-reform-movement",
-      "author": "Alexandra Bradbury, Dan DiMaggio",
-      "source": "",
-      "published_at": "2026-12-18T20:22:22+00:00",
-      "content_excerpt": "Ken Paff, a leader of Teamsters for a Democratic Union since its founding 50 years ago, passed away of leukemia on Friday, December 11, at the age of 80. He was active until the last days of his life, advising and supporting reform activists in the Teamsters and other unions. Just last month he traveled to Chicago for the TDU convention and Seattle to speak at a TDU fundraiser. Though Paff helped win the right for Teamsters to directly elect their leaders, he often said the labor movement’s main problem wasn’t that we needed better leaders—it was that we needed more rank-and-file leaders. He spent his life developing thousands of them. Dustin Roach, a former Pepsi delivery driver and now president of Teamsters Local 135 in Indiana, is one of many who say Paff set them on their paths. He wa",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/c59441ba9bd6782ece7a70ed.json"
-    },
-    {
-      "id": "b2170b9282effe7e6ec04ede",
-      "title": "Ken Paff Kept Teamster Reform Alive",
-      "url": "https://labornotes.org/blogs/2026/12/ken-paff-kept-teamster-reform-alive",
-      "author": "Jane Slaughter",
-      "source": "",
-      "published_at": "2026-12-18T18:19:45+00:00",
-      "content_excerpt": "Ken Paff, co-founder of Teamsters for a Democratic Union, died December 11. Read more about his life and legacy here . --Editors Sometime in the last couple decades it was my job at a Labor Notes Conference to hand a Troublemakers Award to Ken Paff. I said something like this: “In our movement we don’t believe in the Great Man Theory of History. We know that things change when big numbers of people move to demand it. “But at the same time, when we’re organizing, we do tell our co-workers that one person can make a difference. For TDU, Ken was that one person. Reform movements have come and gone in different unions. They rise, they fall, they fade and die. “The reason TDU has kept going since 1976 is Ken’s determination, even stubbornness. If not for Ken Paff we wouldn’t have TDU.” That’s a",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/b2170b9282effe7e6ec04ede.json"
-    },
-    {
-      "id": "f83b57a90d862647a885ced0",
-      "title": "Marxism Made a Vital Contribution to South Asian Cinema",
-      "url": "https://jacobin.com/2026/12/india-bengal-bangladesh-marxism-cinema",
-      "author": "Faisal Mahmud",
-      "source": "Jacobin",
-      "published_at": "2026-12-18T18:00:42+00:00",
-      "content_excerpt": "The unemployed graduate in Satyajit Ray’s film Jana Aranya wants a job. When respectable employment proves impossible, he becomes a middleman, navigating a commercial world in which personal relationships have a price. By the end of the movie, his economic survival requires a moral compromise that would once have seemed unthinkable. Ray never needed to mention the name of Karl Marx, as the economic system had already exposed itself on the screen. This is one of the more interesting features of left-wing cinema on the Indian subcontinent. Marxism has influenced films without necessarily appearing as an explicit political doctrine. Its concerns — class conflict, ownership, exploitation, labor, and the unequal distribution of wealth — have supplied filmmakers with characters and ways of under",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/f83b57a90d862647a885ced0.json"
-    },
-    {
-      "id": "f7c26b47628ceb7177948bdc",
-      "title": "Eisenkot Won’t Move Unless He’s Pushed",
-      "url": "https://jacobin.com/2026/12/eisenkot-netanyahu-settlers-zionism-palestine",
-      "author": "Nimrod Flaschenberg",
-      "source": "Jacobin",
-      "published_at": "2026-12-18T16:51:07+00:00",
-      "content_excerpt": "There is no need to catalog the crimes of the outgoing Israeli government — they are too numerous to list comprehensively. Its removal from power is therefore something every proponent of humanity can celebrate. Does this mean the government that replaces it, led by Gadi Eisenkot, will be a good one? Will it end the occupation and dismantle apartheid? Will Israeli society come to terms with the crimes committed in its name? The answer to all these questions is most likely no. Still, it is an improvement upon Benjamin Netanyahu’s government. This government is not only a break with the far-right powers that led the genocide and the policy of endless war; it also represents a unique and unprecedented constellation in Israeli politics. Led by a former general, it relies on two of Israel’s poo",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/f7c26b47628ceb7177948bdc.json"
     }
   ]
 }
