@@ -1,206 +1,161 @@
 {
-  "generated_at": "2026-12-20T22:39:53.508161+00:00",
-  "generated_at_jst": "2026-12-21T07:39:53.508161+09:00",
-  "period_start": "2026-12-19T16:39:53.508161+00:00",
+  "generated_at": "2026-12-22T01:44:27.771575+00:00",
+  "generated_at_jst": "2026-12-22T10:44:27.771575+09:00",
+  "period_start": "2026-12-20T19:44:27.771575+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 13,
+  "article_count": 10,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "f5c6f098cb8bf47bcdc1c2e8",
-      "title": "War Fuels Authoritarianism",
-      "url": "https://www.laprogressive.com/war-and-peace/war-fuels-authoritarianism",
-      "author": "Lawrence S. Wittner",
-      "source": "LA Progressive",
-      "published_at": "2026-12-20T17:00:44+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. During World War I, Randolph Bourne , a leftwing American intellectual, argued that war was “the health of the State.” He was referring to the fact that the U.S. government was then imprisoning dissenters, shutting down their newspapers, deporting masses of immigrants, and compiling a shocking record of political repression―so shocking that, in response, defenders of civil liberties organized the American Civil Liberties Union (ACLU). Bourne’s observation rings true today as the Russian government of Vladimir Putin in the context of its invasion, occupation, and annexation of Ukraine―proceeds with its campaign of repressing Russians’ fast-dwindling civil liberties. During 2",
+      "id": "620bdbd88a9a514d6692011d",
+      "title": "Put Labor in the White House",
+      "url": "https://socialistcall.com/2026/12/21/put-labor-in-the-white-house",
+      "author": "Bread &#38; Roses Caucus",
+      "source": "The Call",
+      "published_at": "2026-12-21T23:19:46+00:00",
+      "content_excerpt": "Bread & Roses supported the effort to draft Alexandria Ocasio-Cortez for president, and our conviction that the left needs a candidate in the 2028 presidential campaign remains strong. We believe: The stakes are high. The Democratic primaries will determine whether there will be a strong anti-MAGA candidate in the general election. A serious left primary challenge will strengthen the power of unions, social movements, and democratic socialists going into the critical years of 2029 and 2030. Bread & Roses has long advocated building a Democratic Socialists of America that is independent of, and directly challenges, the Democratic Party leadership. We need to take that leadership on in a highly visible, nationwide presidential campaign. That is an important part of establishing DSA as a real",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/f5c6f098cb8bf47bcdc1c2e8.json"
+      "article_path": "articles/620bdbd88a9a514d6692011d.json"
     },
     {
-      "id": "6333c28d3a8ab11957981abb",
-      "title": "We Spend Trillions on War",
-      "url": "https://www.laprogressive.com/war-and-peace/we-spend-trillions-on-war",
-      "author": "Kimberly Best",
-      "source": "LA Progressive",
-      "published_at": "2026-12-20T16:20:35+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The need for dispute resolution has never felt so critical to me as it does right now. This month’s numbers show why. The International Rescue Committee’s 2027 Emergency Watchlist describes an era of “forever wars.” It counts 65 armed conflicts in 35 countries, more than twice as many as in 2010. The wars that ended this decade had lasted 27 years on average, and no civil war has ended in a peace agreement since 2020. As David Miliband, the IRC’s president, put it, “The world has become better at sustaining wars than ending them.” I read those numbers as a mother. When I started in mediation, one of my sons was a cadet at West Point, another was a police officer, and my you",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/6333c28d3a8ab11957981abb.json"
-    },
-    {
-      "id": "6102a2761b8a9ca526afaa6a",
-      "title": "Getting Grounded: the Ever Receding Farm Bill of 2023",
-      "url": "https://rocdsa.org/blog/getting-grounded-the-ever-receding-farm-bill-of-2023",
-      "author": "Rochester Red Star: News from Rochester DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-20T14:29:58+00:00",
-      "content_excerpt": "by Elizabeth Henderson Welcome to the world of agricultural “uncertainty.” Will Congress pass a Farm Bill during the lame-duck session? Your guess is as good as mine. As a member of the NOFA farm bill committee, I read updates daily from DC insiders. It’s a seesaw ride that could go either way. It seems likely that the more conservative Democrats are making deals to finish a bill while they are still in office. The Farm Bill Why is this important? And what is the Farm Bill anyway? Every five years (or so), a coalition of rural and urban legislators negotiate a huge package containing hundreds of pieces of legislation (called marker bills) that governs food and farm policy. The package includes nutrition (SNAP/EBT, school food, nutrition for seniors) as well as the programs that provide cro",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/6102a2761b8a9ca526afaa6a.json"
-    },
-    {
-      "id": "26adcfc1afd631aaa4e50176",
-      "title": "Claudia Sheinbaum Is Getting Things Done",
-      "url": "https://jacobin.com/2026/12/sheinbaum-shenzhen-china-visit",
-      "author": "Kurt Hackbarth",
+      "id": "eabc2e3de65a777bdf5f4621",
+      "title": "It’s Too Easy to Paint Serbia as Eternally Nationalist",
+      "url": "https://jacobin.com/2026/12/student-list-foreign-policy-nationalist",
+      "author": "Nina Djukanović",
       "source": "Jacobin",
-      "published_at": "2026-12-20T14:05:34+00:00",
-      "content_excerpt": "On November 15, Mexican President Claudia Sheinbaum traveled to China to attend the APEC Economic Leaders’ Meeting in the city of Shenzhen. Well before any official events began, what drew the attention of internauts, influencers, and the international press alike was how she arrived: on a commercial China Southern Airlines flight, seat 33B, economy class — a journey of twenty-one hours counting a refueling stop in Tijuana. In addition to write-ups in the South China Morning Post , Asia Today , Hong Kong’s HK01 , and Singapore’s Lianhe Zaobao , a hashtag regarding her arrival racked up some ten million views on the social media platform Weibo, set off after a user confirmed her presence on the aircraft. “Frugality is commendable when using taxpayers’ money and spending it where it is most ",
+      "published_at": "2026-12-21T20:11:39+00:00",
+      "content_excerpt": "In the weeks since the surprise election victory of Serbia’s student movement, ousting authoritarian president Aleksandar Vučić, international commentators have focused on the many questions surrounding the new government’s foreign policy. They have made Serbia’s nationalist past and present a central issue, with some suggesting that the departure from Vučić’s ethnonationalist rhetoric isn’t as dramatic as it should be. In doing so, they are reducing the significance of the movement only to how useful it can be for international capitalist interests. Issues like the possible recognition of Kosovar independence or joining European Union sanctions against Russia have seemingly gained disproportionate attention from foreign commentators since the October 25 election, given how little prominen",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/26adcfc1afd631aaa4e50176.json"
+      "article_path": "articles/eabc2e3de65a777bdf5f4621.json"
     },
     {
-      "id": "5d53cf4d8d94b7f5e09d3688",
-      "title": "Trump’s War on Iran Has Been a Predictable Fiasco",
-      "url": "https://jacobin.com/2026/12/trump-israel-iran-war-imperialism",
-      "author": "Eskandar Sadeghi-Boroujerdi",
-      "source": "Jacobin",
-      "published_at": "2026-12-20T14:05:34+00:00",
-      "content_excerpt": "It’s now almost eleven months since the United States and Israel began their attack on Iran. US firepower may have proved capable of inflicting massive damage, but it hasn’t delivered the victory Donald Trump was hoping for. As the year comes to an end, there’s still no formal resolution to the war in sight, for all the bluster of the Trump administration. Eskandar Sadeghi-Boroujerdi is a lecturer on the international politics of the Middle East at the University of St Andrews and the author of Revolution and Its Discontents: Political Thought and Reform in Iran . This is an edited transcript from Jacobin’s Long Reads podcast. You can listen to the interview here . Daniel Finn Going back to the opening phase of the US-Israeli attack on Iran, what do you think the motivations were? Were the",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/5d53cf4d8d94b7f5e09d3688.json"
-    },
-    {
-      "id": "84578bbdef683a36a8b45392",
-      "title": "Sahra Wagenknecht’s Party Gives Up Fighting the Far Right",
-      "url": "https://jacobin.com/2026/12/bsw-wagenknecht-conference-right-populism-afd",
-      "author": "Ralf Krämer",
-      "source": "Jacobin",
-      "published_at": "2026-12-20T14:05:34+00:00",
-      "content_excerpt": "At its federal conference in November, the party founded by Sahra Wagenknecht, the Bündnis Sahra Wagenknecht (BSW), rejected by a two-thirds majority an amendment that would have clearly designated the Alternative für Deutschland (AfD) a political enemy. Recently re-badged the “Alliance for Social Justice and Economic Reason,” the BSW formerly named after Wagenknecht rejected a move that would have ruled out supporting or even passively tolerating a government led by the far-right AfD. The main policy motion, drafted primarily by BSW cochair Fabio De Masi, did include clear criticism of the AfD, but explicit opposition to the far-right party was absent or, rather, intentionally left out. The adopted motion only rules out an official coalition or formal agreement to tolerate an AfD-led gove",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/84578bbdef683a36a8b45392.json"
-    },
-    {
-      "id": "02818dc5ee52054731064578",
-      "title": "Europe Offers Israel",
-      "url": "https://www.laprogressive.com/foreign-policy/europe-offers-israel",
-      "author": "Ramzy Baroud",
-      "source": "LA Progressive",
-      "published_at": "2026-12-20T04:25:44+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The genocide in Gaza has not ended, yet Europe is already talking about a fresh start with Israel. European Commission President Ursula von der Leyen is eager to “seize this opportunity to reset relations between Europe and Israel.” Von der Leyen, who was among the first Western officials to offer Israel unequivocal support at the start of the genocide, is now, unsurprisingly, among the first to welcome another Israeli leader with a long record of warmongering. Of course, she is not alone in the diplomatic euphoria that has followed last week’s swearing-in of Gadi Eisenkot as Israel’s new prime minister. Andy Burnham, the UK’s prime minister, also seized the moment, calling",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/02818dc5ee52054731064578.json"
-    },
-    {
-      "id": "b84b25c62ba28c6182ef1e5c",
-      "title": "The ABC’s of Trump",
-      "url": "https://www.laprogressive.com/progressive-issues/trumps-destructive-presidency",
-      "author": "Mark Bird",
-      "source": "LA Progressive",
-      "published_at": "2026-12-20T00:22:56+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. Part One: An appalling and bleak chronicle follows. It is a tale of an aberrant and bigoted charlatan. His actions, boasts, and corruption indicate President Trump is a/an: Adulterer, Braggart, Cheater, Demagogue, Evildoer, Fraud, Gasbag, Huckster, Incurious, Juvenile, Knucklehead, Liar, Misogynist, Nepotist, Obnoxious, Profane, Quack, Racist, Soulless, Treacherous, Un-American, Vulgar, Woeful, Xenophobic, Yahoo, Zero. Part Two: Parents and others instruct us not to engage in name-calling. An exception can be made for a person who has harmed tens of millions of Americans and tens of millions of non-Americans. Additionally, children want parents to be honest and science requ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/b84b25c62ba28c6182ef1e5c.json"
-    },
-    {
-      "id": "d4b76ec733aed9efa7ef178e",
-      "title": "How Ben Passmore's 'Black Arms to Hold You Up' reconstructs history",
-      "url": "https://scalawagmagazine.org/2026/12/how-ben-passmores-black-arms-to-hold-you-up-reconstructs-history",
-      "author": "Will North",
-      "source": "Scalawag",
-      "published_at": "2026-12-19T21:12:07+00:00",
-      "content_excerpt": "Histories can be tricky things. In his storytelling and comic depictions, Passmore anticipates many of the inevitable criticisms that will be leveled at this project. And, in keeping with his manner of carrying the story with equal measures of humor and tragedy, he addresses each one. Read more via Scalawag : How Ben Passmore's 'Black Arms to Hold You Up' reconstructs history .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/d4b76ec733aed9efa7ef178e.json"
-    },
-    {
-      "id": "9237eee555ee7d69648c871e",
-      "title": "The Mine That Became Folkston — and the Mine That Wasn't",
-      "url": "https://scalawagmagazine.org/2026/12/the-mine-that-became-folkston-and-the-mine-that-wasnt",
-      "author": "Alexandra Edwards",
-      "source": "Scalawag",
-      "published_at": "2026-12-19T20:14:05+00:00",
-      "content_excerpt": "If you had driven out from Folkston, Georgia, in 1970, north on the road to nearby Burnt Fort with the fresh-cut timber on either side, you would have heard the mine before you saw it: a dredge and its mill floating on twenty-odd acres of brown water, running around the clock. Read more via Scalawag : The Mine That Became Folkston — and the Mine That Wasn't .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/9237eee555ee7d69648c871e.json"
-    },
-    {
-      "id": "c45b694da3077d383aa716f5",
-      "title": "DSA Denounces Escalating Imperialist Aggression Against Cuba’s Sovereignty / DSA denuncia la creciente agresión imperialista contra la soberanía de Cuba",
-      "url": "https://www.dsausa.org/statements/dsa-denounces-escalating-imperialist-aggression-against-cubas-sovereignty-dsa-denuncia-la-creciente-agresion-imperialista-contra-la-soberania-de-cuba",
-      "author": "DSA National Statements",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-19T19:39:43+00:00",
-      "content_excerpt": "The Democratic Socialists of America unequivocally condemns the Trump administration’s escalating threats to invade the Republic of Cuba . Led by Marco Rubio, this “Maximum Pressure” campaign has so far failed to crush Cuban self-determination and sovereignty, and so the US military is, once again, preparing to invade another country. DSA stands in unwavering solidarity with the Cuban people in the face of renewed threats to their sovereignty and territorial integrity. We must emphasize that the current illegal US fuel blockade of Cuba is already an act of war. The US military’s interception of fuel destined for Cuba is a form of collective punishment against the Cuban people, a cruel and illegal act aimed at strangling Cuban civil society. Medically vulnerable Cubans are dying daily due t",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/c45b694da3077d383aa716f5.json"
-    },
-    {
-      "id": "ce57f1931e1219b442fef256",
-      "title": "DSA’s Battle for an Affordable, Equitable San Francisco Continues",
-      "url": "https://democraticleft.dsausa.org/2026/12/19/dsas-battle-for-an-affordable-equitable-san-francisco-continues",
-      "author": "Democratic Left",
+      "id": "6c2cb09b89aad4e9a39fb9e9",
+      "title": "Race and the Necessity of Class Struggle",
+      "url": "https://democraticleft.dsausa.org/2026/12/21/race-and-the-necessity-of-class-struggle",
+      "author": "gdsnyc@verizon.net",
       "source": "Democratic Left",
-      "published_at": "2026-12-19T18:21:43+00:00",
-      "content_excerpt": "San Francisco voters authorized a public bank in November — but results on ballot initiatives on affordable housing and increasing the power of San Francisco’s billionaire mayor were disappointing. The only path forward is organizing. The post DSA’s Battle for an Affordable, Equitable San Francisco Continues appeared first on Democratic Left .",
+      "published_at": "2026-12-21T18:48:18+00:00",
+      "content_excerpt": "August Nimtz’s Black Marxism reminds us that only socialism can defeat racism The post Race and the Necessity of Class Struggle appeared first on Democratic Left .",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/ce57f1931e1219b442fef256.json"
+      "article_path": "articles/6c2cb09b89aad4e9a39fb9e9.json"
     },
     {
-      "id": "0d5fbc409d729f997df6c17a",
-      "title": "Israel’s New Government Is Based on an Illusory Agenda",
-      "url": "https://jacobin.com/2026/12/israel-eisenkot-government-gaza-lebanon",
-      "author": "Asaf Yakir",
-      "source": "Jacobin",
-      "published_at": "2026-12-19T16:52:18+00:00",
-      "content_excerpt": "In the first days after the formation of a new Israeli government under Gadi Eisenkot, the Israeli military launched multiple strikes inside Gaza that killed fifteen people. The victims included a pregnant woman, Rawya Abu Musa, who was killed alongside her husband, Tawfiq. Doctors at Nasser Hospital, which has also been repeatedly bombed by Israel, managed to save the life of Rawya’s baby, delivering him with an emergency C-section. The child was born with a piece of shrapnel in his back. When the Israeli president, Isaac Herzog, was interviewed on the BBC, he brushed aside criticism of the latest attacks, insisting that the victims were legitimate military targets: “They’re all terrorists.” Asked to comment on the killing of a pregnant woman, Herzog said that he had “no idea to that effe",
+      "id": "22aab0036a89d77f73304fea",
+      "title": "Spiritual Warfare in a Climate of Silence",
+      "url": "https://scalawagmagazine.org/2026/12/spiritual-warfare-in-a-climate-of-silence",
+      "author": "Peter Gelderloos",
+      "source": "Scalawag",
+      "published_at": "2026-12-21T16:27:24+00:00",
+      "content_excerpt": "But walls can be taken down, pipelines can be shut off, land can be reclaimed, and generations of damage—to humans and our non-human relations—can be healed. Read more via Scalawag : Spiritual Warfare in a Climate of Silence .",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/0d5fbc409d729f997df6c17a.json"
+      "article_path": "articles/22aab0036a89d77f73304fea.json"
+    },
+    {
+      "id": "6f47bc622e0e97d1326b4048",
+      "title": "US Companies Are Behind the Technologies of Death in Gaza",
+      "url": "https://jacobin.com/2026/12/tech-workers-protest-gaza-microsoft",
+      "author": "Joe Lopez",
+      "source": "Jacobin",
+      "published_at": "2026-12-21T15:27:38+00:00",
+      "content_excerpt": "The controversy around Microsoft’s contracts with Israel’s military won’t go away. While on stage at this month’s Game Awards 2026 in Los Angeles, Big Walk developer Jake Strasser called for a boycott of Microsoft’s Xbox until the company ceases complicity in Israel’s genocide of Palestinians. Microsoft responded by saying it has “strengthened its oversight and safeguards.” This is far from enough. The Israeli military’s abuse of Microsoft technology is the reason why we, along with other tech workers around the world, are organizing to stop the use of US tech and labor in the ongoing genocide . Earlier this month, the documentary NAZA , which features Israeli military officers explaining how they use artificial intelligence (AI) to target Palestinians, began streaming online. Audiences al",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/6f47bc622e0e97d1326b4048.json"
+    },
+    {
+      "id": "7978bd24508a60d73b5bc5fd",
+      "title": "Pittsburgh Wins Countywide Paid Parental Leave Law After Push by Unions and Community Groups",
+      "url": "https://labornotes.org/2026/12/pittsburgh-wins-countywide-paid-parental-leave-law-after-push-unions-and-community-groups",
+      "author": "Kari Thompson",
+      "source": "",
+      "published_at": "2026-12-21T15:26:32+00:00",
+      "content_excerpt": "A Pennsylvania county has become the first in the U.S. to provide 12 weeks paid parental leave. Union and community organizing were key to getting the legislation over the finish line. Allegheny County, home to Pittsburgh, will require employers with more than 15 employees to provide 12 weeks of leave at full pay following the birth or adoption of a child, or a stillbirth. It applies to both parents. The initiative was put forward last May by the county’s Board of Health, which grounded the legislation in the health impacts for babies and families. Maternal and infant health outcomes in the county are among the worst in the state and country, particularly for Black families. County Executive Sara Innamorato has pushed a variety of programs to improve opportunities for family support throug",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/7978bd24508a60d73b5bc5fd.json"
+    },
+    {
+      "id": "0e5af1937025a3c0c315297e",
+      "title": "Elves and Reindeer Fight A.I. at Santa’s North Pole Complex",
+      "url": "https://labornotes.org/blogs/2026/12/fighting-ai-santas-north-pole-complex",
+      "author": "Alexandra Bradbury",
+      "source": "",
+      "published_at": "2026-12-21T14:23:35+00:00",
+      "content_excerpt": "Angry members of Elves, Reindeer, and Candy Stripers Local 1224 packed Jingle Bell Square today, rallying against St. Nick’s attempts to introduce artificial intelligence across the North Pole workplace. Writing and illustrating storybooks, for instance, has always been bargaining unit work—typically done by a pair of elves, one at the typewriter and one at the easel. Now a program called “Santa Claude” spits out a page of text and art in seconds, often bespoke content for a particular child. Storybook elves just check it over for plot holes or inappropriate images before sending it on for binding. There have been no layoffs yet, but Santa has made no secret of his plans to shrink the workforce by attrition. Unfortunately, the union had no standing to bargain over the actual decision to ad",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/0e5af1937025a3c0c315297e.json"
+    },
+    {
+      "id": "1382075a016161df5f932364",
+      "title": "Scaremongering Over France’s Public Debt Is Absurd",
+      "url": "https://jacobin.com/2026/12/france-debt-austerity-eu-germany",
+      "author": "Raphaël Schmeller",
+      "source": "Jacobin",
+      "published_at": "2026-12-21T13:21:43+00:00",
+      "content_excerpt": "A specter is haunting Europe, or at least the German media: the specter of a French sovereign default. “France is at a tipping point,” center-right daily FAZ recently warned. According to Focus , “All of Europe is trembling” in light of France’s national debt, and the Tagesspiegel even proclaims: “We are on the Titanic.” In fact, according to the French national statistics agency (INSEE), the national debt reached approximately €3.6 trillion by the end of June, equivalent to 119 percent of GDP. At the end of November, ten-year French government bonds yielded about 4.8 percent and German ones about 3.3 percent. The interest rate differential of 1.5 points — the so-called “spread” — was twice as high as at the start of 2026 and on a par with levels seen during the 2011 euro crisis. Does this",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/1382075a016161df5f932364.json"
+    },
+    {
+      "id": "54d178894a5a3e76cd20439d",
+      "title": "Change U.S. Policy on Gaza",
+      "url": "https://www.laprogressive.com/foreign-policy/change-u-s-policy-on-gaza",
+      "author": "Norman Solomon",
+      "source": "LA Progressive",
+      "published_at": "2026-12-21T10:56:47+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. When you and about 90 other Democrats become new members of Congress on January 3, your major responsibilities will include coming to terms with the ongoing multibillion-dollar U.S. arms shipments to Israel. Two years ago, both Amnesty International and Human Rights Watch released in-depth reports concluding that Israel was engaged in genocide against Palestinians in Gaza. The Israeli human-rights organizations B’Tselem and Physicians for Human Rights–Israel issued reports with the same unequivocal conclusions. But the Senate’s incoming majority leader and the incoming House speaker not only refuse to acknowledge that reality of genocide. They also insist on supporting the ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/54d178894a5a3e76cd20439d.json"
+    },
+    {
+      "id": "3dedd783286bffe51543aa64",
+      "title": "Eaton Fire: Edison CEO Retires as Altadena Still Demands Justice",
+      "url": "https://www.laprogressive.com/california-political-issues/edison-ceo-pedro-pizarro-shouldve-been-fired-jan-9-2025",
+      "author": "James Farr",
+      "source": "LA Progressive",
+      "published_at": "2026-12-20T23:13:57+00:00",
+      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The Eaton Canyon Fire claimed 19 lives, burned more than 14,000 acres and destroyed more than 9,400 structures. In August, the Los Angeles County Fire Department and Cal Fire concluded that electrical arcing on an out-of-service Southern California Edison transmission tower caused the fire. (Note: That determination establishes the investigators' findings regarding the cause of the fire, not a judicial finding of negligence or criminal liability.) And now, nearly two years later, this man gets to retire. Eight-figure pension benefits and all. Pizarro has been CEO of Edison International since September 2016. According to the company’s 2026 proxy statement , his total report",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/3dedd783286bffe51543aa64.json"
     }
   ]
 }

@@ -1,56 +1,251 @@
 {
-  "generated_at": "2026-12-20T22:39:53.508161+00:00",
-  "generated_at_jst": "2026-12-21T07:39:53.508161+09:00",
-  "period_start": "2026-12-19T16:39:53.508161+00:00",
+  "generated_at": "2026-12-22T01:44:27.771575+00:00",
+  "generated_at_jst": "2026-12-22T10:44:27.771575+09:00",
+  "period_start": "2026-12-20T19:44:27.771575+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 3,
+  "article_count": 16,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "b04dd56d6126d8cd061f6248",
-      "title": "Lebanon is paying for the sins of others, again",
-      "url": "https://mondoweiss.net/2026/12/lebanon-is-paying-for-the-sins-of-others-again",
-      "author": "Mitchell Plitnick",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-20T16:19:47+00:00",
-      "content_excerpt": "The Lebanese government and Hezbollah are working hard to resolve a conflict that could rip the country apart. Unfortunately, neither the United States, Israel, nor their allies in Europe and the Arab world seem very concerned about that possibility.",
+      "id": "21489b25a2e9a729b09120b2",
+      "title": "Inflation, Unemployment, and Monopoly Capital",
+      "url": "https://mronline.org/2026/12/21/inflation-unemployment-and-monopoly-capital",
+      "author": "Howard Sherman",
+      "source": "MR Online",
+      "published_at": "2026-12-21T23:30:52+00:00",
+      "content_excerpt": "Crises are caused by a profit squeeze; lower present and expected profits mean less investment and less production by capitalists. The question is: Why are profits squeezed in each expansion? The post Inflation, Unemployment, and Monopoly Capital appeared first on MR Online .",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/b04dd56d6126d8cd061f6248.json"
+      "article_path": "articles/21489b25a2e9a729b09120b2.json"
     },
     {
-      "id": "4d4fb7d980d2631167f7eb45",
-      "title": "This Christmas, Christians in the U.S. must reject Christian Zionism",
-      "url": "https://mondoweiss.net/2026/12/this-christmas-christians-in-the-u-s-must-reject-christian-zionism",
-      "author": "Grace Nasr",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-20T14:09:57+00:00",
-      "content_excerpt": "Christianity was born in Palestine. Christian Zionism was not. As Christians celebrate the birth of Jesus, we must challenge the atrocities being committed in His land.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/4d4fb7d980d2631167f7eb45.json"
-    },
-    {
-      "id": "a20a55fa937014edb6a5f478",
-      "title": "Students fight to protect public education in India amid push for privatization",
-      "url": "https://breakthroughnews.org/2026/12/19/students-fight-to-protect-public-education-in-india-amid-push-for-privatization",
-      "author": "Abdul Rahman",
+      "id": "d59bb6e6d286ce0eec218f64",
+      "title": "Musician Bob Vylan targeted by police ahead of Slovenia concert",
+      "url": "https://breakthroughnews.org/2026/12/21/musician-bob-vylan-targeted-by-police-ahead-of-slovenia-concert",
+      "author": "Ana Vračar",
       "source": "BT News",
-      "published_at": "2026-12-19T19:38:16+00:00",
-      "content_excerpt": "Thousands of students and youth in India, under the banner of the left-oriented Students Federation of India (SFI), have launched a national movement to save public education in the country and to press for the recognition of the fundamental right to education for all. Mass gatherings such as public conventions, meetings and rallies are being taken out in different parts of the country to build a general public awareness about the rising number of public schools being shut by the successive governments at a time when millions of children are still out of school. The SFI has already carried out public meetings and organized conventions in dozens of states and plans to intensify the struggle in the coming days by marching to education ministries across the states, Aishe Ghosh, one of the lea",
+      "published_at": "2026-12-21T23:23:08+00:00",
+      "content_excerpt": "British music duo Bob Vylan reported being targeted by a police action ahead of a concert in Ljubljana, Slovenia, on December 18. “Slovenian police knocked on our hotel room doors and demanded we open up and show our passports and travel documents,” they wrote on social media . “The reason given by the officers for their presence changed multiple times.” Bob Vylan has been subjected to different types of state monitoring and repression since the 2025 Glastonbury festival , when they led the crowd into the chant “Death, death to the IDF” – calling for the dismantling of the machine driving the genocide in Gaza. Read more: Swedish academic Andreas Malm arrested in France, issued deportation order Since then, the group has faced cancellations as well as travel restrictions: their visas for th",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/a20a55fa937014edb6a5f478.json"
+      "article_path": "articles/d59bb6e6d286ce0eec218f64.json"
+    },
+    {
+      "id": "94a7c1e6e35e24e27f0f72a8",
+      "title": "Palestinian Christians are not an exception to Palestine’s reality. The media must stop treating us as such.",
+      "url": "https://mondoweiss.net/2026/12/palestinian-christians-are-not-an-exception-to-palestines-reality-the-media-must-stop-treating-us-as-such",
+      "author": "Qassam Muaddi",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-21T20:32:27+00:00",
+      "content_excerpt": "Why do the church attacks in Taybeh get more coverage in Western media outlets while everyday violence inflicted on Palestinians across the West Bank is ignored?",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/94a7c1e6e35e24e27f0f72a8.json"
+    },
+    {
+      "id": "a7191a37eda9f597c48c2780",
+      "title": "Italy and the new frontier in Europe’s crackdown on pro-Palestine speech and activism",
+      "url": "https://mondoweiss.net/2026/12/italy-and-the-new-frontier-in-europes-crackdown-on-pro-palestine-speech-and-activism",
+      "author": "Dario Morgante",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-21T20:32:27+00:00",
+      "content_excerpt": "Italy’s new antisemitism law, which adopts the IHRA definition of antisemitism, gives legal cover to the repression of Palestine solidarity by restricting criticism of Israel.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/a7191a37eda9f597c48c2780.json"
+    },
+    {
+      "id": "1de311ad73ad3ef68abbc8dd",
+      "title": "Why the US ‘War on drugs’ won’t touch the money",
+      "url": "https://breakthroughnews.org/2026/12/21/why-the-us-war-on-drugs-wont-touch-the-money",
+      "author": "Rania Khalek",
+      "source": "BT News",
+      "published_at": "2026-12-21T20:20:55+00:00",
+      "content_excerpt": "Washington says it’s fighting narco-terrorism in Latin America. So why did Trump pardon an ex-president convicted of trafficking hundreds of tons of cocaine into the US? Carlos Ron, a researcher at Tricontinental: Institute for Social Research and Venezuela’s former deputy foreign minister for North America, joins Zoe Alexandra and Rania Khalek for BT Live’s final show of 2026 to expose the drug war lie. He explains why it’s a pretext for the Trump corollary to the Monroe Doctrine: the drive to plunder Latin America’s resources, keep China out, and crush any government or peoples movement that dares to defy Washington. Ron breaks down why US boat strikes in the Caribbean make no sense as drug policy: most trafficking runs through the Pacific. But Washington won’t touch the banks and money ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/1de311ad73ad3ef68abbc8dd.json"
+    },
+    {
+      "id": "286a9b702b689328931a13ff",
+      "title": "“No Conditions for Life”: Amnesty’s Budour Hassan on Genocide in Gaza & Reading Braille Speech at U.N.",
+      "url": "https://www.democracynow.org/2026/12/21/budour_hassan",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-21T15:48:09+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : Israel’s new prime minister, Gadi Eisenkot, is scheduled to meet with President Trump in Florida, just days after the Trump administration moved to advance nearly $7 billion in new weapons for Israel. The New York Times reports the Trump administration is advancing the deal by bypassing a long-standing process for congressional approval of arms transfers. This all comes as Israel continues to carry out attacks in both Gaza and the occupied West Bank. According to Gaza’s Health Ministry, at least 39 Palestinians have been killed since Eisenkot became prime minister December 10th, replacing Benjamin Netanyahu. Eisenkot’s government has also advanced plans for more than 3,000 settler homes in the occupied West Bank. W",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/286a9b702b689328931a13ff.json"
+    },
+    {
+      "id": "3f83dfc0a5d8ac1303bc6e18",
+      "title": "NYC’s Chinatown Mourns Jacky Liang, Challenges Building of “Jailscraper” — Tallest Prison in the World",
+      "url": "https://www.democracynow.org/2026/12/21/nyc_jailscraper",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-21T15:48:09+00:00",
+      "content_excerpt": "New York City Mayor Zohran Mamdani is facing criticism around the construction of a massive, new high-rise jail in Chinatown, Manhattan, dubbed the “jailscraper,” that, once built, will be the tallest jail in the world. While plans for the project began years before Mamdani took office, opponents of the jail have criticized the mayor for speeding up the construction process by pushing for after-hours drilling and construction. Earlier this month, a judge cleared the way for overnight work to resume. The Chinatown jail stems from a yearslong city effort to close the notorious jail complex on Rikers Island. We speak with three New Yorkers about the new jail construction and the fatal November subway attack on Chinese immigrant Jie Cai “Jacky” Liang — two issues that have brought New York Cit",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/3f83dfc0a5d8ac1303bc6e18.json"
+    },
+    {
+      "id": "5460b318d4f412ccccd0fcd3",
+      "title": "A New State Capitalism? An Interview with Ilias Alami",
+      "url": "https://www.historicalmaterialism.org/a-new-state-capitalism-an-interview-with-ilias-alami",
+      "author": "Panagiotis Sotiris",
+      "source": "Historical Materialism",
+      "published_at": "2026-12-21T15:20:26+00:00",
+      "content_excerpt": "Trade wars, protectionism and industrial policy are once again at the forefront of economic policy in the major capitalist powers. How are we to understand this turn? In this interview, translated from the French, Armes de la critique puts that question to Ilias Alami, a scholar of international political economy and co-author of The Spectre of State Capitalism (2024). Armes de la critique (ADLC) – For readers familiar with debates in the Marxist tradition, the term ‘state capitalism’ calls to mind either the theory of state-monopoly capitalism associated with Paul Boccara and the French Communist Party in the 1970s, or the view, held by left communists and followers of Tony Cliff, that the Soviet Union was state-capitalist. In your recent book, however, you use the term in a different sen",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/5460b318d4f412ccccd0fcd3.json"
+    },
+    {
+      "id": "a1793bae6297c6df2dab40f5",
+      "title": "The Best of Convergence 2026",
+      "url": "https://convergencemag.com/articles/best-of-2026",
+      "author": "Cayden Mak",
+      "source": "Convergence",
+      "published_at": "2026-12-21T14:12:50+00:00",
+      "content_excerpt": "This time last year, I was thinking a lot about the signs of life that were evident across our movements in spite of what felt like a very dark time for all of us. In the intervening 12 months, much of what I sensed then has burst into the light. Of course, you read Convergence because you know that this fight is not defined by any one year. We still have our work cut out for us—we always… Source",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/a1793bae6297c6df2dab40f5.json"
+    },
+    {
+      "id": "c5b01d65c80352672c8598b1",
+      "title": "President Maduro, legal battle in U.S., and Venezuela’s ‘political judo’",
+      "url": "https://mronline.org/2026/12/21/president-maduro-legal-battle-in-u-s-and-venezuelas-political-judo",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-21T12:24:22+00:00",
+      "content_excerpt": "Speaking as head of government, Delcy Rodríguez highlighted the decree granting pardons to more than 1,000 people involved in political violence, explaining that she had signed it “thinking of President Maduro and First Lady Cilia Flores.” The post President Maduro, legal battle in U.S., and Venezuela’s ‘political judo’ appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c5b01d65c80352672c8598b1.json"
+    },
+    {
+      "id": "dcd087923e38a382b113180c",
+      "title": "Capitalism and the world food crisis",
+      "url": "https://mronline.org/2026/12/21/capitalism-and-the-world-food-crisis",
+      "author": "Prabhat Patnaik",
+      "source": "MR Online",
+      "published_at": "2026-12-21T11:24:00+00:00",
+      "content_excerpt": "To understand this crisis we must remember that there are a whole range of commodities which are producible only in the tropical and subtropical lands of the world but which are required in the temperate regions where capitalism originated and continues to hold sway. The post Capitalism and the world food crisis appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/dcd087923e38a382b113180c.json"
+    },
+    {
+      "id": "90add7831da3f4ca0ee03615",
+      "title": "How the U.S. may attack Cuba",
+      "url": "https://mronline.org/2026/12/21/how-the-u-s-may-attack-cuba",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-21T10:26:00+00:00",
+      "content_excerpt": "Guantánamo that point toward a specific strategy. In this update, we lay out the two ways the U.S. government may intervene in Cuba, what the current evidence shows, and what we must do now to stop an attack. The post How the U.S. may attack Cuba appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/90add7831da3f4ca0ee03615.json"
+    },
+    {
+      "id": "f7d3a296b69f89c0c3267ccb",
+      "title": "A new crusade in the 21st century: 250 civilians killed in US ‘war on drugs’",
+      "url": "https://breakthroughnews.org/2026/12/21/a-new-crusade-in-the-21st-century-250-civilians-killed-in-us-war-on-drugs",
+      "author": "Pablo Meriguet",
+      "source": "BT News",
+      "published_at": "2026-12-21T05:11:39+00:00",
+      "content_excerpt": "In recent days, the US Southern Command confirmed that it had killed two more civilians in its crusade in international waters to allegedly stop drug trafficking. Trump has stated on several occasions that attacks in international waters are justified because he wants to “save” Americans from the drugs entering through their porous borders. This so-called anti-narcotics crusade has reached the chilling figure of 250 civilians killed by US forces in international waters. The Pentagon often releases aerial footage showing how vessels in the Caribbean and in the Pacific are destroyed and the people on board those ships are blown to pieces. A modern crusade The Crusades were military campaigns waged between the late 11th and late 13th centuries, primarily by Christians, to recapture sites they",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/f7d3a296b69f89c0c3267ccb.json"
+    },
+    {
+      "id": "b6e0e6fe64b4b52797202ae9",
+      "title": "Beyond counting poles: towards a new theory of geopolitics",
+      "url": "https://breakthroughnews.org/2026/12/21/beyond-counting-poles-towards-a-new-theory-of-geopolitics",
+      "author": "Carlos Ron",
+      "source": "BT News",
+      "published_at": "2026-12-21T05:11:39+00:00",
+      "content_excerpt": "On September 4, 2026, the United Nations General Assembly voted 164 to 1 to promote maps that show the relative size of the continents more accurately. The only vote against came from the United States, which called the initiative part of a “radical ideological project.” The map that many of us grew up with, the Mercator projection, was created in 1569 to help European navigators. It enlarges the landmasses of the north, so Africa and Latin America look smaller beside them than they really are. Something similar happens with geopolitics. We have inherited a way of seeing the world that presents itself as neutral while reinforcing existing relations of power. In October 2026, Tricontinental: Institute for Social Research published “ Beyond Polarity: For a Marxist Theory of the World Order ,",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b6e0e6fe64b4b52797202ae9.json"
+    },
+    {
+      "id": "6ece0d15dc8706f48dcf87c4",
+      "title": "The UN Secretary-General race: Which tyrannical regime defender is better?",
+      "url": "https://mronline.org/2026/12/20/the-un-secretary-general-race-which-tyrannical-regime-defender-is-better",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-21T02:16:19+00:00",
+      "content_excerpt": "As António Guterres prepares to step down, this piece argues that top UN Secretary-General contenders Lana Nusseibeh and Rebeca Grynspan would fatally compromise the organization’s moral credibility. The post The UN Secretary-General race: Which tyrannical regime defender is better? appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/6ece0d15dc8706f48dcf87c4.json"
+    },
+    {
+      "id": "b4d786a6b94638d99d3ff022",
+      "title": "Engels’ pause in 21st century Britain",
+      "url": "https://mronline.org/2026/12/20/engels-pause-in-21st-century-britain",
+      "author": "Michael Roberts",
+      "source": "MR Online",
+      "published_at": "2026-12-21T01:19:00+00:00",
+      "content_excerpt": "It seems that British working people have experienced another bout of Engels’ pause starting with the Long Depression of the 2010s. The post Engels’ pause in 21st century Britain appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b4d786a6b94638d99d3ff022.json"
     }
   ]
 }
