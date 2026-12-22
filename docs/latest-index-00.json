@@ -1,12 +1,252 @@
 {
-  "generated_at": "2026-12-22T01:44:27.771575+00:00",
-  "generated_at_jst": "2026-12-22T10:44:27.771575+09:00",
-  "period_start": "2026-12-20T19:44:27.771575+00:00",
+  "generated_at": "2026-12-22T23:55:23.254166+00:00",
+  "generated_at_jst": "2026-12-23T08:55:23.254166+09:00",
+  "period_start": "2026-12-21T17:55:23.254166+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 10,
+  "article_count": 19,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "bf9f30163689ebfb3dd03b59",
+      "title": "Metro DC DSA Announces Spring 2027 Endorsements",
+      "url": "https://mdcdsa.org/2026/12/22/metro-dc-dsa-announces-spring-2027-endorsements",
+      "author": "Metro DC DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-22T21:46:29+00:00",
+      "content_excerpt": "The Metro DC Democratic Socialists of America is excited to announce five endorsements for candidates running in municipal, county, and state races in May and June 2027: Briana Urbina for Mayor of New Carrollton; Danny Schaible for Mayor of Hyattsville; Daniel Broder for Hyattsville City Council, Ward 2; Glen Pine for Virginia House of Delegates, District 5; and Jon Mattia for Loudoun County Board of Supervisors, Leesburg District. The post Metro DC DSA Announces Spring 2027 Endorsements appeared first on Metro DC DSA .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/bf9f30163689ebfb3dd03b59.json"
+    },
+    {
+      "id": "c252a6435750808d30e1db96",
+      "title": "Colombia’s Far-Right Leader Has Chosen War Over Peace",
+      "url": "https://jacobin.com/2026/12/war-espriella-farc-peace-agreement",
+      "author": "Cruz Bonlarron Martínez",
+      "source": "Jacobin",
+      "published_at": "2026-12-22T19:54:06+00:00",
+      "content_excerpt": "In the early morning of August 27, five Israeli-made Kfir jets and six Brazilian-made Super Tucano jets descended to drop a series of bombs on a guerrilla encampment near the small town of El Retorno in the Colombian department of Guaviare. The target was the Jorge Suárez Briceño bloc of Revolutionary Armed Forces of Colombia (FARC) dissidents, who had been at the negotiating table with the Colombian government just a few weeks earlier. The attack left ten dead, including two children under fifteen and a sixteen-year-old. The news of the bombing came just as the country was about to commemorate the tenth anniversary of the peace agreement between the FARC and the Colombian government. It served as a reminder that some parts of Colombia remain trapped in war. A decade earlier, on November 2",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/c252a6435750808d30e1db96.json"
+    },
+    {
+      "id": "13d4c8483e44f64ddb616a2e",
+      "title": "Bargaining for Our Common Planet",
+      "url": "https://jacobin.com/2026/12/climate-transition-labor-fossil-fuels",
+      "author": "Emma Jacobs",
+      "source": "Jacobin",
+      "published_at": "2026-12-22T19:13:39+00:00",
+      "content_excerpt": "It’s old news that the climate movement is in deep trouble. Every day, we seem to pass a horrific new milestone: hottest month on record, highest sea levels , strongest El Niño yet. The rollback of the Inflation Reduction Act’s key provisions was a devastation, and even after their midterm wins, Democrats don’t want to talk about climate change. It seems we are in need of a new strategic framework. I wrote in a previous essay that the climate movement can learn from organized labor about building relationships based on self-interest and about engaging in economic noncooperation. But there is more the labor movement can teach us about leverage. Union contracts are powerful tools. They have legal sway, empowering workers and their unions to ensure they are upheld. By allying with workers who",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/13d4c8483e44f64ddb616a2e.json"
+    },
+    {
+      "id": "86eb65df7c5652b948bcc6a3",
+      "title": "Toledo Strikers Upgrade the Burn Barrel: 'It's a Legit Stove'",
+      "url": "https://labornotes.org/blogs/2026/12/toledo-strikers-upgrade-burn-barrel-its-legit-stove",
+      "author": "",
+      "source": "",
+      "published_at": "2026-12-22T19:08:48+00:00",
+      "content_excerpt": "The Toledo Jobs with Justice (JwJ) chapter recently voted to form a strike support committee to level up our ability to aid our area locals. While we’d provided food and funding for some recent strikes, including the Machinists (IAM) and Steelworkers (USW) 2025 Libbey Glass strike and the 2023 United Auto Workers strike at Stellantis, we knew we wanted to do more. Dave Mortland, a member of USW Local 912, offered an inspired idea: we could hold workshops on how to build “SPEEA burn barrels” , named after the union of Boeing aerospace engineers. These barrels, which function more like stoves, burn wood slower, produce more warmth, and manage emissions better than standard open-top barrels. Moreover, they can be built inexpensively using common tools by inexperienced volunteers with just a l",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/86eb65df7c5652b948bcc6a3.json"
+    },
+    {
+      "id": "0161999109fb2941af44c18b",
+      "title": "GROUNDWORK SUPPORTS THE CREATION OF AN EAST QUEENS BRANCH; URGES CLC TO TO IMPLEMENT IN JANUARY 2027",
+      "url": "https://www.groundworkdsa.com/building-up/groundwork-supports-the-creation-of-an-east-queens-branch-urges-clc-to-to-implement-in-january-2027",
+      "author": "Joe Stanton",
+      "source": "Building Up: The Groundwork DSA Blog - Groundwork: Towards a Socialist Future",
+      "published_at": "2026-12-22T17:09:49+00:00",
+      "content_excerpt": "The Queens Branch of NYC-DSA has skyrocketed in growth over the last two years and is now nearing 3,000 members. People from all over the World’s Borough have joined DSA because of opposition towards Trump and fascism, the victories of Zohran and the 2026 Queens primary slate, and the urgency to protect and improve the lives of the many diverse Black and Brown and immigrant communities in the area. The expansion of Queens DSA into two branches - West and East Queens DSA, a member-led initiative that has been years in the making - would allow current and prospective members to better organize their neighborhoods, focus more on building DSA with those close to them, and develop new leaders to address the borough’s needs, such as a lack of affordable housing and displacement, numerous transit",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/0161999109fb2941af44c18b.json"
+    },
+    {
+      "id": "cbe6d9de5f7dc69699d95527",
+      "title": "Delivery Protection Act Passes + Mamdani Backs Tisch on Subway Crime",
+      "url": "https://thethornnyc.substack.com/p/delivery-protection-act-passes-mamdani",
+      "author": "The Thorn - NYC DSA Electoral Working Group",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-22T16:38:31+00:00",
+      "content_excerpt": "The Thorn is published weekly by the Electoral Working Group of the NYC Democratic Socialists of America . Join the Electoral Working Group ! Local News: The City Council passed the Delivery Protection Act , in defiance of a late push by Amazon to try and sink the bill. Mayor Zohran Mamdani has backed Police Commissioner Jessica Tisch’s plan to collaborate with the federal government in prosecuting crimes committed on the subway. NYC public schools are facing budget cuts due to lower than expected enrollment. Eric Ulrich, the former Department of Buildings Commissioner under Eric Adams, was convicted of bribery . Federal immigration officials are forcing teens into indefinite detention , even after charges have been dropped. Governor Hochul vetoed the SUNNY Act , a bill that would have all",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/cbe6d9de5f7dc69699d95527.json"
+    },
+    {
+      "id": "6682380573b2c27c0b14a4cd",
+      "title": "The Local: Dec. 17, 2026 news roundup",
+      "url": "https://thenyclocal.substack.com/p/the-local-dec-17-2026-news-roundup",
+      "author": "The NYC Local - NYC DSA Labor Working Group",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-22T16:38:31+00:00",
+      "content_excerpt": "Welcome back to The Local, a publication of NYC-DSA Labor Working Group reporting every two weeks. Send any tips, corrections, and other feedback to thenyclocal@substack.com. In this issue, NYTWA is launching a worker-owned co-op to insure vehicles as the industry’s main insurance teeters, TWU Local 100 suspends its president John Chiarello, and New York City looks to end Amazon’s delivery service provider (DSP) fissured workplace model in the city by passing the Delivery Protection Act. Join Amazon workers, Teamsters, and NYC-DSA Labor Working Group comrades to rally before the final vote on the Delivery Protection Act at City Hall today! Photo credit: Alexandra Chan at a Tax the Rich Rally 12/08. Organizing Workers at the Icahn School of Medicine voted 57-23 to join 1199SEIU in a contest",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/6682380573b2c27c0b14a4cd.json"
+    },
+    {
+      "id": "0cf59bad9e49446ad9969bff",
+      "title": "Jacobin’s Favorite Books We Read in 2026",
+      "url": "https://jacobin.com/2026/12/best-books-2026-literature-history-theory",
+      "author": "Editors",
+      "source": "Jacobin",
+      "published_at": "2026-12-22T16:29:17+00:00",
+      "content_excerpt": "2026 was a year when phrases like “postliterate society” and “the end of reading” were thrown around with alarming regularity. Call us old-fashioned, chopped, even unc: here at Jacobin , we still read books. Here are some picks from our editors, columnists, and regular contributors that run the gamut from labor history to civil rights movement memoirs to Cold War thrillers. Nonviolent: A Memoir of Resistance, Agitation, and Love Rev. James Lawson Jr and Emily Yellin Random House 2026 No book made a bigger impact on me this year than Rev. James Lawson Jr’s posthumous memoir , Nonviolent . It reawakened my interest in the Gandhian tradition of nonviolence and underscored how important Lawson was to nearly every important American social movement of the last several decades. In my review of L",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/0cf59bad9e49446ad9969bff.json"
+    },
+    {
+      "id": "626c5fc053c42a15671ef310",
+      "title": "An Anti-Imperialist Cartography: Niki Franco's 'Flies in the Tropics'",
+      "url": "https://scalawagmagazine.org/2026/12/an-anti-imperialist-cartography-niki-francos-flies-in-the-tropics",
+      "author": "Mariana Peñaloza Morales",
+      "source": "Scalawag",
+      "published_at": "2026-12-22T16:22:02+00:00",
+      "content_excerpt": "This November, Niki Franco published her debut political memoir Flies in the Tropics (1804 Books). Written as episodic accounts between 1999 and 2024, Franco examines her life growing up in a working-class Caribbean family in subsidized housing with lyrical precision, raising suspicions about the master (but incomplete) narratives of Miami, Cuba, and Puerto Rico. Read more via Scalawag : An Anti-Imperialist Cartography: Niki Franco's 'Flies in the Tropics' .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/626c5fc053c42a15671ef310.json"
+    },
+    {
+      "id": "04f5bff362f4e6e64656ff68",
+      "title": "Workers at Parts Supplier for GM Arlington Plant Unionize with the UAW",
+      "url": "https://uaw.org/workers-at-parts-supplier-for-gm-arlington-plant-unionize-with-the-uaw",
+      "author": "Justin Mayhugh",
+      "source": "UAW",
+      "published_at": "2026-12-22T16:00:32+00:00",
+      "content_excerpt": "On Thursday, December 12, workers at IAC group in Texas voted 253 to 67 in a National Labor Relations Board election to unionize with the UAW. As a Tier 1 supplier for the nearby General Motors Arlington Assembly plant, workers at the plant produce vehicle interior trim, including door panels, door pads, and automotive carpeting. The group led the union drive to secure better pay, improve communication from management, and promote accountability. Key concerns included recognition of seniority, favoritism, and the need for improved vacation policies. A total of 362 workers will be part of the bargaining unit, which will begin negotiations for their first union agreement in early 2027. “Winning our union at IAC means we finally have a shot to make things better at the plant. We want to be sa",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/04f5bff362f4e6e64656ff68.json"
+    },
+    {
+      "id": "943ff05345a480b98ab10db9",
+      "title": "2026 in Review: Workers Took On ICE, Walked Off the Job, and Fought for Their Unions' Future",
+      "url": "https://labornotes.org/2026/12/2026-review-workers-took-ice-walked-job-and-fought-their-unions-future",
+      "author": "Sindhu Sundar",
+      "source": "",
+      "published_at": "2026-12-22T15:18:21+00:00",
+      "content_excerpt": "Defying the onslaught from billionaires, bosses, and federal agents under the second Trump administration, workers advanced their own agenda in 2026. In January, hundreds of thousands of Minnesotans mounted a landmark resistance to federal agents occupying the state. They built rapid-response networks, provided aid to immigrants sheltering at home from raids, and organized a statewide day of “no work, no school, and no shopping” endorsed by numerous unions. Their organizing offered a model for workers everywhere responding to state repression. The days of action in Minnesota culminating in the January 23 mass strike were an early indication of workers’ energy and priorities this year. The call for a day of action across the state brought roughly 100,000 people to the streets of downtown Mi",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/943ff05345a480b98ab10db9.json"
+    },
+    {
+      "id": "1450bdd9437fc60a4039d370",
+      "title": "The Making and Breaking of Britain’s Working Class",
+      "url": "https://jacobin.com/2026/12/britain-uk-working-class-politics",
+      "author": "John Merrick",
+      "source": "Jacobin",
+      "published_at": "2026-12-22T14:05:43+00:00",
+      "content_excerpt": "Britain, everyone agrees, is going to the dogs. Almost a million of the nation’s young people are now “Neet” (shorthand for “not in education, employment, or training”), a fact that has sent Britain’s politicians and commentators into one of their recurrent bouts of national soul-searching. It’s not much better for those lucky enough to get a job: for the first fifteen years after the 2008 financial crisis, real wages flatlined, and they have barely improved since. Economically, productivity has been sluggish for the past decade or more. Beyond London and the prosperous southeast, the country has been torn apart by decades of austerity. Zero-hours contracts continue to proliferate, as do the kind of poorly paid bogus self-employment jobs pioneered by the platform giants. Signs of Decay Bri",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/1450bdd9437fc60a4039d370.json"
+    },
+    {
+      "id": "cfbeebb0ff38ae165c3b6eb2",
+      "title": "Our Movement Needs a Megaphone",
+      "url": "https://democraticleft.dsausa.org/2026/12/21/our-movement-needs-a-megaphone",
+      "author": "Democratic Left",
+      "source": "Democratic Left",
+      "published_at": "2026-12-22T04:00:35+00:00",
+      "content_excerpt": "With more DSA candidates than ever entering office we must build the communications infrastructure they will need when the establishment fights back. The post Our Movement Needs a Megaphone appeared first on Democratic Left .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/cfbeebb0ff38ae165c3b6eb2.json"
+    },
+    {
+      "id": "98b931f614eec75683c853f2",
+      "title": "Debate and its Incentives",
+      "url": "https://medium.com/dsa-detroit-newspaper/debate-and-its-incentives-7b3d2f9c373a?source=rss-160b7baee925------2",
+      "author": "Detroit DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-22T02:10:23+00:00",
+      "content_excerpt": "By Zachary VanPatten A political cartoon depicting the Democrat’s Donkey and GOP’s Elephant arguing over policies from October 10, 1946. Source . It’s uncontroversial to assume that on both the left and right, the ideal form of debate is thought to reconcile opposing views or have one view fall out of favor. To use Hegelian/Marxist terms: the goal is to find a new synthesis. We want our debates to be productive; we want to learn new things and progress our understanding of a topic. But in our world today, reconciliation is rarely, if ever, achieved. Such productive debates may even sound fantastical to some, since most formal public debates never seem to result in opponents reaching a shared conclusion or alleviating any tension between their beliefs. Having now witnessed numerous debates ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/98b931f614eec75683c853f2.json"
+    },
+    {
+      "id": "ee4edf612608d6480ee4fe79",
+      "title": "DSA Cincy Condemns Kroger Layoffs",
+      "url": "https://dsacincy.org/articles/dsa-cincy-condemns-kroger-layoffs",
+      "author": "DSA Metro Cincinnati & Northern Kentucky",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-22T02:10:23+00:00",
+      "content_excerpt": "DSA Metro Cincinnati/Northern Kentucky condemns Kroger for laying off three thousand workers by offshoring their jobs. This offshoring is a consequence of corporate greed; Kroger knows it can pay office workers in India a fraction of what it pays workers here in the United States. However, workers in India and workers in the United States have more in common with each other than they do with their bosses . The wage differential that the capitalist class is exploiting through offshoring is itself a result of centuries of capitalist colonialism and exploitation in the Global South. Kroger's office workers are vulnerable to offshoring in the first place because white-collar workers are largely unorganized, and Kroger's executives are incentivized by the capitalist system to cut costs and rais",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/ee4edf612608d6480ee4fe79.json"
+    },
+    {
+      "id": "af5b93ee1aa25c2567ac39c9",
+      "title": "Buffalo DSA Endorses Keelan Erhard for Niagara District",
+      "url": "https://buffalodsa.org/statements/buffalo-dsa-endorses-keelan-erhard-for-niagara-district",
+      "author": "Buffalo DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-22T02:10:23+00:00",
+      "content_excerpt": "After months of discussions, debates, and planning, Buffalo DSA is proud to make its first-ever endorsement in a Buffalo Common Council race; the chapter has selected former co-chair, community activist, and democratic socialist Keelan Erhard to run for the open seat in Buffalo’s Niagara District. The chapter voted with a clear supermajority of nearly 80% attending to back Keelan’s campaign. Keelan was instrumental in the chapter’s recent growth in many ways, including helping establish the chapter’s Good Cause Eviction program through their knowledge of Buffalo’s housing challenges, activating and coalescing chapter leaders around a shared, dynamic vision, and educating the membership with their breadth of professional organizing experience and programming with community groups and coalit",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/af5b93ee1aa25c2567ac39c9.json"
+    },
     {
       "id": "620bdbd88a9a514d6692011d",
       "title": "Put Labor in the White House",
@@ -51,111 +291,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/6c2cb09b89aad4e9a39fb9e9.json"
-    },
-    {
-      "id": "22aab0036a89d77f73304fea",
-      "title": "Spiritual Warfare in a Climate of Silence",
-      "url": "https://scalawagmagazine.org/2026/12/spiritual-warfare-in-a-climate-of-silence",
-      "author": "Peter Gelderloos",
-      "source": "Scalawag",
-      "published_at": "2026-12-21T16:27:24+00:00",
-      "content_excerpt": "But walls can be taken down, pipelines can be shut off, land can be reclaimed, and generations of damage—to humans and our non-human relations—can be healed. Read more via Scalawag : Spiritual Warfare in a Climate of Silence .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/22aab0036a89d77f73304fea.json"
-    },
-    {
-      "id": "6f47bc622e0e97d1326b4048",
-      "title": "US Companies Are Behind the Technologies of Death in Gaza",
-      "url": "https://jacobin.com/2026/12/tech-workers-protest-gaza-microsoft",
-      "author": "Joe Lopez",
-      "source": "Jacobin",
-      "published_at": "2026-12-21T15:27:38+00:00",
-      "content_excerpt": "The controversy around Microsoft’s contracts with Israel’s military won’t go away. While on stage at this month’s Game Awards 2026 in Los Angeles, Big Walk developer Jake Strasser called for a boycott of Microsoft’s Xbox until the company ceases complicity in Israel’s genocide of Palestinians. Microsoft responded by saying it has “strengthened its oversight and safeguards.” This is far from enough. The Israeli military’s abuse of Microsoft technology is the reason why we, along with other tech workers around the world, are organizing to stop the use of US tech and labor in the ongoing genocide . Earlier this month, the documentary NAZA , which features Israeli military officers explaining how they use artificial intelligence (AI) to target Palestinians, began streaming online. Audiences al",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/6f47bc622e0e97d1326b4048.json"
-    },
-    {
-      "id": "7978bd24508a60d73b5bc5fd",
-      "title": "Pittsburgh Wins Countywide Paid Parental Leave Law After Push by Unions and Community Groups",
-      "url": "https://labornotes.org/2026/12/pittsburgh-wins-countywide-paid-parental-leave-law-after-push-unions-and-community-groups",
-      "author": "Kari Thompson",
-      "source": "",
-      "published_at": "2026-12-21T15:26:32+00:00",
-      "content_excerpt": "A Pennsylvania county has become the first in the U.S. to provide 12 weeks paid parental leave. Union and community organizing were key to getting the legislation over the finish line. Allegheny County, home to Pittsburgh, will require employers with more than 15 employees to provide 12 weeks of leave at full pay following the birth or adoption of a child, or a stillbirth. It applies to both parents. The initiative was put forward last May by the county’s Board of Health, which grounded the legislation in the health impacts for babies and families. Maternal and infant health outcomes in the county are among the worst in the state and country, particularly for Black families. County Executive Sara Innamorato has pushed a variety of programs to improve opportunities for family support throug",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/7978bd24508a60d73b5bc5fd.json"
-    },
-    {
-      "id": "0e5af1937025a3c0c315297e",
-      "title": "Elves and Reindeer Fight A.I. at Santa’s North Pole Complex",
-      "url": "https://labornotes.org/blogs/2026/12/fighting-ai-santas-north-pole-complex",
-      "author": "Alexandra Bradbury",
-      "source": "",
-      "published_at": "2026-12-21T14:23:35+00:00",
-      "content_excerpt": "Angry members of Elves, Reindeer, and Candy Stripers Local 1224 packed Jingle Bell Square today, rallying against St. Nick’s attempts to introduce artificial intelligence across the North Pole workplace. Writing and illustrating storybooks, for instance, has always been bargaining unit work—typically done by a pair of elves, one at the typewriter and one at the easel. Now a program called “Santa Claude” spits out a page of text and art in seconds, often bespoke content for a particular child. Storybook elves just check it over for plot holes or inappropriate images before sending it on for binding. There have been no layoffs yet, but Santa has made no secret of his plans to shrink the workforce by attrition. Unfortunately, the union had no standing to bargain over the actual decision to ad",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/0e5af1937025a3c0c315297e.json"
-    },
-    {
-      "id": "1382075a016161df5f932364",
-      "title": "Scaremongering Over France’s Public Debt Is Absurd",
-      "url": "https://jacobin.com/2026/12/france-debt-austerity-eu-germany",
-      "author": "Raphaël Schmeller",
-      "source": "Jacobin",
-      "published_at": "2026-12-21T13:21:43+00:00",
-      "content_excerpt": "A specter is haunting Europe, or at least the German media: the specter of a French sovereign default. “France is at a tipping point,” center-right daily FAZ recently warned. According to Focus , “All of Europe is trembling” in light of France’s national debt, and the Tagesspiegel even proclaims: “We are on the Titanic.” In fact, according to the French national statistics agency (INSEE), the national debt reached approximately €3.6 trillion by the end of June, equivalent to 119 percent of GDP. At the end of November, ten-year French government bonds yielded about 4.8 percent and German ones about 3.3 percent. The interest rate differential of 1.5 points — the so-called “spread” — was twice as high as at the start of 2026 and on a par with levels seen during the 2011 euro crisis. Does this",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/1382075a016161df5f932364.json"
-    },
-    {
-      "id": "54d178894a5a3e76cd20439d",
-      "title": "Change U.S. Policy on Gaza",
-      "url": "https://www.laprogressive.com/foreign-policy/change-u-s-policy-on-gaza",
-      "author": "Norman Solomon",
-      "source": "LA Progressive",
-      "published_at": "2026-12-21T10:56:47+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. When you and about 90 other Democrats become new members of Congress on January 3, your major responsibilities will include coming to terms with the ongoing multibillion-dollar U.S. arms shipments to Israel. Two years ago, both Amnesty International and Human Rights Watch released in-depth reports concluding that Israel was engaged in genocide against Palestinians in Gaza. The Israeli human-rights organizations B’Tselem and Physicians for Human Rights–Israel issued reports with the same unequivocal conclusions. But the Senate’s incoming majority leader and the incoming House speaker not only refuse to acknowledge that reality of genocide. They also insist on supporting the ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/54d178894a5a3e76cd20439d.json"
-    },
-    {
-      "id": "3dedd783286bffe51543aa64",
-      "title": "Eaton Fire: Edison CEO Retires as Altadena Still Demands Justice",
-      "url": "https://www.laprogressive.com/california-political-issues/edison-ceo-pedro-pizarro-shouldve-been-fired-jan-9-2025",
-      "author": "James Farr",
-      "source": "LA Progressive",
-      "published_at": "2026-12-20T23:13:57+00:00",
-      "content_excerpt": "The opinions expressed here are solely the author's and do not reflect the opinions or beliefs of the LA Progressive. The Eaton Canyon Fire claimed 19 lives, burned more than 14,000 acres and destroyed more than 9,400 structures. In August, the Los Angeles County Fire Department and Cal Fire concluded that electrical arcing on an out-of-service Southern California Edison transmission tower caused the fire. (Note: That determination establishes the investigators' findings regarding the cause of the fire, not a judicial finding of negligence or criminal liability.) And now, nearly two years later, this man gets to retire. Eight-figure pension benefits and all. Pizarro has been CEO of Edison International since September 2016. According to the company’s 2026 proxy statement , his total report",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/3dedd783286bffe51543aa64.json"
     }
   ]
 }

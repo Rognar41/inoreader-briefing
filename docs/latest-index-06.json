@@ -1,12 +1,192 @@
 {
-  "generated_at": "2026-12-22T01:44:27.771575+00:00",
-  "generated_at_jst": "2026-12-22T10:44:27.771575+09:00",
-  "period_start": "2026-12-20T19:44:27.771575+00:00",
+  "generated_at": "2026-12-22T23:55:23.254166+00:00",
+  "generated_at_jst": "2026-12-23T08:55:23.254166+09:00",
+  "period_start": "2026-12-21T17:55:23.254166+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 16,
+  "article_count": 17,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "2dbfbb82f08ffaf95455882b",
+      "title": "Ebola outbreak in DRC already outpacing 2014 epidemic",
+      "url": "https://breakthroughnews.org/2026/12/22/ebola-outbreak-in-drc-already-outpacing-2014-epidemic",
+      "author": "Pavan Kulkarni",
+      "source": "BT News",
+      "published_at": "2026-12-22T23:47:38+00:00",
+      "content_excerpt": "Following the mass displacements caused by armed attacks last month, “Ebola cases have doubled, and deaths have tripled” in the North Kivu province’s Mabalako health zone in the Democratic Republic of Congo (DRC), said WHO’s Director-General, Tedros Ghebreyesus. Disrupting farming and local trade, the attacks have worsened food insecurity, adding to the woes of the communities already reeling from the world’s second-largest and the fastest-spreading Ebola outbreak on record. “The devastating consequences of those two November attacks are still being felt,” Ghebreyesus said in a statement on December 20, after visiting the affected communities. The Islamic State-affiliated Allied Democratic Forces (ADF) attacked Cantine locality on the intervening night of November 5-6, and Kamahume neighbo",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/2dbfbb82f08ffaf95455882b.json"
+    },
+    {
+      "id": "b39e8d2ae8ff77064a311faf",
+      "title": "Israeli strikes on South Lebanon’s water threaten local farmers’ livelihoods",
+      "url": "https://mondoweiss.net/2026/12/israeli-strikes-on-south-lebanons-water-threaten-local-farmers-livelihoods",
+      "author": "Fadia Jomaa",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-22T23:36:55+00:00",
+      "content_excerpt": "The destruction of vital water infrastructure is making it increasingly difficult for displaced families to return to their occupied villages.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b39e8d2ae8ff77064a311faf.json"
+    },
+    {
+      "id": "67ea692acf14be791f809dd1",
+      "title": "Congress bans the sale of affordable Chinese cars",
+      "url": "https://breakthroughnews.org/2026/12/22/congress-bans-the-sale-of-affordable-chinese-cars-the-socialist-program",
+      "author": "Brian Becker",
+      "source": "BT News",
+      "published_at": "2026-12-22T20:42:29+00:00",
+      "content_excerpt": "Congress has voted to ban Chinese cars from the United States until at least 2042, keeping a $10,000 electric car out of a country where the average new car now costs more than $51,000. The same week, Vice President JD Vance warned a room full of corporate CEOs that if they don’t share the wealth, we’re going to have a revolution in this country. Brian Becker and Layan Fuleihan discuss.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/67ea692acf14be791f809dd1.json"
+    },
+    {
+      "id": "0c0635d7ffb27c8e08793a80",
+      "title": "Freedom, Equality, Fraternity, and Markets: A Review of The Blueprint",
+      "url": "https://www.historicalmaterialism.org/freedom-equality-fraternity-and-markets-a-review-of-the-blueprint",
+      "author": "Panagiotis Sotiris",
+      "source": "Historical Materialism",
+      "published_at": "2026-12-22T15:46:50+00:00",
+      "content_excerpt": "Mike Beggs, Ben Burgis, and Bhaskar Sunkara, The Blueprint: How Socialism Can Work in the Real World (London: Verso, 2026) Reviewed by Harrison Flus s [1] ‘The laws of market price and thus of prices generally and thus the whole framework of the bourgeois economy must be overthrown’. – Karl Marx, letter to Adolf Cluss, 5 October 1853 [2] In a 1994 episode of the popular sitcom Seinfeld , Kramer announces his conversion to communism. His friend Mickey asks if he can open a delicatessen under the new system. Kramer admits that this would be impossible, since the meats are divided into classes. As he explains, pastrami and corned beef belong to one class, and salami and bologna to another. In fact, even getting a decent sandwich depends on whether one is in the Politburo or not. [3] This is o",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/0c0635d7ffb27c8e08793a80.json"
+    },
+    {
+      "id": "7cd4067c8c131aaebeeadddb",
+      "title": "Report from Cuba: Humanitarian Crisis Has “Never Been Worse” as U.S. Escalates Military Threats",
+      "url": "https://www.democracynow.org/2026/12/22/us_pressure_campaign_cuba",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-22T15:44:16+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : This is Democracy Now! , democracynow.org. I’m Amy Goodman. We turn now to the U.S. pressure campaign against Cuba, seeking to force a political and economic collapse. CNN is reporting military training exercises are underway in the Caribbean near Cuba, as hundreds of U.S. troops, mainly Marines, will be headed to Guantánamo Bay, the U.S. naval base in Cuba, in the coming weeks for further training exercises. High-level Pentagon officials also met this week to review and update plans for a potential operation targeting Cuba. The New York Times reports the U.S. has pressed six top Cuban officials to go into exile in Turkey or risk a U.S. invasion. A similar offer was made last year to Venezuelan President Nicolás Ma",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/7cd4067c8c131aaebeeadddb.json"
+    },
+    {
+      "id": "203827446975000f6808bbcf",
+      "title": "Trump, Eisenkot Meeting in Mar-a-Lago as Israel Continues U.S-Backed Genocide in Gaza: Phyllis Bennis",
+      "url": "https://www.democracynow.org/2026/12/22/eisenkot_trump",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-22T15:44:16+00:00",
+      "content_excerpt": "As President Trump meets with Israel’s new prime minister, Gadi Eisenkot, in Mar-a-Lago today, we take a look at the new Israeli government and how it might impact the U.S.-Israel relationship. “While there’s not much difference in the policies between Netanyahu and Eisenkot,” Middle East policy expert Phyllis Bennis says Eisenkot may be less hawkish on Iran than his predecessor. “I don’t think we will see a shift in policy at all in Gaza, but we may see a small shift in the focus around Iran,” she predicts. As for the U.S. military partnership with Israel, “clearly there is no intention of stopping the aid. … We have not seen Congress yet passing a resolution, passing a new bill, that prohibits arms to Israel. That’s what needs to happen to stop the genocide. And until it does, I don’t th",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/203827446975000f6808bbcf.json"
+    },
+    {
+      "id": "8e4bd22c28b76545a0e53b6d",
+      "title": "After NDAA Vote Fails over Trump’s War Powers, Will New Congress Demand End to Iran War?",
+      "url": "https://www.democracynow.org/2026/12/22/ndaa_iran_war_funding",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-22T15:44:16+00:00",
+      "content_excerpt": "For the first time in 65 years, Congress is on track to end the year without passing the annual National Defense Authorization Act, or NDAA , after Democrats demanded an amendment restricting President Trump’s ability to conduct military operations against Iran. We speak to political scientist William Hartung, whose work focuses on the U.S. military-industrial complex. “What we need next year is an ironclad end to the war that says, by date certain, if the war hasn’t ended, we’re going to reduce the funding,” he says. “I’m hoping a stronger amendment will come next year when the Democrats control the Congress. But we’re making progress.”",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/8e4bd22c28b76545a0e53b6d.json"
+    },
+    {
+      "id": "13a8904f00183b3b06b87db5",
+      "title": "Climate Fund of Last Resort approves first grants for developing Nations",
+      "url": "https://mronline.org/2026/12/22/climate-fund-of-last-resort-approves-first-grants-for-developing-nations",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-22T14:23:42+00:00",
+      "content_excerpt": "The historic step from the Loss and Damage Fund also highlights a huge gap between the needs of poor nations and how little wealthy countries have contributed to help. The post Climate Fund of Last Resort approves first grants for developing Nations appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/13a8904f00183b3b06b87db5.json"
+    },
+    {
+      "id": "a4cad1c710b4bc7ad9de537b",
+      "title": "Cuba and the limits of Carney’s ‘values-based realism’",
+      "url": "https://mronline.org/2026/12/22/cuba-and-the-limits-of-carneys-values-based-realism",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-22T13:18:11+00:00",
+      "content_excerpt": "Mark Carney is willing to lecture Vladimir Putin on the UN Charter. Why won’t he hold Donald Trump to the same standard? The post Cuba and the limits of Carney’s ‘values-based realism’ appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/a4cad1c710b4bc7ad9de537b.json"
+    },
+    {
+      "id": "4d8290ee1fa70f6d2bdb38d8",
+      "title": "AI is worse for the climate than previously known, studies find",
+      "url": "https://mronline.org/2026/12/22/ai-is-worse-for-the-climate-than-previously-known-studies-find",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-22T12:16:52+00:00",
+      "content_excerpt": "Here are three ways the industry is boosting heat-trapping emissions. The post AI is worse for the climate than previously known, studies find appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/4d8290ee1fa70f6d2bdb38d8.json"
+    },
+    {
+      "id": "5507ed399c948ad162a7f2e8",
+      "title": "China AI cooperation organization: 38 Nations and a bold bid to rival U.S.",
+      "url": "https://mronline.org/2026/12/22/china-ai-cooperation-organization-38-nations-and-a-bold-bid-to-rival-u-s",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-22T11:14:15+00:00",
+      "content_excerpt": "The China AI cooperation organization opens in Shanghai with 38 members, promising funding and sovereign models as Beijing challenges U.S. tech dominance. The post China AI cooperation organization: 38 Nations and a bold bid to rival U.S. appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/5507ed399c948ad162a7f2e8.json"
+    },
+    {
+      "id": "577b95c9c396285c627ac111",
+      "title": "Book Review: How Jewish thinkers came to reject Israel’s colonial project",
+      "url": "https://mronline.org/2026/12/22/book-review-how-jewish-thinkers-came-to-reject-israels-colonial-project",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-22T10:16:13+00:00",
+      "content_excerpt": "In 'Anti-Zionism: A Jewish History,' Benjamin Moser traces the stories of Jewish thinkers and activists who came to reject Zionism and oppose the state of Israel. The post Book Review: How Jewish thinkers came to reject Israel’s colonial project appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/577b95c9c396285c627ac111.json"
+    },
     {
       "id": "21489b25a2e9a729b09120b2",
       "title": "Inflation, Unemployment, and Monopoly Capital",
@@ -81,171 +261,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/1de311ad73ad3ef68abbc8dd.json"
-    },
-    {
-      "id": "286a9b702b689328931a13ff",
-      "title": "“No Conditions for Life”: Amnesty’s Budour Hassan on Genocide in Gaza & Reading Braille Speech at U.N.",
-      "url": "https://www.democracynow.org/2026/12/21/budour_hassan",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-21T15:48:09+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : Israel’s new prime minister, Gadi Eisenkot, is scheduled to meet with President Trump in Florida, just days after the Trump administration moved to advance nearly $7 billion in new weapons for Israel. The New York Times reports the Trump administration is advancing the deal by bypassing a long-standing process for congressional approval of arms transfers. This all comes as Israel continues to carry out attacks in both Gaza and the occupied West Bank. According to Gaza’s Health Ministry, at least 39 Palestinians have been killed since Eisenkot became prime minister December 10th, replacing Benjamin Netanyahu. Eisenkot’s government has also advanced plans for more than 3,000 settler homes in the occupied West Bank. W",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/286a9b702b689328931a13ff.json"
-    },
-    {
-      "id": "3f83dfc0a5d8ac1303bc6e18",
-      "title": "NYC’s Chinatown Mourns Jacky Liang, Challenges Building of “Jailscraper” — Tallest Prison in the World",
-      "url": "https://www.democracynow.org/2026/12/21/nyc_jailscraper",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-21T15:48:09+00:00",
-      "content_excerpt": "New York City Mayor Zohran Mamdani is facing criticism around the construction of a massive, new high-rise jail in Chinatown, Manhattan, dubbed the “jailscraper,” that, once built, will be the tallest jail in the world. While plans for the project began years before Mamdani took office, opponents of the jail have criticized the mayor for speeding up the construction process by pushing for after-hours drilling and construction. Earlier this month, a judge cleared the way for overnight work to resume. The Chinatown jail stems from a yearslong city effort to close the notorious jail complex on Rikers Island. We speak with three New Yorkers about the new jail construction and the fatal November subway attack on Chinese immigrant Jie Cai “Jacky” Liang — two issues that have brought New York Cit",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/3f83dfc0a5d8ac1303bc6e18.json"
-    },
-    {
-      "id": "5460b318d4f412ccccd0fcd3",
-      "title": "A New State Capitalism? An Interview with Ilias Alami",
-      "url": "https://www.historicalmaterialism.org/a-new-state-capitalism-an-interview-with-ilias-alami",
-      "author": "Panagiotis Sotiris",
-      "source": "Historical Materialism",
-      "published_at": "2026-12-21T15:20:26+00:00",
-      "content_excerpt": "Trade wars, protectionism and industrial policy are once again at the forefront of economic policy in the major capitalist powers. How are we to understand this turn? In this interview, translated from the French, Armes de la critique puts that question to Ilias Alami, a scholar of international political economy and co-author of The Spectre of State Capitalism (2024). Armes de la critique (ADLC) – For readers familiar with debates in the Marxist tradition, the term ‘state capitalism’ calls to mind either the theory of state-monopoly capitalism associated with Paul Boccara and the French Communist Party in the 1970s, or the view, held by left communists and followers of Tony Cliff, that the Soviet Union was state-capitalist. In your recent book, however, you use the term in a different sen",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/5460b318d4f412ccccd0fcd3.json"
-    },
-    {
-      "id": "a1793bae6297c6df2dab40f5",
-      "title": "The Best of Convergence 2026",
-      "url": "https://convergencemag.com/articles/best-of-2026",
-      "author": "Cayden Mak",
-      "source": "Convergence",
-      "published_at": "2026-12-21T14:12:50+00:00",
-      "content_excerpt": "This time last year, I was thinking a lot about the signs of life that were evident across our movements in spite of what felt like a very dark time for all of us. In the intervening 12 months, much of what I sensed then has burst into the light. Of course, you read Convergence because you know that this fight is not defined by any one year. We still have our work cut out for us—we always… Source",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/a1793bae6297c6df2dab40f5.json"
-    },
-    {
-      "id": "c5b01d65c80352672c8598b1",
-      "title": "President Maduro, legal battle in U.S., and Venezuela’s ‘political judo’",
-      "url": "https://mronline.org/2026/12/21/president-maduro-legal-battle-in-u-s-and-venezuelas-political-judo",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-21T12:24:22+00:00",
-      "content_excerpt": "Speaking as head of government, Delcy Rodríguez highlighted the decree granting pardons to more than 1,000 people involved in political violence, explaining that she had signed it “thinking of President Maduro and First Lady Cilia Flores.” The post President Maduro, legal battle in U.S., and Venezuela’s ‘political judo’ appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/c5b01d65c80352672c8598b1.json"
-    },
-    {
-      "id": "dcd087923e38a382b113180c",
-      "title": "Capitalism and the world food crisis",
-      "url": "https://mronline.org/2026/12/21/capitalism-and-the-world-food-crisis",
-      "author": "Prabhat Patnaik",
-      "source": "MR Online",
-      "published_at": "2026-12-21T11:24:00+00:00",
-      "content_excerpt": "To understand this crisis we must remember that there are a whole range of commodities which are producible only in the tropical and subtropical lands of the world but which are required in the temperate regions where capitalism originated and continues to hold sway. The post Capitalism and the world food crisis appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/dcd087923e38a382b113180c.json"
-    },
-    {
-      "id": "90add7831da3f4ca0ee03615",
-      "title": "How the U.S. may attack Cuba",
-      "url": "https://mronline.org/2026/12/21/how-the-u-s-may-attack-cuba",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-21T10:26:00+00:00",
-      "content_excerpt": "Guantánamo that point toward a specific strategy. In this update, we lay out the two ways the U.S. government may intervene in Cuba, what the current evidence shows, and what we must do now to stop an attack. The post How the U.S. may attack Cuba appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/90add7831da3f4ca0ee03615.json"
-    },
-    {
-      "id": "f7d3a296b69f89c0c3267ccb",
-      "title": "A new crusade in the 21st century: 250 civilians killed in US ‘war on drugs’",
-      "url": "https://breakthroughnews.org/2026/12/21/a-new-crusade-in-the-21st-century-250-civilians-killed-in-us-war-on-drugs",
-      "author": "Pablo Meriguet",
-      "source": "BT News",
-      "published_at": "2026-12-21T05:11:39+00:00",
-      "content_excerpt": "In recent days, the US Southern Command confirmed that it had killed two more civilians in its crusade in international waters to allegedly stop drug trafficking. Trump has stated on several occasions that attacks in international waters are justified because he wants to “save” Americans from the drugs entering through their porous borders. This so-called anti-narcotics crusade has reached the chilling figure of 250 civilians killed by US forces in international waters. The Pentagon often releases aerial footage showing how vessels in the Caribbean and in the Pacific are destroyed and the people on board those ships are blown to pieces. A modern crusade The Crusades were military campaigns waged between the late 11th and late 13th centuries, primarily by Christians, to recapture sites they",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/f7d3a296b69f89c0c3267ccb.json"
-    },
-    {
-      "id": "b6e0e6fe64b4b52797202ae9",
-      "title": "Beyond counting poles: towards a new theory of geopolitics",
-      "url": "https://breakthroughnews.org/2026/12/21/beyond-counting-poles-towards-a-new-theory-of-geopolitics",
-      "author": "Carlos Ron",
-      "source": "BT News",
-      "published_at": "2026-12-21T05:11:39+00:00",
-      "content_excerpt": "On September 4, 2026, the United Nations General Assembly voted 164 to 1 to promote maps that show the relative size of the continents more accurately. The only vote against came from the United States, which called the initiative part of a “radical ideological project.” The map that many of us grew up with, the Mercator projection, was created in 1569 to help European navigators. It enlarges the landmasses of the north, so Africa and Latin America look smaller beside them than they really are. Something similar happens with geopolitics. We have inherited a way of seeing the world that presents itself as neutral while reinforcing existing relations of power. In October 2026, Tricontinental: Institute for Social Research published “ Beyond Polarity: For a Marxist Theory of the World Order ,",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/b6e0e6fe64b4b52797202ae9.json"
-    },
-    {
-      "id": "6ece0d15dc8706f48dcf87c4",
-      "title": "The UN Secretary-General race: Which tyrannical regime defender is better?",
-      "url": "https://mronline.org/2026/12/20/the-un-secretary-general-race-which-tyrannical-regime-defender-is-better",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-21T02:16:19+00:00",
-      "content_excerpt": "As António Guterres prepares to step down, this piece argues that top UN Secretary-General contenders Lana Nusseibeh and Rebeca Grynspan would fatally compromise the organization’s moral credibility. The post The UN Secretary-General race: Which tyrannical regime defender is better? appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/6ece0d15dc8706f48dcf87c4.json"
-    },
-    {
-      "id": "b4d786a6b94638d99d3ff022",
-      "title": "Engels’ pause in 21st century Britain",
-      "url": "https://mronline.org/2026/12/20/engels-pause-in-21st-century-britain",
-      "author": "Michael Roberts",
-      "source": "MR Online",
-      "published_at": "2026-12-21T01:19:00+00:00",
-      "content_excerpt": "It seems that British working people have experienced another bout of Engels’ pause starting with the Long Depression of the 2010s. The post Engels’ pause in 21st century Britain appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/b4d786a6b94638d99d3ff022.json"
     }
   ]
 }
