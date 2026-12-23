@@ -1,12 +1,147 @@
 {
-  "generated_at": "2026-12-22T23:55:23.254166+00:00",
-  "generated_at_jst": "2026-12-23T08:55:23.254166+09:00",
-  "period_start": "2026-12-21T17:55:23.254166+00:00",
+  "generated_at": "2026-12-23T23:48:36.275762+00:00",
+  "generated_at_jst": "2026-12-24T08:48:36.275762+09:00",
+  "period_start": "2026-12-22T17:48:36.275762+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 19,
+  "article_count": 13,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "026c2a1a4492f2efc70779c0",
+      "title": "The Paradox of Clint Eastwood",
+      "url": "https://jacobin.com/2026/12/clint-eastwood-obit",
+      "author": "Eileen Jones",
+      "source": "Jacobin",
+      "published_at": "2026-12-23T23:26:33+00:00",
+      "content_excerpt": "The death of Clint Eastwood at age ninety-six has brought out all the usual hagiographers who insist on simping for every celebrity at the moment of their demise. They hunt for every anecdote that could possibly illustrate the wit, wisdom, and benevolent humanity of the star. It’s weird, because Eastwood was such a titanic presence on-screen and, on top of that, such an admired director; his success doesn’t require any further polishing to try to make him a heartwarming, lovable hero behind the scenes as well. It’s a long time since expressions of disrespect for any aspect of Eastwood’s body of work were fairly common, because the juggernaut of his actor-director success over the decades bore down on every potential criticism or obstacle in his path. Yet there were once some delightful com",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/026c2a1a4492f2efc70779c0.json"
+    },
+    {
+      "id": "721d8b17b7fa9b51b6dd18ac",
+      "title": "Doomsday, Indeed",
+      "url": "https://jacobin.com/2026/12/avengers-doomsday-marvel-film-review",
+      "author": "Eileen Jones",
+      "source": "Jacobin",
+      "published_at": "2026-12-23T20:24:16+00:00",
+      "content_excerpt": "Record-breaking profits on its opening weekend can’t do much to buff up the reputation of Avengers: Doomsday when it’s being slagged so mercilessly by critics and online commentators. This latest from the Russo brothers, directors Anthony and Joe, is being broadly categorized as a successful stinker. People go see it because it’s the holiday season and they’re craving entertainment, then come out enraged and ready to join the torch-wielding mobs on social media. Some don’t even wait that long to register their disapproval. As I left a crowded theater, people were groaning and laughing at how bad the experience was. And one woman was extra furious to have sat there till the end of the credits crawl, expecting the usual post-credits scene addendum indicating what the next superhero sequel wo",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/721d8b17b7fa9b51b6dd18ac.json"
+    },
+    {
+      "id": "495b0e211cd1d22a16356c0e",
+      "title": "Health Care Will Define the 2028 Election",
+      "url": "https://jacobin.com/2026/12/health-care-costs-presidency-democrats",
+      "author": "Paul Heideman",
+      "source": "Jacobin",
+      "published_at": "2026-12-23T17:31:18+00:00",
+      "content_excerpt": "Six news stories from recent weeks: In Axios , “The Affordable Care Act exchanges are shrinking” Enrollment in the individual market fell 21% between September 2025 and September 2026, from 25.2 million to 20 million, per a recent KFF analysis . (Around 9 in 10 people on the individual market have ACA coverage.) From Bloomberg , “Disney, Albertsons and More Big Employers Drop Spouses From Company Health Plans” Some workers discovered an unwelcome surprise this fall when they went to re-enroll family members in their company health plans: Their spouses were no longer eligible to join. A growing number of companies, including Walt Disney Co. and Albertsons Co., are dropping employees’ spouses from their health plans if they have access to coverage through their own jobs. Almost one-third of ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/495b0e211cd1d22a16356c0e.json"
+    },
+    {
+      "id": "e9ae68f6752584d66aa16769",
+      "title": "NYC Taxi Drivers Have a New Plan for the Affordability Crisis",
+      "url": "https://jacobin.com/2026/12/nyc-taxi-driver-cooperative-insurance",
+      "author": "Alex N. Press",
+      "source": "Jacobin",
+      "published_at": "2026-12-23T17:01:52+00:00",
+      "content_excerpt": "On Sunday afternoon, more than 520 New York City taxi and for-hire vehicle drivers gathered at the Five Star Banquet Hall in Long Island City to lay the groundwork for what organizers say will be the first driver-owned insurance company of its kind in the country. The tables were set with white tablecloths, pink napkins, and copies of the cooperative’s proposed bylaws. Translation was available in several languages, including Hindi, Bangla, Arabic, Spanish, and Nepali. The New York Taxi Workers Alliance (NYTWA), which organized the conference, hopes to lower drivers’ expenses and protect their livelihoods amid an insurance crisis. More than 3,000 drivers have expressed interest in the initiative. American Transit Insurance Company, the industry’s largest insurer, insures more than 77,000 o",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/e9ae68f6752584d66aa16769.json"
+    },
+    {
+      "id": "165a264c004bd3f3946c5aec",
+      "title": "The Second Congress of Soviets and the Making of a Myth",
+      "url": "https://jacobin.com/2026/12/dustbin-history-trotsky-congress-soviet",
+      "author": "Lars T. Lih",
+      "source": "Jacobin",
+      "published_at": "2026-12-23T16:02:17+00:00",
+      "content_excerpt": "It is perhaps the most dramatic and iconic scene of the October Revolution of 1917. At the Second Congress of Soviets in Petrograd, the Bolshevik Leon Trotsky points his finger at the exit and thunders to the Menshevik Iulii Martov: “Go! You are miserable bankrupts who belong in the dustbin of history.” Martov’s sin, in Trotsky’s eyes, was to call for a compromise solution that almost everybody else wanted. Nevertheless, Trotsky’s intolerant anathema had an immediate effect: Martov and the Mensheviks leave, with fateful consequences. That’s what the historians tell us. Only — it never happened. It’s fiction. This is not just a fun fact like “George Washington didn’t really cut down that cherry tree.” Exposing the dustbin myth is a necessary step toward moving past the Cold War interpretati",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/165a264c004bd3f3946c5aec.json"
+    },
+    {
+      "id": "6653634b154c0a972014895e",
+      "title": "Defend Democracy! Stop The Republican Court Coup!",
+      "url": "https://atldsa.org/2026/12/22/hd161",
+      "author": "Atlanta DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-23T15:50:07+00:00",
+      "content_excerpt": "Today, Republican-controlled courts decreed that the election for Georgia State House 161 should be overturned, ordering Democrat David Dillie to surrender his seat to Republican Bill Hitchens. After losing power in the November elections, the neo-fascist Georgia GOP is working insidiously through the courts to overthrow the people’s democratic mandate, remove legitimately-elected representatives, and seize control of the Georgia State House in a judicial coup which must be rejected by whatever means necessary. Georgia Democrats won the popular vote for State House by eleven percentage points and nearly half a million votes in an indisputable landslide. White supremacist gerrymandering distorted these results into a slim 92-88 majority, which this court decision would cut down to 91-89. Wi",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/6653634b154c0a972014895e.json"
+    },
+    {
+      "id": "224c51d43b93ee2be2da97a5",
+      "title": "Europe’s Border Regime Is Persecuting Sea Rescuers",
+      "url": "https://jacobin.com/2026/12/mediterranean-migrant-rescue-surveillance-repression",
+      "author": "Anna Giannessi",
+      "source": "Jacobin",
+      "published_at": "2026-12-23T13:29:58+00:00",
+      "content_excerpt": "On May 28, 2021 , representatives of Italy’s civilian rescue organizations sat down in Rome with Luciana Lamorgese, interior minister in Mario Draghi’s government. Giorgia Linardi represented Sea-Watch, a German NGO dedicated to civilian sea rescue in the central Mediterranean. The groups asked the government to stop treating rescue at sea as a criminal matter and to recognize it as what it is: lifesaving work that Italy is itself legally bound to do. Now, forensic analyses by the Citizen Lab at the University of Toronto and the Italian firm Forenser, have found that Linardi’s iPhone was infected at least seven times between late May and August 3, 2021 by a “zero-click” exploit (a piece of code designed to get around security measures). Disguised as parts of Apple’s operating system, it mo",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/224c51d43b93ee2be2da97a5.json"
+    },
+    {
+      "id": "16a2975b312a43e3b3c547f6",
+      "title": "The Best Democratic Left Articles of 2026",
+      "url": "https://democraticleft.dsausa.org/2026/12/22/the-best-democratic-left-articles-of-2026",
+      "author": "Democratic Left",
+      "source": "Democratic Left",
+      "published_at": "2026-12-23T00:32:53+00:00",
+      "content_excerpt": "Democratic Left published more than 200 member-written articles in 2026. Here are some of our favorites. The post The Best Democratic Left Articles of 2026 appeared first on Democratic Left .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/16a2975b312a43e3b3c547f6.json"
+    },
+    {
+      "id": "84d4da72e65727b4e8982e91",
+      "title": "How To Gut A Fish(back) - YDSA",
+      "url": "https://y.dsausa.org/the-activist/how-to-gut-a-fishback",
+      "author": "",
+      "source": "The Activist Archive - YDSA",
+      "published_at": "2026-12-23T00:26:49+00:00",
+      "content_excerpt": "When White Nationalist politician James Fishback came to speak at American University last month, AU YDSA organized hundreds of students, workers, and community allies to kick him off campus. Here’s how we fought campus fascism—and won! For the best staff advisor and union negotiator in the world: our rock, our comrade. This past October, American University, an 11,000-student liberal arts college in Washington, DC, held a “free speech” forum meant as a faux-engagement between administrators and student organizers. In theory, it would be an easy win for the school’s leadership. They would be able to claim that they’re “taking concerns around free speech seriously” while continuing to repress students. AU SJP demonstrates in support of Palestine outside the main student center at American U",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/84d4da72e65727b4e8982e91.json"
+    },
     {
       "id": "bf9f30163689ebfb3dd03b59",
       "title": "Metro DC DSA Announces Spring 2027 Endorsements",
@@ -66,231 +201,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/86eb65df7c5652b948bcc6a3.json"
-    },
-    {
-      "id": "0161999109fb2941af44c18b",
-      "title": "GROUNDWORK SUPPORTS THE CREATION OF AN EAST QUEENS BRANCH; URGES CLC TO TO IMPLEMENT IN JANUARY 2027",
-      "url": "https://www.groundworkdsa.com/building-up/groundwork-supports-the-creation-of-an-east-queens-branch-urges-clc-to-to-implement-in-january-2027",
-      "author": "Joe Stanton",
-      "source": "Building Up: The Groundwork DSA Blog - Groundwork: Towards a Socialist Future",
-      "published_at": "2026-12-22T17:09:49+00:00",
-      "content_excerpt": "The Queens Branch of NYC-DSA has skyrocketed in growth over the last two years and is now nearing 3,000 members. People from all over the World’s Borough have joined DSA because of opposition towards Trump and fascism, the victories of Zohran and the 2026 Queens primary slate, and the urgency to protect and improve the lives of the many diverse Black and Brown and immigrant communities in the area. The expansion of Queens DSA into two branches - West and East Queens DSA, a member-led initiative that has been years in the making - would allow current and prospective members to better organize their neighborhoods, focus more on building DSA with those close to them, and develop new leaders to address the borough’s needs, such as a lack of affordable housing and displacement, numerous transit",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/0161999109fb2941af44c18b.json"
-    },
-    {
-      "id": "cbe6d9de5f7dc69699d95527",
-      "title": "Delivery Protection Act Passes + Mamdani Backs Tisch on Subway Crime",
-      "url": "https://thethornnyc.substack.com/p/delivery-protection-act-passes-mamdani",
-      "author": "The Thorn - NYC DSA Electoral Working Group",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-22T16:38:31+00:00",
-      "content_excerpt": "The Thorn is published weekly by the Electoral Working Group of the NYC Democratic Socialists of America . Join the Electoral Working Group ! Local News: The City Council passed the Delivery Protection Act , in defiance of a late push by Amazon to try and sink the bill. Mayor Zohran Mamdani has backed Police Commissioner Jessica Tisch’s plan to collaborate with the federal government in prosecuting crimes committed on the subway. NYC public schools are facing budget cuts due to lower than expected enrollment. Eric Ulrich, the former Department of Buildings Commissioner under Eric Adams, was convicted of bribery . Federal immigration officials are forcing teens into indefinite detention , even after charges have been dropped. Governor Hochul vetoed the SUNNY Act , a bill that would have all",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/cbe6d9de5f7dc69699d95527.json"
-    },
-    {
-      "id": "6682380573b2c27c0b14a4cd",
-      "title": "The Local: Dec. 17, 2026 news roundup",
-      "url": "https://thenyclocal.substack.com/p/the-local-dec-17-2026-news-roundup",
-      "author": "The NYC Local - NYC DSA Labor Working Group",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-22T16:38:31+00:00",
-      "content_excerpt": "Welcome back to The Local, a publication of NYC-DSA Labor Working Group reporting every two weeks. Send any tips, corrections, and other feedback to thenyclocal@substack.com. In this issue, NYTWA is launching a worker-owned co-op to insure vehicles as the industry’s main insurance teeters, TWU Local 100 suspends its president John Chiarello, and New York City looks to end Amazon’s delivery service provider (DSP) fissured workplace model in the city by passing the Delivery Protection Act. Join Amazon workers, Teamsters, and NYC-DSA Labor Working Group comrades to rally before the final vote on the Delivery Protection Act at City Hall today! Photo credit: Alexandra Chan at a Tax the Rich Rally 12/08. Organizing Workers at the Icahn School of Medicine voted 57-23 to join 1199SEIU in a contest",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/6682380573b2c27c0b14a4cd.json"
-    },
-    {
-      "id": "0cf59bad9e49446ad9969bff",
-      "title": "Jacobin’s Favorite Books We Read in 2026",
-      "url": "https://jacobin.com/2026/12/best-books-2026-literature-history-theory",
-      "author": "Editors",
-      "source": "Jacobin",
-      "published_at": "2026-12-22T16:29:17+00:00",
-      "content_excerpt": "2026 was a year when phrases like “postliterate society” and “the end of reading” were thrown around with alarming regularity. Call us old-fashioned, chopped, even unc: here at Jacobin , we still read books. Here are some picks from our editors, columnists, and regular contributors that run the gamut from labor history to civil rights movement memoirs to Cold War thrillers. Nonviolent: A Memoir of Resistance, Agitation, and Love Rev. James Lawson Jr and Emily Yellin Random House 2026 No book made a bigger impact on me this year than Rev. James Lawson Jr’s posthumous memoir , Nonviolent . It reawakened my interest in the Gandhian tradition of nonviolence and underscored how important Lawson was to nearly every important American social movement of the last several decades. In my review of L",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/0cf59bad9e49446ad9969bff.json"
-    },
-    {
-      "id": "626c5fc053c42a15671ef310",
-      "title": "An Anti-Imperialist Cartography: Niki Franco's 'Flies in the Tropics'",
-      "url": "https://scalawagmagazine.org/2026/12/an-anti-imperialist-cartography-niki-francos-flies-in-the-tropics",
-      "author": "Mariana Peñaloza Morales",
-      "source": "Scalawag",
-      "published_at": "2026-12-22T16:22:02+00:00",
-      "content_excerpt": "This November, Niki Franco published her debut political memoir Flies in the Tropics (1804 Books). Written as episodic accounts between 1999 and 2024, Franco examines her life growing up in a working-class Caribbean family in subsidized housing with lyrical precision, raising suspicions about the master (but incomplete) narratives of Miami, Cuba, and Puerto Rico. Read more via Scalawag : An Anti-Imperialist Cartography: Niki Franco's 'Flies in the Tropics' .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/626c5fc053c42a15671ef310.json"
-    },
-    {
-      "id": "04f5bff362f4e6e64656ff68",
-      "title": "Workers at Parts Supplier for GM Arlington Plant Unionize with the UAW",
-      "url": "https://uaw.org/workers-at-parts-supplier-for-gm-arlington-plant-unionize-with-the-uaw",
-      "author": "Justin Mayhugh",
-      "source": "UAW",
-      "published_at": "2026-12-22T16:00:32+00:00",
-      "content_excerpt": "On Thursday, December 12, workers at IAC group in Texas voted 253 to 67 in a National Labor Relations Board election to unionize with the UAW. As a Tier 1 supplier for the nearby General Motors Arlington Assembly plant, workers at the plant produce vehicle interior trim, including door panels, door pads, and automotive carpeting. The group led the union drive to secure better pay, improve communication from management, and promote accountability. Key concerns included recognition of seniority, favoritism, and the need for improved vacation policies. A total of 362 workers will be part of the bargaining unit, which will begin negotiations for their first union agreement in early 2027. “Winning our union at IAC means we finally have a shot to make things better at the plant. We want to be sa",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/04f5bff362f4e6e64656ff68.json"
-    },
-    {
-      "id": "943ff05345a480b98ab10db9",
-      "title": "2026 in Review: Workers Took On ICE, Walked Off the Job, and Fought for Their Unions' Future",
-      "url": "https://labornotes.org/2026/12/2026-review-workers-took-ice-walked-job-and-fought-their-unions-future",
-      "author": "Sindhu Sundar",
-      "source": "",
-      "published_at": "2026-12-22T15:18:21+00:00",
-      "content_excerpt": "Defying the onslaught from billionaires, bosses, and federal agents under the second Trump administration, workers advanced their own agenda in 2026. In January, hundreds of thousands of Minnesotans mounted a landmark resistance to federal agents occupying the state. They built rapid-response networks, provided aid to immigrants sheltering at home from raids, and organized a statewide day of “no work, no school, and no shopping” endorsed by numerous unions. Their organizing offered a model for workers everywhere responding to state repression. The days of action in Minnesota culminating in the January 23 mass strike were an early indication of workers’ energy and priorities this year. The call for a day of action across the state brought roughly 100,000 people to the streets of downtown Mi",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/943ff05345a480b98ab10db9.json"
-    },
-    {
-      "id": "1450bdd9437fc60a4039d370",
-      "title": "The Making and Breaking of Britain’s Working Class",
-      "url": "https://jacobin.com/2026/12/britain-uk-working-class-politics",
-      "author": "John Merrick",
-      "source": "Jacobin",
-      "published_at": "2026-12-22T14:05:43+00:00",
-      "content_excerpt": "Britain, everyone agrees, is going to the dogs. Almost a million of the nation’s young people are now “Neet” (shorthand for “not in education, employment, or training”), a fact that has sent Britain’s politicians and commentators into one of their recurrent bouts of national soul-searching. It’s not much better for those lucky enough to get a job: for the first fifteen years after the 2008 financial crisis, real wages flatlined, and they have barely improved since. Economically, productivity has been sluggish for the past decade or more. Beyond London and the prosperous southeast, the country has been torn apart by decades of austerity. Zero-hours contracts continue to proliferate, as do the kind of poorly paid bogus self-employment jobs pioneered by the platform giants. Signs of Decay Bri",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/1450bdd9437fc60a4039d370.json"
-    },
-    {
-      "id": "cfbeebb0ff38ae165c3b6eb2",
-      "title": "Our Movement Needs a Megaphone",
-      "url": "https://democraticleft.dsausa.org/2026/12/21/our-movement-needs-a-megaphone",
-      "author": "Democratic Left",
-      "source": "Democratic Left",
-      "published_at": "2026-12-22T04:00:35+00:00",
-      "content_excerpt": "With more DSA candidates than ever entering office we must build the communications infrastructure they will need when the establishment fights back. The post Our Movement Needs a Megaphone appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/cfbeebb0ff38ae165c3b6eb2.json"
-    },
-    {
-      "id": "98b931f614eec75683c853f2",
-      "title": "Debate and its Incentives",
-      "url": "https://medium.com/dsa-detroit-newspaper/debate-and-its-incentives-7b3d2f9c373a?source=rss-160b7baee925------2",
-      "author": "Detroit DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-22T02:10:23+00:00",
-      "content_excerpt": "By Zachary VanPatten A political cartoon depicting the Democrat’s Donkey and GOP’s Elephant arguing over policies from October 10, 1946. Source . It’s uncontroversial to assume that on both the left and right, the ideal form of debate is thought to reconcile opposing views or have one view fall out of favor. To use Hegelian/Marxist terms: the goal is to find a new synthesis. We want our debates to be productive; we want to learn new things and progress our understanding of a topic. But in our world today, reconciliation is rarely, if ever, achieved. Such productive debates may even sound fantastical to some, since most formal public debates never seem to result in opponents reaching a shared conclusion or alleviating any tension between their beliefs. Having now witnessed numerous debates ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/98b931f614eec75683c853f2.json"
-    },
-    {
-      "id": "ee4edf612608d6480ee4fe79",
-      "title": "DSA Cincy Condemns Kroger Layoffs",
-      "url": "https://dsacincy.org/articles/dsa-cincy-condemns-kroger-layoffs",
-      "author": "DSA Metro Cincinnati & Northern Kentucky",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-22T02:10:23+00:00",
-      "content_excerpt": "DSA Metro Cincinnati/Northern Kentucky condemns Kroger for laying off three thousand workers by offshoring their jobs. This offshoring is a consequence of corporate greed; Kroger knows it can pay office workers in India a fraction of what it pays workers here in the United States. However, workers in India and workers in the United States have more in common with each other than they do with their bosses . The wage differential that the capitalist class is exploiting through offshoring is itself a result of centuries of capitalist colonialism and exploitation in the Global South. Kroger's office workers are vulnerable to offshoring in the first place because white-collar workers are largely unorganized, and Kroger's executives are incentivized by the capitalist system to cut costs and rais",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ee4edf612608d6480ee4fe79.json"
-    },
-    {
-      "id": "af5b93ee1aa25c2567ac39c9",
-      "title": "Buffalo DSA Endorses Keelan Erhard for Niagara District",
-      "url": "https://buffalodsa.org/statements/buffalo-dsa-endorses-keelan-erhard-for-niagara-district",
-      "author": "Buffalo DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-22T02:10:23+00:00",
-      "content_excerpt": "After months of discussions, debates, and planning, Buffalo DSA is proud to make its first-ever endorsement in a Buffalo Common Council race; the chapter has selected former co-chair, community activist, and democratic socialist Keelan Erhard to run for the open seat in Buffalo’s Niagara District. The chapter voted with a clear supermajority of nearly 80% attending to back Keelan’s campaign. Keelan was instrumental in the chapter’s recent growth in many ways, including helping establish the chapter’s Good Cause Eviction program through their knowledge of Buffalo’s housing challenges, activating and coalescing chapter leaders around a shared, dynamic vision, and educating the membership with their breadth of professional organizing experience and programming with community groups and coalit",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/af5b93ee1aa25c2567ac39c9.json"
-    },
-    {
-      "id": "620bdbd88a9a514d6692011d",
-      "title": "Put Labor in the White House",
-      "url": "https://socialistcall.com/2026/12/21/put-labor-in-the-white-house",
-      "author": "Bread &#38; Roses Caucus",
-      "source": "The Call",
-      "published_at": "2026-12-21T23:19:46+00:00",
-      "content_excerpt": "Bread & Roses supported the effort to draft Alexandria Ocasio-Cortez for president, and our conviction that the left needs a candidate in the 2028 presidential campaign remains strong. We believe: The stakes are high. The Democratic primaries will determine whether there will be a strong anti-MAGA candidate in the general election. A serious left primary challenge will strengthen the power of unions, social movements, and democratic socialists going into the critical years of 2029 and 2030. Bread & Roses has long advocated building a Democratic Socialists of America that is independent of, and directly challenges, the Democratic Party leadership. We need to take that leadership on in a highly visible, nationwide presidential campaign. That is an important part of establishing DSA as a real",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/620bdbd88a9a514d6692011d.json"
-    },
-    {
-      "id": "eabc2e3de65a777bdf5f4621",
-      "title": "It’s Too Easy to Paint Serbia as Eternally Nationalist",
-      "url": "https://jacobin.com/2026/12/student-list-foreign-policy-nationalist",
-      "author": "Nina Djukanović",
-      "source": "Jacobin",
-      "published_at": "2026-12-21T20:11:39+00:00",
-      "content_excerpt": "In the weeks since the surprise election victory of Serbia’s student movement, ousting authoritarian president Aleksandar Vučić, international commentators have focused on the many questions surrounding the new government’s foreign policy. They have made Serbia’s nationalist past and present a central issue, with some suggesting that the departure from Vučić’s ethnonationalist rhetoric isn’t as dramatic as it should be. In doing so, they are reducing the significance of the movement only to how useful it can be for international capitalist interests. Issues like the possible recognition of Kosovar independence or joining European Union sanctions against Russia have seemingly gained disproportionate attention from foreign commentators since the October 25 election, given how little prominen",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/eabc2e3de65a777bdf5f4621.json"
-    },
-    {
-      "id": "6c2cb09b89aad4e9a39fb9e9",
-      "title": "Race and the Necessity of Class Struggle",
-      "url": "https://democraticleft.dsausa.org/2026/12/21/race-and-the-necessity-of-class-struggle",
-      "author": "gdsnyc@verizon.net",
-      "source": "Democratic Left",
-      "published_at": "2026-12-21T18:48:18+00:00",
-      "content_excerpt": "August Nimtz’s Black Marxism reminds us that only socialism can defeat racism The post Race and the Necessity of Class Struggle appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/6c2cb09b89aad4e9a39fb9e9.json"
     }
   ]
 }
