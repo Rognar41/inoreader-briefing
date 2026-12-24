@@ -1,12 +1,88 @@
 {
-  "generated_at": "2026-12-23T23:48:36.275762+00:00",
-  "generated_at_jst": "2026-12-24T08:48:36.275762+09:00",
-  "period_start": "2026-12-22T17:48:36.275762+00:00",
+  "generated_at": "2026-12-24T23:40:46.761300+00:00",
+  "generated_at_jst": "2026-12-25T08:40:46.761300+09:00",
+  "period_start": "2026-12-23T17:40:46.761300+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 13,
+  "article_count": 7,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "ab7b62321f6f193d735cdbe9",
+      "title": "A Mentor to Many: Ken Paff",
+      "url": "https://socialistcall.com/2026/12/24/a-mentor-to-many-ken-paff",
+      "author": "B&#38;R Friends of Ken",
+      "source": "The Call",
+      "published_at": "2026-12-24T21:18:08+00:00",
+      "content_excerpt": "We are deeply saddened by the passing of Bread & Roses member Ken Paff, a co-founder of TDU. Ken’s leadership was essential to winning direct elections of top Teamster officers, building a militant reform caucus in TDU, and spreading a vision of militancy and democracy to countless worker leaders. He was a mentor to many of us in B&R and has left behind a formidable legacy. We are committed to continuing his life’s work of developing rank-and-file leaders, supporting union reformers across the labor movement, and building a winning left. Below are tributes from Bread & Roses members and comrades through the labor movement and socialist left. Rest in power, Ken. Will Bloom, Association for Union Democracy Board, Professional Staff Congress-CUNY I was so lucky to work with Ken over the last ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/ab7b62321f6f193d735cdbe9.json"
+    },
+    {
+      "id": "4e9546e290bd6b935f2ee05c",
+      "title": "The Paris Commune and the Origins of Socialist Governance",
+      "url": "https://socialistforum.dsausa.org/uncategorized/the-paris-commune-and-the-origins-of-socialist-governance",
+      "author": "Socialist Forum",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-24T15:58:28+00:00",
+      "content_excerpt": "At the farthest end of Paris’ Père Lachaise cemetery is a wall bearing the words: “Aux morts de la Commune – to the dead of the Commune” It was there that in May 1871 the fighters of the Paris Commune made their last stand and their experiment in a government of and by workers came to an end after seventy-two days. For over a hundred and fifty years this has been a pilgrimage site for leftists of all kinds. Its importance is best underlined by the first great joint socialist-communist march in 1935, a precursor to the Popular Front government voted into power in 1936. The marchers walked to this very spot, carrying portraits of heroes of the Commune. By its mere existence and the hopes it raised, the Commune has served as an example for those everywhere fighting for radical change. Lenin a",
+      "source_folders": [
+        "00_毎日確認",
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/4e9546e290bd6b935f2ee05c.json"
+    },
+    {
+      "id": "d2af2fbc21ad8aca6dd29615",
+      "title": "DSA Isn’t Waiting for the White House: ‘Socialism’s Coming to Town’",
+      "url": "https://democraticleft.dsausa.org/2026/12/24/dsa-isnt-waiting-for-the-white-house-socialisms-coming-to-town",
+      "author": "tfrasca@yahoo.com",
+      "source": "Democratic Left",
+      "published_at": "2026-12-24T13:39:17+00:00",
+      "content_excerpt": "Socialists are winning Christmas dinner debates with or without the presidency; AOC, Zohran Mamdani, and Bernie Sanders are on everyone’s wish list. This and more in “Red All Over,” Democratic Left’s weekly news roundup. The post DSA Isn’t Waiting for the White House: ‘Socialism’s Coming to Town’ appeared first on Democratic Left .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/d2af2fbc21ad8aca6dd29615.json"
+    },
+    {
+      "id": "ce0f5823db6d9b1b116a8e0c",
+      "title": "The Specter Haunting Scrooge",
+      "url": "https://jacobin.com/2026/12/scrooge-christmas-dickens-engels-labor",
+      "author": "Eileen Jones",
+      "source": "Jacobin",
+      "published_at": "2026-12-24T12:42:11+00:00",
+      "content_excerpt": "It seems we’ll always have Charles Dickens with us, if only because we’ll always have another film or television adaptation of his 1843 novella A Christmas Carol . Dickens’s other novels — Great Expectations , David Copperfield , Oliver Twist , A Tale of Two Cities — were once beloved by mass audiences as well as required reading in high school classrooms. Today vast numbers of people have never read them and probably never will. Yet they’ve absorbed Dickens’s worldview, particularly his ideas of what Christmas ought to be, from watching some version of A Christmas Carol every December. This year’s adaptation is Ebenezer , directed by Ti West and starring Johnny Depp as the immortal miser Ebenezer Scrooge, whose business practices are so vicious, and whose personal meanness is so appalling",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/ce0f5823db6d9b1b116a8e0c.json"
+    },
+    {
+      "id": "310134754d03301929e6711d",
+      "title": "When Christmas Carols Were Class War",
+      "url": "https://jacobin.com/2026/12/christmas-carols-wassailing-peasants-wealth",
+      "author": "Liza Featherstone",
+      "source": "Jacobin",
+      "published_at": "2026-12-24T12:42:11+00:00",
+      "content_excerpt": "“He was made of snow, but the children know. . . . ” I found myself involuntarily humming along with “Frosty the Snowman” yesterday as I ascended the escalator at the Oculus at Fulton Street in Lower Manhattan. Even for a sentimental Christmas-lover like me, the ubiquity of these ditties can be a bit grating. It’s impossible in 2026 not to hear the vapid soundtrack as a continual exhortation to shop — just what I was on my way to do, as it happens. ’Tis the season for the yuletide earworm. It’s especially irritating for those who work in retail. Over the last few years, as the Christmas shopping season has begun earlier, so has the repetition of Christmas carols. Workers at Target and elsewhere have begged for relief from the relentlessness of holiday playlists, with Mariah Carey’s “All I ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/310134754d03301929e6711d.json"
+    },
     {
       "id": "026c2a1a4492f2efc70779c0",
       "title": "The Paradox of Clint Eastwood",
@@ -36,171 +112,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/721d8b17b7fa9b51b6dd18ac.json"
-    },
-    {
-      "id": "495b0e211cd1d22a16356c0e",
-      "title": "Health Care Will Define the 2028 Election",
-      "url": "https://jacobin.com/2026/12/health-care-costs-presidency-democrats",
-      "author": "Paul Heideman",
-      "source": "Jacobin",
-      "published_at": "2026-12-23T17:31:18+00:00",
-      "content_excerpt": "Six news stories from recent weeks: In Axios , “The Affordable Care Act exchanges are shrinking” Enrollment in the individual market fell 21% between September 2025 and September 2026, from 25.2 million to 20 million, per a recent KFF analysis . (Around 9 in 10 people on the individual market have ACA coverage.) From Bloomberg , “Disney, Albertsons and More Big Employers Drop Spouses From Company Health Plans” Some workers discovered an unwelcome surprise this fall when they went to re-enroll family members in their company health plans: Their spouses were no longer eligible to join. A growing number of companies, including Walt Disney Co. and Albertsons Co., are dropping employees’ spouses from their health plans if they have access to coverage through their own jobs. Almost one-third of ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/495b0e211cd1d22a16356c0e.json"
-    },
-    {
-      "id": "e9ae68f6752584d66aa16769",
-      "title": "NYC Taxi Drivers Have a New Plan for the Affordability Crisis",
-      "url": "https://jacobin.com/2026/12/nyc-taxi-driver-cooperative-insurance",
-      "author": "Alex N. Press",
-      "source": "Jacobin",
-      "published_at": "2026-12-23T17:01:52+00:00",
-      "content_excerpt": "On Sunday afternoon, more than 520 New York City taxi and for-hire vehicle drivers gathered at the Five Star Banquet Hall in Long Island City to lay the groundwork for what organizers say will be the first driver-owned insurance company of its kind in the country. The tables were set with white tablecloths, pink napkins, and copies of the cooperative’s proposed bylaws. Translation was available in several languages, including Hindi, Bangla, Arabic, Spanish, and Nepali. The New York Taxi Workers Alliance (NYTWA), which organized the conference, hopes to lower drivers’ expenses and protect their livelihoods amid an insurance crisis. More than 3,000 drivers have expressed interest in the initiative. American Transit Insurance Company, the industry’s largest insurer, insures more than 77,000 o",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e9ae68f6752584d66aa16769.json"
-    },
-    {
-      "id": "165a264c004bd3f3946c5aec",
-      "title": "The Second Congress of Soviets and the Making of a Myth",
-      "url": "https://jacobin.com/2026/12/dustbin-history-trotsky-congress-soviet",
-      "author": "Lars T. Lih",
-      "source": "Jacobin",
-      "published_at": "2026-12-23T16:02:17+00:00",
-      "content_excerpt": "It is perhaps the most dramatic and iconic scene of the October Revolution of 1917. At the Second Congress of Soviets in Petrograd, the Bolshevik Leon Trotsky points his finger at the exit and thunders to the Menshevik Iulii Martov: “Go! You are miserable bankrupts who belong in the dustbin of history.” Martov’s sin, in Trotsky’s eyes, was to call for a compromise solution that almost everybody else wanted. Nevertheless, Trotsky’s intolerant anathema had an immediate effect: Martov and the Mensheviks leave, with fateful consequences. That’s what the historians tell us. Only — it never happened. It’s fiction. This is not just a fun fact like “George Washington didn’t really cut down that cherry tree.” Exposing the dustbin myth is a necessary step toward moving past the Cold War interpretati",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/165a264c004bd3f3946c5aec.json"
-    },
-    {
-      "id": "6653634b154c0a972014895e",
-      "title": "Defend Democracy! Stop The Republican Court Coup!",
-      "url": "https://atldsa.org/2026/12/22/hd161",
-      "author": "Atlanta DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-23T15:50:07+00:00",
-      "content_excerpt": "Today, Republican-controlled courts decreed that the election for Georgia State House 161 should be overturned, ordering Democrat David Dillie to surrender his seat to Republican Bill Hitchens. After losing power in the November elections, the neo-fascist Georgia GOP is working insidiously through the courts to overthrow the people’s democratic mandate, remove legitimately-elected representatives, and seize control of the Georgia State House in a judicial coup which must be rejected by whatever means necessary. Georgia Democrats won the popular vote for State House by eleven percentage points and nearly half a million votes in an indisputable landslide. White supremacist gerrymandering distorted these results into a slim 92-88 majority, which this court decision would cut down to 91-89. Wi",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/6653634b154c0a972014895e.json"
-    },
-    {
-      "id": "224c51d43b93ee2be2da97a5",
-      "title": "Europe’s Border Regime Is Persecuting Sea Rescuers",
-      "url": "https://jacobin.com/2026/12/mediterranean-migrant-rescue-surveillance-repression",
-      "author": "Anna Giannessi",
-      "source": "Jacobin",
-      "published_at": "2026-12-23T13:29:58+00:00",
-      "content_excerpt": "On May 28, 2021 , representatives of Italy’s civilian rescue organizations sat down in Rome with Luciana Lamorgese, interior minister in Mario Draghi’s government. Giorgia Linardi represented Sea-Watch, a German NGO dedicated to civilian sea rescue in the central Mediterranean. The groups asked the government to stop treating rescue at sea as a criminal matter and to recognize it as what it is: lifesaving work that Italy is itself legally bound to do. Now, forensic analyses by the Citizen Lab at the University of Toronto and the Italian firm Forenser, have found that Linardi’s iPhone was infected at least seven times between late May and August 3, 2021 by a “zero-click” exploit (a piece of code designed to get around security measures). Disguised as parts of Apple’s operating system, it mo",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/224c51d43b93ee2be2da97a5.json"
-    },
-    {
-      "id": "16a2975b312a43e3b3c547f6",
-      "title": "The Best Democratic Left Articles of 2026",
-      "url": "https://democraticleft.dsausa.org/2026/12/22/the-best-democratic-left-articles-of-2026",
-      "author": "Democratic Left",
-      "source": "Democratic Left",
-      "published_at": "2026-12-23T00:32:53+00:00",
-      "content_excerpt": "Democratic Left published more than 200 member-written articles in 2026. Here are some of our favorites. The post The Best Democratic Left Articles of 2026 appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/16a2975b312a43e3b3c547f6.json"
-    },
-    {
-      "id": "84d4da72e65727b4e8982e91",
-      "title": "How To Gut A Fish(back) - YDSA",
-      "url": "https://y.dsausa.org/the-activist/how-to-gut-a-fishback",
-      "author": "",
-      "source": "The Activist Archive - YDSA",
-      "published_at": "2026-12-23T00:26:49+00:00",
-      "content_excerpt": "When White Nationalist politician James Fishback came to speak at American University last month, AU YDSA organized hundreds of students, workers, and community allies to kick him off campus. Here’s how we fought campus fascism—and won! For the best staff advisor and union negotiator in the world: our rock, our comrade. This past October, American University, an 11,000-student liberal arts college in Washington, DC, held a “free speech” forum meant as a faux-engagement between administrators and student organizers. In theory, it would be an easy win for the school’s leadership. They would be able to claim that they’re “taking concerns around free speech seriously” while continuing to repress students. AU SJP demonstrates in support of Palestine outside the main student center at American U",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/84d4da72e65727b4e8982e91.json"
-    },
-    {
-      "id": "bf9f30163689ebfb3dd03b59",
-      "title": "Metro DC DSA Announces Spring 2027 Endorsements",
-      "url": "https://mdcdsa.org/2026/12/22/metro-dc-dsa-announces-spring-2027-endorsements",
-      "author": "Metro DC DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-22T21:46:29+00:00",
-      "content_excerpt": "The Metro DC Democratic Socialists of America is excited to announce five endorsements for candidates running in municipal, county, and state races in May and June 2027: Briana Urbina for Mayor of New Carrollton; Danny Schaible for Mayor of Hyattsville; Daniel Broder for Hyattsville City Council, Ward 2; Glen Pine for Virginia House of Delegates, District 5; and Jon Mattia for Loudoun County Board of Supervisors, Leesburg District. The post Metro DC DSA Announces Spring 2027 Endorsements appeared first on Metro DC DSA .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/bf9f30163689ebfb3dd03b59.json"
-    },
-    {
-      "id": "c252a6435750808d30e1db96",
-      "title": "Colombia’s Far-Right Leader Has Chosen War Over Peace",
-      "url": "https://jacobin.com/2026/12/war-espriella-farc-peace-agreement",
-      "author": "Cruz Bonlarron Martínez",
-      "source": "Jacobin",
-      "published_at": "2026-12-22T19:54:06+00:00",
-      "content_excerpt": "In the early morning of August 27, five Israeli-made Kfir jets and six Brazilian-made Super Tucano jets descended to drop a series of bombs on a guerrilla encampment near the small town of El Retorno in the Colombian department of Guaviare. The target was the Jorge Suárez Briceño bloc of Revolutionary Armed Forces of Colombia (FARC) dissidents, who had been at the negotiating table with the Colombian government just a few weeks earlier. The attack left ten dead, including two children under fifteen and a sixteen-year-old. The news of the bombing came just as the country was about to commemorate the tenth anniversary of the peace agreement between the FARC and the Colombian government. It served as a reminder that some parts of Colombia remain trapped in war. A decade earlier, on November 2",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/c252a6435750808d30e1db96.json"
-    },
-    {
-      "id": "13d4c8483e44f64ddb616a2e",
-      "title": "Bargaining for Our Common Planet",
-      "url": "https://jacobin.com/2026/12/climate-transition-labor-fossil-fuels",
-      "author": "Emma Jacobs",
-      "source": "Jacobin",
-      "published_at": "2026-12-22T19:13:39+00:00",
-      "content_excerpt": "It’s old news that the climate movement is in deep trouble. Every day, we seem to pass a horrific new milestone: hottest month on record, highest sea levels , strongest El Niño yet. The rollback of the Inflation Reduction Act’s key provisions was a devastation, and even after their midterm wins, Democrats don’t want to talk about climate change. It seems we are in need of a new strategic framework. I wrote in a previous essay that the climate movement can learn from organized labor about building relationships based on self-interest and about engaging in economic noncooperation. But there is more the labor movement can teach us about leverage. Union contracts are powerful tools. They have legal sway, empowering workers and their unions to ensure they are upheld. By allying with workers who",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/13d4c8483e44f64ddb616a2e.json"
-    },
-    {
-      "id": "86eb65df7c5652b948bcc6a3",
-      "title": "Toledo Strikers Upgrade the Burn Barrel: 'It's a Legit Stove'",
-      "url": "https://labornotes.org/blogs/2026/12/toledo-strikers-upgrade-burn-barrel-its-legit-stove",
-      "author": "",
-      "source": "",
-      "published_at": "2026-12-22T19:08:48+00:00",
-      "content_excerpt": "The Toledo Jobs with Justice (JwJ) chapter recently voted to form a strike support committee to level up our ability to aid our area locals. While we’d provided food and funding for some recent strikes, including the Machinists (IAM) and Steelworkers (USW) 2025 Libbey Glass strike and the 2023 United Auto Workers strike at Stellantis, we knew we wanted to do more. Dave Mortland, a member of USW Local 912, offered an inspired idea: we could hold workshops on how to build “SPEEA burn barrels” , named after the union of Boeing aerospace engineers. These barrels, which function more like stoves, burn wood slower, produce more warmth, and manage emissions better than standard open-top barrels. Moreover, they can be built inexpensively using common tools by inexperienced volunteers with just a l",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/86eb65df7c5652b948bcc6a3.json"
     }
   ]
 }

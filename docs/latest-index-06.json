@@ -1,12 +1,163 @@
 {
-  "generated_at": "2026-12-23T23:48:36.275762+00:00",
-  "generated_at_jst": "2026-12-24T08:48:36.275762+09:00",
-  "period_start": "2026-12-22T17:48:36.275762+00:00",
+  "generated_at": "2026-12-24T23:40:46.761300+00:00",
+  "generated_at_jst": "2026-12-25T08:40:46.761300+09:00",
+  "period_start": "2026-12-23T17:40:46.761300+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 16,
+  "article_count": 13,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "4e9546e290bd6b935f2ee05c",
+      "title": "The Paris Commune and the Origins of Socialist Governance",
+      "url": "https://socialistforum.dsausa.org/uncategorized/the-paris-commune-and-the-origins-of-socialist-governance",
+      "author": "Socialist Forum",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-24T15:58:28+00:00",
+      "content_excerpt": "At the farthest end of Paris’ Père Lachaise cemetery is a wall bearing the words: “Aux morts de la Commune – to the dead of the Commune” It was there that in May 1871 the fighters of the Paris Commune made their last stand and their experiment in a government of and by workers came to an end after seventy-two days. For over a hundred and fifty years this has been a pilgrimage site for leftists of all kinds. Its importance is best underlined by the first great joint socialist-communist march in 1935, a precursor to the Popular Front government voted into power in 1936. The marchers walked to this very spot, carrying portraits of heroes of the Commune. By its mere existence and the hopes it raised, the Commune has served as an example for those everywhere fighting for radical change. Lenin a",
+      "source_folders": [
+        "00_毎日確認",
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/4e9546e290bd6b935f2ee05c.json"
+    },
+    {
+      "id": "a15babcfc0599c51b8a87bc2",
+      "title": "“Huna”: Egyptian Author Abdelrahman ElGendy on Prison, National Book Award & Being Denied U.S. Visa",
+      "url": "https://www.democracynow.org/2026/12/24/huna_egyptian_author_abdelrahman_elgendy_on",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-24T16:31:54+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : Novelists, essayists, poets and other writers from around the world recently took to the stage at the 77th annual National Book Awards ceremony here in New York City. The winner of this year’s National Book Award for Nonfiction, Egyptian author Abdelrahman ElGendy, though, was notably absent from the event, after the Trump administration denied his U.S. visa application, blocking him from entering the U.S. ElGendy won for his debut book, Huna: A Memoir of Revolution, Prison, and Becoming . The book chronicles his more than six years of imprisonment in Egypt following his arrest at the age of 17, alongside his father, during the crackdown on protests after the military coup led by Abdel Fattah el-Sisi in 2013. Abdel",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/a15babcfc0599c51b8a87bc2.json"
+    },
+    {
+      "id": "ffee33d8ae36c5204e839535",
+      "title": "“A Crackdown on All Independent Voices”: Egypt Shutters News Outlets, Prosecutes Editor Lina Attalah",
+      "url": "https://www.democracynow.org/2026/12/24/a_crackdown_on_all_independent_voices",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-24T16:31:54+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : This is Democracy Now! , democracynow.org, The War and Peace Report . I’m Amy Goodman. We end this holiday special looking at the escalating crackdown on press freedom in Egypt. In October, an Egyptian court ordered the closing of Mada Masr , one of Egypt’s last independent news outlets. The court also convicted the publication’s editor, Lina Attalah, of managing an unlicensed website and fined her $50,000, following what’s been described as a sham hearing, where her lawyers were not allowed to present evidence. Lina Attalah is scheduled to be back in court next week to appeal that ruling. Attalah also recently learned a court had secretly sentenced her to a year in prison for allegedly spreading false news. Ahead ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/ffee33d8ae36c5204e839535.json"
+    },
+    {
+      "id": "47a2ed018a67d2e05f1fe767",
+      "title": "Five infants die of hypothermia in Gaza amid Israel’s continuing blockade",
+      "url": "https://mondoweiss.net/2026/12/five-infants-die-of-hypothermia-in-gaza-amid-israels-continuing-blockade",
+      "author": "Tareq S. Hajjaj",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-24T14:15:44+00:00",
+      "content_excerpt": "The winter cold in Gaza has already claimed the lives of five infants as hundreds of thousands of Palestinian families live in displacement tents without proper shelter or heating.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/47a2ed018a67d2e05f1fe767.json"
+    },
+    {
+      "id": "59b4a90709c47b11759214eb",
+      "title": "The missing links of Latin American industrialization",
+      "url": "https://mronline.org/2026/12/24/the-missing-links-of-latin-american-industrialization",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-24T13:26:12+00:00",
+      "content_excerpt": "Manufacturing Growth, Structural Dependency, and the Case for Development Planning. The post The missing links of Latin American industrialization appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/59b4a90709c47b11759214eb.json"
+    },
+    {
+      "id": "9829d520f959f98b204d9b53",
+      "title": "Radical Black Reading, 2026",
+      "url": "https://mronline.org/2026/12/24/radical-black-reading-2026",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-24T12:21:10+00:00",
+      "content_excerpt": "An end-of-the-year radical Black reading list from the editors of The Black Agenda Review. The post Radical Black Reading, 2026 appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/9829d520f959f98b204d9b53.json"
+    },
+    {
+      "id": "7ec980100b6acd87b00bfcd0",
+      "title": "Democrats will block funding for any ‘reckless’ war against Cuba, says congressman",
+      "url": "https://mronline.org/2026/12/24/democrats-will-block-funding-for-any-reckless-war-against-cuba-says-congressman",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-24T11:17:20+00:00",
+      "content_excerpt": "U.S. DEMOCRATS said on Monday they would bring in legislation in the new year to hinder any attack on Cuba. The post Democrats will block funding for any ‘reckless’ war against Cuba, says congressman appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/7ec980100b6acd87b00bfcd0.json"
+    },
+    {
+      "id": "0912011b5a3deb5bc8419a9d",
+      "title": "387 Palestinian children killed in Israeli attacks in Gaza since ceasefire, five infants froze to death",
+      "url": "https://mronline.org/2026/12/24/387-palestinian-children-killed-in-israeli-attacks-in-gaza-since-ceasefire-five-infants-froze-to-death",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-24T10:13:40+00:00",
+      "content_excerpt": "The United Nations Children’s Fund (UNICEF) has warned of the mounting death toll among Palestinian children in the Gaza Strip, reporting that 387 children have been killed in Israeli attacks since the of U.S.-backed ceasefire took effect, while five infants have died from hypothermia since the start of this winter. The post 387 Palestinian children killed in Israeli attacks in Gaza since ceasefire, five infants froze to death appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/0912011b5a3deb5bc8419a9d.json"
+    },
+    {
+      "id": "d5123d961bb4eb8057badd47",
+      "title": "Cuba’s warning to Trump: ‘We will not surrender’ w/ UN Ambassador Ernesto Soberón Guzmán",
+      "url": "https://breakthroughnews.org/2026/12/24/cubas-warning-to-trump-we-will-not-surrender-w-un-ambassador-ernesto-soberon-guzman",
+      "author": "Zoe Alexandra",
+      "source": "BT News",
+      "published_at": "2026-12-24T04:37:23+00:00",
+      "content_excerpt": "In recent weeks, the Trump administration has escalated its pressure campaign against Cuba. Trump himself as well as members of his administration have made threatening statements about the possibility of a military operation against the island while the Pentagon announces troop deployments to its Guantanamo Bay base and SOUTHCOM carries out military exercises in the Caribbean. The possibility of an attack on Cuba has dominated US media, with some outlets even asking right-wing members of US Congress if they would “accept” the position of “president” in the event that Trump and Rubio achieve their goal of regime change. BreakThrough sat down with Ambassador Ernesto Soberón Guzmán, Cuba’s Permanent Representative to the United Nations to discuss how Cuba is perceiving those threats and why ",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/d5123d961bb4eb8057badd47.json"
+    },
+    {
+      "id": "be7e5f377791b02cb74660e7",
+      "title": "Health alert in Santiago: from water privatization to disaster",
+      "url": "https://breakthroughnews.org/2026/12/24/health-alert-in-santiago-from-water-privatization-to-disaster",
+      "author": "Taroa Zúñiga Silva",
+      "source": "BT News",
+      "published_at": "2026-12-24T04:37:23+00:00",
+      "content_excerpt": "In the early hours of November 25, 2026, a power failure shut down the pumps at a plant at Los Bronces, a copper mine in the Andes in the Santiago municipality of Lo Barnechea. The acidic liquid used to extract copper overflowed into the San Francisco River, a tributary of the Mapocho , which runs through Santiago, Chile’s capital. Anglo American Sur, the Chilean subsidiary of the British mining group that operates the mine, estimated that 5,600 cubic meters had spilled. How much had reached the river remained unknown. Anglo American Sur kept operating. Six of the eight plants run by Aguas Cordillera, an Aguas Andinas subsidiary that supplies parts of eastern Santiago, stopped drawing water from the Mapocho. On December 4, a sample from the river recorded a manganese concentration nearly 9",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/be7e5f377791b02cb74660e7.json"
+    },
     {
       "id": "820bf19f1f00a63fd9d362d3",
       "title": "Featured Outlets",
@@ -38,21 +189,6 @@
       "article_path": "articles/6d14238be97c0185f199359d.json"
     },
     {
-      "id": "23c9ba2e46d8b6e4bb1d8490",
-      "title": "The Paris Commune and the Origins of Socialist Governance",
-      "url": "https://socialistforum.dsausa.org/uncategorized/the-paris-commune-and-the-origins-of-socialist-governance",
-      "author": "Socialist Forum",
-      "source": "Socialist Forum",
-      "published_at": "2026-12-23T22:33:38+00:00",
-      "content_excerpt": "At the farthest end of Paris’ Père Lachaise cemetery is a wall bearing the words: “Aux morts de la Commune – to the dead of the Commune” It was there that in May 1871 the fighters of the Paris Commune made their last stand and their experiment in a government of and by workers came to an end after seventy-two days. For over a hundred and fifty years this has been a pilgrimage site for leftists of all kinds. Its importance is best underlined by the first great joint socialist-communist march in 1935, a precursor to the Popular Front government voted into power in 1936. The marchers walked to this very spot, carrying portraits of heroes of the Commune. By its mere existence and the hopes it raised, the Commune has served as an example for those everywhere fighting for radical change. Lenin a",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/23c9ba2e46d8b6e4bb1d8490.json"
-    },
-    {
       "id": "89e602f0d966e67356462f61",
       "title": "Why does Israel fear the bells of Bethlehem?",
       "url": "https://mondoweiss.net/2026/12/why-does-israel-fear-the-bells-of-bethlehem",
@@ -66,186 +202,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/89e602f0d966e67356462f61.json"
-    },
-    {
-      "id": "69ac9d3dbf23340e8536d717",
-      "title": "Inside Trump’s Bid to Secretly Buy Red Cross Complex Near White House at Massive Discount",
-      "url": "https://www.democracynow.org/2026/12/23/red_cross_trump",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-23T15:22:42+00:00",
-      "content_excerpt": "Congressional Democrats are accusing President Trump of trying to steal the headquarters of the American Red Cross in Washington, D.C., by secretly arranging for the Trump Presidential Library Foundation to buy the property from the U.S. government at far below its market value in a $25 million backroom deal with the General Services Administration. The GSA’s acting general counsel, Paul Ingrassia, who is a loyal Trump ally, reportedly played a big part in the deal. The Washington Post revealed the deal on Monday. The Washington Post reported an assessed value of the property, which occupies an entire city block near the White House, at $111 million. Some experts estimate the property’s value at up to $200 million. The building was designated the “permanent headquarters of the American Red",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/69ac9d3dbf23340e8536d717.json"
-    },
-    {
-      "id": "0dfa7056c611c262773111a2",
-      "title": "“Nightmare of Corruption”: Rep. Raskin on Trump’s Red Cross Deal, Crypto, Nvidia & New Congress",
-      "url": "https://www.democracynow.org/2026/12/23/jamie_raskin",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-23T15:22:42+00:00",
-      "content_excerpt": "We continue our conversation about President Trump’s effort to buy the Red Cross headquarters complex in Washington, D.C., with Congressmember Jamie Raskin of Maryland, who will chair the House Judiciary Committee when the new Congress takes office in January. Raskin speaks about a slew of potentially corrupt acts taken by President Trump during his second term, including his cryptocurrency investments, hosting the G20 at his private club, his issuance of presidential pardons, the Nvidia scandal and more. “Corruption is government in the interest of a tiny group of people … at the expense of everybody else,” says Raskin. “If you shut down corruption, you make it possible for the government to move forward.” He says that in addition to focusing on Trump’s corruption, the new Congress will w",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/0dfa7056c611c262773111a2.json"
-    },
-    {
-      "id": "75e72b8d76526c7824ffbc9c",
-      "title": "Trump Admin Moves to Dismiss Lummi Nation Lawsuit over Digging Up Burial Site, Citing BAAJA",
-      "url": "https://www.democracynow.org/2026/12/23/baaja",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-23T15:22:42+00:00",
-      "content_excerpt": "The Justice Department is asking a court to dismiss a lawsuit brought by the Lummi Nation, citing a permitting reform bill approved by Congress and signed into law by President Trump earlier this month. It’s the first time the government has used the Bipartisan American Affordability and Jobs Act, known as BAAJA , to defend itself in a case where the plaintiff claims harm to sacred Indigenous sites. The Lummi Nation sued in April, alleging that federal agencies skipped required reviews and consultation on federally funded broadband projects at Point Roberts in Washington state, and that construction damaged ancestral remains. A judge halted groundwork in July. The DOJ now believes BAAJA would allow the court to dismiss the Lummi Nation’s claims. Before the passage of BAAJA , Indigenous lea",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/75e72b8d76526c7824ffbc9c.json"
-    },
-    {
-      "id": "5364ea119a7570211d8087e6",
-      "title": "Greenland’s leader feared a Maduro-style abduction by U.S. forces",
-      "url": "https://mronline.org/2026/12/23/greenlands-leader-feared-a-maduro-style-abduction-by-u-s-forces",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-23T13:13:37+00:00",
-      "content_excerpt": "Greenland's prime minister says officials readied themselves for his possible abduction by U.S. forces as Trump pushed to take control of the Arctic island. The post Greenland’s leader feared a Maduro-style abduction by U.S. forces appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/5364ea119a7570211d8087e6.json"
-    },
-    {
-      "id": "1e4f1966233c1b7ec62ced92",
-      "title": "Cuba celebrates 65 years of the National Literacy Campaign and Educators’ Day",
-      "url": "https://mronline.org/2026/12/23/cuba-celebrates-65-years-of-the-national-literacy-campaign-and-educators-day",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-23T12:16:00+00:00",
-      "content_excerpt": "Cuba commemorates 65 years of the National Literacy Campaign and celebrates Educator’s Day. The post Cuba celebrates 65 years of the National Literacy Campaign and Educators’ Day appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/1e4f1966233c1b7ec62ced92.json"
-    },
-    {
-      "id": "d636c5f8d7a3c0522939e2b9",
-      "title": "Tech sovereignty from the Caribbean to China",
-      "url": "https://mronline.org/2026/12/23/tech-sovereignty-from-the-caribbean-to-china",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-23T11:17:31+00:00",
-      "content_excerpt": "In 1976, Girvan described a ‘new model of dependent industrialization’ in Iran, Saudi Arabia, and Nigeria: large capital- and technology-intensive projects with ‘the government putting up the capital in partnership with some of the largest transnationals, which supply the technology’. It created ‘new and stronger linkages with the capitalist centers’ while doing little about rural impoverishment and unemployment. The post Tech sovereignty from the Caribbean to China appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/d636c5f8d7a3c0522939e2b9.json"
-    },
-    {
-      "id": "999dd2f68a61fa68a9b45f7b",
-      "title": "Profits Over Workers’ Lives: Chinakuri Mine disaster",
-      "url": "https://mronline.org/2026/12/23/profits-over-workers-lives-chinakuri-mine-disaster",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-23T10:19:27+00:00",
-      "content_excerpt": "“This is the price of a coal miner’s life today!”—this anguished cry from workers standing outside the Chinakuri No. 3 Pit in Kulti, Paschim Bardhaman, West Bengal lays bare the grim reality of India’s semi-privatised coal sector. The post Profits Over Workers’ Lives: Chinakuri Mine disaster appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/999dd2f68a61fa68a9b45f7b.json"
-    },
-    {
-      "id": "3f4665b6c8222bdabb4bd161",
-      "title": "2026: another year of genocide, ethnic cleansing, and deadlock for Palestinians",
-      "url": "https://breakthroughnews.org/2026/12/23/2026-another-year-of-genocide-ethnic-cleansing-and-deadlock-for-palestinians",
-      "author": "Aseel Saleh",
-      "source": "BT News",
-      "published_at": "2026-12-23T05:37:45+00:00",
-      "content_excerpt": "2026 has been another deadly year for Palestinians in both the besieged Gaza Strip and the occupied West Bank, with no tangible action taken by the international community to stop Israel’s atrocities. Israel’s genocidal aggression on Gaza continued despite the US-brokered ceasefire deal Although a US-brokered ceasefire deal was reached in October 2025, ongoing genocidal Israeli attacks on Gaza have killed 1,785 more people, pushing the total Palestinian death toll since October 7, 2023, to around 75,000 . While reports indicate a sharp drop in journalist killings in Gaza compared to earlier years, at least five Palestinian journalists were killed during the current year. Meanwhile, the healthcare system has remained a primary target of military operations, maximizing Palestinian casualties",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/3f4665b6c8222bdabb4bd161.json"
-    },
-    {
-      "id": "77f9c57705e015af8c4424e2",
-      "title": "Katie Halper SLAMS progressives for caving to Jeffries",
-      "url": "https://breakthroughnews.org/2026/12/23/katie-halper-slams-progressives-for-caving-to-jeffries",
-      "author": "Rania Khalek",
-      "source": "BT News",
-      "published_at": "2026-12-23T04:33:14+00:00",
-      "content_excerpt": "Seven incoming “progressives” held out against Hakeem Jeffries for House speaker, demanding commitments to stop ICE and end the genocide in Gaza. Then they folded, and Katie Halper says they got “not a single crumb” in return. The host of The Katie Halper Show joins Rania Khalek and Zoe Alexandra for BT Live’s final show of 2026 to break down the reversal she calls wrong, immoral, and just bad politics, as Democratic leaders keep funding Trump’s war on Iran. If gestures and slogans were enough, why hold out in the first place? Now Halper says the left is mad, and Jeffries is known to hold grudges. As Western liberals cheer Israel’s post-Netanyahu “reset” under Gadi Eisenkot, Halper explains why nothing will change for Palestinians, with the architect of the Dahiya doctrine in charge. A liv",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/77f9c57705e015af8c4424e2.json"
-    },
-    {
-      "id": "2dbfbb82f08ffaf95455882b",
-      "title": "Ebola outbreak in DRC already outpacing 2014 epidemic",
-      "url": "https://breakthroughnews.org/2026/12/22/ebola-outbreak-in-drc-already-outpacing-2014-epidemic",
-      "author": "Pavan Kulkarni",
-      "source": "BT News",
-      "published_at": "2026-12-22T23:47:38+00:00",
-      "content_excerpt": "Following the mass displacements caused by armed attacks last month, “Ebola cases have doubled, and deaths have tripled” in the North Kivu province’s Mabalako health zone in the Democratic Republic of Congo (DRC), said WHO’s Director-General, Tedros Ghebreyesus. Disrupting farming and local trade, the attacks have worsened food insecurity, adding to the woes of the communities already reeling from the world’s second-largest and the fastest-spreading Ebola outbreak on record. “The devastating consequences of those two November attacks are still being felt,” Ghebreyesus said in a statement on December 20, after visiting the affected communities. The Islamic State-affiliated Allied Democratic Forces (ADF) attacked Cantine locality on the intervening night of November 5-6, and Kamahume neighbo",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/2dbfbb82f08ffaf95455882b.json"
-    },
-    {
-      "id": "b39e8d2ae8ff77064a311faf",
-      "title": "Israeli strikes on South Lebanon’s water threaten local farmers’ livelihoods",
-      "url": "https://mondoweiss.net/2026/12/israeli-strikes-on-south-lebanons-water-threaten-local-farmers-livelihoods",
-      "author": "Fadia Jomaa",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-22T23:36:55+00:00",
-      "content_excerpt": "The destruction of vital water infrastructure is making it increasingly difficult for displaced families to return to their occupied villages.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/b39e8d2ae8ff77064a311faf.json"
-    },
-    {
-      "id": "67ea692acf14be791f809dd1",
-      "title": "Congress bans the sale of affordable Chinese cars",
-      "url": "https://breakthroughnews.org/2026/12/22/congress-bans-the-sale-of-affordable-chinese-cars-the-socialist-program",
-      "author": "Brian Becker",
-      "source": "BT News",
-      "published_at": "2026-12-22T20:42:29+00:00",
-      "content_excerpt": "Congress has voted to ban Chinese cars from the United States until at least 2042, keeping a $10,000 electric car out of a country where the average new car now costs more than $51,000. The same week, Vice President JD Vance warned a room full of corporate CEOs that if they don’t share the wealth, we’re going to have a revolution in this country. Brian Becker and Layan Fuleihan discuss.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/67ea692acf14be791f809dd1.json"
     }
   ]
 }
