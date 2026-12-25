@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T23:40:46.761300+00:00",
-  "generated_at_jst": "2026-12-25T08:40:46.761300+09:00",
-  "period_start": "2026-12-23T17:40:46.761300+00:00",
+  "generated_at": "2026-12-25T23:30:27.487941+00:00",
+  "generated_at_jst": "2026-12-26T08:30:27.487941+09:00",
+  "period_start": "2026-12-24T17:30:27.487941+00:00",
   "lookback_hours": 30,
   "raw_item_count": 40,
-  "recent_item_count_before_dedup": 20,
-  "article_count": 19,
-  "article_count_00": 7,
-  "article_count_06": 13,
+  "recent_item_count_before_dedup": 5,
+  "article_count": 5,
+  "article_count_00": 3,
+  "article_count_06": 2,
   "feed_status": [
     {
       "folder": "00_毎日確認",

@@ -1,12 +1,42 @@
 {
-  "generated_at": "2026-12-24T23:40:46.761300+00:00",
-  "generated_at_jst": "2026-12-25T08:40:46.761300+09:00",
-  "period_start": "2026-12-23T17:40:46.761300+00:00",
+  "generated_at": "2026-12-25T23:30:27.487941+00:00",
+  "generated_at_jst": "2026-12-26T08:30:27.487941+09:00",
+  "period_start": "2026-12-24T17:30:27.487941+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 7,
+  "article_count": 3,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "4a522bdb3c905b52df72da8b",
+      "title": "Hallmark Invites Big Capital Home for the Holidays",
+      "url": "https://jacobin.com/2026/12/film-hallmark-christmas-tech-capital",
+      "author": "Natasha Lasky",
+      "source": "Jacobin",
+      "published_at": "2026-12-25T13:06:14+00:00",
+      "content_excerpt": "In his 2026 documentary The History of Concrete , filmmaker John Wilson drives across the Canadian border to a drab, boxy building in a grey landscape of industrial parks and strip malls. Wilson approaches an employee sitting in a dingy dark room, crouched over a laptop at a plastic folding table and asks, “Is this the Hallmark production office?” Wilson has sought out this Hallmark soundstage because he’s been struggling to finance his new documentary about concrete — the movie we’re watching. He explains that his pitch meetings have fallen flat and that the industry is more interested in selling escapism than careful meditations on the minutiae of everyday life. Early in the film, Wilson attends a Writers Guild–hosted workshop on how to write a Hallmark movie, hoping it might be able to ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/4a522bdb3c905b52df72da8b.json"
+    },
+    {
+      "id": "d677d50f5bc41781ab50589b",
+      "title": "Christmas Is a Rebuke to Capitalism",
+      "url": "https://jacobin.com/2026/12/christmas-capitalism-meaning-family-friends",
+      "author": "Matt McManus",
+      "source": "Jacobin",
+      "published_at": "2026-12-25T13:06:14+00:00",
+      "content_excerpt": "For a long time, Christmas meant one thing to me: getting yelled at about the price of lettuce. I worked as a cashier for the better part of a decade, and during the holidays, people’s patience ran as low as their bills ran high. I got that. But there are only so many customers shouting over Bono crooning “Do They Know It’s Christmas?” that a person should have to face down in a day. The end of the holidays came as something of a relief. The stress dropped from a ten to an eight, and everyone was so broke they’d made peace with the credit card bill they were carrying over into the New Year. For a lot of us, the happiest time of the year was also the busiest and the angriest. And this Christmas is likely to be even more stressful. Americans now owe a record $1.29 trillion on those credit ca",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/d677d50f5bc41781ab50589b.json"
+    },
     {
       "id": "ab7b62321f6f193d735cdbe9",
       "title": "A Mentor to Many: Ken Paff",
@@ -21,97 +51,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/ab7b62321f6f193d735cdbe9.json"
-    },
-    {
-      "id": "4e9546e290bd6b935f2ee05c",
-      "title": "The Paris Commune and the Origins of Socialist Governance",
-      "url": "https://socialistforum.dsausa.org/uncategorized/the-paris-commune-and-the-origins-of-socialist-governance",
-      "author": "Socialist Forum",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-24T15:58:28+00:00",
-      "content_excerpt": "At the farthest end of Paris’ Père Lachaise cemetery is a wall bearing the words: “Aux morts de la Commune – to the dead of the Commune” It was there that in May 1871 the fighters of the Paris Commune made their last stand and their experiment in a government of and by workers came to an end after seventy-two days. For over a hundred and fifty years this has been a pilgrimage site for leftists of all kinds. Its importance is best underlined by the first great joint socialist-communist march in 1935, a precursor to the Popular Front government voted into power in 1936. The marchers walked to this very spot, carrying portraits of heroes of the Commune. By its mere existence and the hopes it raised, the Commune has served as an example for those everywhere fighting for radical change. Lenin a",
-      "source_folders": [
-        "00_毎日確認",
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/4e9546e290bd6b935f2ee05c.json"
-    },
-    {
-      "id": "d2af2fbc21ad8aca6dd29615",
-      "title": "DSA Isn’t Waiting for the White House: ‘Socialism’s Coming to Town’",
-      "url": "https://democraticleft.dsausa.org/2026/12/24/dsa-isnt-waiting-for-the-white-house-socialisms-coming-to-town",
-      "author": "tfrasca@yahoo.com",
-      "source": "Democratic Left",
-      "published_at": "2026-12-24T13:39:17+00:00",
-      "content_excerpt": "Socialists are winning Christmas dinner debates with or without the presidency; AOC, Zohran Mamdani, and Bernie Sanders are on everyone’s wish list. This and more in “Red All Over,” Democratic Left’s weekly news roundup. The post DSA Isn’t Waiting for the White House: ‘Socialism’s Coming to Town’ appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/d2af2fbc21ad8aca6dd29615.json"
-    },
-    {
-      "id": "ce0f5823db6d9b1b116a8e0c",
-      "title": "The Specter Haunting Scrooge",
-      "url": "https://jacobin.com/2026/12/scrooge-christmas-dickens-engels-labor",
-      "author": "Eileen Jones",
-      "source": "Jacobin",
-      "published_at": "2026-12-24T12:42:11+00:00",
-      "content_excerpt": "It seems we’ll always have Charles Dickens with us, if only because we’ll always have another film or television adaptation of his 1843 novella A Christmas Carol . Dickens’s other novels — Great Expectations , David Copperfield , Oliver Twist , A Tale of Two Cities — were once beloved by mass audiences as well as required reading in high school classrooms. Today vast numbers of people have never read them and probably never will. Yet they’ve absorbed Dickens’s worldview, particularly his ideas of what Christmas ought to be, from watching some version of A Christmas Carol every December. This year’s adaptation is Ebenezer , directed by Ti West and starring Johnny Depp as the immortal miser Ebenezer Scrooge, whose business practices are so vicious, and whose personal meanness is so appalling",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ce0f5823db6d9b1b116a8e0c.json"
-    },
-    {
-      "id": "310134754d03301929e6711d",
-      "title": "When Christmas Carols Were Class War",
-      "url": "https://jacobin.com/2026/12/christmas-carols-wassailing-peasants-wealth",
-      "author": "Liza Featherstone",
-      "source": "Jacobin",
-      "published_at": "2026-12-24T12:42:11+00:00",
-      "content_excerpt": "“He was made of snow, but the children know. . . . ” I found myself involuntarily humming along with “Frosty the Snowman” yesterday as I ascended the escalator at the Oculus at Fulton Street in Lower Manhattan. Even for a sentimental Christmas-lover like me, the ubiquity of these ditties can be a bit grating. It’s impossible in 2026 not to hear the vapid soundtrack as a continual exhortation to shop — just what I was on my way to do, as it happens. ’Tis the season for the yuletide earworm. It’s especially irritating for those who work in retail. Over the last few years, as the Christmas shopping season has begun earlier, so has the repetition of Christmas carols. Workers at Target and elsewhere have begged for relief from the relentlessness of holiday playlists, with Mariah Carey’s “All I ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/310134754d03301929e6711d.json"
-    },
-    {
-      "id": "026c2a1a4492f2efc70779c0",
-      "title": "The Paradox of Clint Eastwood",
-      "url": "https://jacobin.com/2026/12/clint-eastwood-obit",
-      "author": "Eileen Jones",
-      "source": "Jacobin",
-      "published_at": "2026-12-23T23:26:33+00:00",
-      "content_excerpt": "The death of Clint Eastwood at age ninety-six has brought out all the usual hagiographers who insist on simping for every celebrity at the moment of their demise. They hunt for every anecdote that could possibly illustrate the wit, wisdom, and benevolent humanity of the star. It’s weird, because Eastwood was such a titanic presence on-screen and, on top of that, such an admired director; his success doesn’t require any further polishing to try to make him a heartwarming, lovable hero behind the scenes as well. It’s a long time since expressions of disrespect for any aspect of Eastwood’s body of work were fairly common, because the juggernaut of his actor-director success over the decades bore down on every potential criticism or obstacle in his path. Yet there were once some delightful com",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/026c2a1a4492f2efc70779c0.json"
-    },
-    {
-      "id": "721d8b17b7fa9b51b6dd18ac",
-      "title": "Doomsday, Indeed",
-      "url": "https://jacobin.com/2026/12/avengers-doomsday-marvel-film-review",
-      "author": "Eileen Jones",
-      "source": "Jacobin",
-      "published_at": "2026-12-23T20:24:16+00:00",
-      "content_excerpt": "Record-breaking profits on its opening weekend can’t do much to buff up the reputation of Avengers: Doomsday when it’s being slagged so mercilessly by critics and online commentators. This latest from the Russo brothers, directors Anthony and Joe, is being broadly categorized as a successful stinker. People go see it because it’s the holiday season and they’re craving entertainment, then come out enraged and ready to join the torch-wielding mobs on social media. Some don’t even wait that long to register their disapproval. As I left a crowded theater, people were groaning and laughing at how bad the experience was. And one woman was extra furious to have sat there till the end of the credits crawl, expecting the usual post-credits scene addendum indicating what the next superhero sequel wo",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/721d8b17b7fa9b51b6dd18ac.json"
     }
   ]
 }

@@ -1,207 +1,41 @@
 {
-  "generated_at": "2026-12-24T23:40:46.761300+00:00",
-  "generated_at_jst": "2026-12-25T08:40:46.761300+09:00",
-  "period_start": "2026-12-23T17:40:46.761300+00:00",
+  "generated_at": "2026-12-25T23:30:27.487941+00:00",
+  "generated_at_jst": "2026-12-26T08:30:27.487941+09:00",
+  "period_start": "2026-12-24T17:30:27.487941+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 13,
+  "article_count": 2,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "4e9546e290bd6b935f2ee05c",
-      "title": "The Paris Commune and the Origins of Socialist Governance",
-      "url": "https://socialistforum.dsausa.org/uncategorized/the-paris-commune-and-the-origins-of-socialist-governance",
-      "author": "Socialist Forum",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-24T15:58:28+00:00",
-      "content_excerpt": "At the farthest end of Paris’ Père Lachaise cemetery is a wall bearing the words: “Aux morts de la Commune – to the dead of the Commune” It was there that in May 1871 the fighters of the Paris Commune made their last stand and their experiment in a government of and by workers came to an end after seventy-two days. For over a hundred and fifty years this has been a pilgrimage site for leftists of all kinds. Its importance is best underlined by the first great joint socialist-communist march in 1935, a precursor to the Popular Front government voted into power in 1936. The marchers walked to this very spot, carrying portraits of heroes of the Commune. By its mere existence and the hopes it raised, the Commune has served as an example for those everywhere fighting for radical change. Lenin a",
+      "id": "7403ba4c526cff5d5637e227",
+      "title": "For Gaza’s tiny Christian community, Christmas is little more than a memory",
+      "url": "https://mondoweiss.net/2026/12/for-gazas-tiny-christian-community-christmas-is-little-more-than-a-memory",
+      "author": "Eman Abu Zayed",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-25T18:58:55+00:00",
+      "content_excerpt": "Christians in Gaza mark the fourth Christmas since the genocide began with minimal celebrations, hoping for peace.",
       "source_folders": [
-        "00_毎日確認",
         "06_左派ニュース・社会主義戦略"
       ],
-      "priority": 1,
+      "priority": 2,
       "date_missing": false,
-      "article_path": "articles/4e9546e290bd6b935f2ee05c.json"
+      "article_path": "articles/7403ba4c526cff5d5637e227.json"
     },
     {
-      "id": "a15babcfc0599c51b8a87bc2",
-      "title": "“Huna”: Egyptian Author Abdelrahman ElGendy on Prison, National Book Award & Being Denied U.S. Visa",
-      "url": "https://www.democracynow.org/2026/12/24/huna_egyptian_author_abdelrahman_elgendy_on",
+      "id": "60dc4337415fc3a4ba163fae",
+      "title": "Democracy Now! Marks 30 Years with Angela Davis, Bruce Springsteen, Patti Smith, Michael Stipe & More",
+      "url": "https://www.democracynow.org/2026/12/25/democracy_now_marks_30_years_with",
       "author": "",
       "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-24T16:31:54+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : Novelists, essayists, poets and other writers from around the world recently took to the stage at the 77th annual National Book Awards ceremony here in New York City. The winner of this year’s National Book Award for Nonfiction, Egyptian author Abdelrahman ElGendy, though, was notably absent from the event, after the Trump administration denied his U.S. visa application, blocking him from entering the U.S. ElGendy won for his debut book, Huna: A Memoir of Revolution, Prison, and Becoming . The book chronicles his more than six years of imprisonment in Egypt following his arrest at the age of 17, alongside his father, during the crackdown on protests after the military coup led by Abdel Fattah el-Sisi in 2013. Abdel",
+      "published_at": "2026-12-25T15:28:28+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : In late March, over 2,000 people packed into the historic Riverside Church in New York to celebrate the 30th anniversary of Democracy Now! Today, in this special, we bring you highlights from the evening. Let’s go back to that night. AMY GOODMAN : It is our absolute honor to welcome you all here to Democracy Now! ’s 30th anniversary. It is hard to contemplate a celebration at this time, amidst the U.S.-Israeli war on Iran and other armed conflicts, rising authoritarianism, power-hungry billionaires and the worsening climate catastrophe, but gatherings like this are essential, to remind us that the gathering storm, despite the forces of oppression that threaten us all on the planet, there is a force more powerful. A",
       "source_folders": [
         "06_左派ニュース・社会主義戦略"
       ],
       "priority": 2,
       "date_missing": false,
-      "article_path": "articles/a15babcfc0599c51b8a87bc2.json"
-    },
-    {
-      "id": "ffee33d8ae36c5204e839535",
-      "title": "“A Crackdown on All Independent Voices”: Egypt Shutters News Outlets, Prosecutes Editor Lina Attalah",
-      "url": "https://www.democracynow.org/2026/12/24/a_crackdown_on_all_independent_voices",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-24T16:31:54+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : This is Democracy Now! , democracynow.org, The War and Peace Report . I’m Amy Goodman. We end this holiday special looking at the escalating crackdown on press freedom in Egypt. In October, an Egyptian court ordered the closing of Mada Masr , one of Egypt’s last independent news outlets. The court also convicted the publication’s editor, Lina Attalah, of managing an unlicensed website and fined her $50,000, following what’s been described as a sham hearing, where her lawyers were not allowed to present evidence. Lina Attalah is scheduled to be back in court next week to appeal that ruling. Attalah also recently learned a court had secretly sentenced her to a year in prison for allegedly spreading false news. Ahead ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/ffee33d8ae36c5204e839535.json"
-    },
-    {
-      "id": "47a2ed018a67d2e05f1fe767",
-      "title": "Five infants die of hypothermia in Gaza amid Israel’s continuing blockade",
-      "url": "https://mondoweiss.net/2026/12/five-infants-die-of-hypothermia-in-gaza-amid-israels-continuing-blockade",
-      "author": "Tareq S. Hajjaj",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-24T14:15:44+00:00",
-      "content_excerpt": "The winter cold in Gaza has already claimed the lives of five infants as hundreds of thousands of Palestinian families live in displacement tents without proper shelter or heating.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/47a2ed018a67d2e05f1fe767.json"
-    },
-    {
-      "id": "59b4a90709c47b11759214eb",
-      "title": "The missing links of Latin American industrialization",
-      "url": "https://mronline.org/2026/12/24/the-missing-links-of-latin-american-industrialization",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-24T13:26:12+00:00",
-      "content_excerpt": "Manufacturing Growth, Structural Dependency, and the Case for Development Planning. The post The missing links of Latin American industrialization appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/59b4a90709c47b11759214eb.json"
-    },
-    {
-      "id": "9829d520f959f98b204d9b53",
-      "title": "Radical Black Reading, 2026",
-      "url": "https://mronline.org/2026/12/24/radical-black-reading-2026",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-24T12:21:10+00:00",
-      "content_excerpt": "An end-of-the-year radical Black reading list from the editors of The Black Agenda Review. The post Radical Black Reading, 2026 appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/9829d520f959f98b204d9b53.json"
-    },
-    {
-      "id": "7ec980100b6acd87b00bfcd0",
-      "title": "Democrats will block funding for any ‘reckless’ war against Cuba, says congressman",
-      "url": "https://mronline.org/2026/12/24/democrats-will-block-funding-for-any-reckless-war-against-cuba-says-congressman",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-24T11:17:20+00:00",
-      "content_excerpt": "U.S. DEMOCRATS said on Monday they would bring in legislation in the new year to hinder any attack on Cuba. The post Democrats will block funding for any ‘reckless’ war against Cuba, says congressman appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/7ec980100b6acd87b00bfcd0.json"
-    },
-    {
-      "id": "0912011b5a3deb5bc8419a9d",
-      "title": "387 Palestinian children killed in Israeli attacks in Gaza since ceasefire, five infants froze to death",
-      "url": "https://mronline.org/2026/12/24/387-palestinian-children-killed-in-israeli-attacks-in-gaza-since-ceasefire-five-infants-froze-to-death",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-24T10:13:40+00:00",
-      "content_excerpt": "The United Nations Children’s Fund (UNICEF) has warned of the mounting death toll among Palestinian children in the Gaza Strip, reporting that 387 children have been killed in Israeli attacks since the of U.S.-backed ceasefire took effect, while five infants have died from hypothermia since the start of this winter. The post 387 Palestinian children killed in Israeli attacks in Gaza since ceasefire, five infants froze to death appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/0912011b5a3deb5bc8419a9d.json"
-    },
-    {
-      "id": "d5123d961bb4eb8057badd47",
-      "title": "Cuba’s warning to Trump: ‘We will not surrender’ w/ UN Ambassador Ernesto Soberón Guzmán",
-      "url": "https://breakthroughnews.org/2026/12/24/cubas-warning-to-trump-we-will-not-surrender-w-un-ambassador-ernesto-soberon-guzman",
-      "author": "Zoe Alexandra",
-      "source": "BT News",
-      "published_at": "2026-12-24T04:37:23+00:00",
-      "content_excerpt": "In recent weeks, the Trump administration has escalated its pressure campaign against Cuba. Trump himself as well as members of his administration have made threatening statements about the possibility of a military operation against the island while the Pentagon announces troop deployments to its Guantanamo Bay base and SOUTHCOM carries out military exercises in the Caribbean. The possibility of an attack on Cuba has dominated US media, with some outlets even asking right-wing members of US Congress if they would “accept” the position of “president” in the event that Trump and Rubio achieve their goal of regime change. BreakThrough sat down with Ambassador Ernesto Soberón Guzmán, Cuba’s Permanent Representative to the United Nations to discuss how Cuba is perceiving those threats and why ",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/d5123d961bb4eb8057badd47.json"
-    },
-    {
-      "id": "be7e5f377791b02cb74660e7",
-      "title": "Health alert in Santiago: from water privatization to disaster",
-      "url": "https://breakthroughnews.org/2026/12/24/health-alert-in-santiago-from-water-privatization-to-disaster",
-      "author": "Taroa Zúñiga Silva",
-      "source": "BT News",
-      "published_at": "2026-12-24T04:37:23+00:00",
-      "content_excerpt": "In the early hours of November 25, 2026, a power failure shut down the pumps at a plant at Los Bronces, a copper mine in the Andes in the Santiago municipality of Lo Barnechea. The acidic liquid used to extract copper overflowed into the San Francisco River, a tributary of the Mapocho , which runs through Santiago, Chile’s capital. Anglo American Sur, the Chilean subsidiary of the British mining group that operates the mine, estimated that 5,600 cubic meters had spilled. How much had reached the river remained unknown. Anglo American Sur kept operating. Six of the eight plants run by Aguas Cordillera, an Aguas Andinas subsidiary that supplies parts of eastern Santiago, stopped drawing water from the Mapocho. On December 4, a sample from the river recorded a manganese concentration nearly 9",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/be7e5f377791b02cb74660e7.json"
-    },
-    {
-      "id": "820bf19f1f00a63fd9d362d3",
-      "title": "Featured Outlets",
-      "url": "https://mronline.org/2026/12/23/featured-outlets",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-23T23:12:01+00:00",
-      "content_excerpt": "A guide to independent journals, magazines, and outlets that publish critical thought, investigative reporting, and voices often left out of the mainstream press. The post Featured Outlets appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/820bf19f1f00a63fd9d362d3.json"
-    },
-    {
-      "id": "6d14238be97c0185f199359d",
-      "title": "Why the Democrats won’t save us in 2027 w/ Brian Becker",
-      "url": "https://breakthroughnews.org/2026/12/23/why-the-democrats-wont-save-us-in-2027-w-brian-becker",
-      "author": "Rania Khalek",
-      "source": "BT News",
-      "published_at": "2026-12-23T22:40:40+00:00",
-      "content_excerpt": "The Trump era is ending. Brian Becker says what comes next is up to the movement – not the Democrats taking control of Congress in January. The host of The Socialist Program and co-founder of the Party for Socialism and Liberation tells Rania Khalek and Zoe Alexandra 2026 proved the people can defeat MAGA: from the Minneapolis general strike that ended the ICE surge to the anti-war groundswell against Trump’s war on Iran that stalled the NDAA. Becker argues the midterm blue wave was a rejection of Project 2025, but warns the Democratic Party establishment will squander its opening unless an independent movement turns up the pressure. He traces how a year of resistance in the streets reshaped the political landscape, from the uprisings over the killings of Renee Good and Alex Pretti to mass",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/6d14238be97c0185f199359d.json"
-    },
-    {
-      "id": "89e602f0d966e67356462f61",
-      "title": "Why does Israel fear the bells of Bethlehem?",
-      "url": "https://mondoweiss.net/2026/12/why-does-israel-fear-the-bells-of-bethlehem",
-      "author": "Jamal Zakkout",
-      "source": "Mondoweiss",
-      "published_at": "2026-12-23T19:13:33+00:00",
-      "content_excerpt": "The existence of Palestinian Christians unsettles the Zionist tale that portrays this land as having one history, one people, and one promise.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/89e602f0d966e67356462f61.json"
+      "article_path": "articles/60dc4337415fc3a4ba163fae.json"
     }
   ]
 }
