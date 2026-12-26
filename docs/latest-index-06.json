@@ -1,12 +1,42 @@
 {
-  "generated_at": "2026-12-25T23:30:27.487941+00:00",
-  "generated_at_jst": "2026-12-26T08:30:27.487941+09:00",
-  "period_start": "2026-12-24T17:30:27.487941+00:00",
+  "generated_at": "2026-12-26T22:56:34.585218+00:00",
+  "generated_at_jst": "2026-12-27T07:56:34.585218+09:00",
+  "period_start": "2026-12-25T16:56:34.585218+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 2,
+  "article_count": 3,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "181acb13ef46f710268df057",
+      "title": "Groundbreaking report details Italy’s complicity in the Gaza genocide",
+      "url": "https://mondoweiss.net/2026/12/groundbreaking-report-details-italys-complicity-in-the-gaza-genocide",
+      "author": "Wijdaan al-Zniti",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-26T15:37:38+00:00",
+      "content_excerpt": "Activists in Italy have done what corporate newsrooms have refused to do for 36 months: document the Italian military-industrial complex's concrete complicity in the Gaza genocide.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/181acb13ef46f710268df057.json"
+    },
+    {
+      "id": "f672c2453c2cf09bc5129baf",
+      "title": "Nothing About Any of Us Without All of Us!",
+      "url": "https://tempestmag.org/2026/12/nothing-about-any-of-us-without-all-of-us",
+      "author": "Keith Rosenthal",
+      "source": "Tempest",
+      "published_at": "2026-12-26T14:31:29+00:00",
+      "content_excerpt": "T o truly grasp the stakes and implications of the political relationship between disabled people and the ‘No More 24’ homecare workers’ struggle, it is necessary to begin with a candid recognition of the actual living conditions of disabled people in New York City. Most disabled people in this city experience systematic precarity, marginalization, socially-enforced inferiority, and oppression. This is effected at the level of municipal and state government, which deprioritizes – or eliminates completely – social spending for disabled people, and at the broadest political, social, and economic levels in the form of disproportionately high rates of poverty, homelessness, unemployment, social exclusion, health disparities, police violence, and incarceration. This structured vulnerability mea",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/f672c2453c2cf09bc5129baf.json"
+    },
     {
       "id": "7403ba4c526cff5d5637e227",
       "title": "For Gaza’s tiny Christian community, Christmas is little more than a memory",
@@ -21,21 +51,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/7403ba4c526cff5d5637e227.json"
-    },
-    {
-      "id": "60dc4337415fc3a4ba163fae",
-      "title": "Democracy Now! Marks 30 Years with Angela Davis, Bruce Springsteen, Patti Smith, Michael Stipe & More",
-      "url": "https://www.democracynow.org/2026/12/25/democracy_now_marks_30_years_with",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-25T15:28:28+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : In late March, over 2,000 people packed into the historic Riverside Church in New York to celebrate the 30th anniversary of Democracy Now! Today, in this special, we bring you highlights from the evening. Let’s go back to that night. AMY GOODMAN : It is our absolute honor to welcome you all here to Democracy Now! ’s 30th anniversary. It is hard to contemplate a celebration at this time, amidst the U.S.-Israeli war on Iran and other armed conflicts, rising authoritarianism, power-hungry billionaires and the worsening climate catastrophe, but gatherings like this are essential, to remind us that the gathering storm, despite the forces of oppression that threaten us all on the planet, there is a force more powerful. A",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/60dc4337415fc3a4ba163fae.json"
     }
   ]
 }

@@ -1,56 +1,41 @@
 {
-  "generated_at": "2026-12-25T23:30:27.487941+00:00",
-  "generated_at_jst": "2026-12-26T08:30:27.487941+09:00",
-  "period_start": "2026-12-24T17:30:27.487941+00:00",
+  "generated_at": "2026-12-26T22:56:34.585218+00:00",
+  "generated_at_jst": "2026-12-27T07:56:34.585218+09:00",
+  "period_start": "2026-12-25T16:56:34.585218+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 3,
+  "article_count": 2,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "4a522bdb3c905b52df72da8b",
-      "title": "Hallmark Invites Big Capital Home for the Holidays",
-      "url": "https://jacobin.com/2026/12/film-hallmark-christmas-tech-capital",
-      "author": "Natasha Lasky",
+      "id": "bf4a25040464d5e362435f20",
+      "title": "Solidarity Isn’t the Same as Being an “Ally”",
+      "url": "https://jacobin.com/2026/12/solidarity-labor-organizing-individualism-allyship",
+      "author": "Eric Blanc",
       "source": "Jacobin",
-      "published_at": "2026-12-25T13:06:14+00:00",
-      "content_excerpt": "In his 2026 documentary The History of Concrete , filmmaker John Wilson drives across the Canadian border to a drab, boxy building in a grey landscape of industrial parks and strip malls. Wilson approaches an employee sitting in a dingy dark room, crouched over a laptop at a plastic folding table and asks, “Is this the Hallmark production office?” Wilson has sought out this Hallmark soundstage because he’s been struggling to finance his new documentary about concrete — the movie we’re watching. He explains that his pitch meetings have fallen flat and that the industry is more interested in selling escapism than careful meditations on the minutiae of everyday life. Early in the film, Wilson attends a Writers Guild–hosted workshop on how to write a Hallmark movie, hoping it might be able to ",
+      "published_at": "2026-12-26T16:20:08+00:00",
+      "content_excerpt": "At the founding convention of the Industrial Workers of the World in 1905, delegates debated whether to adopt the proposed slogan “an injury to one is the concern of all.” Thomas Hagerty argued in favor. Take the case of a Chicago worker fired for union activity, he said: “The injury is confined to that one wage worker, but his injury is the concern of all wage workers.” A delegate named Coates proposed changing “concern” to “injury.” Another delegate, Jackson, explained why. If the boss could do this to one worker, he could do it to any of them. Workers who went on strike to get their coworker rehired would be acting in their own material interests. The amendment passed. For progressives today, Hagerty’s language of concern is more intuitive. We have a moral obligation to stand up for peo",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/4a522bdb3c905b52df72da8b.json"
+      "article_path": "articles/bf4a25040464d5e362435f20.json"
     },
     {
-      "id": "d677d50f5bc41781ab50589b",
-      "title": "Christmas Is a Rebuke to Capitalism",
-      "url": "https://jacobin.com/2026/12/christmas-capitalism-meaning-family-friends",
-      "author": "Matt McManus",
+      "id": "79b5e632a3cfa50d1b11bcc7",
+      "title": "The Collapse of Industrial Europe",
+      "url": "https://jacobin.com/2026/12/europe-china-manufacturing-auto-tech",
+      "author": "Nicholas Beuret",
       "source": "Jacobin",
-      "published_at": "2026-12-25T13:06:14+00:00",
-      "content_excerpt": "For a long time, Christmas meant one thing to me: getting yelled at about the price of lettuce. I worked as a cashier for the better part of a decade, and during the holidays, people’s patience ran as low as their bills ran high. I got that. But there are only so many customers shouting over Bono crooning “Do They Know It’s Christmas?” that a person should have to face down in a day. The end of the holidays came as something of a relief. The stress dropped from a ten to an eight, and everyone was so broke they’d made peace with the credit card bill they were carrying over into the New Year. For a lot of us, the happiest time of the year was also the busiest and the angriest. And this Christmas is likely to be even more stressful. Americans now owe a record $1.29 trillion on those credit ca",
+      "published_at": "2026-12-26T14:03:24+00:00",
+      "content_excerpt": "Europe’s industrial capacity — and its place at the top of the global economy — is collapsing. According to new data released last month, half of Europe’s industrial companies are in financial distress, putting 3.7 million well-paid, largely unionized jobs at risk. Since 2024, nearly a hundred large industrial firms have closed and nine hundred restructured, wiping out four hundred thousand jobs, alongside half of Europe’s primary aluminum output, 10 percent of its chemical capacity, and plants across refining, paper, and ceramics. Business lobbies blame red tape, energy and labor costs, and shallow capital markets. High energy prices played a role, but treating this as a cost-of-business issue misses the real problem. As Martin Wolf put the case in the Financial Times , the question is “W",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/d677d50f5bc41781ab50589b.json"
-    },
-    {
-      "id": "ab7b62321f6f193d735cdbe9",
-      "title": "A Mentor to Many: Ken Paff",
-      "url": "https://socialistcall.com/2026/12/24/a-mentor-to-many-ken-paff",
-      "author": "B&#38;R Friends of Ken",
-      "source": "The Call",
-      "published_at": "2026-12-24T21:18:08+00:00",
-      "content_excerpt": "We are deeply saddened by the passing of Bread & Roses member Ken Paff, a co-founder of TDU. Ken’s leadership was essential to winning direct elections of top Teamster officers, building a militant reform caucus in TDU, and spreading a vision of militancy and democracy to countless worker leaders. He was a mentor to many of us in B&R and has left behind a formidable legacy. We are committed to continuing his life’s work of developing rank-and-file leaders, supporting union reformers across the labor movement, and building a winning left. Below are tributes from Bread & Roses members and comrades through the labor movement and socialist left. Rest in power, Ken. Will Bloom, Association for Union Democracy Board, Professional Staff Congress-CUNY I was so lucky to work with Ken over the last ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ab7b62321f6f193d735cdbe9.json"
+      "article_path": "articles/79b5e632a3cfa50d1b11bcc7.json"
     }
   ]
 }
