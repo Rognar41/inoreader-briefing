@@ -1,41 +1,71 @@
 {
-  "generated_at": "2026-12-26T22:56:34.585218+00:00",
-  "generated_at_jst": "2026-12-27T07:56:34.585218+09:00",
-  "period_start": "2026-12-25T16:56:34.585218+00:00",
+  "generated_at": "2026-12-27T23:07:24.495026+00:00",
+  "generated_at_jst": "2026-12-28T08:07:24.495026+09:00",
+  "period_start": "2026-12-26T17:07:24.495026+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 2,
+  "article_count": 4,
   "excerpt_chars": 800,
   "articles": [
     {
-      "id": "bf4a25040464d5e362435f20",
-      "title": "Solidarity Isn’t the Same as Being an “Ally”",
-      "url": "https://jacobin.com/2026/12/solidarity-labor-organizing-individualism-allyship",
-      "author": "Eric Blanc",
+      "id": "0ee8b6c7f9ffee676172665e",
+      "title": "How Equality Became Egalitarian",
+      "url": "https://jacobin.com/2026/12/how-equality-became-egalitarian",
+      "author": "Matt McManus",
       "source": "Jacobin",
-      "published_at": "2026-12-26T16:20:08+00:00",
-      "content_excerpt": "At the founding convention of the Industrial Workers of the World in 1905, delegates debated whether to adopt the proposed slogan “an injury to one is the concern of all.” Thomas Hagerty argued in favor. Take the case of a Chicago worker fired for union activity, he said: “The injury is confined to that one wage worker, but his injury is the concern of all wage workers.” A delegate named Coates proposed changing “concern” to “injury.” Another delegate, Jackson, explained why. If the boss could do this to one worker, he could do it to any of them. Workers who went on strike to get their coworker rehired would be acting in their own material interests. The amendment passed. For progressives today, Hagerty’s language of concern is more intuitive. We have a moral obligation to stand up for peo",
+      "published_at": "2026-12-27T14:05:54+00:00",
+      "content_excerpt": "The conviction that all individuals are naturally equal has shaped much of the modern world. From the Declaration of Independence’s proclamation that “all men are created equal” to the Marxist G. A. Cohen’s complaint that even many socialists fail to take our egalitarian obligations seriously, it has become one of the most cherished and contested moral principles. Conservatives like Thomas Sowell have long complained that, compared to allegedly more solid principles like liberty and order, equality is an ephemeral and even “confused” concept that’s often more trouble than it’s worth. But even Sowell asserts that “equality before the law is a fundamental value in a decent society” and defends the equal moral worth of all. On occasion, it’s hard not to sympathize with Sowell. There is no con",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/bf4a25040464d5e362435f20.json"
+      "article_path": "articles/0ee8b6c7f9ffee676172665e.json"
     },
     {
-      "id": "79b5e632a3cfa50d1b11bcc7",
-      "title": "The Collapse of Industrial Europe",
-      "url": "https://jacobin.com/2026/12/europe-china-manufacturing-auto-tech",
-      "author": "Nicholas Beuret",
+      "id": "754c6c2801e5319d8b4ef17e",
+      "title": "West Papua Has Never Accepted Indonesia’s Colonial Rule",
+      "url": "https://jacobin.com/2026/12/west-papua-indonesia-colonialism-repression",
+      "author": "Douglas Gerrard",
       "source": "Jacobin",
-      "published_at": "2026-12-26T14:03:24+00:00",
-      "content_excerpt": "Europe’s industrial capacity — and its place at the top of the global economy — is collapsing. According to new data released last month, half of Europe’s industrial companies are in financial distress, putting 3.7 million well-paid, largely unionized jobs at risk. Since 2024, nearly a hundred large industrial firms have closed and nine hundred restructured, wiping out four hundred thousand jobs, alongside half of Europe’s primary aluminum output, 10 percent of its chemical capacity, and plants across refining, paper, and ceramics. Business lobbies blame red tape, energy and labor costs, and shallow capital markets. High energy prices played a role, but treating this as a cost-of-business issue misses the real problem. As Martin Wolf put the case in the Financial Times , the question is “W",
+      "published_at": "2026-12-27T14:05:54+00:00",
+      "content_excerpt": "“Treason!” was the cry that greeted a group of West Papuan students as they unfurled the Morning Star flag in the Indonesian city of Kendari on December 1. Flanked on the one side by police and on the other by a fulminating Indonesian militia, the students were marking the sixty-fifth anniversary of West Papua’s independence proclamation. The heavy police presence was unsurprising: raising the Morning Star, the West Papuan national flag, is a treasonable offense in Indonesia. More ominous was the armed militia hurling insults at the group. Back in 2019, a racist attack on Papuan students by a similar nationalist mob sparked a monthlong uprising — and history was set to repeat itself. That evening, the militia members destroyed the students’ dormitory, with video showing one person launchin",
       "source_folders": [
         "00_毎日確認"
       ],
       "priority": 1,
       "date_missing": false,
-      "article_path": "articles/79b5e632a3cfa50d1b11bcc7.json"
+      "article_path": "articles/754c6c2801e5319d8b4ef17e.json"
+    },
+    {
+      "id": "e3a98e5a1deabcf7d65ba27d",
+      "title": "Class Politics Is Vital for Struggles Against Oppression",
+      "url": "https://jacobin.com/2026/12/socialism-class-capitalism-patriarchy-racism",
+      "author": "Jean Batou",
+      "source": "Jacobin",
+      "published_at": "2026-12-27T14:05:54+00:00",
+      "content_excerpt": "In Europe, North America, and Japan, wage and salary earners now account for 80 to 90 percent of the economically active population, compared with 40 to 60 percent in the 1920s. Yet this numerical expansion has been accompanied by a dramatic decline in the level of independent working-class organization, both political and industrial. There has been a corresponding crisis of working-class political agency as strikes become less frequent, trade unions lose influence, and erstwhile workers’ parties move sharply to the right. Against this backdrop, some progressive intellectuals have argued for the abandonment of a perspective based on class that, they argue, is incapable of doing justice to issues of vital concern to the Left, such as the oppression of women or the destruction of the natural",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/e3a98e5a1deabcf7d65ba27d.json"
+    },
+    {
+      "id": "0e2e1d35e01a18e40b8a8034",
+      "title": "Cuba Is Changing, but for Whom?",
+      "url": "https://newpol.org/cuba-is-changing-but-for-whom",
+      "author": "Lisbeth Moya González",
+      "source": "New Politics",
+      "published_at": "2026-12-27T05:06:21+00:00",
+      "content_excerpt": "The intensification of U.S. sanctions, the economic liberalization pursued by the Cuban government, and growing popular discontent are transforming the country. Meanwhile, as Washington pressures Havana to influence the terms of that transformation, Cubans struggle to survive, protest, and organize The post Cuba Is Changing, but for Whom? appeared first on New Politics .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/0e2e1d35e01a18e40b8a8034.json"
     }
   ]
 }
