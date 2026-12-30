@@ -1,12 +1,222 @@
 {
-  "generated_at": "2026-12-29T02:33:05.965675+00:00",
-  "generated_at_jst": "2026-12-29T11:33:05.965675+09:00",
-  "period_start": "2026-12-27T20:33:05.965675+00:00",
+  "generated_at": "2026-12-30T00:55:08.108252+00:00",
+  "generated_at_jst": "2026-12-30T09:55:08.108252+09:00",
+  "period_start": "2026-12-28T18:55:08.108252+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 13,
+  "article_count": 19,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "03dcf263371105b03338d78e",
+      "title": "Trump’s Attack On Cuba Divides Latin America",
+      "url": "https://democraticleft.dsausa.org/2026/12/29/trumps-attack-on-cuba-divides-latin-america",
+      "author": "tfrasca@yahoo.com",
+      "source": "Democratic Left",
+      "published_at": "2026-12-29T19:52:23+00:00",
+      "content_excerpt": "Brazil and Mexico condemn the strike on Havana while Argentina and Colombia applaud. Members at Tuesday’s emergency UN Security Council meeting were nearly unanimous in condemning the strike. The post Trump’s Attack On Cuba Divides Latin America appeared first on Democratic Left .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/03dcf263371105b03338d78e.json"
+    },
+    {
+      "id": "a2ca60f393f79f3e61088ce0",
+      "title": "The New York Times Wants You to Be Scared of Socialism",
+      "url": "https://jacobin.com/2026/12/nytimes-op-ed-socialism-capitalism-liberty",
+      "author": "Ben Burgis",
+      "source": "Jacobin",
+      "published_at": "2026-12-29T19:11:25+00:00",
+      "content_excerpt": "Christmas is traditionally a time for reflections on compassion, universal kinship, and goodwill to all. This year, though, The New York Times decided that it would be the perfect day to publish a bit of hand-wringing about how young people care too much about economic inequality, and this has led them to abandon “capitalist values.” It was like Ebenezer Scrooge woke up on Christmas morning proclaiming his renewed love for “capitalist values.” Dennis Chong and Morris Levy, both University of Southern California political science professors, write that the attitudes of the young have moved “away from market principles” and that this shift of values is “more troubling than the mere adoption of socialist slogans and labels.” The pair report that they commissioned a 2025 YouGov study that aske",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/a2ca60f393f79f3e61088ce0.json"
+    },
+    {
+      "id": "9ce56c79ec59b2377abd9aae",
+      "title": "Trump: “We’re not Finished.” U.S. Invasion of Cuba on January 1?",
+      "url": "https://newpol.org/trump-were-not-finished-u-s-invasion-of-cuba-on-january-1",
+      "author": "Dan La Botz",
+      "source": "New Politics",
+      "published_at": "2026-12-29T18:45:04+00:00",
+      "content_excerpt": "Trump wants to take over Cuba and he may try to finish the job before the new Congress is seated on January 3. And Trump may like the symbolism of attempting to take Cuba on the anniversary of the January 1, 1959 revolutionary seizure of power by Fidel Castro’s guerrillas. The post Trump: “We’re not Finished.” U.S. Invasion of Cuba on January 1? appeared first on New Politics .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/9ce56c79ec59b2377abd9aae.json"
+    },
+    {
+      "id": "30c647f08ccb4755d36949a6",
+      "title": "On Cuba, EU Leaders Are Kowtowing to Trump Again",
+      "url": "https://jacobin.com/2026/12/imperialism-europe-trump-cuba-attack",
+      "author": "David Broder",
+      "source": "Jacobin",
+      "published_at": "2026-12-29T18:10:40+00:00",
+      "content_excerpt": "In recent years, we’ve heard a lot about the European Union becoming less subservient to Washington. Donald Trump’s unreliable support for Ukraine, the argument goes, has forced EU leaders to toughen up and take a firmer stand for their values. Last month’s summit , where Trump stood proudly alongside Vladimir Putin and Xi Jinping, is said to have made this task even more urgent. For much of the Brussels media bubble, the EU is the obvious counterweight to empires and strongmen, including the current American one. Hoping for Europe to stand on its own two feet, such outlets excitedly report that leaders like German Chancellor Friedrich Merz or Italy’s premier, Giorgia Meloni, privately loathe Trump and oppose his reckless warmongering. Still, there’s something a bit odd about the pretense ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/30c647f08ccb4755d36949a6.json"
+    },
+    {
+      "id": "3838111ff7cdebc9bff3ee72",
+      "title": "AI Is an Object Lesson in Capitalist Domination",
+      "url": "https://jacobin.com/2026/12/capitalism-market-domination-workplace-ai",
+      "author": "Corey Robin",
+      "source": "Jacobin",
+      "published_at": "2026-12-29T17:08:31+00:00",
+      "content_excerpt": "One positive thing that AI has done for all of us, particularly those of us who teach and write and are involved in politics, is to give us a perfect, real-life example of what capitalism does — specifically, the harm or injury it does — which we can point to when we try to make concrete the problem of capitalism. By now, most people are aware of the domination we experience in a capitalist workplace. When I first began writing about that issue, back in the late 1990s, in my book on fear and in some of my early pieces on the politics of the bathroom break, domination in the workplace was not on the radar of many scholars or journalists. Even Barbara Ehrenreich’s Nickel and Dimed , which is a brilliant exposé of domination in the workplace, got subsumed into the discourse of poverty and low",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/3838111ff7cdebc9bff3ee72.json"
+    },
+    {
+      "id": "306cc1d928aa078319ff69b9",
+      "title": "DSA Unequivocally Condemns Illegal Acts of War Against Cuba, Including the Genocidal Blockade",
+      "url": "https://www.dsausa.org/statements/dsa-unequivocally-condemns-illegal-acts-of-war-against-cuba-including-the-genocidal-blockade",
+      "author": "DSA National Statements",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-29T16:42:41+00:00",
+      "content_excerpt": "Early this morning, the United States violated Cuba’s sovereignty by bombing warehouses in Havana. Donald Trump ordered this attack without congressional authorization and in violation of international law under the UN Charter, promising a “much more powerful and severe attack” if Cuba dares to fight back and defend itself against its aggressor. DSA unequivocally condemns this illegal act of war against Cuba. Make no mistake, Trump has no right to bomb Cuba just because it has a military arsenal, just as all other sovereign States do. This is a spurious attempt at justifying an illegal act of war and imperialist aggression. This morning’s violent military strikes were not however the beginning of the US government’s acts of war and aggression against the Cuban people. Trump’s blockade agai",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/306cc1d928aa078319ff69b9.json"
+    },
+    {
+      "id": "5f3da3c09f116e80c57d3e8e",
+      "title": "Unprovoked Attack on Cuba by U.S. Aggressors Reinforce Why the People of our Region Must Fight to Make Our Americas a Zone a Peace — The Black Alliance for Peace",
+      "url": "https://blackallianceforpeace.com/bapstatements/cubazop",
+      "author": "",
+      "source": "The Black Alliance for Peace",
+      "published_at": "2026-12-29T16:17:09+00:00",
+      "content_excerpt": "Unprovoked Attack on Cuba by U.S. Aggressors Reinforce Why the People of our Region Must Fight to Make Our Americas a Zone a Peace A call to action from the Popular Steering Committee for a Zone of Peace December 28, 2026 The U.S. agenda to neutralize the Cuban Revolutionary process has been clear since 1959 when the U.S. began its decades-long attack of blockades and sanctions against the people of Cuba, impeding their ability to survive by intentionally withholding access to food, fuel, and medical supplies. The unprovoked physical attack this morning on Havana’s port using the propagandized justification of “weapons destruction” is a blatant intensification of this agenda in complete and total disregard for international law, making it the fourth illegal U.S. military attack, in just th",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/5f3da3c09f116e80c57d3e8e.json"
+    },
+    {
+      "id": "e8ae214192c66d24b14054d5",
+      "title": "Friends of the IDF Is Best Friends With Corporate America",
+      "url": "https://jacobin.com/2026/12/friends-idf-jpmorganchase-support-war",
+      "author": "Clare Carlile",
+      "source": "Jacobin",
+      "published_at": "2026-12-29T16:07:24+00:00",
+      "content_excerpt": "A US charity backed by well-known brands has raised millions in funding to support Israeli soldiers — including brigades accused of major human rights abuses, such as killing paramedics and burning Palestinian schools. The New York–based Friends of the Israel Defense Forces (FIDF) reported $652 million in total revenue between 2023 and 2025. Documented sources of support include company-linked charitable funds and employee-matching funds at major US companies. Several global brands have links to donors. WhatsApp’s cofounder Jan Koum established and is president of the Koum Family Foundation, which has donated thousands to FIDF. Apple , Microsoft , and JPMorganChase are also among the brands that double employee donations to FIDF, which gift-matching platforms such as Canada-based giving pl",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/e8ae214192c66d24b14054d5.json"
+    },
+    {
+      "id": "e8ff33d1176cb7a89757dfdb",
+      "title": "Clint Eastwood Outlasted His America",
+      "url": "https://jacobin.com/2026/12/clint-eastwood-institutions-hollywood-obituary",
+      "author": "Nate Fisher",
+      "source": "Jacobin",
+      "published_at": "2026-12-29T14:22:54+00:00",
+      "content_excerpt": "In 1986, amid the hell of Ronald Reagan’s vise grip on America, another Hollywood actor ran for mayor of wealthy, Thomas Kinkade ground zero Carmel-by-the-Sea, California. Clinton Eastwood Jr received 72 percent of the popular vote. His aims were appropriately provincial for a town that prided itself on resisting streetlights, parking meters, and numbered street addresses , and he set out to remake his home of many decades in his own image. He ran on removing some of the red tape he had encountered as proprietor of the Hog’s Breath Inn restaurant and pub. He overturned a ban on “fast food” in Carmel that made selling ice cream, beautiful ice cream, illegal and built a public library annex before adding public restrooms to Carmel Beach. And then he was done. For a politician at the height o",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/e8ff33d1176cb7a89757dfdb.json"
+    },
+    {
+      "id": "a8f85b82dbbe71473609caff",
+      "title": "Jared Kushner’s Secret Bank Accounts",
+      "url": "https://democraticleft.dsausa.org/2026/12/29/jared-kushners-secret-bank-accounts",
+      "author": "tfrasca@yahoo.com",
+      "source": "Democratic Left",
+      "published_at": "2026-12-29T12:02:21+00:00",
+      "content_excerpt": "Matthew Cole’s \"Princes and Thieves\" unravels Jared Kushner’s collusion with strongmen, thieves, and killers to enrich himself and attack Palestinian sovereignty. The post Jared Kushner’s Secret Bank Accounts appeared first on Democratic Left .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/a8f85b82dbbe71473609caff.json"
+    },
+    {
+      "id": "e558a839c6583b7f098afbdc",
+      "title": "The Cuban People are Not Our Enemy",
+      "url": "https://rocdsa.org/blog/the-cuban-people-are-not-our-enemy",
+      "author": "Rochester Red Star: News from Rochester DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-29T03:24:30+00:00",
+      "content_excerpt": "Statement of the ROC DSA Steering Committee The Trump Administration’s latest escalation against Cuba is a continuation of the policy of U.S. expansion enshrined 103 years ago in the Monroe Doctrine . This imperialism is propelled by the desire for resource extraction and disposable labor necessary to feed the capitalist machine. ROC DSA unequivocally condemns these attacks and calls for an end to the blockade, normalization of relations, and reparations for damages as steps toward collective prosperity, rather than U.S. domination. Since Cuba dared to escape the U.S.-backed gangsterismo politics of the Batista regime in 1959, the U.S. has sought to clip its wings. The U.S. sponsored a failed invasion at the Bay of Pigs in 1961, and numerous attempts to assassinate its leader planned by th",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/e558a839c6583b7f098afbdc.json"
+    },
+    {
+      "id": "ba60ef89ccff526d168e6172",
+      "title": "Hands off Cuba! Venceremos",
+      "url": "https://mdcdsa.org/2026/12/28/hands-off-cuba-venceremos",
+      "author": "Metro DC DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-29T03:24:30+00:00",
+      "content_excerpt": "Hands of Cuba! Venceremos. Metro DC DSA stands with the people of Cuba and condemns the United States’ bombing of their country in the strongest possible terms. The United States has waged a decades long campaign of violence through its blockade against the Cuban people, with this escalation being the latest assault. We support calls for mobilizations around the country in opposition to our government’s actions and for immediate Congressional action to block any future attacks. The post Hands off Cuba! Venceremos appeared first on Metro DC DSA .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/ba60ef89ccff526d168e6172.json"
+    },
+    {
+      "id": "54b393996a0dd74814ffb9f3",
+      "title": "No War On Cuba",
+      "url": "https://midwestsocialist.com/2026/12/28/no-war-on-cuba",
+      "author": "Midwestern Socialist -- Chicago DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-29T03:24:30+00:00",
+      "content_excerpt": "In the early morning hours of December 28, 2026, the Trump administration launched strikes against Cuba in an attempt to intimidate the country’s internationally recognized government into capitulation. At time of publication, Trump’s strike appears to be limited to a single target, and he has warned the Cuban government that any “retaliation” will invite an overwhelming military response. The comparisons between Trump’s strike and the “gunboat diplomacy” of the nineteenth century almost write themselves. Trump has blockaded Cuba for nearly a year, starving it of resources at an immense cost to its people. And now he’s fired a warning shot on the Port of Havana, destroying a facility that allegedly contained military equipment. The message is clear: surrender or die. This is how imperial a",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/54b393996a0dd74814ffb9f3.json"
+    },
+    {
+      "id": "09e89c8f506f28fae5794d67",
+      "title": "Cuba Attacked: DSA condemns US imperial aggression",
+      "url": "https://www.dsacleveland.org/cuba-attacked-dsa-condemns-us-imperial-aggression",
+      "author": "Cleveland DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-29T03:24:30+00:00",
+      "content_excerpt": "Today, on 12/28/26, the capitalist US Empire bombed the sovereign nation of Cuba in a cowardly, unprovoked attack. This is an act of state terror . The Havana Harbor shipyard was bombed and one person was confirmed injured. US warplanes dropped 32 bombs, the same number of Cuban troops killed in the kidnapping of Venezuelan President Nicolás Maduro. Cuba’s revolution will live on! We as Socialists denounce this act of cowardice and pointless violence. Cuba has resisted US invastion, attacks and imperialism for 67 years. On January 1, 1959, Marxist Cuban revolutionaries under Fidel Castro and Che Guevara freed their people from the US-backed fascist Batista regime. They won a glorious victory. Their victory lives on in nearly seven decades of resistance and the demand for freedom. The US Em",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/09e89c8f506f28fae5794d67.json"
+    },
     {
       "id": "dac1e0592d9f0d88c64cd47b",
       "title": "Trump Needed a Win, so He Bombed Cuba",
@@ -81,126 +291,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/b531e7a69459af38117449c3.json"
-    },
-    {
-      "id": "da865cbb868142c27b8aa977",
-      "title": "No War on Cuba! Stop the Attacks! End the Embargo and Sanctions!",
-      "url": "https://newpol.org/no-war-on-cuba-stop-the-attacks-end-the-embargo-and-sanctions",
-      "author": "Multiple signers",
-      "source": "New Politics",
-      "published_at": "2026-12-28T18:30:01+00:00",
-      "content_excerpt": "The Cuban people must decide their own fate. The U.S. government and especially Trump’s administration has no legitimate role in Cuba. The post No War on Cuba! Stop the Attacks! End the Embargo and Sanctions! appeared first on New Politics .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/da865cbb868142c27b8aa977.json"
-    },
-    {
-      "id": "b6c78af992d9c842402af6f5",
-      "title": "Ukrainian Leftists Condemn U.S. Attack on Cuba",
-      "url": "https://newpol.org/ukrainian-leftist-condemn-u-s-attack-on-cuba",
-      "author": "Sotsialnyi Rukh",
-      "source": "New Politics",
-      "published_at": "2026-12-28T18:30:01+00:00",
-      "content_excerpt": "It is telling that Russian imperialism—which is actively recruiting Cubans to fight in the war against Ukraine—has offered Havana no concrete support against American aggression. It appears that Moscow and Washington are quite content to divide the world between them, allowing each other to rule over their respective \"spheres of influence.\" The post Ukrainian Leftists Condemn U.S. Attack on Cuba appeared first on New Politics .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/b6c78af992d9c842402af6f5.json"
-    },
-    {
-      "id": "de68cfa4500a44847e0a97e3",
-      "title": "All Out in Solidarity with Cuba Against U.S. Military Attacks — The Black Alliance for Peace",
-      "url": "https://blackallianceforpeace.com/bapstatements/solidarity-with-cuba-dec-2026",
-      "author": "",
-      "source": "The Black Alliance for Peace",
-      "published_at": "2026-12-28T17:30:05+00:00",
-      "content_excerpt": "December 28, 2026 – Early this morning, as most Cubans slept, the United States illegally bombed the port of Havana, Cuba. This unprovoked military attack against Cuba is an assault on the people of Cuba, their sovereignty and right to self-defense, and international law and morality. The Black Alliance for Peace (BAP) condemns these attacks and demands that the United Nations Security Council and the international community sanction the U.S. for its flagrant violations of Cuba’s sovereignty and right to live in peace, free from unprovoked attacks and threats. This attack is an escalation of the almost 68-year war against the Cuban people and their Revolution that includes the ongoing year-long energy siege, decades of an economic blockade of Cuba, and continuous allowance of paramilitary ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/de68cfa4500a44847e0a97e3.json"
-    },
-    {
-      "id": "3b3717a20cc47f55b9d60291",
-      "title": "Karl Marx and the Clock – Reflections",
-      "url": "https://newpol.org/karl-marx-and-the-clock-reflections",
-      "author": "Samuel Farber",
-      "source": "New Politics",
-      "published_at": "2026-12-28T17:24:15+00:00",
-      "content_excerpt": "Clearly, to the extent that people engaged in unalienated activities alone, there would not be much need for a clock, except if they needed more accurate reminders of nature’s rhythms. But to the extent that these activities were social in nature the clock would inevitably play an important role. The post Karl Marx and the Clock – Reflections appeared first on New Politics .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/3b3717a20cc47f55b9d60291.json"
-    },
-    {
-      "id": "1915fc0ea65b5d16a9f7ce0f",
-      "title": "Search Platforms Have Turned Job Hunting Into a Toxic Game",
-      "url": "https://jacobin.com/2026/12/platforms-job-hunting-linkedin-unemployment",
-      "author": "Oğuz Alyanak",
-      "source": "Jacobin",
-      "published_at": "2026-12-28T16:52:16+00:00",
-      "content_excerpt": "Job hunters today need more than a good CV to find employment. Employers want to see that candidates are excited to work for them. This is more than a display of motivation. It demands that a job hunter shows evidence of believing deep down that the job will transform them by taking them along a sort of soul-seeking journey. Hence, they must display their readiness to be incorporated into this system by keeping an active profile of excitement. As two candidates who have recently been made redundant, we battle this reality every day. We log in each morning to job-search platforms and scroll through dozens of posts by colleagues who share a similar fate, telling us how they are excited or even delighted to announce their readiness to charm employers through a new achievement in their career ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/1915fc0ea65b5d16a9f7ce0f.json"
-    },
-    {
-      "id": "bfef58c8a19eaf025c170489",
-      "title": "The US Blockade Is Hollowing Out Cuba’s Schools",
-      "url": "https://jacobin.com/2026/12/cuba-havana-education-us-blockade",
-      "author": "Denise Blum",
-      "source": "Jacobin",
-      "published_at": "2026-12-28T15:45:29+00:00",
-      "content_excerpt": "On New Year’s Day in 1959, Cuba’s ousted dictator, Fulgencio Batista, boarded a plane at a military base in Havana and fled the country with his wealth. Shortly after taking power, Fidel Castro converted the base into Ciudad Escolar Libertad, or “Freedom School City.” Now, the sprawling campus serves young people, from daycare-age toddlers to university students. It features specialized schools for blind and intellectually disabled children as well as a museum honoring Cuba’s 1961 national literacy campaign. For decades, Cuba’s education system — and particularly its literacy rates — has earned international praise. Cuba was the only country in Latin America and the Caribbean to meet all of UNESCO ’s Education for All goals between 2000 and 2015, a benchmark measuring adult literacy, early",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/bfef58c8a19eaf025c170489.json"
-    },
-    {
-      "id": "0f77b22648e44e997c31f408",
-      "title": "Trump’s Cuba Campaign Has a Dominican Ally",
-      "url": "https://jacobin.com/2026/12/trump-dominican-republic-cuba-war",
-      "author": "Manuel Guerrero",
-      "source": "Jacobin",
-      "published_at": "2026-12-28T14:24:50+00:00",
-      "content_excerpt": "After the fall of the fascist, US-backed dictatorship of Rafael Trujillo in 1961 and the inauguration of left-wing president Juan Bosch in 1963, for a brief seven months, the Dominican Republic saw the possibility of taking a new direction, one free of the terror of dictatorship and the chains that had bound the country to the United States since Washington first took over its customs houses in 1905 and occupied it a decade later. But this was not to be. Just months into his presidency, Bosch was overthrown by a coalition of anti-communist military leaders, business tycoons, and Trujilloist factions. When Dominicans rose in April 1965 to bring him back, President Lyndon B. Johnson sent more than 22,000 US troops to put the uprising down under the justification of “protecting American lives",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/0f77b22648e44e997c31f408.json"
-    },
-    {
-      "id": "5d2d78fe984bd830b1aed401",
-      "title": "In Puerto Rico, the Battle for Economic and Political Justice Intensifies",
-      "url": "https://democraticleft.dsausa.org/2026/12/28/in-puerto-rico-the-battle-for-economic-and-political-justice-intensifies",
-      "author": "tfrasca@yahoo.com",
-      "source": "Democratic Left",
-      "published_at": "2026-12-28T12:14:06+00:00",
-      "content_excerpt": "Puerto Rico was left out of the decolonization wave of the 1950s and 1960s when dozens of Global South countries gained independence. The island continues to suffer from control exercised from Washington and Wall Street even as its colonial status is rarely mentioned. The post In Puerto Rico, the Battle for Economic and Political Justice Intensifies appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/5d2d78fe984bd830b1aed401.json"
     }
   ]
 }
