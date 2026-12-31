@@ -1,12 +1,162 @@
 {
-  "generated_at": "2026-12-30T00:55:08.108252+00:00",
-  "generated_at_jst": "2026-12-30T09:55:08.108252+09:00",
-  "period_start": "2026-12-28T18:55:08.108252+00:00",
+  "generated_at": "2026-12-31T00:34:52.101428+00:00",
+  "generated_at_jst": "2026-12-31T09:34:52.101428+09:00",
+  "period_start": "2026-12-29T18:34:52.101428+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 19,
+  "article_count": 13,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "9bd4689236fbbc4cbac21265",
+      "title": "Hospitals Using AI to put Profits Over Patient Care",
+      "url": "https://newpol.org/hospitals-using-ai-to-put-profits-over-patient-care",
+      "author": "Lee Barker",
+      "source": "New Politics",
+      "published_at": "2026-12-30T22:40:11+00:00",
+      "content_excerpt": "I’m glad to have this platform and to speak about the issues that are affecting me and other nurses in the workforce. I am a registered nurse at Research Medical Center in Kansas City, Missouri, which is an HCA facility. The post Hospitals Using AI to put Profits Over Patient Care appeared first on New Politics .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/9bd4689236fbbc4cbac21265.json"
+    },
+    {
+      "id": "d189451a824f0a3b1d84ff5e",
+      "title": "Seeing Red on the Louisiana Coast",
+      "url": "https://brdsa.org/blog/2026-12-30-seeing-red",
+      "author": "Baton Rouge DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-30T22:34:23+00:00",
+      "content_excerpt": "Capitalism continues to ravage human lives, here in Lousiana and abroad. It can be difficult to chart the path ahead. No matter what lies ahead, only by uniting with our communities can we have any chance of survival.",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/d189451a824f0a3b1d84ff5e.json"
+    },
+    {
+      "id": "ef870e76592315114f06336e",
+      "title": "Amazon Uses AI to Push for Faster & Unsafe Work",
+      "url": "https://newpol.org/amazon-uses-ai-to-push-for-faster-unsafe-work",
+      "author": "James Saccardo",
+      "source": "New Politics",
+      "published_at": "2026-12-30T21:33:58+00:00",
+      "content_excerpt": "My name is James Saccardo. I work in Staten Island, New York, at JFK. I’m a shop steward and the political director of ALU-IBT Local 1. Just some background on us: we were founded in 2021 out of JFK by The post Amazon Uses AI to Push for Faster & Unsafe Work appeared first on New Politics .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/ef870e76592315114f06336e.json"
+    },
+    {
+      "id": "e509642ef97df1fc283604fc",
+      "title": "In 2026, Socialists’ Keeping the Faith Paid Off",
+      "url": "https://jacobin.com/2026/12/2026-socialist-left-elections-trumpism",
+      "author": "Branko Marcetic",
+      "source": "Jacobin",
+      "published_at": "2026-12-30T19:54:11+00:00",
+      "content_excerpt": "If the end of 2026 feels like the closing of a chapter, that’s because it is. While the next two years afford Donald Trump and his movement plenty of time to wreak more mayhem on the United States and world — which, as Trump’s bombing of Cuba this week should remind us — the close of this year truly marks the beginning of the end: of the high-water mark of Trump’s presidency, of his domination of US politics, and of socialism’s post-2020 time in the wilderness. Let’s start with what’s most immediate. As this year ticks over to 2027, we’ve watched the free fall and, ultimately, crash-landing of Trump’s second term, which was meant to have been one half an embittered president’s spree of vengeance, and one half the beginning of a glorious new permanent majority for the MAGA right. Instead, T",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/e509642ef97df1fc283604fc.json"
+    },
+    {
+      "id": "3acdb3ab7846dc0d06aeedce",
+      "title": "2026 was a remarkable year for DSA",
+      "url": "https://democraticleft.dsausa.org/2026/12/30/2026-was-a-remarkable-year-for-dsa",
+      "author": "Democratic Left",
+      "source": "Democratic Left",
+      "published_at": "2026-12-30T19:10:24+00:00",
+      "content_excerpt": "Political momentum like this is never guaranteed. We must use it in 2027 to build an organization that can fight whatever comes next. The post 2026 was a remarkable year for DSA appeared first on Democratic Left .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/3acdb3ab7846dc0d06aeedce.json"
+    },
+    {
+      "id": "7607e24b0458c13448531a87",
+      "title": "The Big Beautiful Bill Epitomizes Minoritarian Rule",
+      "url": "https://jacobin.com/2026/12/big-beautiful-bill-democracy-politics",
+      "author": "Luke Pickrell",
+      "source": "Jacobin",
+      "published_at": "2026-12-30T17:07:59+00:00",
+      "content_excerpt": "With cameras flashing and white-toothed smiles all around, Donald Trump signed the One Big Beautiful Bill Act (BBB) into law on July 4, 2025. America’s oligarchs toasted the nation’s founding with handouts to the superrich, massive cuts to social services, and a funding windfall for Immigration and Customs Enforcement (ICE). There is something in the law for everyone in the ruling class to love. At more than one thousand pages, the Republicans’ flagship bill is a staggering example of the depravity of America’s ruling class. The rich will get richer, the poor will get poorer, and with millions deprived of health insurance and other social services, preventable deaths will increase by tens of thousands per year. But the bill is also an example of how the Constitution cements the rule of a w",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/7607e24b0458c13448531a87.json"
+    },
+    {
+      "id": "5c73c0bbf5d7f711412861ed",
+      "title": "As the Waters Rose, Kenya’s Government Looked Away",
+      "url": "https://jacobin.com/2026/12/kihoto-kenya-floods-climate-displacement",
+      "author": "Jaclynn Ashly",
+      "source": "Jacobin",
+      "published_at": "2026-12-30T15:37:21+00:00",
+      "content_excerpt": "In Kihoto, a low-income neighborhood on the shores of Kenya’s Lake Naivasha, floodwater still stands more than knee-deep. Water hyacinth carpets what were once streets, homes and compounds. Apart from a few children singing and playing a clapping game at the water’s edge, it is a ghost town. “We are just living in struggle, each day hoping the next will be better,” says sixteen-year-old Brilliance Ouma, whose family is among the few still living on the edge of the floodwater. Black water laced with sewage covers their compound. Until August 2025, Kihoto was a bustling warren of homes, one-room rentals, and small shops on the outskirts of Naivasha, a town about sixty miles northwest of Nairobi. Most residents worked low-wage jobs on the surrounding flower farms, which export largely to the ",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/5c73c0bbf5d7f711412861ed.json"
+    },
+    {
+      "id": "a91ce20e0440aecdf2820d8c",
+      "title": "Werwulf Is Bleak, Brutal, and Beautiful",
+      "url": "https://jacobin.com/2026/12/werwulf-eggers-bleak-film-review",
+      "author": "Eileen Jones",
+      "source": "Jacobin",
+      "published_at": "2026-12-30T15:04:46+00:00",
+      "content_excerpt": "If you believe the lurid reports, viewers are staggering out of Robert Eggers’s Werwulf , overcome by its gruesome violence and utter bleakness. “ The broader moviegoing public might not forgive him for Werwulf ’s more monstrous indulgences,” said Vulture film critic Bilge Ebiri. “I’m not sure I myself can.” Some of these critics are being a bit over the top — who can forget the great Joker panic of 2019? We’re all adults, and we’ve all seen plenty of disturbing films by now. Some of them are masterpieces: Elem Klimov’s Come and See (1985) about the Nazi occupation of Belarus is as harrowing as cinema gets, and no one holds that against it. So let’s leave the hysteria to the evangelical Christians , some of whom seem convinced that Eggers is literally conjuring the dark lord by making a mo",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/a91ce20e0440aecdf2820d8c.json"
+    },
+    {
+      "id": "7764bccffcb07e7c116ddb4e",
+      "title": "Hands Off Cuba – MKE DSA Condemns US Militancy Against Cuba",
+      "url": "https://milwaukee.dsawi.org/solidarity-cuba",
+      "author": "Milwaukee DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-30T01:42:55+00:00",
+      "content_excerpt": "Milwaukee DSA strongly condemns the illegal and unprovoked attacks on Cuba by the Trump administration! For over 6 decades, the people of Cuba have remained steadfast and resilient against an illegal and brutal blockade imposed on them by the United States. Despite starvation and economic instability brought upon them by US foreign policy, they continue to provide free healthcare and education to their people. In the face of this maximum pressure campaign to crush Cuban self-determination and sovereignty, the will of the people remains unbroken. As the Trump administration makes moves that would imply an illegal invasion of Cuba, we must look to their resilience for inspiration and demand “NO WAR ON CUBA!” In the words of Michael Parenti: “The revolution that feeds the children gets my sup",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/7764bccffcb07e7c116ddb4e.json"
+    },
+    {
+      "id": "a81962e0b5a91d596e34baf1",
+      "title": "Weekly Roundup: December 29, 2026",
+      "url": "https://dsasf.org/weekly-roundup-december-29-2026",
+      "author": "San Francisco DSA",
+      "source": "DSA Feed - Global",
+      "published_at": "2026-12-30T01:42:55+00:00",
+      "content_excerpt": "Events & Actions Tuesday, December 29 (6:30 PM – 8:00 PM) Community Presence at SF County Jail (in person at 425 7th St) Tuesday, December 29 (6:30 PM – 8:00 PM) Ecosocialist Bi-Weekly Meeting (zoom and in person at 1916 McAllister St) Wednesday, December 30 (6:30 PM – 8:00 PM) Community Presence at SF County Jail (in person at 425 7th St) Friday, January 1 (9:30 AM – 11:00 AM) D1 Coffee with Comrades (2 Clement St) Monday, January 4 (9:00 AM – 10:00 AM) D9 Coffee with Comrades (3153 17th St) Monday, January 4 (7:00 PM – 8:00 PM) Labor Working Group Meeting (zoom and in person at 1916 McAllister St) Tuesday, January 5 (6:00 PM – 7:30 PM) Social Housing Working Group (zoom and in person at 1916 McAllister St) Tuesday, January 5 (6:30 PM – 8:00 PM) Community Presence at SF County Jail (in pe",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/a81962e0b5a91d596e34baf1.json"
+    },
     {
       "id": "03dcf263371105b03338d78e",
       "title": "Trump’s Attack On Cuba Divides Latin America",
@@ -51,246 +201,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/9ce56c79ec59b2377abd9aae.json"
-    },
-    {
-      "id": "30c647f08ccb4755d36949a6",
-      "title": "On Cuba, EU Leaders Are Kowtowing to Trump Again",
-      "url": "https://jacobin.com/2026/12/imperialism-europe-trump-cuba-attack",
-      "author": "David Broder",
-      "source": "Jacobin",
-      "published_at": "2026-12-29T18:10:40+00:00",
-      "content_excerpt": "In recent years, we’ve heard a lot about the European Union becoming less subservient to Washington. Donald Trump’s unreliable support for Ukraine, the argument goes, has forced EU leaders to toughen up and take a firmer stand for their values. Last month’s summit , where Trump stood proudly alongside Vladimir Putin and Xi Jinping, is said to have made this task even more urgent. For much of the Brussels media bubble, the EU is the obvious counterweight to empires and strongmen, including the current American one. Hoping for Europe to stand on its own two feet, such outlets excitedly report that leaders like German Chancellor Friedrich Merz or Italy’s premier, Giorgia Meloni, privately loathe Trump and oppose his reckless warmongering. Still, there’s something a bit odd about the pretense ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/30c647f08ccb4755d36949a6.json"
-    },
-    {
-      "id": "3838111ff7cdebc9bff3ee72",
-      "title": "AI Is an Object Lesson in Capitalist Domination",
-      "url": "https://jacobin.com/2026/12/capitalism-market-domination-workplace-ai",
-      "author": "Corey Robin",
-      "source": "Jacobin",
-      "published_at": "2026-12-29T17:08:31+00:00",
-      "content_excerpt": "One positive thing that AI has done for all of us, particularly those of us who teach and write and are involved in politics, is to give us a perfect, real-life example of what capitalism does — specifically, the harm or injury it does — which we can point to when we try to make concrete the problem of capitalism. By now, most people are aware of the domination we experience in a capitalist workplace. When I first began writing about that issue, back in the late 1990s, in my book on fear and in some of my early pieces on the politics of the bathroom break, domination in the workplace was not on the radar of many scholars or journalists. Even Barbara Ehrenreich’s Nickel and Dimed , which is a brilliant exposé of domination in the workplace, got subsumed into the discourse of poverty and low",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/3838111ff7cdebc9bff3ee72.json"
-    },
-    {
-      "id": "306cc1d928aa078319ff69b9",
-      "title": "DSA Unequivocally Condemns Illegal Acts of War Against Cuba, Including the Genocidal Blockade",
-      "url": "https://www.dsausa.org/statements/dsa-unequivocally-condemns-illegal-acts-of-war-against-cuba-including-the-genocidal-blockade",
-      "author": "DSA National Statements",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-29T16:42:41+00:00",
-      "content_excerpt": "Early this morning, the United States violated Cuba’s sovereignty by bombing warehouses in Havana. Donald Trump ordered this attack without congressional authorization and in violation of international law under the UN Charter, promising a “much more powerful and severe attack” if Cuba dares to fight back and defend itself against its aggressor. DSA unequivocally condemns this illegal act of war against Cuba. Make no mistake, Trump has no right to bomb Cuba just because it has a military arsenal, just as all other sovereign States do. This is a spurious attempt at justifying an illegal act of war and imperialist aggression. This morning’s violent military strikes were not however the beginning of the US government’s acts of war and aggression against the Cuban people. Trump’s blockade agai",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/306cc1d928aa078319ff69b9.json"
-    },
-    {
-      "id": "5f3da3c09f116e80c57d3e8e",
-      "title": "Unprovoked Attack on Cuba by U.S. Aggressors Reinforce Why the People of our Region Must Fight to Make Our Americas a Zone a Peace — The Black Alliance for Peace",
-      "url": "https://blackallianceforpeace.com/bapstatements/cubazop",
-      "author": "",
-      "source": "The Black Alliance for Peace",
-      "published_at": "2026-12-29T16:17:09+00:00",
-      "content_excerpt": "Unprovoked Attack on Cuba by U.S. Aggressors Reinforce Why the People of our Region Must Fight to Make Our Americas a Zone a Peace A call to action from the Popular Steering Committee for a Zone of Peace December 28, 2026 The U.S. agenda to neutralize the Cuban Revolutionary process has been clear since 1959 when the U.S. began its decades-long attack of blockades and sanctions against the people of Cuba, impeding their ability to survive by intentionally withholding access to food, fuel, and medical supplies. The unprovoked physical attack this morning on Havana’s port using the propagandized justification of “weapons destruction” is a blatant intensification of this agenda in complete and total disregard for international law, making it the fourth illegal U.S. military attack, in just th",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/5f3da3c09f116e80c57d3e8e.json"
-    },
-    {
-      "id": "e8ae214192c66d24b14054d5",
-      "title": "Friends of the IDF Is Best Friends With Corporate America",
-      "url": "https://jacobin.com/2026/12/friends-idf-jpmorganchase-support-war",
-      "author": "Clare Carlile",
-      "source": "Jacobin",
-      "published_at": "2026-12-29T16:07:24+00:00",
-      "content_excerpt": "A US charity backed by well-known brands has raised millions in funding to support Israeli soldiers — including brigades accused of major human rights abuses, such as killing paramedics and burning Palestinian schools. The New York–based Friends of the Israel Defense Forces (FIDF) reported $652 million in total revenue between 2023 and 2025. Documented sources of support include company-linked charitable funds and employee-matching funds at major US companies. Several global brands have links to donors. WhatsApp’s cofounder Jan Koum established and is president of the Koum Family Foundation, which has donated thousands to FIDF. Apple , Microsoft , and JPMorganChase are also among the brands that double employee donations to FIDF, which gift-matching platforms such as Canada-based giving pl",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e8ae214192c66d24b14054d5.json"
-    },
-    {
-      "id": "e8ff33d1176cb7a89757dfdb",
-      "title": "Clint Eastwood Outlasted His America",
-      "url": "https://jacobin.com/2026/12/clint-eastwood-institutions-hollywood-obituary",
-      "author": "Nate Fisher",
-      "source": "Jacobin",
-      "published_at": "2026-12-29T14:22:54+00:00",
-      "content_excerpt": "In 1986, amid the hell of Ronald Reagan’s vise grip on America, another Hollywood actor ran for mayor of wealthy, Thomas Kinkade ground zero Carmel-by-the-Sea, California. Clinton Eastwood Jr received 72 percent of the popular vote. His aims were appropriately provincial for a town that prided itself on resisting streetlights, parking meters, and numbered street addresses , and he set out to remake his home of many decades in his own image. He ran on removing some of the red tape he had encountered as proprietor of the Hog’s Breath Inn restaurant and pub. He overturned a ban on “fast food” in Carmel that made selling ice cream, beautiful ice cream, illegal and built a public library annex before adding public restrooms to Carmel Beach. And then he was done. For a politician at the height o",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e8ff33d1176cb7a89757dfdb.json"
-    },
-    {
-      "id": "a8f85b82dbbe71473609caff",
-      "title": "Jared Kushner’s Secret Bank Accounts",
-      "url": "https://democraticleft.dsausa.org/2026/12/29/jared-kushners-secret-bank-accounts",
-      "author": "tfrasca@yahoo.com",
-      "source": "Democratic Left",
-      "published_at": "2026-12-29T12:02:21+00:00",
-      "content_excerpt": "Matthew Cole’s \"Princes and Thieves\" unravels Jared Kushner’s collusion with strongmen, thieves, and killers to enrich himself and attack Palestinian sovereignty. The post Jared Kushner’s Secret Bank Accounts appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/a8f85b82dbbe71473609caff.json"
-    },
-    {
-      "id": "e558a839c6583b7f098afbdc",
-      "title": "The Cuban People are Not Our Enemy",
-      "url": "https://rocdsa.org/blog/the-cuban-people-are-not-our-enemy",
-      "author": "Rochester Red Star: News from Rochester DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-29T03:24:30+00:00",
-      "content_excerpt": "Statement of the ROC DSA Steering Committee The Trump Administration’s latest escalation against Cuba is a continuation of the policy of U.S. expansion enshrined 103 years ago in the Monroe Doctrine . This imperialism is propelled by the desire for resource extraction and disposable labor necessary to feed the capitalist machine. ROC DSA unequivocally condemns these attacks and calls for an end to the blockade, normalization of relations, and reparations for damages as steps toward collective prosperity, rather than U.S. domination. Since Cuba dared to escape the U.S.-backed gangsterismo politics of the Batista regime in 1959, the U.S. has sought to clip its wings. The U.S. sponsored a failed invasion at the Bay of Pigs in 1961, and numerous attempts to assassinate its leader planned by th",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/e558a839c6583b7f098afbdc.json"
-    },
-    {
-      "id": "ba60ef89ccff526d168e6172",
-      "title": "Hands off Cuba! Venceremos",
-      "url": "https://mdcdsa.org/2026/12/28/hands-off-cuba-venceremos",
-      "author": "Metro DC DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-29T03:24:30+00:00",
-      "content_excerpt": "Hands of Cuba! Venceremos. Metro DC DSA stands with the people of Cuba and condemns the United States’ bombing of their country in the strongest possible terms. The United States has waged a decades long campaign of violence through its blockade against the Cuban people, with this escalation being the latest assault. We support calls for mobilizations around the country in opposition to our government’s actions and for immediate Congressional action to block any future attacks. The post Hands off Cuba! Venceremos appeared first on Metro DC DSA .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/ba60ef89ccff526d168e6172.json"
-    },
-    {
-      "id": "54b393996a0dd74814ffb9f3",
-      "title": "No War On Cuba",
-      "url": "https://midwestsocialist.com/2026/12/28/no-war-on-cuba",
-      "author": "Midwestern Socialist -- Chicago DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-29T03:24:30+00:00",
-      "content_excerpt": "In the early morning hours of December 28, 2026, the Trump administration launched strikes against Cuba in an attempt to intimidate the country’s internationally recognized government into capitulation. At time of publication, Trump’s strike appears to be limited to a single target, and he has warned the Cuban government that any “retaliation” will invite an overwhelming military response. The comparisons between Trump’s strike and the “gunboat diplomacy” of the nineteenth century almost write themselves. Trump has blockaded Cuba for nearly a year, starving it of resources at an immense cost to its people. And now he’s fired a warning shot on the Port of Havana, destroying a facility that allegedly contained military equipment. The message is clear: surrender or die. This is how imperial a",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/54b393996a0dd74814ffb9f3.json"
-    },
-    {
-      "id": "09e89c8f506f28fae5794d67",
-      "title": "Cuba Attacked: DSA condemns US imperial aggression",
-      "url": "https://www.dsacleveland.org/cuba-attacked-dsa-condemns-us-imperial-aggression",
-      "author": "Cleveland DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-29T03:24:30+00:00",
-      "content_excerpt": "Today, on 12/28/26, the capitalist US Empire bombed the sovereign nation of Cuba in a cowardly, unprovoked attack. This is an act of state terror . The Havana Harbor shipyard was bombed and one person was confirmed injured. US warplanes dropped 32 bombs, the same number of Cuban troops killed in the kidnapping of Venezuelan President Nicolás Maduro. Cuba’s revolution will live on! We as Socialists denounce this act of cowardice and pointless violence. Cuba has resisted US invastion, attacks and imperialism for 67 years. On January 1, 1959, Marxist Cuban revolutionaries under Fidel Castro and Che Guevara freed their people from the US-backed fascist Batista regime. They won a glorious victory. Their victory lives on in nearly seven decades of resistance and the demand for freedom. The US Em",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/09e89c8f506f28fae5794d67.json"
-    },
-    {
-      "id": "dac1e0592d9f0d88c64cd47b",
-      "title": "Trump Needed a Win, so He Bombed Cuba",
-      "url": "https://jacobin.com/2026/12/cuba-war-trump-rubio-democrats",
-      "author": "Branko Marcetic",
-      "source": "Jacobin",
-      "published_at": "2026-12-28T20:35:18+00:00",
-      "content_excerpt": "There’s a fire sale on right-wing pipe dreams right now, and everything must go. Donald Trump is a failed president mired in a failed war. He’s days away from losing control of Congress. His movement is internally divided and hated by most of the public. His heir apparent’s political future is in peril because he can’t get the stink of serving in Trump’s White House off himself. The whole MAGA project is a shambles. So naturally, it’s time for every barnacle that attached itself to Trump to get as much as they can out of this before he hauls them all down into the abyss. They gave themselves tax cuts, got their racist deportation rampage, finally started their idiotic war in Iran, and now it’s Cuba’s turn. Toppling the Cuban government has been a right-wing fantasy for more than half a cen",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/dac1e0592d9f0d88c64cd47b.json"
-    },
-    {
-      "id": "b008d2b81fb99414c3ecd14c",
-      "title": "Live Blog: DSA Responds to Cuba Strikes",
-      "url": "https://democraticleft.dsausa.org/2026/12/28/live-blog-dsa-responds-to-cuba-strikes",
-      "author": "Democratic Left",
-      "source": "Democratic Left",
-      "published_at": "2026-12-28T20:32:37+00:00",
-      "content_excerpt": "DSA chapters share protest plans; Florida DSA chapters, elected officials respond to attacks. The post Live Blog: DSA Responds to Cuba Strikes appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/b008d2b81fb99414c3ecd14c.json"
-    },
-    {
-      "id": "bc1a3ee2bfff20b7d2a22120",
-      "title": "RALLY - Hands Off Cuba",
-      "url": "http://www.greaterlansingdsa.org/rally_hands_off_cuba",
-      "author": "Greater Lansing DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-28T19:29:13+00:00",
-      "content_excerpt": "Greater Lansing DSA rally in opposition to war against Cuba LOCATION — On December 28 after the Trump administration initiated strikes against Cuba, the Greater Lansing Democratic Socialists of America rallied with community members and partnered groups through the Mid-Michigan Peace & Justice Network at the median on the corner of Abbot and West Grand River in East Lansing along with other community organizations to express solidarity with the Cuban people. They demanded An immediate end to hostilities. The passage of bills exercising congressional war powers and restricting funds to prevent further aggression by the administration. An end to the decades long blockade of the island nation and Trump administration state of emergency order. Prosecutions of Trump administration officials, in",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/bc1a3ee2bfff20b7d2a22120.json"
-    },
-    {
-      "id": "4652f31f4838504abfafe795",
-      "title": "Hands Off Cuba!",
-      "url": "https://buffalodsa.org/statements/hands-off-cuba",
-      "author": "Buffalo DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-28T19:29:13+00:00",
-      "content_excerpt": "Buffalo DSA stands in solidarity with the Cuban people, as they awoke to a missile strike in Havana early this morning. This act of U.S. aggression is the direct result of 66 years of blockading, sanctioning, and otherwise oppressing a sovereign nation and its people. While it is hard to fully discern the reason for this aggression–be it interest in Cuba’s natural resources, a mission of so-called “liberation,” Trump’s individual warmongering, or something else–this attack is the latest manifestation of U.S. imperialism, fed by the capitalist class since the founding of this nation. It is NOT legitimate, legal, or just. We call on members, supporters, and concerned Western New Yorkers to stand with Cuba unequivocally. The time to break this nation’s cycle of war, violence, and oppression i",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/4652f31f4838504abfafe795.json"
-    },
-    {
-      "id": "b531e7a69459af38117449c3",
-      "title": "There’s No Excuse for the U.S. Attack on Cuba",
-      "url": "https://democraticleft.dsausa.org/2026/12/28/theres-no-excuse-for-the-u-s-attack-on-cuba",
-      "author": "Democratic Left",
-      "source": "Democratic Left",
-      "published_at": "2026-12-28T19:28:30+00:00",
-      "content_excerpt": "The left in the U.S. has a responsibility to prevent its war crimes abroad. It is time to organize an end to U.S. aggression against the people of Cuba. The post There’s No Excuse for the U.S. Attack on Cuba appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/b531e7a69459af38117449c3.json"
     }
   ]
 }

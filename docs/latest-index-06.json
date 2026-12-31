@@ -1,12 +1,282 @@
 {
-  "generated_at": "2026-12-30T00:55:08.108252+00:00",
-  "generated_at_jst": "2026-12-30T09:55:08.108252+09:00",
-  "period_start": "2026-12-28T18:55:08.108252+00:00",
+  "generated_at": "2026-12-31T00:34:52.101428+00:00",
+  "generated_at_jst": "2026-12-31T09:34:52.101428+09:00",
+  "period_start": "2026-12-29T18:34:52.101428+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 12,
+  "article_count": 20,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "463e56864c1768da466d31c8",
+      "title": "“The Friend’s House is Here”: Iranian Film on Underground Art & Creative Resistance to War & Repression",
+      "url": "https://www.democracynow.org/2026/12/30/the_friend_s_house_is_here",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-30T21:32:23+00:00",
+      "content_excerpt": "A new film from Iran playing across the United States shows how young Iranians are defying foreign aggression and state repression in everyday ways, insisting on living their lives freely, creatively, and joyfully — even in a time of war. The Friend’s House Is Here was shot covertly right after the June 2025 U.S.-Israeli war on Iran by filmmakers Hossein Keshavarz and Maryam Ataei, who say they made it under the constant threat of arrest. Highlighting the risks taken by artists in Tehran’s underground art scene, the film won the Special Jury Award for Ensemble Cast at the 2026 Sundance Film Festival. None of the actors were able to attend the premiere because they could not obtain U.S. visas.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/463e56864c1768da466d31c8.json"
+    },
+    {
+      "id": "4d7d758d89236132bad9ceaa",
+      "title": "Cuba: a bastion of health justice and a source of hope",
+      "url": "https://breakthroughnews.org/2026/12/30/cuba-a-bastion-of-health-justice-and-a-source-of-hope",
+      "author": "Peoples Health Dispatch",
+      "source": "BT News",
+      "published_at": "2026-12-30T19:13:48+00:00",
+      "content_excerpt": "Unprovoked US military attacks on Havana on Monday, December 28, triggered an outpouring of international solidarity . Among the loudest voices have been those of health movements and health workers, who emphasize Cuba’s contributions to medical research, public health, and international cooperation despite the extremely difficult conditions created by the illegal US blockade. Read more: Vijay Prashad: Cuba is not alone In one of these statements, the People’s Health Movement (PHM) described the attacks as another means of achieving the same goal pursued by successive US administrations – dismantling Cuba’s political project and breaking the spirit of the Cuban people. “What they failed to achieve through starvation and blackouts, they now seek to impose through military aggression,” PHM s",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/4d7d758d89236132bad9ceaa.json"
+    },
+    {
+      "id": "7a9a083315f5ca7f954d2a78",
+      "title": "How Democrats set up Trump’s war on Cuba, with Abby Martin",
+      "url": "https://breakthroughnews.org/2026/12/30/how-democrats-set-up-trumps-war-on-cuba-with-abby-martin",
+      "author": "Rania Khalek",
+      "source": "BT News",
+      "published_at": "2026-12-30T19:13:48+00:00",
+      "content_excerpt": "Trump bombed Cuba and accused its leaders of torture. But every accusation is a confession, says Abby Martin – especially coming from the jailers of Guantánamo Bay. The Empire Files journalist and filmmaker reminds Rania Khalek and Zoe Alexandra that 15 men are still held at the US torture camp on Cuban soil, most never charged with a crime, while masked ICE agents carry out “field executions” in the streets at home. Martin takes on the Democratic Party’s complicity in Trump’s war on Cuba: JFK imposed the blockade, Biden left Trump’s sanctions in place, and every Senate Democrat voted to confirm Marco Rubio. She asks why it took a US strike on Havana for them to denounce the siege that has cut off Cuba’s fuel and electricity, a blockade she calls “silent genocide.” And she unpacks what Ame",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/7a9a083315f5ca7f954d2a78.json"
+    },
+    {
+      "id": "1155f5ddf3946552ed3b9ef5",
+      "title": "The Metabolic Rift of AI Capital and the Chinese Alternative: An Assessment of Foster’s Critique",
+      "url": "https://mronline.org/2026/12/30/the-metabolic-rift-of-ai-capital-and-the-chinese-alternative-an-assessment-of-fosters-critique",
+      "author": "Tan Tao",
+      "source": "MR Online",
+      "published_at": "2026-12-30T19:02:27+00:00",
+      "content_excerpt": "Foster’s critique of AI capital offers a way of returning technological questions to questions of accumulation. The post The Metabolic Rift of AI Capital and the Chinese Alternative: An Assessment of Foster’s Critique appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/1155f5ddf3946552ed3b9ef5.json"
+    },
+    {
+      "id": "dd2a0a14c64b99b0b23bacc1",
+      "title": "How European dockworkers built an international network against war in 2026",
+      "url": "https://breakthroughnews.org/2026/12/30/how-european-dockworkers-built-an-international-network-against-war-in-2026",
+      "author": "Ana Vračar",
+      "source": "BT News",
+      "published_at": "2026-12-30T18:17:03+00:00",
+      "content_excerpt": "2026 saw a rise of working class mobilization across Europe. After pledging not to let “one nail” leave the port of Genoa if Israel attacked the 2025 Global Sumud Flotilla – and making good on that pledge – dockworkers across the region continued mobilizing, reaching a historic milestone on October 30: an international day of action that spanned across more than 110 ports and blocked tens of thousands of containers. This year, dockworkers’ actions brought together the main demands voiced on the streets in Europe: ending complicity and support for Israel’s genocide, halting the political establishment’s race to armament, and dismantling austerity policies. Their actions demonstrated that, every day, all these issues are felt directly by workers. Read more: Ulrike Eifler: ‘The workplace is a",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/dd2a0a14c64b99b0b23bacc1.json"
+    },
+    {
+      "id": "202ef048219cfb3b17341c01",
+      "title": "Mobs are hunting Palestinians in Israel, and the U.S. media is looking away",
+      "url": "https://mondoweiss.net/2026/12/mobs-are-hunting-palestinians-in-israel-and-the-u-s-media-is-looking-away",
+      "author": "James North",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-30T17:01:02+00:00",
+      "content_excerpt": "Far-right Jewish mobs are attacking Palestinian citizens of Israel, yet major U.S. outlets have buried, blurred, or ignored the violence. The coverage follows a long habit of erasing the one in five Israeli citizens who are Palestinian.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/202ef048219cfb3b17341c01.json"
+    },
+    {
+      "id": "e3689af1e817e8ebd54c9151",
+      "title": "2026: The year the cost of backing Israel came home",
+      "url": "https://mondoweiss.net/2026/12/2026-the-year-the-cost-of-backing-israel-came-home",
+      "author": "Michael Arria",
+      "source": "Mondoweiss",
+      "published_at": "2026-12-30T16:31:43+00:00",
+      "content_excerpt": "From ICE raids and Mahmoud Khalil's fight to AIPAC's Michigan defeat and a UAW divestment vote, our 2026 U.S. coverage traced how support for Israel fueled repression at home and a growing revolt against it.",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/e3689af1e817e8ebd54c9151.json"
+    },
+    {
+      "id": "f9927d28965a0a84dae59ba8",
+      "title": "The Donroe Doctrine: Trump’s Attacks on Cuba & Beyond Undermine Sovereignty in Latin America",
+      "url": "https://www.democracynow.org/2026/12/30/unsc_condemns_us_strikes_on_cuba",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-30T15:39:33+00:00",
+      "content_excerpt": "Members of the United Nations Security Council widely condemned U.S. military strikes on the Port of Havana during a heated emergency meeting held Tuesday at the request of Cuba, Russia and China. Meanwhile, President Donald Trump gathered at his Mar-a-Lago resort on Tuesday evening with leaders and representatives of the so-called Shield of the Americas, a coalition of far-right governments from Latin America and the Caribbean. Leaders praised President Trump, and none of the leaders spoke against the strikes. In justifying the U.S. attack on Cuba, President Trump and other senior administration figures have repeatedly cited the Monroe Doctrine, first articulated in 1823 as a U.S. policy of keeping foreign powers out of Latin America. Over time, the doctrine has come to stand for U.S. dom",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/f9927d28965a0a84dae59ba8.json"
+    },
+    {
+      "id": "8c4b945d939c18266e4309ad",
+      "title": "“We Found the Crypto Wallets”: ProPublica Traces Hundreds of Millions in Payouts to Trump & Sons",
+      "url": "https://www.democracynow.org/2026/12/30/propublica_traces_trump_family_crypto_wallets",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-30T15:39:33+00:00",
+      "content_excerpt": "President Donald Trump, once a critic of cryptocurrency, has heavily promoted the industry in his second term while his family’s crypto business, World Liberty Financial, has brought in enormous sums of money to himself and his sons. A new ProPublica investigation traces hundreds of millions in payouts to Trump and his sons, with World Liberty Financial almost acting like a “Venmo account” for the family. ProPublica editor Jake Swearingen says the investigation is only scratching the surface of the president’s crypto dealings. “He made $1.4 billion in crypto income just in 2025,” says Swearingen. “Our reporting found about $256 million of that, so there’s a lot of money that Trump made from crypto that we did not have vision into.”",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/8c4b945d939c18266e4309ad.json"
+    },
+    {
+      "id": "12253493da242e88e38571a9",
+      "title": "“When Will This Nightmare End?” Former Gitmo Detainees Face Deportation to War-Torn Yemen",
+      "url": "https://www.democracynow.org/2026/12/30/guantanamo_yemenis_face_deportation_from_oman",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2026-12-30T15:39:33+00:00",
+      "content_excerpt": "Eleven former Guantánamo prisoners who spent over two decades in the notorious U.S. military prison without charge or trial face a new threat to their lives. The men, originally from Yemen, were transferred to Oman in the last days of the Biden administration two years ago. But now Oman has threatened to deport the men back to war-ravaged Yemen despite the dangerous and worsening security situation on the ground. A previous group of 28 Yemeni ex-Guantánamo prisoners who were deported by Oman to Yemen in 2024 have faced destitution, detention and ransom by local militias. We speak with Yemeni author and activist Mansoor Adayfi, who was imprisoned at Guantánamo Bay for almost 15 years before being released in 2016 to Serbia. He personally knows the 11 men now facing deportation. “Some of the",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/12253493da242e88e38571a9.json"
+    },
+    {
+      "id": "8f1ad34cbc8e02e2252ab45f",
+      "title": "Anti-racist roots of the French student revolt",
+      "url": "https://tempestmag.org/2026/12/anti-racist-roots-of-the-french-student-revolt",
+      "author": "Ibrahim Bechrouri",
+      "source": "Tempest",
+      "published_at": "2026-12-30T13:33:15+00:00",
+      "content_excerpt": "S ince October, high school students in France have been engaged in a powerful movement that quickly spread to other segments of French society. The movement galvanized calls for the return of the Yellow Vests movement , rallied teachers and college students, and paved the way for the largest mobilization of workers since the 2023 pension reform protests. The student movement, which has garnered significant international attention through social media and the press, also spread to other countries where protests claim affiliation with their French counterparts . While this momentum is commendable and deserves coverage, we must not lose sight of the anti-racist roots of the movement and its origins in overseas French territories—which are essential to understanding the demands, or rather, th",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/8f1ad34cbc8e02e2252ab45f.json"
+    },
+    {
+      "id": "8a46822e5c38967bf86ea34b",
+      "title": "Is human nature a barrier to socialism?",
+      "url": "https://mronline.org/2026/12/30/is-human-nature-a-barrier-to-socialism",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-30T12:52:40+00:00",
+      "content_excerpt": "Alex Snowdon debunks the myth that a better society is not possible because of human nature. The post Is human nature a barrier to socialism? appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/8a46822e5c38967bf86ea34b.json"
+    },
+    {
+      "id": "25981869bbf4145027ab52f0",
+      "title": "China’s billionaires need capitalism; China doesn’t",
+      "url": "https://mronline.org/2026/12/30/chinas-billionaires-need-capitalism-china-doesnt",
+      "author": "Gary Wilson",
+      "source": "MR Online",
+      "published_at": "2026-12-30T12:52:40+00:00",
+      "content_excerpt": "United States imperialism wants the billionaires to win. The tariffs, the chip blockade and the warships in the Pacific are meant to break socialist China and open it to plunder again. It’s up to workers everywhere to stop that. China’s fight is our fight. The post China’s billionaires need capitalism; China doesn’t appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/25981869bbf4145027ab52f0.json"
+    },
+    {
+      "id": "a03f7d015733eca9c1e3a952",
+      "title": "No evidence, shifting claims: Trump’s flimsy case for attacking Cuba",
+      "url": "https://mronline.org/2026/12/30/no-evidence-shifting-claims-trumps-flimsy-case-for-attacking-cuba",
+      "author": "Al Mayadeen",
+      "source": "MR Online",
+      "published_at": "2026-12-30T12:52:40+00:00",
+      "content_excerpt": "Trump's threats against Havana expose the imperialist logic behind Washington's foreign policy, where allegations of national security threats serve to justify military aggression. The post No evidence, shifting claims: Trump’s flimsy case for attacking Cuba appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/a03f7d015733eca9c1e3a952.json"
+    },
+    {
+      "id": "449af25e291337612d2d6b90",
+      "title": "Why socialist Cuba is more democratic than the United States",
+      "url": "https://mronline.org/2026/12/30/why-socialist-cuba-is-more-democratic-than-the-united-states",
+      "author": "Editor",
+      "source": "MR Online",
+      "published_at": "2026-12-30T11:54:32+00:00",
+      "content_excerpt": "In the United States, formal political rights exist, but they operate within a society marked by extreme inequality. The post Why socialist Cuba is more democratic than the United States appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/449af25e291337612d2d6b90.json"
+    },
+    {
+      "id": "5a59d58efb9165cea5d29a77",
+      "title": "Poll: Majority of Americans disapprove of Trump’s attack on Cuba",
+      "url": "https://mronline.org/2026/12/30/poll-majority-of-americans-disapprove-of-trumps-attack-on-cuba",
+      "author": "Dave DeCamp",
+      "source": "MR Online",
+      "published_at": "2026-12-30T11:54:32+00:00",
+      "content_excerpt": "A poll conducted by YouGov on Monday found that the majority of U.S. adults disapprove of President Trump’s decision to bomb Cuba, reflecting polling in the months leading up to the attack. The post Poll: Majority of Americans disapprove of Trump’s attack on Cuba appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/5a59d58efb9165cea5d29a77.json"
+    },
+    {
+      "id": "6d2c0882c710f193ee5025d0",
+      "title": "China’s success in 2026 shook U.S. economic arrogance to its foundations",
+      "url": "https://mronline.org/2026/12/30/chinas-success-in-2026-shook-u-s-economic-arrogance-to-its-foundations",
+      "author": "John Ross",
+      "source": "MR Online",
+      "published_at": "2026-12-30T05:44:59+00:00",
+      "content_excerpt": "As 2026 comes to an end, it is an appropriate time to assess China’s economic performance during the year, both quantitatively and qualitatively. The fundamental balance sheet is clear. China achieved both the quantitative and qualitative goals it set for 2026. Simultaneously, China also advanced in line with the longer-term targets it has set to 2035. The post China’s success in 2026 shook U.S. economic arrogance to its foundations appeared first on MR Online .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/6d2c0882c710f193ee5025d0.json"
+    },
+    {
+      "id": "c6b9493b52605829c3033d45",
+      "title": "Stop the war on Cuba!",
+      "url": "https://tempestmag.org/2026/12/stop-the-war-on-cuba",
+      "author": "Tempest National Committee",
+      "source": "Tempest",
+      "published_at": "2026-12-30T04:24:42+00:00",
+      "content_excerpt": "T he Tempest Collective unequivocally condemns the Trump administration’s indefensible, brutal, and imperialist bombing attack on Cuba. The administration’s attempt to justify the attack in the name of national security is laughable. For almost 70 years, it is Cuba that has been the victim of aggression by successive U.S. governments, starting with the failed Bay of Pigs invasion in 1961, and continuing with repeated attempts to assassinate Cuban President Fidel Castro in the 1960s, U.S. support for terrorist actions by right-wing Cuban exiles, and decades of economic sanctions designed to undermine the Cuban economy, culminating with Trump’s blockade of Cuba over the past year. The claim that Cuba has been the instigator of various mass protest movements in the U.S., from Black Lives Matt",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/c6b9493b52605829c3033d45.json"
+    },
     {
       "id": "e5c1f52c2f154be41ef6bd0a",
       "title": "Jacky Liang and the Two Souls of Asian America",
@@ -36,156 +306,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/78f3d0a1dc18d698611e3f79.json"
-    },
-    {
-      "id": "348f37e14d198606246660ff",
-      "title": "Report from Havana: Cubans “Terrified” of Further U.S. Bombing as Economic Strangulation Continues",
-      "url": "https://www.democracynow.org/2026/12/29/report_from_havana_daniel_montero",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-29T17:56:07+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : Cuba has cut off diplomatic relations with the United States, after President Trump ordered unilateral airstrikes on the Port of Havana early Monday. This is Cuban Foreign Minister Bruno Rodríguez. BRUNO RODRÍGUEZ PARILLA : [translated] Army General Raúl Castro Ruz and President Miguel Díaz-Canel are here in Cuba. They will remain here. They will fight here, and if necessary, they will die here. … On behalf of the government of the Republic of Cuba, I hereby declare the severing of diplomatic relations with the United States of America. I announce that a strict deadline will be set for U.S. diplomatic personnel to leave Cuban territory. I also announce the suspension of flights returning Cuban migrants under the mi",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/348f37e14d198606246660ff.json"
-    },
-    {
-      "id": "de167a5e8b1395c631d26edf",
-      "title": "“Show Us the Drones”: Robert Pape Challenges Trump’s Pretext for Bombing Cuba",
-      "url": "https://www.democracynow.org/2026/12/29/cuba_robert_pape",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-29T17:56:07+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : This is Democracy Now! , democracynow.org, The War and Peace Report . I’m Amy Goodman, with Juan González. President Trump has accused Cuba of running a “sophisticated” and dangerous weapons program that he claimed justified the U.S. bombing of Cuba. Speaking at a news conference at Mar-a-Lago Monday in Florida, Trump insisted Cuba poses a “direct threat to our homeland,” he said. PRESIDENT DONALD TRUMP : Cuba has been covertly building, developing and testing a weapons program that involved aerial drones, menacing missiles and unmanned underwater attack systems, including systems that were unbelievably sophisticated, we were surprised to learn — torpedoes. AMY GOODMAN : President Trump dismissed a reporter’s quest",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/de167a5e8b1395c631d26edf.json"
-    },
-    {
-      "id": "45e04d4004c0cbfee4b6b142",
-      "title": "“Privatization Was the Goal”: Before Bombing Havana, Trump Pushed Cuba to Give Up Control of Economy",
-      "url": "https://www.democracynow.org/2026/12/29/cuba_usa_today_investigation",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-29T17:56:07+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : This is Democracy Now! , democracynow.org. I’m Amy Goodman, with Juan González. We turn now to a major yearlong investigation by USA Today . It’s headlined “'Extortion': Inside Trump’s plan to sell off Cuba’s oil, land.” According to the findings, the Trump administration has been pressing Cuba to give up control of major state-owned industries so they can be sold off to private companies. The assets include maritime ports, Cuba’s state energy company and valuable estates which were confiscated or nationalized under Fidel Castro’s leadership. The USA Today investigation is based on documents, emails, interviews with more than three dozen people. It found one proposal would have the U.S. act as a temporary custodian",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/45e04d4004c0cbfee4b6b142.json"
-    },
-    {
-      "id": "a1569a99ebae28da00c43756",
-      "title": "“Wannabe Emperor”: Trump’s Attack on Cuba Comes After Decades of Sabotage, Economic Warfare",
-      "url": "https://www.democracynow.org/2026/12/29/cuba_attack_condemnation",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-29T17:56:07+00:00",
-      "content_excerpt": "Many countries, including close U.S. allies, have condemned the Trump administration’s bombing of Havana. Demonstrations against the U.S. strikes also erupted in cities around the world, including in New York, where Democracy Now! spoke with protesters who gathered in Manhattan to denounce the attack. “The world has always seen U.S. efforts to attack Cuba [and] undermine the Cuban Revolution with great skepticism and astonishment,” says Peter Kornbluh, a researcher at the National Security Archive who has studied the history of U.S.-Cuba relations. Kornbluh says “there is certainly room for a deal” between Havana and Washington to avoid further violence, “but it must be a dialogue that respects Cuba’s sovereignty.”",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/a1569a99ebae28da00c43756.json"
-    },
-    {
-      "id": "37097fd2a0a7865bbcc6d4a4",
-      "title": "Books of the year 2026",
-      "url": "https://mronline.org/2026/12/29/books-of-the-year-2026",
-      "author": "Michael Roberts",
-      "source": "MR Online",
-      "published_at": "2026-12-29T14:23:40+00:00",
-      "content_excerpt": "Every year at this time, I look back at the books that I have reviewed during the year on this blog. The post Books of the year 2026 appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/37097fd2a0a7865bbcc6d4a4.json"
-    },
-    {
-      "id": "6700931fd938af112a99c662",
-      "title": "Trump bombs Havana, protests across the United States",
-      "url": "https://mronline.org/2026/12/29/trump-bombs-havana-protests-across-the-united-states",
-      "author": "Gary Wilson",
-      "source": "MR Online",
-      "published_at": "2026-12-29T14:23:40+00:00",
-      "content_excerpt": "The attack “will never stop our determination to defend the Homeland, the Revolution and Socialism at any price,” President Miguel Díaz-Canel said. The post Trump bombs Havana, protests across the United States appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/6700931fd938af112a99c662.json"
-    },
-    {
-      "id": "edfe26ab155c777d23c7c495",
-      "title": "Can Cuba be defeated militarily?",
-      "url": "https://mronline.org/2026/12/29/can-cuba-be-defeated-militarily",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-29T14:23:40+00:00",
-      "content_excerpt": "Pedro Monzón Barata examines Cuba’s doctrine of the War of the Entire People and why any attempt to subdue the island by force would come at a tremendous cost. The post Can Cuba be defeated militarily? appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/edfe26ab155c777d23c7c495.json"
-    },
-    {
-      "id": "deaaca9ec74ccce731b5c33d",
-      "title": "U.S. Senator-Elect El Sayed accuses Trump of using Cuba threats as distraction from Epstein files",
-      "url": "https://mronline.org/2026/12/29/u-s-senator-elect-el-sayed-accuses-trump-of-using-cuba-threats-as-distraction-from-epstein-files",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-29T14:23:40+00:00",
-      "content_excerpt": "Michigan Senator-elect Abdul El-Sayed rejected on Saturday U.S. military movements in southern Florida and threats of intervention against Cuba, calling a possible operation against the island “unethical, immoral, unjustifiable and illegal” and describing it as a smoke screen to distract from domestic problems facing the Trump administration. The post U.S. Senator-Elect El Sayed accuses Trump of using Cuba threats as distraction from Epstein files appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/deaaca9ec74ccce731b5c33d.json"
-    },
-    {
-      "id": "cdd1df11e8fc2dd148529218",
-      "title": "Palestinian ‘shocked’ by photo of Israeli officers smiling beside her unconscious body",
-      "url": "https://mronline.org/2026/12/29/palestinian-shocked-by-photo-of-israeli-officers-smiling-beside-her-unconscious-body",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-29T14:23:40+00:00",
-      "content_excerpt": "Siham Tantash, 70, tells MEE she was left traumatised after discovering that two Israeli officers had photographed themselves smiling beside her unconscious body during a raid on her home. The post Palestinian ‘shocked’ by photo of Israeli officers smiling beside her unconscious body appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/cdd1df11e8fc2dd148529218.json"
-    },
-    {
-      "id": "2aded5ba37ee39c554f6fd3b",
-      "title": "Antonio Negri and the Ontology of Subversion",
-      "url": "https://www.historicalmaterialism.org/antonio-negri-and-the-ontology-of-subversion",
-      "author": "Panagiotis Sotiris",
-      "source": "Historical Materialism",
-      "published_at": "2026-12-29T08:50:49+00:00",
-      "content_excerpt": "Elia Zaru, From the Factory to the World. The Global Marxism of Antonio Negri , Historical Materialism Book Series, Brill, Leiden, 2026 Reviewed by Adelino Zanini 1. Conceived and written for an English-speaking readership, Elia Zaru’s work should certainly be situated within the broader process through which Antonio Negri’s thought (and interest in the distinctive trajectory of Italian operaismo ) achieved worldwide circulation following the publication of Empire (2000). Previously, despite the considerable success of the original editions, and although some had already been translated, recognition of Negri’s work had not extended far beyond the confines of significant, yet specialised, intellectual and activist circles, particularly outside Europe. His collaboration with Michael Hardt ra",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/2aded5ba37ee39c554f6fd3b.json"
     }
   ]
 }
