@@ -1,12 +1,102 @@
 {
-  "generated_at": "2026-12-31T00:34:52.101428+00:00",
-  "generated_at_jst": "2026-12-31T09:34:52.101428+09:00",
-  "period_start": "2026-12-29T18:34:52.101428+00:00",
+  "generated_at": "2027-01-01T00:52:35.839335+00:00",
+  "generated_at_jst": "2027-01-01T09:52:35.839335+09:00",
+  "period_start": "2026-12-30T18:52:35.839335+00:00",
   "lookback_hours": 30,
   "folder": "00_毎日確認",
-  "article_count": 13,
+  "article_count": 11,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "de73ceddbda5229b9607eeef",
+      "title": "The World Upon Lula’s Shoulders",
+      "url": "https://jacobin.com/2027/01/the-world-upon-lulas-shoulders",
+      "author": "Ben Fogel",
+      "source": "Jacobin",
+      "published_at": "2026-12-31T20:48:13+00:00",
+      "content_excerpt": "Dramatic twists and turns of fate defined Luiz Inácio Lula da Silva’s life from the very start. In 1952, at the age of seven, he and his seven siblings spent thirteen days on the back of an open flatbed truck riding south from the drought-stricken interior of Pernambuco state in the Northeast to the port of Santos in São Paulo state. His mother had sold everything they owned to make the trip, in the hopes of joining her husband for a better life and a new beginning. Seventy-four years later, at age eighty, Lula was elected president of Brazil for an astonishing fourth time. He lost the first round of voting to Flávio Bolsonaro, eldest son of former president Jair, who is serving twenty-seven years in prison for plotting a failed coup after losing the 2022 election. That’s a setback from wh",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/de73ceddbda5229b9607eeef.json"
+    },
+    {
+      "id": "24cd35079228c57e32979933",
+      "title": "Democratic Left’s Resolutions for 2027",
+      "url": "https://democraticleft.dsausa.org/2026/12/31/democratic-lefts-resolutions-for-2027",
+      "author": "Democratic Left",
+      "source": "Democratic Left",
+      "published_at": "2026-12-31T16:03:26+00:00",
+      "content_excerpt": "DSA’s official news publication more than doubled its readership goals in 2026 — but there’s more to be done to provide the coverage our growing movement deserves. The post Democratic Left’s Resolutions for 2027 appeared first on Democratic Left .",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/24cd35079228c57e32979933.json"
+    },
+    {
+      "id": "faac4cb015e51531e21289e1",
+      "title": "Capital Is a Political Idea",
+      "url": "https://jacobin.com/2026/12/political-theory-economic-science-capital",
+      "author": "Corey Robin",
+      "source": "Jacobin",
+      "published_at": "2026-12-31T15:51:15+00:00",
+      "content_excerpt": "Economists have been debating the meaning of capital since the nineteenth century. In an article I’m working on, I take a crack at those debates. Instead of trying to resolve them — how could I? — I read them as a political theorist. Not as an economist, and not as an economics-adjacent political theorist or historian (of which there are many) but as a political theorist who thinks about how politics is an enduring human activity, the shape of which changes dramatically over time. One of the most significant changes that politics has undergone in the last several centuries is due to the rise of capitalism. Indeed, I would argue that what Christianity and the church did to the politics of the ancient Greeks and Romans is a helpful analog for thinking about what capitalism did to the politic",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/faac4cb015e51531e21289e1.json"
+    },
+    {
+      "id": "89dc683ab70ad80c5fbb4add",
+      "title": "Congress Can Cut Off Trump’s War Funding",
+      "url": "https://jacobin.com/2026/12/democrats-dsa-antiwar-congress-iran-cuba",
+      "author": "Branko Marcetic",
+      "source": "Jacobin",
+      "published_at": "2026-12-31T14:21:25+00:00",
+      "content_excerpt": "If you were distracted the last time the Democratic Party tried to end Donald Trump’s endless series of wars, don’t feel bad: most people were. Because the strategy relied on using a government shutdown deadline smack-dab in the middle of the lame-duck period of this current Congress, and because the antiwar senators behind it only announced the effort a week or two before, it was almost guaranteed to fly under the radar of most Americans. What ended up happening : antiwar members of Congress devised a way to corner Trump into ending the war by making him choose between that and a government shutdown. They were actually making progress on negotiations with the White House over this that suggested it would actually work, only for Chuck Schumer, Hakeem Jeffries, and other members of the Demo",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/89dc683ab70ad80c5fbb4add.json"
+    },
+    {
+      "id": "7355b9205e7e9da446f746d1",
+      "title": "France’s Javier Milei",
+      "url": "https://jacobin.com/2026/12/lisnard-france-election-far-right",
+      "author": "Olly Haynes",
+      "source": "Jacobin",
+      "published_at": "2026-12-31T13:32:34+00:00",
+      "content_excerpt": "David Lisnard has emerged as the third man in France’s presidential election, with some outlying polls even suggesting he can set up a second-round duel against Marine Le Pen. Lisnard’s breakthrough over the last month has prompted a sigh of relief from France’s business elites, the various creatures of the Brussels bubble, and British pundits obsessed with #rejoinEU. A runoff between left-winger Jean-Luc Mélenchon, second-placed in most polls, and Le Pen — heir to a party founded by SS members — might have been a problem. But if Lisnard is Le Pen’s main rival, they can safely back him against the far right and keep their republican and democratic credentials intact. Still, while some liberals are quick to call Lisnard a centrist, his rise does not mean the center will hold. Instead, Franc",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/7355b9205e7e9da446f746d1.json"
+    },
+    {
+      "id": "e7fa63230b02b4b789c2eb6d",
+      "title": "Red Star on the Bombing of Cuba",
+      "url": "https://redstarcaucus.org/red-star-on-the-bombing-of-cuba",
+      "author": "Red Star",
+      "source": "Red Star",
+      "published_at": "2026-12-31T10:33:32+00:00",
+      "content_excerpt": "Red Star condemns the United States’ bombing of Havana, which took place on the morning of December 28th. This attack on Cuba is the latest in a series of attacks by Washington on sovereign states which oppose the U.S.’s position as world hegemon. It is also a part of an ideological war against socialism and communism, one which the U.S. has been waging in Cuba since it first raised the economic blockade in 1960. The Cuban Revolution is a shining beacon for communist, socialist, and popular movements the world around, and socialists should be full-throated and unapologetic in commending Cuba and opposing imperialist aggression. Cuba is exemplary of what communists can accomplish, even under 68 years of siege. In medicine, Cuba has created a lung cancer vaccine and a drug that reverses cogn",
+      "source_folders": [
+        "00_毎日確認"
+      ],
+      "priority": 1,
+      "date_missing": false,
+      "article_path": "articles/e7fa63230b02b4b789c2eb6d.json"
+    },
     {
       "id": "9bd4689236fbbc4cbac21265",
       "title": "Hospitals Using AI to put Profits Over Patient Care",
@@ -81,126 +171,6 @@
       "priority": 1,
       "date_missing": false,
       "article_path": "articles/3acdb3ab7846dc0d06aeedce.json"
-    },
-    {
-      "id": "7607e24b0458c13448531a87",
-      "title": "The Big Beautiful Bill Epitomizes Minoritarian Rule",
-      "url": "https://jacobin.com/2026/12/big-beautiful-bill-democracy-politics",
-      "author": "Luke Pickrell",
-      "source": "Jacobin",
-      "published_at": "2026-12-30T17:07:59+00:00",
-      "content_excerpt": "With cameras flashing and white-toothed smiles all around, Donald Trump signed the One Big Beautiful Bill Act (BBB) into law on July 4, 2025. America’s oligarchs toasted the nation’s founding with handouts to the superrich, massive cuts to social services, and a funding windfall for Immigration and Customs Enforcement (ICE). There is something in the law for everyone in the ruling class to love. At more than one thousand pages, the Republicans’ flagship bill is a staggering example of the depravity of America’s ruling class. The rich will get richer, the poor will get poorer, and with millions deprived of health insurance and other social services, preventable deaths will increase by tens of thousands per year. But the bill is also an example of how the Constitution cements the rule of a w",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/7607e24b0458c13448531a87.json"
-    },
-    {
-      "id": "5c73c0bbf5d7f711412861ed",
-      "title": "As the Waters Rose, Kenya’s Government Looked Away",
-      "url": "https://jacobin.com/2026/12/kihoto-kenya-floods-climate-displacement",
-      "author": "Jaclynn Ashly",
-      "source": "Jacobin",
-      "published_at": "2026-12-30T15:37:21+00:00",
-      "content_excerpt": "In Kihoto, a low-income neighborhood on the shores of Kenya’s Lake Naivasha, floodwater still stands more than knee-deep. Water hyacinth carpets what were once streets, homes and compounds. Apart from a few children singing and playing a clapping game at the water’s edge, it is a ghost town. “We are just living in struggle, each day hoping the next will be better,” says sixteen-year-old Brilliance Ouma, whose family is among the few still living on the edge of the floodwater. Black water laced with sewage covers their compound. Until August 2025, Kihoto was a bustling warren of homes, one-room rentals, and small shops on the outskirts of Naivasha, a town about sixty miles northwest of Nairobi. Most residents worked low-wage jobs on the surrounding flower farms, which export largely to the ",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/5c73c0bbf5d7f711412861ed.json"
-    },
-    {
-      "id": "a91ce20e0440aecdf2820d8c",
-      "title": "Werwulf Is Bleak, Brutal, and Beautiful",
-      "url": "https://jacobin.com/2026/12/werwulf-eggers-bleak-film-review",
-      "author": "Eileen Jones",
-      "source": "Jacobin",
-      "published_at": "2026-12-30T15:04:46+00:00",
-      "content_excerpt": "If you believe the lurid reports, viewers are staggering out of Robert Eggers’s Werwulf , overcome by its gruesome violence and utter bleakness. “ The broader moviegoing public might not forgive him for Werwulf ’s more monstrous indulgences,” said Vulture film critic Bilge Ebiri. “I’m not sure I myself can.” Some of these critics are being a bit over the top — who can forget the great Joker panic of 2019? We’re all adults, and we’ve all seen plenty of disturbing films by now. Some of them are masterpieces: Elem Klimov’s Come and See (1985) about the Nazi occupation of Belarus is as harrowing as cinema gets, and no one holds that against it. So let’s leave the hysteria to the evangelical Christians , some of whom seem convinced that Eggers is literally conjuring the dark lord by making a mo",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/a91ce20e0440aecdf2820d8c.json"
-    },
-    {
-      "id": "7764bccffcb07e7c116ddb4e",
-      "title": "Hands Off Cuba – MKE DSA Condemns US Militancy Against Cuba",
-      "url": "https://milwaukee.dsawi.org/solidarity-cuba",
-      "author": "Milwaukee DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-30T01:42:55+00:00",
-      "content_excerpt": "Milwaukee DSA strongly condemns the illegal and unprovoked attacks on Cuba by the Trump administration! For over 6 decades, the people of Cuba have remained steadfast and resilient against an illegal and brutal blockade imposed on them by the United States. Despite starvation and economic instability brought upon them by US foreign policy, they continue to provide free healthcare and education to their people. In the face of this maximum pressure campaign to crush Cuban self-determination and sovereignty, the will of the people remains unbroken. As the Trump administration makes moves that would imply an illegal invasion of Cuba, we must look to their resilience for inspiration and demand “NO WAR ON CUBA!” In the words of Michael Parenti: “The revolution that feeds the children gets my sup",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/7764bccffcb07e7c116ddb4e.json"
-    },
-    {
-      "id": "a81962e0b5a91d596e34baf1",
-      "title": "Weekly Roundup: December 29, 2026",
-      "url": "https://dsasf.org/weekly-roundup-december-29-2026",
-      "author": "San Francisco DSA",
-      "source": "DSA Feed - Global",
-      "published_at": "2026-12-30T01:42:55+00:00",
-      "content_excerpt": "Events & Actions Tuesday, December 29 (6:30 PM – 8:00 PM) Community Presence at SF County Jail (in person at 425 7th St) Tuesday, December 29 (6:30 PM – 8:00 PM) Ecosocialist Bi-Weekly Meeting (zoom and in person at 1916 McAllister St) Wednesday, December 30 (6:30 PM – 8:00 PM) Community Presence at SF County Jail (in person at 425 7th St) Friday, January 1 (9:30 AM – 11:00 AM) D1 Coffee with Comrades (2 Clement St) Monday, January 4 (9:00 AM – 10:00 AM) D9 Coffee with Comrades (3153 17th St) Monday, January 4 (7:00 PM – 8:00 PM) Labor Working Group Meeting (zoom and in person at 1916 McAllister St) Tuesday, January 5 (6:00 PM – 7:30 PM) Social Housing Working Group (zoom and in person at 1916 McAllister St) Tuesday, January 5 (6:30 PM – 8:00 PM) Community Presence at SF County Jail (in pe",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/a81962e0b5a91d596e34baf1.json"
-    },
-    {
-      "id": "03dcf263371105b03338d78e",
-      "title": "Trump’s Attack On Cuba Divides Latin America",
-      "url": "https://democraticleft.dsausa.org/2026/12/29/trumps-attack-on-cuba-divides-latin-america",
-      "author": "tfrasca@yahoo.com",
-      "source": "Democratic Left",
-      "published_at": "2026-12-29T19:52:23+00:00",
-      "content_excerpt": "Brazil and Mexico condemn the strike on Havana while Argentina and Colombia applaud. Members at Tuesday’s emergency UN Security Council meeting were nearly unanimous in condemning the strike. The post Trump’s Attack On Cuba Divides Latin America appeared first on Democratic Left .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/03dcf263371105b03338d78e.json"
-    },
-    {
-      "id": "a2ca60f393f79f3e61088ce0",
-      "title": "The New York Times Wants You to Be Scared of Socialism",
-      "url": "https://jacobin.com/2026/12/nytimes-op-ed-socialism-capitalism-liberty",
-      "author": "Ben Burgis",
-      "source": "Jacobin",
-      "published_at": "2026-12-29T19:11:25+00:00",
-      "content_excerpt": "Christmas is traditionally a time for reflections on compassion, universal kinship, and goodwill to all. This year, though, The New York Times decided that it would be the perfect day to publish a bit of hand-wringing about how young people care too much about economic inequality, and this has led them to abandon “capitalist values.” It was like Ebenezer Scrooge woke up on Christmas morning proclaiming his renewed love for “capitalist values.” Dennis Chong and Morris Levy, both University of Southern California political science professors, write that the attitudes of the young have moved “away from market principles” and that this shift of values is “more troubling than the mere adoption of socialist slogans and labels.” The pair report that they commissioned a 2025 YouGov study that aske",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/a2ca60f393f79f3e61088ce0.json"
-    },
-    {
-      "id": "9ce56c79ec59b2377abd9aae",
-      "title": "Trump: “We’re not Finished.” U.S. Invasion of Cuba on January 1?",
-      "url": "https://newpol.org/trump-were-not-finished-u-s-invasion-of-cuba-on-january-1",
-      "author": "Dan La Botz",
-      "source": "New Politics",
-      "published_at": "2026-12-29T18:45:04+00:00",
-      "content_excerpt": "Trump wants to take over Cuba and he may try to finish the job before the new Congress is seated on January 3. And Trump may like the symbolism of attempting to take Cuba on the anniversary of the January 1, 1959 revolutionary seizure of power by Fidel Castro’s guerrillas. The post Trump: “We’re not Finished.” U.S. Invasion of Cuba on January 1? appeared first on New Politics .",
-      "source_folders": [
-        "00_毎日確認"
-      ],
-      "priority": 1,
-      "date_missing": false,
-      "article_path": "articles/9ce56c79ec59b2377abd9aae.json"
     }
   ]
 }
