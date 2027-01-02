@@ -1,12 +1,147 @@
 {
-  "generated_at": "2027-01-01T00:52:35.839335+00:00",
-  "generated_at_jst": "2027-01-01T09:52:35.839335+09:00",
-  "period_start": "2026-12-30T18:52:35.839335+00:00",
+  "generated_at": "2027-01-02T00:52:36.971330+00:00",
+  "generated_at_jst": "2027-01-02T09:52:36.971330+09:00",
+  "period_start": "2026-12-31T18:52:36.971330+00:00",
   "lookback_hours": 30,
   "folder": "06_左派ニュース・社会主義戦略",
-  "article_count": 13,
+  "article_count": 10,
   "excerpt_chars": 800,
   "articles": [
+    {
+      "id": "4294285a22a394f2b9bfec64",
+      "title": "“Empire of AI”: Karen Hao on How AI Is Threatening Democracy & Creating a New Colonial World",
+      "url": "https://www.democracynow.org/2027/1/1/empire_of_ai_karen_hao_on",
+      "author": "",
+      "source": "Democracy Now! | Democracy Now!",
+      "published_at": "2027-01-01T15:42:34+00:00",
+      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : The Empire of AI . That’s the name of a new book by journalist Karen Hao, who’s been closely reporting on the rise of the artificial intelligence industry with a focus on Sam Altman’s OpenAI. That’s the company behind ChatGPT. Karen Hao compares the actions of the AI industry to those of colonial powers of the past. She writes, quote, “The empires of AI are not engaged in the same overt violence and brutality that marked this history. But they, too, seize and extract precious resources to feed their vision of artificial intelligence: the work of artists and writers; the data of countless individuals posting about their experiences and observations online; the land, energy, and water required to house and run massiv",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/4294285a22a394f2b9bfec64.json"
+    },
+    {
+      "id": "b4341c2e1793e1d9d99c7dc1",
+      "title": "January 2027 (Volume 78, Number 8)",
+      "url": "https://monthlyreview.org/articles/mr-078-08-2027-01_0",
+      "author": "Jamil Jonna",
+      "source": "Articles Archive - Monthly Review",
+      "published_at": "2027-01-01T01:00:52+00:00",
+      "content_excerpt": "In the 2027’s first “Notes from the Editors,” the MR consider the lessons we can take from the 2026 midterm election cycle. While the results seem to indicate a growing interest in democratic socialism on the part of the American public, the editors urge continued vigilance on the part of the socialist left. “Here it is important,” they remind us, “to recognize that big money interests rule the Democratic as well as the Republican Party—ensuring that both political parties are first and foremost capitalist parties .” The post January 2027 (Volume 78, Number 8) appeared first on Monthly Review .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/b4341c2e1793e1d9d99c7dc1.json"
+    },
+    {
+      "id": "923cf4fe0793199de93ab71d",
+      "title": "The Metabolic Rift and the Global South",
+      "url": "https://monthlyreview.org/articles/the-metabolic-rift-and-the-global-south",
+      "author": "Jamil Jonna",
+      "source": "Articles Archive - Monthly Review",
+      "published_at": "2027-01-01T01:00:52+00:00",
+      "content_excerpt": "In this interview for the Global South Project by Outras Palavras , John Bellamy Foster and Thiago Gama discuss how Marx’s ecological critique is crucial to understanding the inadequacy of capitalist ecomodernism in confronting the planetary crisis. Tying these concepts directly to the critique of financialization in the work of Paul Baran, Paul Sweezy, and Harry Magdoff, Foster and Gama engage in a wide-ranging conversation that stretches from the problem of “green developmentalism,” the role of Monthly Review in anti-imperialist discourse, and the social-ecological revolution. The post The Metabolic Rift and the Global South appeared first on Monthly Review .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/923cf4fe0793199de93ab71d.json"
+    },
+    {
+      "id": "5f5a5b8b913add37eed73027",
+      "title": "Karl Marx on ‘Commodity and Money’: On the Publication of a Hitherto Unknown Marx Text",
+      "url": "https://monthlyreview.org/articles/karl-marx-on-commodity-and-money",
+      "author": "Jamil Jonna",
+      "source": "Articles Archive - Monthly Review",
+      "published_at": "2027-01-01T01:00:52+00:00",
+      "content_excerpt": "1875, Karl Marx was asked by the Socialist Democratic Workers’ Party to prepare a second edition of Johann Most’s booklet Kapital und Arbeit , which Most himself had initially written as an introduction and abridgement to Marx’s Capital . Here, Winfried Schwarz and Fred Moseley walk readers through the relationship between “Commodity and Money,” a six-page summary by Marx of the first part of Capital , which has been newly translated by Schwarz, and the corresponding chapters in Capital . The post Karl Marx on ‘Commodity and Money’: On the Publication of a Hitherto Unknown Marx Text appeared first on Monthly Review .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/5f5a5b8b913add37eed73027.json"
+    },
+    {
+      "id": "6af9109ce3b5003d87aaf285",
+      "title": "Commodity and Money",
+      "url": "https://monthlyreview.org/articles/commodity-and-money",
+      "author": "Jamil Jonna",
+      "source": "Articles Archive - Monthly Review",
+      "published_at": "2027-01-01T01:00:52+00:00",
+      "content_excerpt": "Monthly Review is pleased to present a new translation by Winfried Schwarz of Karl Marx’s “Commodities and Money.” This chapter, originally written by Marx for the second edition of Johann Most’s booklet Kapital und Arbeit , expands on Marx’s ideas concerning historical forms of value and the evolution of the commodity as discussed in part 1 of the first volume Capital , for which the booklet was intended to be a popular introduction and summary. The post Commodity and Money appeared first on Monthly Review .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/6af9109ce3b5003d87aaf285.json"
+    },
+    {
+      "id": "441bd831abe31db204b7bda7",
+      "title": "Revisiting the ‘Danwei’: Fertility and Welfare in China Today",
+      "url": "https://monthlyreview.org/articles/revisiting-the-danwei",
+      "author": "Jamil Jonna",
+      "source": "Articles Archive - Monthly Review",
+      "published_at": "2027-01-01T01:00:52+00:00",
+      "content_excerpt": "What was the danwei regime, what does its dissolution mean for the changing face of reproduction in China today? Ningzhi He and Hao Qi illuminate China’s falling birth rates in the context of transformations in reproductive labor after the danwei—”work units” of state-owned enterprises that sustained workers and their families through community-based care provisions—was dismantled. Today’s decline in births, the authors conclude, is inseparable from the shift from community care networks to commodified care under marketization. The post Revisiting the ‘Danwei’: Fertility and Welfare in China Today appeared first on Monthly Review .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/441bd831abe31db204b7bda7.json"
+    },
+    {
+      "id": "8ba82b91a856fbb2d51233dd",
+      "title": "The Debs Way",
+      "url": "https://monthlyreview.org/articles/the-debs-way-2",
+      "author": "Jamil Jonna",
+      "source": "Articles Archive - Monthly Review",
+      "published_at": "2027-01-01T01:00:52+00:00",
+      "content_excerpt": "In this address by Leo Huberman, delivered at the Eugene V. Debs Memorial meeting in November 1955 and published the following year, the MR founding editor took stock of the waning influence of the socialist left in the middle of the twentieth century. Huberman, reflecting on Debs’s unswerving commitment to the revolutionary project of socialism, asserted that new generations must carry forward his legacy of dedication, rigor, and truth-telling in the face of the contemporary capitalist onslaught. The post The Debs Way appeared first on Monthly Review .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/8ba82b91a856fbb2d51233dd.json"
+    },
+    {
+      "id": "08ab60236dcc8e6778478bc6",
+      "title": "The Famous-Again Eugene V. Debs",
+      "url": "https://monthlyreview.org/articles/the-famous-again-eugene-v-debs",
+      "author": "Jamil Jonna",
+      "source": "Articles Archive - Monthly Review",
+      "published_at": "2027-01-01T01:00:52+00:00",
+      "content_excerpt": "Whether they realize it or not, the shadow of Eugene V. Debs looms large over his ideological inheritors, even a century after the death of the renowned trade unionist. In this review of American Socialist: The Life and Legacy of Eugene V. Debs , Paul Buhle examines author Shawn Gude’s insights into the evolution of Debs’s thought and reflects on its oft-forgotten impact on the socialist movement in the U.S. Interest in Debs, Buhle notes, seems to be undergoing a revival—and none too soon. The post The Famous-Again Eugene V. Debs appeared first on Monthly Review .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/08ab60236dcc8e6778478bc6.json"
+    },
+    {
+      "id": "3f2eed831e76d2fa97d223b3",
+      "title": "Musical Politics from Above and Below",
+      "url": "https://monthlyreview.org/articles/musical-politics-from-above-and-below",
+      "author": "Jamil Jonna",
+      "source": "Articles Archive - Monthly Review",
+      "published_at": "2027-01-01T01:00:52+00:00",
+      "content_excerpt": "Scott Borchert reviews Bombs Bursting in Air , a wide-ranging compilation of essays edited by Mat Callahan. While the contributions to the book cover everything from the project of archiving early twentieth-century Black folk songs to the advent of AI, Borchert notes that best essays of the book are those that convey the dialectical struggles of specific historical moments. “We like to think about songs as weapons of resistance or guitars that kill fascists,” he writes. “Sometimes, that is not wrong.” The post Musical Politics from Above and Below appeared first on Monthly Review .",
+      "source_folders": [
+        "06_左派ニュース・社会主義戦略"
+      ],
+      "priority": 2,
+      "date_missing": false,
+      "article_path": "articles/3f2eed831e76d2fa97d223b3.json"
+    },
     {
       "id": "a395daac70d1a14efc8cac3a",
       "title": "Attacks on Cuba met with overwhelming rejection in the US",
@@ -21,186 +156,6 @@
       "priority": 2,
       "date_missing": false,
       "article_path": "articles/a395daac70d1a14efc8cac3a.json"
-    },
-    {
-      "id": "a636e94fc08e60361376c4b9",
-      "title": "Trump’s war on Cuba takes aim at Minneapolis",
-      "url": "https://mronline.org/2026/12/31/trumps-war-on-cuba-takes-aim-at-minneapolis",
-      "author": "Struggle-La Lucha",
-      "source": "MR Online",
-      "published_at": "2026-12-31T15:02:00+00:00",
-      "content_excerpt": "Hours after United States warplanes bombed Havana on Dec. 28, Donald Trump named another target: the people of Minnesota. The post Trump’s war on Cuba takes aim at Minneapolis appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/a636e94fc08e60361376c4b9.json"
-    },
-    {
-      "id": "19baeacc7eccf63243b78d6e",
-      "title": "“People Have the Power”: Patti Smith at 80 — Iconic Singer & Poet in Conversation and Performance",
-      "url": "https://www.democracynow.org/2026/12/31/people_have_the_power_patti_smith",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-31T14:18:25+00:00",
-      "content_excerpt": "This is a rush transcript. Copy may not be in its final form. AMY GOODMAN : Today, in this holiday special, we spend the hour with Patti Smith over the years. That’s right, the legendary singer, songwriter, poet and author has just turned 80 years old on December 30th. And she’s still going strong, recently appearing on stage here in New York earlier this month with Bruce Springsteen, Mick Jagger and Michael Stipe. It was a reunion of sorts for Patti, Bruce and Michael. They all shared the stage together in March during Democracy Now! 's 30th anniversary celebration at Riverside Church. Later in the show, we'll hear their version of “People Have the Power,” a song written by Patti Smith and her late husband, Fred “Sonic” Smith. Over the years, Patti Smith has appeared on Democracy Now! num",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/19baeacc7eccf63243b78d6e.json"
-    },
-    {
-      "id": "c379cbc5f329cbd7db971748",
-      "title": "Socialism or Barbarism: Rosa Luxemburg’s relevance today",
-      "url": "https://mronline.org/2026/12/31/socialism-or-barbarism-rosa-luxemburgs-relevance-today",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-31T13:57:23+00:00",
-      "content_excerpt": "Rosa Luxemburg was murdered in 1919, but her case for workers’ self-activity speaks to the labour movement today. The post Socialism or Barbarism: Rosa Luxemburg’s relevance today appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/c379cbc5f329cbd7db971748.json"
-    },
-    {
-      "id": "a82bbfd84097333b447d9397",
-      "title": "Trump fishing rule changes are misguided",
-      "url": "https://mronline.org/2026/12/31/trump-fishing-rule-changes-are-misguided",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-31T12:05:15+00:00",
-      "content_excerpt": "The President’s Executive Order risks permanently destabilizing the ocean environment without actually increasing the fish population available for harvest. The post Trump fishing rule changes are misguided appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/a82bbfd84097333b447d9397.json"
-    },
-    {
-      "id": "388f7542fd13f589674b055f",
-      "title": "Attacking Cuba isn’t a distraction from the Epstein Files; it’s a continuation of what’s in them",
-      "url": "https://mronline.org/2026/12/31/attacking-cuba-isnt-a-distraction-from-the-epstein-files-its-a-continuation-of-whats-in-them",
-      "author": "Editor",
-      "source": "MR Online",
-      "published_at": "2026-12-31T11:10:03+00:00",
-      "content_excerpt": "The Pugilist with Alisa Valdes-Rodriguez The post Attacking Cuba isn’t a distraction from the Epstein Files; it’s a continuation of what’s in them appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/388f7542fd13f589674b055f.json"
-    },
-    {
-      "id": "1b2d984c343ef75ccd6f2d57",
-      "title": "The Palestinian children killed by Israel under Eisenkot",
-      "url": "https://mronline.org/2026/12/31/the-palestinian-children-killed-by-israel-under-eisenkot",
-      "author": "Quds News Network",
-      "source": "MR Online",
-      "published_at": "2026-12-31T10:08:38+00:00",
-      "content_excerpt": "At least 20 Palestinian children have been killed by Israeli fire and strikes across the Gaza Strip and the occupied West Bank since Gadi Eisenkot took office as Israel’s prime minister, as attacks continue despite the U.S.-backed ceasefire. The post The Palestinian children killed by Israel under Eisenkot appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/1b2d984c343ef75ccd6f2d57.json"
-    },
-    {
-      "id": "b86b8fd06178e01f98a7bcf8",
-      "title": "Getting the Nature of Capitalism Right for the Escape Route? A Review of Clara Mattei’s Escape from Capitalism",
-      "url": "https://www.historicalmaterialism.org/getting-the-nature-of-capitalism-right-for-the-escape-route-a-review-of-clara-matteis-escape-from-capitalism",
-      "author": "Panagiotis Sotiris",
-      "source": "Historical Materialism",
-      "published_at": "2026-12-31T10:05:17+00:00",
-      "content_excerpt": "Clara E. Mattei, Escape from Capitalism: Economics is Political, and Other Liberating Truths, London: Allen Lane, 2026 Reviewed by Demet Şahende Dinler Introduction: a powerful challenge to mainstream-economics In Escape from Capitalism: Economics is Political, and Other Liberating Truths , Clara Mattei takes up the two challenges once posed so brilliantly by Mark Fisher in Capitalist Realism : [1] how did capitalism manage to present itself as the only realistic political-economic system? Is it possible to imagine an alternative without reverting to discredited models? Published four years after her first great book, The Capital Order , [2] Escape from Capitalism targets a broader audience. In that earlier work, Mattei meticulously analysed archival materials in Italy and Britain concerni",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/b86b8fd06178e01f98a7bcf8.json"
-    },
-    {
-      "id": "5aeeabc41c2b652d2900e907",
-      "title": "Trump’s Cuba Strike an ‘Act of Desperation’ w/ Prof. Richard Wolff",
-      "url": "https://breakthroughnews.org/2026/12/30/trumps-cuba-strike-an-act-of-desperation-w-prof-richard-wolff",
-      "author": "Brian Becker",
-      "source": "BT News",
-      "published_at": "2026-12-31T03:06:24+00:00",
-      "content_excerpt": "This content is for members only. Visit the site and log in/register to read.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/5aeeabc41c2b652d2900e907.json"
-    },
-    {
-      "id": "463e56864c1768da466d31c8",
-      "title": "“The Friend’s House is Here”: Iranian Film on Underground Art & Creative Resistance to War & Repression",
-      "url": "https://www.democracynow.org/2026/12/30/the_friend_s_house_is_here",
-      "author": "",
-      "source": "Democracy Now! | Democracy Now!",
-      "published_at": "2026-12-30T21:32:23+00:00",
-      "content_excerpt": "A new film from Iran playing across the United States shows how young Iranians are defying foreign aggression and state repression in everyday ways, insisting on living their lives freely, creatively, and joyfully — even in a time of war. The Friend’s House Is Here was shot covertly right after the June 2025 U.S.-Israeli war on Iran by filmmakers Hossein Keshavarz and Maryam Ataei, who say they made it under the constant threat of arrest. Highlighting the risks taken by artists in Tehran’s underground art scene, the film won the Special Jury Award for Ensemble Cast at the 2026 Sundance Film Festival. None of the actors were able to attend the premiere because they could not obtain U.S. visas.",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/463e56864c1768da466d31c8.json"
-    },
-    {
-      "id": "4d7d758d89236132bad9ceaa",
-      "title": "Cuba: a bastion of health justice and a source of hope",
-      "url": "https://breakthroughnews.org/2026/12/30/cuba-a-bastion-of-health-justice-and-a-source-of-hope",
-      "author": "Peoples Health Dispatch",
-      "source": "BT News",
-      "published_at": "2026-12-30T19:13:48+00:00",
-      "content_excerpt": "Unprovoked US military attacks on Havana on Monday, December 28, triggered an outpouring of international solidarity . Among the loudest voices have been those of health movements and health workers, who emphasize Cuba’s contributions to medical research, public health, and international cooperation despite the extremely difficult conditions created by the illegal US blockade. Read more: Vijay Prashad: Cuba is not alone In one of these statements, the People’s Health Movement (PHM) described the attacks as another means of achieving the same goal pursued by successive US administrations – dismantling Cuba’s political project and breaking the spirit of the Cuban people. “What they failed to achieve through starvation and blackouts, they now seek to impose through military aggression,” PHM s",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/4d7d758d89236132bad9ceaa.json"
-    },
-    {
-      "id": "7a9a083315f5ca7f954d2a78",
-      "title": "How Democrats set up Trump’s war on Cuba, with Abby Martin",
-      "url": "https://breakthroughnews.org/2026/12/30/how-democrats-set-up-trumps-war-on-cuba-with-abby-martin",
-      "author": "Rania Khalek",
-      "source": "BT News",
-      "published_at": "2026-12-30T19:13:48+00:00",
-      "content_excerpt": "Trump bombed Cuba and accused its leaders of torture. But every accusation is a confession, says Abby Martin – especially coming from the jailers of Guantánamo Bay. The Empire Files journalist and filmmaker reminds Rania Khalek and Zoe Alexandra that 15 men are still held at the US torture camp on Cuban soil, most never charged with a crime, while masked ICE agents carry out “field executions” in the streets at home. Martin takes on the Democratic Party’s complicity in Trump’s war on Cuba: JFK imposed the blockade, Biden left Trump’s sanctions in place, and every Senate Democrat voted to confirm Marco Rubio. She asks why it took a US strike on Havana for them to denounce the siege that has cut off Cuba’s fuel and electricity, a blockade she calls “silent genocide.” And she unpacks what Ame",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/7a9a083315f5ca7f954d2a78.json"
-    },
-    {
-      "id": "1155f5ddf3946552ed3b9ef5",
-      "title": "The Metabolic Rift of AI Capital and the Chinese Alternative: An Assessment of Foster’s Critique",
-      "url": "https://mronline.org/2026/12/30/the-metabolic-rift-of-ai-capital-and-the-chinese-alternative-an-assessment-of-fosters-critique",
-      "author": "Tan Tao",
-      "source": "MR Online",
-      "published_at": "2026-12-30T19:02:27+00:00",
-      "content_excerpt": "Foster’s critique of AI capital offers a way of returning technological questions to questions of accumulation. The post The Metabolic Rift of AI Capital and the Chinese Alternative: An Assessment of Foster’s Critique appeared first on MR Online .",
-      "source_folders": [
-        "06_左派ニュース・社会主義戦略"
-      ],
-      "priority": 2,
-      "date_missing": false,
-      "article_path": "articles/1155f5ddf3946552ed3b9ef5.json"
     }
   ]
 }

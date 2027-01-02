@@ -1,0 +1,20 @@
+{
+  "generated_at": "2027-01-02T00:52:36.971330+00:00",
+  "generated_at_jst": "2027-01-02T09:52:36.971330+09:00",
+  "period_start": "2026-12-31T18:52:36.971330+00:00",
+  "lookback_hours": 30,
+  "article": {
+    "id": "543efebd24b69036d78377b1",
+    "title": "“AI” Fundamentally Threatens Education and Democratic Life Itself",
+    "url": "https://newpol.org/ai-fundamentally-threatens-education-and-democratic-life-itself",
+    "author": "Nick Rabb",
+    "source": "New Politics",
+    "published_at": "2027-01-01T22:02:28+00:00",
+    "content": "The institution of education has been significantly disrupted by the proliferation of so-called “AI” into classrooms. Since ChatGPT came onto the scene in 2023, students have gained access to unprecedented methods for accessing information, solving problems, writing assignments, and more. The post “AI” Fundamentally Threatens Education and Democratic Life Itself appeared first on New Politics .",
+    "source_folders": [
+      "00_毎日確認"
+    ],
+    "priority": 1,
+    "date_missing": false
+  }
+}

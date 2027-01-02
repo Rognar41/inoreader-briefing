@@ -1,0 +1,20 @@
+{
+  "generated_at": "2027-01-02T00:52:36.971330+00:00",
+  "generated_at_jst": "2027-01-02T09:52:36.971330+09:00",
+  "period_start": "2026-12-31T18:52:36.971330+00:00",
+  "lookback_hours": 30,
+  "article": {
+    "id": "f5859448d42808898632661c",
+    "title": "AI Data Centers & the Environment",
+    "url": "https://newpol.org/ai-data-centers-the-environment",
+    "author": "J. Pablo Ortiz-Partida",
+    "source": "New Politics",
+    "published_at": "2027-01-01T22:02:28+00:00",
+    "content": "Almost everything we do online lives or gets processed in a data center. Webpages, emails, videos, and even the Zoom webinar where I was presenting. However, there are different types of data centers. Some have existed for a couple of The post AI Data Centers & the Environment appeared first on New Politics .",
+    "source_folders": [
+      "00_毎日確認"
+    ],
+    "priority": 1,
+    "date_missing": false
+  }
+}
